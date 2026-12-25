@@ -1,0 +1,58 @@
+{
+  "reopened_files": {
+    "case": {
+      "path": "cad/components/rebuilt/ITX200_Case_FrontIO_Fans_REBUILT.FCStd",
+      "reopened": true,
+      "valid_shape_count": 21,
+      "invalid_shapes": [],
+      "case_envelope_mm": [200, 200, 100],
+      "fan_body_size_mm": [80, 80, 25],
+      "fan_count": 2,
+      "mounting_pitch_mm": [71.5, 71.5],
+      "modeled_mounting_clearance_diameter_mm": 4.3,
+      "fan_frame_bounds_mm": {
+        "A": [3, 19.5, 15, 28, 99.5, 95],
+        "B": [3, 100.5, 15, 28, 180.5, 95]
+      }
+    },
+    "cooler": {
+      "path": "cad/components/ID_COOLING_IS_53_XT_BLACK.FCStd",
+      "reopened": true,
+      "valid_shape_count": 132,
+      "invalid_shapes": [],
+      "cooler_envelope_mm": [94, 94, 53],
+      "fan_model": "Noctua NF-A9x14 PWM",
+      "fan_frame_size_mm": [92, 92, 14],
+      "fan_frame_bounds_mm": [-46, -46, 38, 46, 46, 52],
+      "anti_vibration_pad_z_bounds_mm": [52, 53],
+      "fan_total_height_mm": 15,
+      "mounting_pitch_mm": [82.5, 82.5],
+      "modeled_mounting_clearance_diameter_mm": 4.3,
+      "pad_to_cooler_top_clearance_mm": 0,
+      "blade_frame_overlap_mm3": 0,
+      "neighbor_blade_overlap_mm3": 0
+    }
+  },
+  "case_clearance_mm": {
+    "case_fan_frame_to_cooler_core": 5.7,
+    "case_fan_screw_tip_to_cooler_core": 3.7,
+    "basis": "Fan body X=3..28 mm, screw tips end at X=30 mm, cooler envelope begins at X=33.7 mm."
+  },
+  "screenshots": {
+    "case": [
+      "previews/fans/noctua/case/front.png",
+      "previews/fans/noctua/case/rear.png",
+      "previews/fans/noctua/case/side.png",
+      "previews/fans/noctua/case/isometric.png",
+      "previews/fans/noctua/case/fan_mount_closeup.png"
+    ],
+    "cooler": [
+      "previews/fans/noctua/cooler/front.png",
+      "previews/fans/noctua/cooler/rear.png",
+      "previews/fans/noctua/cooler/side.png",
+      "previews/fans/noctua/cooler/isometric.png",
+      "previews/fans/noctua/cooler/fan_mount_closeup.png"
+    ]
+  },
+  "notes": "Modeled Ø4.3 mm mounting bores are fit values because Noctua's public specification pages do not list the bore diameter. Official body dimensions and mounting pitches match the reopened CAD models."
+}

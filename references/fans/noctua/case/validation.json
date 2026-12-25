@@ -1,0 +1,76 @@
+{
+  "document": "ITX200_Case_FrontIO_Fans_REBUILT",
+  "reopened": true,
+  "feature_count": 21,
+  "invalid_shapes": [],
+  "case_exterior_mm": [
+    200.0,
+    200.0,
+    100.0
+  ],
+  "case_bounds_mm": [
+    0.0,
+    0.0,
+    0.0,
+    200.0,
+    200.00000000000006,
+    100.0
+  ],
+  "fan_model": "Custom Noctua-inspired thin visual-fit fan. Not an official Noctua product.",
+  "fan_count": 2,
+  "fan_size_mm_per_unit": [
+    80.0,
+    80.0,
+    15.0
+  ],
+  "fan_depth_excludes_screws": true,
+  "fan_body_bounds_mm": {
+    "A": [
+      3.0,
+      19.5,
+      15.0,
+      18.0,
+      99.5,
+      95.0
+    ],
+    "B": [
+      3.0,
+      100.5,
+      15.0,
+      18.0,
+      180.5,
+      95.0
+    ]
+  },
+  "fan_frame_open_aperture_diameter_mm": 74.0,
+  "case_fan_aperture_diameter_mm": 76.0,
+  "fan_mounting_hole_pitch_mm": [
+    71.5,
+    71.5
+  ],
+  "fan_mounting_hole_diameter_mm": 4.3,
+  "case_wall_x_bounds_mm": [
+    0.0,
+    3.0
+  ],
+  "case_wall_to_fan_seat_clearance_mm": 0.0,
+  "fan_body_x_bounds_mm": [
+    3.0,
+    18.0
+  ],
+  "fan_screw_bounds_x_mm": [
+    -1.6,
+    19.0
+  ],
+  "source_limitation": "Noctua public NF-A8 STEP is retained separately as an 80 x 25 mm reference only. It is not installed geometry. Frame and curved seven-blade details are illustrative visual fit geometry.",
+  "case_fan_to_cooler_frame_clearance_mm": 15.7,
+  "case_fan_to_cooler_mount_screw_clearance_mm": 14.7,
+  "cooler_core_min_x_mm": 33.7,
+  "front_boss_groups": 2,
+  "case_overlap_policy": "single-pass panels and separated printed boss groups",
+  "solid_count": 48,
+  "fan_airflow_core_common_volume_mm3": {
+    "A": 0.0,
+    "B": 0.0
+  }
+}

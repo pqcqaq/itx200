@@ -1,0 +1,14 @@
+{
+  "document": "ITX200_RISER_ASTRA_V2",
+  "features": 16,
+  "invalid": [],
+  "bounds_mm": [
+    -66.0,
+    -8.0,
+    0.0,
+    66.0,
+    200.0,
+    13.0
+  ],
+  "nominal": "108 mm mount hole centers; L model estimate 200.0 mm (unconfirmed)"
+}

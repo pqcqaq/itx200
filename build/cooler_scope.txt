@@ -1,0 +1,9 @@
+# Standalone ID-COOLING IS-53-XT BLACK redesign scope
+Output FreeCAD: cad/components/ID_COOLING_IS_53_XT_BLACK.FCStd
+Build script: scripts/build_is_53_xt_black.py
+Do not edit cad/final/ITX200_Fit_AORUS_REAL_ASTRA_FINAL.FCStd until user reviews this standalone file.
+Official target: 94 x 94 x 53 mm overall, 92 x 92 x 17 mm PWM fan, 4 x diameter 6 mm heatpipes, copper base, black coated aluminum fins, 120 W TDP, 380 g heatsink+fan, 800-3000 RPM PWM, 47.5 CFM, 2.37 mmH2O, 33.2 dB(A) max, 12 VDC, 0.15 A, 1.8 W, 4-pin PWM, AMD AM5/AM4, Intel LGA1851/1700/1200/115X.
+Required groups: CoolerAssembly, Fan, FinStack, Heatpipes, CopperBase, Mount_AMD, Mount_Intel, Hardware, ReferenceEnvelope.
+Required visual details from user images: 7 swept fan blades and hub, square 92 mm fan frame, four corner pads and Phillips screws, black stepped top wrap, dense stamped fin stack with side cutouts, four curved U heatpipes, copper base, spring-loaded mounting screws, AMD and Intel hardware.
+User reference images: references/cooler/is-53-xt-black/user_images/reference_01.jpg through reference_10.png.
+Disclose photo-derived dimensions or assumptions in a model notes object and README.

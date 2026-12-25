@@ -1,0 +1,58 @@
+{
+  "document": "IEC_C14_DUAL_NO_WIRE_ASTRA",
+  "reopened": true,
+  "shape_objects": 13,
+  "invalid": [],
+  "flange_mm": [
+    44.2,
+    33.0
+  ],
+  "mount_hole_pitch_mm": 36.0,
+  "mount_holes_mm": [
+    "2 x Ø3.50"
+  ],
+  "rear_body_mm": [
+    27.0,
+    31.5,
+    20.5
+  ],
+  "contact_centers_xz_mm": [
+    [
+      15.100000000000001,
+      13.4
+    ],
+    [
+      29.1,
+      13.4
+    ],
+    [
+      22.1,
+      19.6
+    ]
+  ],
+  "contact_apertures": 3,
+  "female_contact_spring_rails": 9,
+  "contact_vertical_offset_model_mm": 6.2,
+  "rear_blade_dimensions_xyz_mm": [
+    [
+      4.8,
+      10.0,
+      0.8
+    ],
+    [
+      4.8,
+      10.0,
+      0.8
+    ],
+    [
+      4.8,
+      10.0,
+      0.8
+    ]
+  ],
+  "rear_wires_present": false,
+  "reference_02_selected": true,
+  "unobstructed_keyed_recess": true,
+  "no_arbitrary_face_obstruction": true,
+  "front_contact_sets": 3
+}

@@ -1,0 +1,286 @@
+{
+  "document": "ITX200_VERIFIED_ASSEMBLY_V3",
+  "invalid": [],
+  "components": {
+    "CaseFrontIOFans": {
+      "objects": 48,
+      "bounds_mm": [
+        -40.500000000000064,
+        -40.500000000000064,
+        -20.00000000000013,
+        200.0,
+        200.00000000000006,
+        100.0
+      ]
+    },
+    "Mainboard": {
+      "objects": 36,
+      "bounds_mm": [
+        20.5,
+        23.9,
+        33.1,
+        190.5,
+        197.9,
+        49.7
+      ]
+    },
+    "CPU": {
+      "objects": 6,
+      "bounds_mm": [
+        66.0,
+        53.0,
+        39.5,
+        106.0,
+        93.0,
+        43.88
+      ]
+    },
+    "Memory": {
+      "objects": 19,
+      "bounds_mm": [
+        165.5,
+        40.9,
+        39.5,
+        185.9,
+        174.25,
+        73.5
+      ]
+    },
+    "M2PM9A1": {
+      "objects": 15,
+      "bounds_mm": [
+        132.0,
+        70.0,
+        50.0,
+        154.15,
+        150.15,
+        52.38
+      ]
+    },
+    "GPU_GIGABYTE": {
+      "objects": 25,
+      "bounds_mm": [
+        112.0,
+        185.0,
+        17.0,
+        181.0,
+        367.0,
+        57.0
+      ]
+    },
+    "PSU_FLEX": {
+      "objects": 37,
+      "bounds_mm": [
+        112.0,
+        43.9,
+        56.5,
+        193.5,
+        199.51999999999998,
+        97.0
+      ]
+    },
+    "IEC_C14": {
+      "objects": 17,
+      "bounds_mm": [
+        145.0,
+        40.08,
+        58.0,
+        189.2,
+        75.1,
+        91.0
+      ]
+    },
+    "Cooler": {
+      "objects": 109,
+      "bounds_mm": [
+        38.999999999999986,
+        25.999999999999986,
+        43.9,
+        133.0,
+        120.00000000000001,
+        96.9
+      ]
+    },
+    "RiserInstalled": {
+      "objects": 10,
+      "bounds_mm": [
+        -91.00000000000006,
+        36.999999999999986,
+        17.0,
+        116.21955423440988,
+        169.0,
+        48.10000000000001
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "a": "CaseFrontIOFans",
+      "b": "Mainboard",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 206.241,
+      "intentional": false
+    },
+    {
+      "a": "CaseFrontIOFans",
+      "b": "CPU",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "CaseFrontIOFans",
+      "b": "Memory",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "CaseFrontIOFans",
+      "b": "M2PM9A1",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "CaseFrontIOFans",
+      "b": "GPU_GIGABYTE",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 2088.014,
+      "intentional": false
+    },
+    {
+      "a": "CaseFrontIOFans",
+      "b": "PSU_FLEX",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 1134.483,
+      "intentional": false
+    },
+    {
+      "a": "CaseFrontIOFans",
+      "b": "IEC_C14",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "CaseFrontIOFans",
+      "b": "Cooler",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "CaseFrontIOFans",
+      "b": "RiserInstalled",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "Mainboard",
+      "b": "CPU",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 0.0,
+      "intentional": true
+    },
+    {
+      "a": "Mainboard",
+      "b": "Memory",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 2402.827,
+      "intentional": true
+    },
+    {
+      "a": "Mainboard",
+      "b": "GPU_GIGABYTE",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 52.201,
+      "intentional": false
+    },
+    {
+      "a": "Mainboard",
+      "b": "Cooler",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "Mainboard",
+      "b": "RiserInstalled",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 220.26,
+      "intentional": true
+    },
+    {
+      "a": "CPU",
+      "b": "RiserInstalled",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "Memory",
+      "b": "PSU_FLEX",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 10040.511,
+      "intentional": false
+    },
+    {
+      "a": "Memory",
+      "b": "IEC_C14",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 2735.66,
+      "intentional": false
+    },
+    {
+      "a": "M2PM9A1",
+      "b": "Cooler",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "GPU_GIGABYTE",
+      "b": "PSU_FLEX",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "PSU_FLEX",
+      "b": "IEC_C14",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 1497.33,
+      "intentional": true
+    },
+    {
+      "a": "PSU_FLEX",
+      "b": "Cooler",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 1313.469,
+      "intentional": false
+    },
+    {
+      "a": "Cooler",
+      "b": "RiserInstalled",
+      "aabb_candidate": true,
+      "intersection_volume_mm3": 0.0,
+      "intentional": false
+    }
+  ],
+  "intentional_contacts": [
+    "Case-all",
+    "Mainboard-CPU",
+    "CPU-Cooler",
+    "Mainboard-Memory",
+    "Mainboard-M2PM9A1",
+    "Mainboard-RiserInstalled",
+    "GPU_GIGABYTE-RiserInstalled",
+    "PSU_FLEX-IEC_C14"
+  ],
+  "unavoidable_interference": [],
+  "reopened": true,
+  "reopened_shape_objects": 334,
+  "reopened_invalid": []
+}
