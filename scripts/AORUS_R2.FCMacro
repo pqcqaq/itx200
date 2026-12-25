@@ -1,0 +1,705 @@
+# -*- coding: utf-8 -*-
+"""ITX 190. Coordinates in mm. Construction datum Y=0 at rear. Mirror at mid-depth for the finished frame."""
+import FreeCAD as App, FreeCADGui as Gui, Part, math
+from math import sin, cos, pi
+V=App.Vector
+X,Y,Z=V(1,0,0),V(0,1,0),V(0,0,1)
+
+def box(x,y,z,w,d,h):
+    return Part.makeBox(w,d,h,V(x,y,z))
+
+def cyl(x,y,z,r,length,axis=Z):
+    return Part.makeCylinder(r,length,V(x,y,z),axis)
+
+def prism(pts,vector):
+    return Part.Face(Part.makePolygon([V(*p) for p in pts+[pts[0]]])).extrude(vector)
+
+def rounded(shape,r,axis='z',where=None):
+    edges=[]
+    for e in shape.Edges:
+        if abs(getattr(e.tangentAt(e.FirstParameter),axis))>.99999 and (where is None or where(e.CenterOfMass)):
+            edges.append(e)
+    return shape.makeFillet(r,edges)
+
+def colored(o,c,mode='Shaded'):
+    v=o.ViewObject
+    v.ShapeColor=tuple(float(i)/255 for i in c)
+    v.LineColor=tuple(float(i)*.35/255 for i in c)
+    v.LineWidth=1.0
+    v.DisplayMode=mode
+    v.Deviation=0.15
+    v.AngularDeflection=7.0
+    return o
+
+def feature(name,label,shape):
+    obj=doc.addObject('Part::Feature',name)
+    obj.Label=label
+    obj.Shape=shape
+    obj.Visibility=False
+    return obj
+
+def block(name,label,x,y,z,w,l,h):
+    obj=doc.addObject('Part::Box',name)
+    obj.Label=label
+    obj.Placement=App.Placement(V(x,y,z),App.Rotation())
+    for key,num in zip(['Length','Width','Height'],[w,l,h]):
+        if isinstance(num,str):
+            obj.setExpression(key,'Dimensions.'+num)
+        else:
+            setattr(obj,key,num)
+    obj.Visibility=False
+    return obj
+
+def drill(name,label,x,y,z,r,depth,direction=Z):
+    obj=doc.addObject('Part::Cylinder',name)
+    obj.Label=label
+    obj.Placement=App.Placement(V(x,y,z),App.Rotation(Z,direction))
+    if isinstance(r,str):
+        obj.setExpression('Radius','Dimensions.'+r+' / 2')
+    else:
+        obj.Radius=r
+    obj.Height=depth
+    obj.Visibility=False
+    return obj
+
+def subtract(name,label,base,tools):
+    if len(tools)==1:
+        tool=tools[0]
+    else:
+        tool=doc.addObject('Part::Compound',name+'Tools')
+        tool.Label=label+' · 刀具'
+        tool.Links=tools
+        tool.Visibility=False
+    o=doc.addObject('Part::Cut',name)
+    o.Label=label
+    o.Base=base
+    o.Tool=tool
+    o.Refine=True
+    o.Visibility=False
+    base.Visibility=False
+    tool.Visibility=False
+    return o
+
+def join(name,label,group):
+    o=doc.addObject('Part::MultiFuse',name)
+    o.Label=label
+    o.Shapes=group
+    o.Refine=True
+    o.Visibility=False
+    for ob in group:
+        ob.Visibility=False
+    return o
+
+def shell(bronze=False):
+    global doc,case,delta,W,D,mbholes,psuholes,fanY
+    delta=10 if bronze else 0
+    a=delta
+    W=190+a
+    D=200 if bronze else 190
+    paint=(183,113,77) if bronze else (244,239,221)
+    root='AORUS_200' if bronze else 'AORUS_190'
+    doc=App.newDocument(root)
+    doc.Label='AORUS  ·  '+str(W)+'  |  前置双 USB 3.0'
+    params=doc.addObject('App::VarSet','Dimensions')
+    params.Label='01   可调尺寸  ·  mm'
+    for name,value,group,hint in [
+            ('IOWidth',158.75,'01  Rear I-O','主板后窗宽度'),('IOHeight',44.45,'01  Rear I-O','主板后窗高度'),
+            ('SlotWidth',65,'02  LP','半高显卡后窗宽度'),('SlotHeight',38,'02  LP','半高显卡后窗高度'),
+            ('ExhaustDia',37,'03  Flex','电源出风口直径'),('InletWidth',24.5,'03  Flex','电源接口开孔宽度'),
+            ('InletHeight',31.5,'03  Flex','电源接口开孔高度'),('FlexHole',3.6,'03  Flex','电源固定孔直径'),
+            ('BoardHole',3.2,'04  Tray','主板固定通孔直径'),('RiserHole',2.8,'04  Tray','转接板导孔直径'),
+            ('PilotHole',2.6,'04  Tray','角孔直径'),('TrayGauge',5,'04  Tray','中板厚度，靠主板一面固定在 Z=50'),
+            ('KeyHole',12.2,'05  Front','开关通孔，名义尺寸 12'),('InsertDia',4.0,'05  Front','M3 热熔孔直径，依实物调整'),
+            ('PortWidth',14,'05  Front','USB 前窗宽'),('PortHeight',6.5,'05  Front','USB 前窗高')]:
+        params.addProperty('App::PropertyLength',name,group,hint)
+        setattr(params,name,value)
+    # Rear corners are square. The front pair is visibly rounded in both top views.
+    wall=3.0 if bronze else 6.0
+    rear=4.8
+    front=D-wall
+    outer=rounded(box(0,0,0,W,D,100),10 if not bronze else 3.0,where=lambda p:p.y>D-1)
+    inside=rounded(box(wall,rear,-1,W-2*wall,D-rear-wall,102),4 if not bronze else 1.6,where=lambda p:p.y>D-10)
+    frame=subtract('Ring','外框 · 前圆角与内腔',feature('Outside','外轮廓',outer),[feature('Inside','贯穿内腔',inside)])
+    if not bronze:
+        frame=subtract('NosePocket','显卡尾部避让 · 保留 2.2 壁厚',frame,
+            [block('TailRecess','卡尾沉槽',32,181.5,56,71,6.3,42)])
+    else:
+        frame=subtract('PanelLip','侧板止口',frame,[feature('Ledge','边框止口',rounded(box(1.5,1.5,97.8,W-3,D-3,3),1.5))])
+    # Component face down. The offset rear mounting hole is at the EPS corner. Rear board datum is 6.1.
+    mbholes=[(a+16.67,39.12),(a+174.15,16.26),(a+16.67,171.2),(a+174.15,171.2)]
+    psuholes=[(a+109,61),(a+109,93),(a+180.69,93)]
+    riser=[(a+19,33),(a+19,140)]
+    # Full width clearance between the two pairs of mounting ears.
+    t=block('SpineBlank','中板毛坯',wall-1,4,50,W-2*wall+2,front-3,'TrayGauge')
+    window=rounded(box(a+31,16.5,48,133,140,12),5)
+    side=box(-1,44,48,W+2,83.5,12)
+    # R4.5 at the four projecting ear corners of the cross-shaped opening.
+    opening=window.fuse(side).removeSplitter()
+    opening=rounded(opening,4.5,where=lambda p:43<=p.y<=128 and (abs(p.x-(a+31))<0.1 or abs(p.x-(a+164))<0.1))
+    notch=rounded(box(a+50,169,48,90,front-166,12),4.5,where=lambda p:p.y<170)
+    t=subtract('Cross','四耳中板 · 中央通窗及穿线口',t,[feature('CrossVoid','主通窗 R5 / 耳角 R4.5',opening),feature('WireVoid','前方线束让位',notch)])
+    if bronze:
+        t=subtract('FanSpace','上沿风扇避让',t,[block('FanBay','双风扇区域',1,17.5,48,18.25,165,12)])
+    extras=[block('RearRib','后横梁定位筋',a+98.5,4.4,49,3.4,14.5,7.3),
+            block('FrontRib','前横梁定位筋',a+98.5,154.4,49,3.4,15.8,7.3),
+            block('CardCatch','显卡压板支耳',a+98.5,-5.5,70,8,10.3,16),
+            block('CardStep','挡片压边',a+39,-.75,96.8,52,2.5,1.7)]
+    for i,(x,y) in enumerate(riser):
+        extras.append(drill('Boss','转接板定位凸台 '+str(i+1),x,y,54,3.0,3))
+    if bronze:
+        padblocks=[]
+        for x in (2.5,W-6):
+            for y in (2.5,D-11):
+                padblocks.append(box(x,y,87.5,8.5 if x<10 else 3.5,8.5,10.3))
+        padblocks.append(box(W-6,D/2-3.5,89,3.5,7,8.8))
+        extras.append(feature('CoverPads','盖板固定座',Part.makeCompound(padblocks)))
+    case=join('Enclosure','外框、中板及支耳', [frame,t]+extras)
+    case=subtract('MotherboardWindow','主板后窗',case,[block('IO','I/O  ·  158.75 × 44.45',a+7.88,-1,5.25,'IOWidth',8,'IOHeight')])
+    case=subtract('VideoWindow','半高双槽后窗',case,[block('LP','显卡后窗',a+33.5,-1,59,'SlotWidth',8,'SlotHeight')])
+    case=subtract('PowerWindows','Flex · 进线与排风',case,[
+        drill('Outlet','排风圆孔',a+125.5,-1,77,'ExhaustDia',8,Y),
+        block('AC','电源插座孔',a+157.75,-1,58.2,'InletWidth',8,'InletHeight')])
+    case=subtract('PowerScrews','Flex · 三点安装',case,
+        [drill('FlexFix','电源螺孔 '+str(i+1),x,-1,z,'FlexHole',8,Y) for i,(x,z) in enumerate(psuholes)])
+    case=subtract('BoardMount','Mini-ITX · 四孔',case,
+        [drill('ITXFix','主板 '+str(i+1),x,y,48,'BoardHole',13) for i,(x,y) in enumerate(mbholes)])
+    case=subtract('RiserMount','转接板双孔 · 107 间距',case,
+        [drill('RiserFix','转接板 '+str(i+1),x,y,48,'RiserHole',13) for i,(x,y) in enumerate(riser)])
+    corners=[(9,8.5),(W-9,8.5),(9,181),(W-9,181)]
+    if bronze:
+        corners=[(9,8.5),(W-9,8.5),(W-9,190),(9,193)]
+    case=subtract('Pilots','中板四角孔',case,[drill('Pilot','中板角孔 '+str(i+1),x,y,48,'PilotHole',13) for i,(x,y) in enumerate(corners)])
+    case=subtract('Case','挡片支耳横孔',case,[drill('EarHole','挡片锁孔',a+97,-2.4,78,1.45,12,X)])
+    if bronze:
+        fanY=[59.5,140.5]
+        cuts=[]
+        for cy in fanY:
+            cuts.append(cyl(-1,cy,55,37.7,7,X))
+            for yy in (cy-35.75,cy+35.75):
+                for zz in (19.25,90.75):
+                    cuts.append(cyl(-1,yy,zz,2.1,7,X))
+        case=subtract('FanMount','双 8015 安装与通风',case,[feature('FanCut','风扇开孔与孔距 71.5',Part.makeCompound(cuts))])
+        covers=[(6.8,6.8),(6.8,D-6.8),(W-4.5,6.8),(W-4.5,D-6.8),(W-4.5,D/2)]
+        case=subtract('CoverFix','侧盖固定孔',case,[drill('LidHole','沉孔',x,y,89,1.7 if i<2 else 1.15,12) for i,(x,y) in enumerate(covers)])
+        honey=[]
+        for i in range(13):
+            for j in range(7):
+                x=49+i*9.8
+                z=16+j*11.3+(i%2)*5.65
+                if x>=142 and z<=39:
+                    continue
+                honey.append(prism([(x+5.3*cos(k*pi/3),D-5,z+5.3*sin(k*pi/3)) for k in range(6)],Y*7))
+        case=subtract('FrontGrill','前板 · 六角通风孔',case,[feature('VentCells','六边形阵列',Part.makeCompound(honey))])
+        basevent=[]
+        for i in range(2):
+            for j in range(3):
+                y=162+i*12
+                z=64+j*11.5+(i%2)*4.5
+                basevent.append(prism([(W-5,y+5.8*cos(k*pi/3),z+5.8*sin(k*pi/3)) for k in range(6)],X*7))
+        case=subtract('BottomGrill','下沿走线区通风',case,[feature('VentBottom','底部蜂窝孔',Part.makeCompound(basevent))])
+    case=front_panel(case,wall)
+    reflected=doc.addObject('Part::Mirroring','AssemblyFrame')
+    reflected.Source=case
+    reflected.Normal=Y
+    reflected.Base=V(0,D/2,0)
+    case=reflected
+    case.Label='02   '+('棕色装机框 · 推定版' if bronze else '白色一体机框  ·  190 × 190 × 100')
+    doc.recompute()
+    for ob in doc.Objects:
+        if ob!=params:
+            ob.Visibility=False
+        if 'Invalid' in ob.State:
+            print('INVALID',ob.Name,ob.State,ob.getStatusString())
+    params.Visibility=True
+    colored(case,paint,'Flat Lines')
+    case.Visibility=True
+    gui=Gui.activeDocument().activeView()
+    gui.setCameraOrientation(App.Rotation(V(0,1,0) if bronze else V(0,-1,0),V(-1,0,0),V(.22,-.32,1) if bronze else V(.36,.66,-1),'ZYX'))
+    gui.fitAll()
+    print('Case',case.Name,len(case.Shape.Solids),case.Shape.isValid(),case.Shape.Volume,case.Shape.BoundBox)
+
+black=(35,38,43)
+graphite=(55,59,66)
+dark=(21,24,27)
+metal=(178,181,175)
+nickel=(119,127,130)
+brass=(222,174,84)
+ivory=(240,225,192)
+pcb=(37,55,57)
+def group(name,label):
+    g=doc.addObject('App::DocumentObjectGroup',name)
+    g.Label=label
+    return g
+
+def item(g,name,label,sh,c,lines=False):
+    if isinstance(sh,list):
+        sh=Part.makeCompound(sh)
+    sh=sh.mirror(V(0,D/2,0),Y)
+    o=feature(name,label,sh)
+    colored(o,c,'Flat Lines' if lines else 'Shaded')
+    g.addObject(o)
+    o.Visibility=True
+    return o
+
+def rotor(cx,cy,z,r,h,count):
+    hub=cyl(cx,cy,z,r*.397,h)
+    blades=[]
+    for i in range(count):
+        ang=i*2*pi/count
+        def point(rr,da):
+            return V(cx+r*rr*cos(ang+da),cy+r*rr*sin(ang+da),z+.4)
+        a=point(.41,-.35)
+        b=point(1,-.10)
+        c=point(.97, .37)
+        d=point(.41, .17)
+        edges=[Part.Arc(a,point(.75,-.31),b).toShape(),
+               Part.Arc(b,point(1,.14),c).toShape(),
+               Part.Arc(c,point(.74,.18),d).toShape(),
+               Part.Arc(d,point(.41,-.09),a).toShape()]
+        blade=Part.Face(Part.Wire(edges)).extrude(V(0,0,h-.8))
+        blade.rotate(V(cx,cy,z+h/2),V(cos(ang),sin(ang),0),17)
+        blades.append(blade)
+    return Part.makeCompound([hub]+blades)
+
+
+# The final assembly is mirrored in Y. Define all front offsets from the outer skin.
+UZ=21.0
+SETBACK=.4
+LAND=10.2+SETBACK
+def front_panel(frame,wall):
+    global keyX,ports
+    keyX=W-44
+    ports=(W-26,W-13)
+    bosses=[]
+    pilots=[]
+    windows=[]
+    for x in ports:
+        window=block('Port','USB-A 插口',x-3.25,D-wall-1,UZ-7,'PortHeight',wall+2,'PortWidth')
+        window.setExpression('Placement.Base.x',str(x)+' mm - Dimensions.PortHeight / 2')
+        window.setExpression('Placement.Base.z',str(UZ)+' mm - Dimensions.PortWidth / 2')
+        windows.append(window)
+        for z in (UZ-11,UZ+11):
+            bosses.append(cyl(x,D-LAND,z,4,LAND-wall+.35,Y))
+            pilots.append(drill('InsertBore','铜螺母底孔  ·  6.7 深',x,D-LAND-1,z,'InsertDia',7.7,Y))
+    frame=join('FrontStandoffs','四个 Ø8 安装柱',[frame,feature('Pillars','两组 22 mm 孔距',Part.makeCompound(bosses))])
+    frame=subtract('BlindHoles','M3 热熔孔  ·  向内开口',frame,pilots)
+    frame=subtract('PortCut','双 USB 窗  ·  上下间距 13',frame,windows)
+    frame=subtract('KeySeat','按钮法兰沉座 Ø14.2 × 0.6',frame,[drill('Seat','开关沉台',keyX,D-.6,UZ,7.1,1.6,Y)])
+    return subtract('KeyBore','开关通孔  ·  名义 12',frame,[drill('Key','平头按钮',keyX,D-wall-1,UZ,'KeyHole',wall+2,Y)])
+
+def hexbody(x,y,z,af,h):
+    r=af/math.sqrt(3)
+    return prism([(x+r*cos(pi/6+k*pi/3),y,z+r*sin(pi/6+k*pi/3)) for k in range(6)],Y*h)
+
+def button():
+    g=group('PowerKey','08   Ø12 平头自复位按钮  ·  螺母固定')
+    x,z=keyX,UZ
+    y=D-.6
+    face=y+1.6
+    # 20.6 from moving face to tip, including 4 mm solder tabs.
+    lip=Part.makeCone(6.9,5.62,1.35,V(x,y,z),Y).cut(cyl(x,y-.1,z,4.8,2,Y))
+    item(g,'ButtonRing','Ø13.8 车削面圈',lip,metal,True)
+    item(g,'ButtonCap','Ø9.1 按面',cyl(x,y,z,4.55,1.6,Y),(196,201,205),True)
+    item(g,'ButtonSeal','按键密封环',cyl(x,y,z,4.8,1.22,Y).cut(cyl(x,y-.1,z,4.55,2,Y)),dark)
+    barrel=cyl(x,y-10.3,z,5.95,10.3,Y).fuse(cyl(x,y-13.5,z,5.8,3.2,Y))
+    item(g,'KeyBarrel','螺纹段 10.3 / 光杆包络',barrel,nickel)
+    inside=D-(3 if delta else 6)
+    nut=hexbody(x,inside-2.3,z,14,2.3).cut(cyl(x,inside-3,z,6,4,Y))
+    item(g,'KeyNut','内侧六角锁母  ·  对边 14 假定',nut,metal,True)
+    item(g,'Insulator','绝缘底',cyl(x,face-16.6,z,5.35,1.5,Y),ivory)
+    feet=[]
+    for zz in (z-3.6,z+3.6):
+        tag=box(x-.27,face-20.6,zz-1,.54,4,2)
+        feet.append(tag.cut(cyl(x-1,face-19.45,zz,.53,2,X)))
+    item(g,'Tabs','4 mm 焊片',feet,metal,True)
+    return g
+
+def front_usb():
+    g=group('USBFront','09   USB 3.0  ·  两只独立耳板')
+    hardware=group('Inserts','10   4 × M3 热熔铜螺母及盘头螺丝')
+    blue=(27,85,181)
+    z=UZ
+    b=D-LAND
+    nuts=[]
+    bolts=[]
+    for n,x in enumerate(ports):
+        flange=rounded(box(x-5.25,b-5.5,z-14.3,10.5,5.5,28.6),1.75,'y')
+        for zz in (z-11,z+11):
+            flange=flange.cut(cyl(x,b-6,zz,1.75,7,Y))
+            flange=flange.cut(cyl(x,b-2,zz,3.0,2.1,Y))
+            insert=cyl(x,b,zz,1.99,5.7,Y).cut(cyl(x,b-.5,zz,1.5,7,Y))
+            nuts.append(insert)
+            head=cyl(x,b-7.4,zz,2.5,1.9,Y)
+            head=head.makeFillet(.6,[e for e in head.Edges if abs(e.CenterOfMass.y-(b-7.4))<.01])
+            ph=box(x-.35,b-8,zz-1.7,.7,1.55,3.4).fuse(box(x-1.7,b-8,zz-.35,3.4,1.55,.7))
+            bolts.append(head.cut(ph).fuse(cyl(x,b-5.5,zz,1.46,10,Y)))
+        body=rounded(box(x-5.25,b-16.5,z-8.285,10.5,11,16.57),1.5,'y')
+        tail=cyl(x,b-21,z,4.25,4.5,Y)
+        item(g,'USBBody','包胶法兰及护套 '+str(n+1),flange.fuse(body).fuse(tail).removeSplitter(),blue,True)
+        metalport=rounded(box(x-2.85,b,z-6.6,5.7,10.2,13.2),.45,'y')
+        metalport=metalport.cut(rounded(box(x-2.48,b+.4,z-6.23,4.96,11,12.46),.25,'y'))
+        for zz in (z-3.5,z+3.5):
+            metalport=metalport.cut(box(x-3,b+3.8,zz-1,6.3,2.4,2))
+        item(g,'USBShield','USB-A 金属壳 13.2 × 5.7',metalport,(202,210,219),True)
+        item(g,'USBTongue','蓝色舌片',box(x-1.48,b+.4,z-5.62,1.55,9.1,11.24),(38,120,210))
+        contacts=[box(x+.07,b+5.5,z-3.9+i*2.4,.12,3.65,.65) for i in range(4)]
+        contacts.extend(box(x+.07,b+1.8,z-4.2+2*i,.12,2.9,.52) for i in range(5))
+        item(g,'USBContacts','9 个触点',contacts,brass)
+        item(g,'USBLead','线尾直出空间',cyl(x,b-31,z,2.65,10,Y),blue)
+    item(hardware,'Sleeves','M3 × 5.7  ·  孔内压入示意',nuts,brass,True)
+    item(hardware,'Screws','M3 × 10  ·  Ø5 小盘头',bolts,metal,True)
+    return [g,hardware]
+
+
+# Rear shield coordinates are distances down and right in the user's upright photo.
+def marking(label,ht,at,ux,uy,bold=False):
+    font='C:/Windows/Fonts/'+('arialbi.ttf' if bold else 'arialbd.ttf')
+    chars=Part.makeWireString(label,font,ht,0)
+    glyphs=[Part.makeFace(w,'Part::FaceMakerBullseye').extrude(V(0,0,.045)) for w in chars if w]
+    obj=Part.makeCompound(glyphs)
+    center=obj.BoundBox.Center
+    obj.translate(V(-center.x,-center.y,0))
+    obj.Placement=App.Placement(at,App.Rotation(ux,uy,ux.cross(uy),'ZXY')).multiply(obj.Placement)
+    return obj
+
+def rear_io(g):
+    base=delta+9
+    def slot(v,u,l,w,y,depth,r=.25):
+        return rounded(box(base+v-l/2,y,48.5-u-w/2,l,depth,w),r,'y')
+    def ring(v,u,y,rad,h):
+        return cyl(base+v,y,48.5-u,rad,h,Y)
+    plate=slot(78.25,21.1,156.5,42.2,.36,1.04,1.15)
+    cutouts=[]
+    blackwell=[]
+    trim=[]
+    ink=[]
+    pins=[]
+    def label(text,v,u,size=1.22,italic=False):
+        ink.append(marking(text,size,V(base+v,.36,48.5-u),-Z,-X,italic))
+    label('AORUS',13,20.8,4.1,True)
+    for v,u,text in [(24.9,6.7,'HDMI'),(24.4,17.8,'DP'),(48.8,6.3,'HDMI'),
+                      (48.8,23.5,'USB3.0'),(71.1,7.2,'BIOS'),(73,7.2,'USB3.0'),(73,15.1,'USB3.0'),
+                      (97,15.3,'Q-FLASH'),(99,14.3,'PLUS'),(105,6.2,'TYPE-C'),(102.7,6.2,'USB3.1'),
+                      (105,15.1,'USB3.1'),(105,26,'LAN'),(126.8,25,'WiFi'),(142.4,9.2,'MIC'),
+                      (142.4,20.1,'LINE OUT'),(142.4,30.6,'LINE IN')]:
+        label(text,v,u)
+    # Rows of actual apertures, with separate guide tongues and metal cages.
+    for v,u,kind in [(57.7,19.6,'Blue'),(57.7,27.9,'Blue'),(80.7,7.2,'BIOS'),(80.7,15.1,'Blue'),(114.7,15.1,'Gen2')]:
+        cutouts.append(slot(v,u,14.1,6.65,0,2))
+        shell=slot(v,u,13.6,6.15,.18,15.92)
+        shell=shell.cut(slot(v,u,12.6,5.25,-1,12))
+        trim.append(shell)
+        col={'Blue':(27,95,193),'BIOS':ivory,'Gen2':(186,45,47)}[kind]
+        item(g,'Rear'+kind,'USB-A  ·  '+kind,slot(v,u+1.03,11.45,1.56,1.48,9.52),col)
+        pins.extend(box(base+v-4.2+i*2.54,2,48.5-u-.25,.7,5,.13) for i in range(4))
+    for v,u,name,length,width in [(36.3,6.7,'HDMI',15.5,5.9),(58.1,6.3,'HDMI',15.5,5.9),(36.4,17.8,'DP',17.3,6.3)]:
+        a,b=length/2,width/2
+        def port(off,y,h):
+            c,d=a-off,b-off
+            p=[(-c,-d),(c,-d),(c,d-1.6),(c-1.6,d)]
+            p+=([(-c+1.6,d),(-c,d-1.6)] if name=='HDMI' else [(-c,d)])
+            return prism([(base+v+i,y,48.5-u-j) for i,j in p],Y*h)
+        cutouts.append(port(-.23,0,2))
+        trim.append(port(0,.14,14.96).cut(port(.48,-.1,10.1)))
+        blackwell.append(slot(v,u,length-4.4,1.32,1.75,8.25))
+    cutouts.append(slot(114.6,6.2,11.7,6.1,0,2,.6))
+    trim.append(slot(114.6,6.2,11.3,5.7,.23,14.87,.55).cut(slot(114.6,6.2,8.95,3.45,-.1,8.4,1.68)))
+    blackwell.append(slot(114.6,6.2,6.9,.72,1.7,6.6,.3))
+    cutouts.append(slot(114.9,26.1,14.9,12.2,0,2))
+    jack=slot(114.9,26.1,14.5,11.8,.16,20.94)
+    socket=slot(114.9,25.15,12.5,8.6,-1,14)
+    step=slot(114.9,30,6,2.75,-1,14)
+    trim.append(jack.cut(socket.fuse(step)))
+    blackwell.append(slot(114.9,25.15,12.27,8.5,12.3,.7))
+    pins.extend(box(base+111+i*1.02,5.6,26.8,.4,6.7,.25) for i in range(8))
+    for u in (9.2,20.1,30.6):
+        cutouts.append(ring(148,u,-.1,3.59,2))
+        blackwell.append(ring(148,u,-.62,3.38,15.72).cut(ring(148,u,-1,1.86,13.4)))
+        trim.append(ring(148,u,-.66,2.38,.09).cut(ring(148,u,-1,2.27,1)))
+    for u in (19.5,30.3):
+        cutouts.append(ring(132.8,u,-.1,4.35,2))
+        x,z=base+132.8,48.5-u
+        stem=ring(132.8,u,-7.3,2.92,16).cut(ring(132.8,u,-8,2.21,7))
+        collar=hexbody(x,-1.7,z,7.35,2.9).cut(ring(132.8,u,-2,2.92,4))
+        pins.extend([stem,collar,ring(132.8,u,-6.97,.45,5.97)])
+        item(g,'Ceramic','天线绝缘体',ring(132.8,u,-6.88,2.2,5.88).cut(ring(132.8,u,-7,.47,7)),ivory)
+    for v,u,r in [(92,3.6,1.52),(97.5,7.1,2.2)]:
+        cutouts.append(ring(v,u,-.1,r+.25,2))
+        blackwell.append(ring(v,u,.02,r,6))
+    # Three diagonal bands, clipped to the shield and window boundaries.
+    paths=[]
+    for v,h in [(55,2.35),(59.2,1.42),(62,1)]:
+        paths.append(prism([(base+i,.31,48.5-j) for i,j in [(v,42.1),(v+h,42.1),(v+h+23,17.3),(v+23,17.3)]],Y*.05))
+    dies=Part.makeCompound(cutouts)
+    item(g,'Shield','AORUS  ·  一体 I/O 挡板',plate.cut(dies),(35,38,49),True)
+    item(g,'RearStripes','斜纹',Part.makeCompound(paths).cut(dies),(75,81,91))
+    item(g,'Legends','后面板丝印',ink,(194,198,202))
+    item(g,'Cages','不锈钢端口外壳',trim,metal,True)
+    item(g,'SocketFaces','音频座 / Q-Flash Plus / 插芯',blackwell,(20,21,27),True)
+    item(g,'WiFi','双天线接口及连接器触点',pins,(219,169,76),True)
+
+
+def board():
+    g=group('Mainboard','03   GIGABYTE  ·  X570 I AORUS PRO WIFI')
+    s=delta+10.5
+    # Local u is right and v is down in the official board photograph.
+    def part(u,v,h,w,l,t):
+        return box(s+v,6.1+u,43.4-h-t,l,w,t)
+    def pad(u,v,h,r,t):
+        return cyl(s+v,6.1+u,43.4-h-t,r,t)
+    def printmark(txt,u,v,h,size,italic=False):
+        return marking(txt,size,V(s+v,6.1+u,43.4-h),Y,-X,italic)
+    mounting=[cyl(x,y,40,1.8,7) for x,y in mbholes]
+    cpu=[(u,v) for u in (59.2,113.2) for v in (13.3,103.3)]
+    raw=part(0,0,-1.6,170,170,1.6)
+    item(g,'PCB','170 × 170 × 1.6  ·  四孔 PCB',raw.cut(Part.makeCompound(mounting+[pad(u,v,-2.4,2.07,4) for u,v in cpu])),(34,37,42),True)
+    rings=[]
+    posts=[]
+    bolts=[]
+    for x,y in mbholes:
+        rings.append(cyl(x,y,43.3,3.55,.1).cut(cyl(x,y,43,1.8,1)))
+        posts.append(hexbody(0,0,0,5.35,5))
+        post=posts[-1]
+        post.rotate(V(),X,90)
+        post.translate(V(x,y,45))
+        posts[-1]=post.cut(cyl(x,y,44,1.55,8))
+        bolts.append(cyl(x,y,41.8,2.8,1.5).cut(box(x-2,y-.35,41.5,4,.7,1).fuse(box(x-.35,y-2,41.5,.7,4,1))))
+    item(g,'Standoffs','六角铜柱与焊盘',posts+rings,brass,True)
+    item(g,'MountScrews','主板螺钉',bolts,metal)
+    rear_io(g)
+    # AM4 socket, exposed PGA grid, latch and retention brackets.
+    socket=rounded(part(61.7,34,0,49,48.6,5),1.15)
+    socket=socket.cut(part(79,51,3,14.4,14.6,4))
+    item(g,'AM4','Socket AM4  ·  86.2 / 58.3',socket,(73,76,81),True)
+    # Shared strips form the rows and columns of the PGA grid without thousands of booleans.
+    grid=[]
+    for k in range(39):
+        u=63.4+1.2*k
+        v=35.5+1.2*k
+        gap=13<=k<=25
+        for start,length in ([(0,15.2),(30.4,15.2)] if gap else [(0,45.6)]):
+            grid.extend([part(u-.115,35.5+start,5,.23,length,.09),part(63.4+start,v-.115,5.09,length,.23,.08)])
+    item(g,'PGA','PGA 网格示意',grid,(133,135,133))
+    item(g,'Latch','压杆及锁扣',[cyl(s+29.8,67,39,1.1,50,Y),part(115,27,1,3,7,4)],metal,True)
+    brackets=[]
+    studs=[]
+    for v in (13.3,103.3):
+        beam=rounded(part(54,v-4.5,0,64.4,9,6),4.3)
+        beam=beam.cut(part(65,v-3,3,42.4,6,6))
+        for u in [59.2,113.2]:
+            beam=beam.cut(pad(u,v,-.5,2.2,8))
+            studs.append(pad(u,v,6,3.55,1.5).cut(part(u-2.2,v-.4,6.85,4.4,.8,1).fuse(part(u-.4,v-2.2,6.85,.8,4.4,1))))
+        brackets.extend([beam,part(81.2,v-2.95,3,10,5.9,6.8),part(82,v-4,9.8,8.4,8,1.4)])
+    item(g,'Retention','AM4 扣具  ·  54 × 90',brackets,black,True)
+    item(g,'AM4Bolts','扣具螺钉',studs,metal,True)
+    back=rounded(part(52,7,-4.5,68,103,2.9),4)
+    back=back.cut(rounded(part(61,22,-5,50,73,4),4))
+    back=back.cut(Part.makeCompound([pad(u,v,-5,2.15,4) for u,v in cpu]))
+    item(g,'BackPlate','CPU 背板',back,nickel,True)
+    # Ribbed VRM tower, eight chokes, polymer capacitors and stacked X570/M.2 assembly.
+    tower=rounded(part(17,24,0,22,97,33.3),1.25)
+    grooves=[]
+    for i in range(10):
+        grooves.append(part(18.6+i*2.0,23,22,1,18,12))
+        grooves.append(part(18.6+i*2.0,110,22,1,12,12))
+    tower=tower.cut(Part.makeCompound(grooves))
+    item(g,'VRM','供电散热器',tower,(62,66,74),True)
+    item(g,'TopBar','拉丝顶盖',rounded(part(17.4,42,33.3,21.1,67,1.25),.8),(93,98,106),True)
+    emboss=marking('AORUS',5.0,V(s+75,6.1+27.8,8.85),-X,-Y,True)
+    item(g,'AorusLogo','装甲字标',emboss,metal)
+    item(g,'Chokes','八相电感',[rounded(part(40.2,26.5+i*8.5,0,7.85,7.9,6.3),.45) for i in range(8)],(80,83,89),True)
+    caps=[(51.3,30+i*6.6) for i in range(10)]+[(123.5,25+i*7) for i in range(11)]+[(21+7*i,144.5) for i in range(4)]
+    item(g,'Caps','固态电容',[pad(u,v,0,2.77,6.5) for u,v in caps],nickel,True)
+    item(g,'CapEnds','电容顶盖',[pad(u,v,6.5,2.56,.18) for u,v in caps],(173,179,184))
+    item(g,'Chipset','X570 / M.2 堆叠',[part(52,117,0,76,35,6),part(49,118,6,83,33,1.6),part(53,119,7.6,76,29,4)],graphite,True)
+    armor=rounded(part(49,115,11.6,83,39,13.2),2.3)
+    armor=armor.cut(pad(104,133,11,15.15,15))
+    stripes=[]
+    for j in range(3):
+        u=58+8*j
+        cut=prism([(s+v,6.1+uu,17.9) for uu,v in [(u+12,115),(u+16,115),(u+1,154),(u-3,154)]],Z*6.4)
+        stripes.append(cut)
+    armor=armor.cut(Part.makeCompound(stripes))
+    item(g,'Armor','三斜槽 M.2 装甲',armor,(99,105,114),True)
+    fan=rotor(s+133,110.1,20.3,14.45,6,11)
+    item(g,'PCHFan','芯片组风扇',fan,(26,29,32))
+    item(g,'PCHCap','芯片组扇盖',pad(104,133,23.1,5.6,.5),nickel)
+    # DIMM centre lines perpendicular to PCIe.
+    rails=[]
+    ins=[]
+    locks=[]
+    fingers=[]
+    for u in [141,150]:
+        r=part(u-3.4,5,0,6.8,139,12)
+        r=r.cut(part(u-1.3,7,1,2.6,135,13))
+        rails.append(r)
+        ins.extend([part(u-2.8,7,12,1.48,135,.55),part(u+1.32,7,12,1.48,135,.55)])
+        locks.extend([part(u-2.6,1.1,7,5.2,3.9,8.5),part(u-1.26,73,1,2.52,2,11)])
+        for j in range(71):
+            v=8+j*1.87
+            if abs(v-74)>2:
+                fingers.extend([part(u+k,v,9,.31,.46,1.8) for k in (-1.26,.95)])
+    item(g,'DDR4','双通道 DDR4 插槽',rails,(46,48,52),True)
+    item(g,'DIMMArmor','内存槽金属护边',ins,metal,True)
+    item(g,'DIMMLocks','卡扣与防呆键',locks,black,True)
+    pcie=part(43,157.7,0,92,8.6,11.3).cut(part(45,160.6,1,88,2.8,12))
+    item(g,'PCIE','PCIe 4.0 ×16',[pcie,part(56,160.6,1,1.3,2.8,10.3),part(135,157,4,11,10,8)],black,True)
+    item(g,'Steel','PCIe 钢制护套',[part(43,157.7,11.3,92,2.5,.65),part(43,163.8,11.3,92,2.5,.65)],metal,True)
+    fingers.extend(part(46+i*1.06,161,8,.4,1.8,2) for i in range(81) if i not in (9,10,11))
+    item(g,'SlotContacts','插槽触点示意',fingers,(207,157,72))
+    connectors=[]
+    powerpins=[]
+    for u,v,n,across in [(105,0.75,4,True),(159.3,13.3,12,False)]:
+        def cavity(j,k,h,size,t):
+            return part(u+(.8+4.2*j if across else .8+4.2*k),v+(.8+4.2*k if across else .8+4.2*j),h,size,size,t)
+        jack=part(u,v,0,(n if across else 2)*4.2+1.1,(2 if across else n)*4.2+1.1,12)
+        holes=[]
+        for j in range(n):
+            for k in range(2):
+                q=cavity(j,k,3,3.55,10)
+                holes.append(q)
+                c=q.BoundBox.Center
+                powerpins.append(box(c.x-.45,c.y-.45,33,.9,.9,7.4))
+        connectors.append(jack.cut(Part.makeCompound(holes)))
+    item(g,'ATX','24 针 ATX / 8 针 EPS',connectors,black,True)
+    item(g,'ATXPins','电源插针',powerpins,metal)
+    sata=[]
+    for v in (87,101,115,129):
+        s0=part(157,v,0,12,13,9).cut(part(158.5,v+1,2,9,11,8))
+        sata.extend([s0,part(162.3,v+2,2,1.4,8,6),part(163.7,v+9,2,1.4,1,6)])
+    item(g,'SATA','四个 SATA 6 Gb/s',sata,black,True)
+    headers=[]
+    for u,v,n,rows in [(127.8,14,4,1),(126.8,46,4,1),(26,123,5,2),(155.7,68,5,2),(128.3,70,5,2)]:
+        for j in range(n):
+            for k in range(rows):
+                x0=u+k*2.54
+                y0=v+j*2.54
+                itemcol=[(206,69,47),(228,150,45),(91,152,117),(110,152,200),(194,185,168)][j] if v==68 else black
+                headers.append(part(x0+.94,y0+.94,2.3,.58,.58,5.3))
+                if v==68:
+                    item(g,'FPin','F_PANEL',part(x0,y0,0,2.5,2.5,2.3),itemcol)
+        if v!=68:
+            item(g,'Header','风扇与扩展针座',part(u,v,0,2.54*rows,2.54*n,2.3),black)
+    sh=part(125,85,0,10,21,9.5).cut(part(126,85.75,2,8,19.5,9))
+    item(g,'FUSB','前置 USB 3.0 19 针插座',sh,(42,46,55),True)
+    headers.extend(part(128+i*3,86.5+j*1.94,2,.5,.5,6) for i in range(2) for j in range(10) if (i,j)!=(1,9))
+    item(g,'Pins','镀金排针',headers,brass)
+    labels=[printmark('X570 I AORUS PRO WIFI',89,112,.01,2.55,True),
+            printmark('GIGABYTE',87,168,.01,1.86,True),printmark('AM4',85,25,.01,1.86),
+            printmark('F_PANEL',161,83.1,.01,1.05),printmark('DDR4',145,151,.01,1.3)]
+    item(g,'BoardInk','PCB 丝印',labels,(203,203,194))
+    return g
+
+def graphics():
+    a=delta
+    g=group('VideoCard','04   半高三风扇显卡  ·  182 × 69 × 40  /  示意')
+    cx=a+74
+    ys=[42,96,150]
+    back=box(a+36,5,56.7,65,182,1.6)
+    tab=box(a+32,36,56.7,4,81,1.6)
+    item(g,'Card','半高卡 PCB',back.fuse(tab),black,True)
+    item(g,'Finger','PCIe 触点',[box(a+32,37+i*1.0,58.3,3.6,.62,.12) for i in range(78)],brass)
+    bracket=box(a+34,4.85,58.5,64,1,38)
+    for x in [42,57,72,87]:
+        bracket=bracket.cut(box(a+x-5,4,61,10,3,5))
+        for j in range(5):
+            bracket=bracket.cut(box(a+x-4.5,4,69+5*j,9,3,2.1))
+    item(g,'SlotBracket','双槽挡片',bracket,nickel,True)
+    item(g,'Coolplate','导热底座',box(a+45,8,58.3,50,176,4.5),graphite)
+    item(g,'Fins','铝散热鳍片',[box(a+48,9+i*1.75,62.8,51,.62,21) for i in range(100)],nickel)
+    cover=rounded(box(a+46,6.2,84,55,180,12.7),3.5)
+    for yy in ys:
+        cover=cover.cut(cyl(cx,yy,83,26.25,18))
+    item(g,'Shroud','三孔风扇罩',cover,graphite,True)
+    item(g,'Rings','风圈',[cyl(cx,yy,95.8,26.12,.9).cut(cyl(cx,yy,95,25.6,3)) for yy in ys],black)
+    item(g,'Impellers','三组七叶扇',[rotor(cx,yy,86,25,8.55,7) for yy in ys],black)
+    item(g,'Hubs','银色风扇铭牌',[cyl(cx,yy,94.55,9.4,.65) for yy in ys],metal,True)
+    item(g,'Trim','侧边装饰条',[box(a+46.65,13,96.3,1.1,166,.4),box(a+100.3,13,96.3,.45,166,.4)],dark)
+    item(g,'Aux','显卡辅助供电',box(a+37.2,153,58.3,7.8,22,11),black,True)
+    return g
+
+def supply():
+    a=delta
+    g=group('Flex','05   Flex 1U  ·  150 × 81.5 × 40.5  /  示意')
+    x=a+102
+    body=rounded(box(x,4.8,56.5,81.5,150,40.5),1.5,'y')
+    body=body.cut(box(x+1.3,6.2,57.8,78.9,147.3,37.9))
+    slots=[rounded(box(x+7+4.28*j,108+15*k,94.7,2.3,12,4),1.1)
+           for j in range(16) for k in range(3)]
+    body=body.cut(Part.makeCompound(slots))
+    body=body.cut(cyl(a+125.5,4,77,17.3,5,Y))
+    for xx,zz in psuholes:
+        body=body.cut(cyl(xx,3,zz,1.6,5,Y))
+    item(g,'PSU','电源钢壳及三排长圆孔',body,(47,49,54),True)
+    item(g,'PowerPCB','电源内衬',box(x+3,84,91,75.5,67,2.1),dark)
+    item(g,'Copper','电感与内部构件',[box(x+9+9*j,109,93.1,4,42,1.5) for j in range(7)],(174,134,64))
+    item(g,'ACIn','AC 接口示意',box(a+158.5,.6,59.25,23,4.2,29.5).cut(box(a+161,0,62,18,3.2,24)),dark,True)
+    item(g,'IEC','电源触片',[box(a+u,.9,z,1.4,2.3,4.5) for u,z in [(165,66),(165,77),(173,71)]],metal)
+    vents=[cyl(a+125.5,4,77,r,.7,Y).cut(cyl(a+125.5,3.5,77,r-.75,3,Y)) for r in (6,10,14,17.6)]
+    item(g,'Grille','排风格栅',vents+[box(a+108,3.3,76.6,35,.7,.8),box(a+125.1,3.3,59.5,.8,.7,35)],nickel)
+    item(g,'SupplyLabel','电源标签',box(x+6,12,97,69,89,.15),graphite)
+    item(g,'Stripe','标签色条',box(x+7,86,97.15,67,4,.08),(219,73,48))
+    marks=[box(x+8,19,97.15,65,9,.08),box(x+8,92,97.15,36,4,.08)]
+    marks.extend(box(x+8,34+j*7,97.15,65,.28,.08) for j in range(7))
+    marks.extend(box(x+8+j*21.5,34,97.15,.25,42,.08) for j in range(4))
+    item(g,'LabelRules','规格铭牌边线',marks,nickel)
+    return g
+
+def fans():
+    g=group('Fans','06   双 8015 风扇  ·  推定')
+    for cy in fanY:
+        rim=rounded(box(3,cy-40,15,15,80,80),4,'x')
+        rim=rim.cut(cyl(2,cy,55,38.4,18,X))
+        for u in [-35.75,35.75]:
+            for v in [-35.75,35.75]:
+                rim=rim.cut(cyl(2,cy+u,v+55,2.15,18,X))
+        rim=rim.cut(box(7,cy-29,90,7,58,6)).cut(box(7,cy-29,14,7,58,6))
+        item(g,'FanFrame','米白色扇框',rim,ivory,True)
+        imp=rotor(0,0,-4,37,8,9)
+        imp.rotate(V(),Y,90)
+        imp.translate(V(10.5,cy,55))
+        item(g,'FanBlades','扇叶',imp,(117,73,52))
+    return g
+
+def extension():
+    g=group('Riser','07   PCIe 转接板  ·  孔距 107')
+    a=delta
+    b=rounded(box(a+13.7,26,57,17,121,1.6),2.5)
+    for yy in (33,140):
+        b=b.cut(cyl(a+19,yy,56,1.5,4))
+    item(g,'Extension','转接 PCB',b,dark,True)
+    item(g,'Socket','转接槽',box(a+24,31,58.6,11.5,92,10.3),black,True)
+    item(g,'Pad','焊盘',[box(a+21,40+i,58.6,3,.6,.25) for i in range(80)],nickel)
+    item(g,'Fix','转接板紧固件',[cyl(a+19,yy,58.6,3,2.5) for yy in (33,140)],nickel,True)
+    return g
+
+def loom_group():
+    g=group('Loom','11   电源线束预留')
+    loom=[]
+    for i in range(8):
+        z=61.5+i*4.1
+        # A smooth bend at the PSU outlet. Endpoints indicate cable reserve only.
+        a=V(174,155,z)
+        b=V(174,167+i*1.15,z)
+        c=V(161,180+i*1.15,z)
+        d=V(142,180+i*1.15,z)
+        e=V(129,167+i*1.15,z)
+        mid=13/math.sqrt(2)
+        path=Part.Wire([Part.makeLine(a,b),Part.Arc(b,V(161+mid,b.y+mid,z),c).toShape(),
+                        Part.makeLine(c,d),Part.Arc(d,V(142-mid,b.y+mid,z),e).toShape(),
+                        Part.makeLine(e,V(129,155,z))])
+        loom.append(path.makePipeShell([Part.Wire(Part.makeCircle(1.78,a,Y))],True,False))
+    item(g,'Bundle','电源线束预留',loom,(30,31,33))
+    return g
+
+def install(bronze):
+    sets=[board(),graphics(),supply(),extension(),button(),*front_usb()]
+    if bronze:
+        sets.extend([fans(),loom_group()])
+    doc.recompute()
+    for g in sets:
+        bb=Part.makeCompound([o.Shape for o in g.Group]).BoundBox
+        print(g.Name,bb)
+    return sets
+
+

@@ -1,0 +1,102 @@
+Found 14 matches for /Card size|L=|Low Profile|Fan|GV-N4060OC-8GL/i:
+
+- generic [ref=f23e1]:
+  - region "GIGABYTE uses cookies to enhance and improve the website user experience." [ref=f23e338]:
+    - generic [ref=f23e340]:
+      - heading "GIGABYTE uses cookies to enhance and improve the website user experience." [level=2] [ref=f23e341]
+      - generic [ref=f23e342]:
+        - paragraph [ref=f23e344]:
+          - text: We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking "Accept All", you consent to our use of cookies. Read more in our
+
+----
+
+- generic [ref=f23e1]:
+  - generic [ref=f23e3]:
+    - main [ref=f23e52]:
+      - list [ref=f23e56]:
+        - listitem [ref=f23e61]:
+          - link "Graphics Card" [ref=f23e62] [cursor=pointer]:
+            - /url: /Graphics-Card
+        - listitem [ref=f23e63]:
+          - generic: GeForce RTX™ 4060 OC Low Profile 8G
+      - generic [ref=f23e65]:
+        - generic [ref=f23e66]:
+          - heading "GeForce RTX™ 4060 OC Low Profile 8G" [level=1] [ref=f23e68]
+          - generic [ref=f23e69]: GV-N4060OC-8GL
+        - generic [ref=f23e70]:
+          - generic [ref=f23e73] [cursor=pointer]:
+            - checkbox "Compare" [ref=f23e75]
+            - generic [ref=f23e76]: Compare
+          - generic [ref=f23e79]:
+            - link "Key Features" [ref=f23e80] [cursor=pointer]:
+              - /url: /Graphics-Card/GV-N4060OC-8GL
+            - link "Specifications" [ref=f23e82] [cursor=pointer]:
+              - /url: /Graphics-Card/GV-N4060OC-8GL/sp
+            - link "Support" [ref=f23e84] [cursor=pointer]:
+              - /url: /Graphics-Card/GV-N4060OC-8GL/support
+            - link "Gallery" [ref=f23e86] [cursor=pointer]:
+              - /url: /Graphics-Card/GV-N4060OC-8GL/gallery
+            - button "Buy Now" [ref=f23e88] [cursor=pointer]
+      - generic [ref=f23e91]:
+        - generic [ref=f23e94]:
+
+----
+
+- generic [ref=f23e1]:
+  - generic [ref=f23e3]:
+    - main [ref=f23e52]:
+      - generic [ref=f23e91]:
+        - generic [ref=f23e94]:
+          - list [ref=f23e140]:
+            ...
+            - listitem [ref=f23e143]:
+              - generic [ref=f23e144]: "4"
+          - list [ref=f23e145]:
+            - listitem [ref=f23e146]:
+              - generic [ref=f23e147]: Card size
+            - listitem [ref=f23e148]:
+              - generic [ref=f23e149]: L=182 W=69 H=40 mm
+          - list [ref=f23e150]:
+            - listitem [ref=f23e151]:
+              - generic [ref=f23e152]: PCB Form
+            - listitem [ref=f23e153]:
+              - generic [ref=f23e154]: Low profile
+          - list [ref=f23e155]:
+            - listitem [ref=f23e156]:
+              - generic [ref=f23e157]: DirectX
+
+----
+
+- generic [ref=f23e1]:
+  - generic [ref=f23e3]:
+    - main [ref=f23e52]:
+      - generic [ref=f23e91]:
+        - generic [ref=f23e94]:
+          - list [ref=f23e180]:
+            - listitem [ref=f23e181]:
+              - generic [ref=f23e182]: Accessories
+            - listitem [ref=f23e183]:
+              - generic [ref=f23e184]: 1. Quick guide 2. Low Profile Bracket
+        - generic [ref=f23e186]:
+          - generic [ref=f23e187]: "* The terms HDMI, HDMI High-Definition Multimedia Interface, HDMI Trade dress and the HDMI Logos are trademarks or registered trademarks of HDMI Licensing Administrator, Inc."
+          - generic [ref=f23e190]: "* The entire materials provided herein are for reference only. GIGABYTE reserves the right to modify or revise the content at anytime without prior notice. * Advertised performance is based on maximum theoretical interface values from respective Chipset vendors or organization who defined the interface specification. Actual performance may vary by system configuration. * All trademarks and logos are the properties of their respective holders. * Due to standard PC architecture, a certain amount of memory is reserved for system usage and therefore the actual memory size is less than the stated amount."
+
+----
+
+- generic [ref=f23e1]:
+  - generic [ref=f23e3]:
+    - contentinfo [ref=f23e192]:
+      - generic [ref=f23e193]:
+        - generic [ref=f23e328]:
+          - generic [ref=f23e329]:
+            - generic [ref=f23e330]:
+              - generic [ref=f23e331]: "|"
+              - link "Term Of Use" [ref=f23e332] [cursor=pointer]:
+                - /url: https://profile.gigabyte.com/TermsOfUse.aspx?l=en-US
+            - generic [ref=f23e333]:
+              - text: "|"
+              - link "Privacy Policy" [ref=f23e334] [cursor=pointer]:
+                - /url: https://profile.gigabyte.com/PrivacyPolicy.aspx?l=en-US
+            - generic [ref=f23e349]:
+              - text: "|"
+              - generic [ref=f23e350] [cursor=pointer]: Cookie Settings

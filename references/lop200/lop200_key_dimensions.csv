@@ -1,0 +1,10 @@
+feature,nominal_mm,model_value_mm,notes
+assembled width,101.6,101.6,X envelope
+assembled depth,50.8,50.8,Y envelope
+assembled height,25.4,25.4,Z envelope
+bottom thickness,2.2,2.2,black lower shell
+side wall thickness,2.0,2.0,black shell walls
+top cover thickness,2.0,2.0,vented lid
+mounting hole diameter,3.3,3.3,nominal M3 through hole
+mounting pattern X,93.6,93.6,4.0 to 97.6
+mounting pattern Y,42.8,42.8,4.0 to 46.8

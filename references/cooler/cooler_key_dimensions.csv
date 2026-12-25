@@ -1,0 +1,19 @@
+parameter,value,unit,source_or_note
+fan_width,92,mm,Noctua NF-A9x14 class envelope / user requested 9 cm slim fan
+fan_depth,92,mm,Noctua NF-A9x14 class envelope / user requested 9 cm slim fan
+fan_thickness,15,mm,slim fan class reference
+fan_hole_pitch_x,83,mm,standard 92 mm fan mounting pattern
+fan_hole_pitch_y,83,mm,standard 92 mm fan mounting pattern
+fan_blades,9,count,appearance interpretation from user reference image
+heatpipe_diameter,6,mm,common low profile tower cooler dimension
+heatpipe_count,4,count,modeled U-shaped pipes
+am4_rail_pitch_x,54,mm,AM4 cooler mounting reference
+am4_rail_pitch_y,90,mm,AM4 cooler mounting reference
+backplate_width,104,mm,modeled AM4 backplate envelope
+backplate_depth,68,mm,modeled AM4 backplate envelope
+fin_layers,39,count,modeled split fin stack
+fan_top_z,93.30,mm,FreeCAD fit check
+case_inner_top_z,100.70,mm,FreeCAD case envelope
+top_clearance,7.40,mm,derived from fan_top_z and case_inner_top_z
+memory_clearance_fan,22.00,mm,FreeCAD clearance field
+memory_clearance_fins,7.40,mm,FreeCAD clearance field

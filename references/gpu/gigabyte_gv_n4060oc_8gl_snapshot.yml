@@ -1,0 +1,170 @@
+- generic [ref=f23e1]:
+  - region "GIGABYTE uses cookies to enhance and improve the website user experience." [ref=f23e338]:
+    - generic [ref=f23e340]:
+      - heading "GIGABYTE uses cookies to enhance and improve the website user experience." [level=2] [ref=f23e341]
+      - generic [ref=f23e342]:
+        - paragraph [ref=f23e344]:
+          - text: We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking "Accept All", you consent to our use of cookies. Read more in our
+          - link "Cookie Policy" [ref=f23e345] [cursor=pointer]:
+            - /url: https://profile.gigabyte.com/PrivacyPolicy.aspx
+        - group [ref=f23e346]:
+          - button "Customize" [ref=f23e347] [cursor=pointer]
+          - button "Accept" [ref=f23e348] [cursor=pointer]
+  - generic [ref=f23e3]:
+    - banner [ref=f23e4]:
+      - generic [ref=f23e6]:
+        - generic [ref=f23e7]:
+          - link "GIGABYTE Home" [ref=f23e8] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f23e11]:
+            - link "Consumer" [ref=f23e13] [cursor=pointer]:
+              - /url: /Consumer
+            - link "Enterprise" [ref=f23e16] [cursor=pointer]:
+              - /url: /Enterprise
+        - navigation [ref=f23e17]:
+          - list [ref=f23e18]:
+            - listitem [ref=f23e19]
+            - listitem [ref=f23e24]
+            - listitem [ref=f23e29]
+            - listitem [ref=f23e34]
+        - link "CES" [ref=f23e38] [cursor=pointer]:
+          - /url: /Events/CES
+        - generic [ref=f23e40]:
+          - generic "Search" [ref=f23e41] [cursor=pointer]
+          - link "Visit AORUS site" [ref=f23e44] [cursor=pointer]:
+            - /url: https://www.aorus.com/?utm_source=gigabyte&utm_medium=referral
+          - link "Switch Language" [ref=f23e47] [cursor=pointer]:
+            - /url: /language
+    - main [ref=f23e52]:
+      - list [ref=f23e56]:
+        - listitem [ref=f23e57]:
+          - link "Home" [ref=f23e58] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f23e59]:
+          - link "Consumer" [ref=f23e60] [cursor=pointer]:
+            - /url: /Consumer
+        - listitem [ref=f23e61]:
+          - link "Graphics Card" [ref=f23e62] [cursor=pointer]:
+            - /url: /Graphics-Card
+        - listitem [ref=f23e63]:
+          - generic: GeForce RTX™ 4060 OC Low Profile 8G
+      - generic [ref=f23e65]:
+        - generic [ref=f23e66]:
+          - heading "GeForce RTX™ 4060 OC Low Profile 8G" [level=1] [ref=f23e68]
+          - generic [ref=f23e69]: GV-N4060OC-8GL
+        - generic [ref=f23e70]:
+          - generic [ref=f23e73] [cursor=pointer]:
+            - checkbox "Compare" [ref=f23e75]
+            - generic [ref=f23e76]: Compare
+          - generic [ref=f23e79]:
+            - link "Key Features" [ref=f23e80] [cursor=pointer]:
+              - /url: /Graphics-Card/GV-N4060OC-8GL
+            - link "Specifications" [ref=f23e82] [cursor=pointer]:
+              - /url: /Graphics-Card/GV-N4060OC-8GL/sp
+            - link "Support" [ref=f23e84] [cursor=pointer]:
+              - /url: /Graphics-Card/GV-N4060OC-8GL/support
+            - link "Gallery" [ref=f23e86] [cursor=pointer]:
+              - /url: /Graphics-Card/GV-N4060OC-8GL/gallery
+            - button "Buy Now" [ref=f23e88] [cursor=pointer]
+      - generic [ref=f23e91]:
+        - generic [ref=f23e94]:
+          - list [ref=f23e95]:
+            - listitem [ref=f23e96]
+            - listitem [ref=f23e98]
+          - list [ref=f23e100]:
+            - listitem [ref=f23e101]
+            - listitem [ref=f23e103]
+          - list [ref=f23e105]:
+            - listitem [ref=f23e106]
+            - listitem [ref=f23e108]
+          - list [ref=f23e110]:
+            - listitem [ref=f23e111]
+            - listitem [ref=f23e113]
+          - list [ref=f23e115]:
+            - listitem [ref=f23e116]
+            - listitem [ref=f23e118]
+          - list [ref=f23e120]:
+            - listitem [ref=f23e121]
+            - listitem [ref=f23e123]
+          - list [ref=f23e125]:
+            - listitem [ref=f23e126]
+            - listitem [ref=f23e128]
+          - list [ref=f23e130]:
+            - listitem [ref=f23e131]
+            - listitem [ref=f23e133]
+          - list [ref=f23e135]:
+            - listitem [ref=f23e136]
+            - listitem [ref=f23e138]
+          - list [ref=f23e140]:
+            - listitem [ref=f23e141]
+            - listitem [ref=f23e143]
+          - list [ref=f23e145]:
+            - listitem [ref=f23e146]
+            - listitem [ref=f23e148]
+          - list [ref=f23e150]:
+            - listitem [ref=f23e151]
+            - listitem [ref=f23e153]
+          - list [ref=f23e155]:
+            - listitem [ref=f23e156]
+            - listitem [ref=f23e158]
+          - list [ref=f23e160]:
+            - listitem [ref=f23e161]
+            - listitem [ref=f23e163]
+          - list [ref=f23e165]:
+            - listitem [ref=f23e166]
+            - listitem [ref=f23e168]
+          - list [ref=f23e170]:
+            - listitem [ref=f23e171]
+            - listitem [ref=f23e173]
+          - list [ref=f23e175]:
+            - listitem [ref=f23e176]
+            - listitem [ref=f23e178]
+          - list [ref=f23e180]:
+            - listitem [ref=f23e181]
+            - listitem [ref=f23e183]
+        - generic [ref=f23e186]:
+          - generic [ref=f23e187]: "* The terms HDMI, HDMI High-Definition Multimedia Interface, HDMI Trade dress and the HDMI Logos are trademarks or registered trademarks of HDMI Licensing Administrator, Inc."
+          - generic [ref=f23e190]: "* The entire materials provided herein are for reference only. GIGABYTE reserves the right to modify or revise the content at anytime without prior notice. * Advertised performance is based on maximum theoretical interface values from respective Chipset vendors or organization who defined the interface specification. Actual performance may vary by system configuration. * All trademarks and logos are the properties of their respective holders. * Due to standard PC architecture, a certain amount of memory is reserved for system usage and therefore the actual memory size is less than the stated amount."
+    - contentinfo [ref=f23e192]:
+      - generic [ref=f23e193]:
+        - generic [ref=f23e194]:
+          - generic [ref=f23e195]: Follow Us
+          - link "Follow on Facebook" [ref=f23e196] [cursor=pointer]:
+            - /url: https://www.facebook.com/GIGABYTEofficial/?utm_source=gigabyte&utm_medium=referral
+          - link "Subscribe on YouTube" [ref=f23e199] [cursor=pointer]:
+            - /url: https://www.youtube.com/subscription_center?add_user=GIGABYTEchannel&utm_source=gigabyte&utm_medium=referral
+          - link "Follow on Instagram" [ref=f23e202] [cursor=pointer]:
+            - /url: https://www.instagram.com/gigabyte_official/?utm_source=gigabyte&utm_medium=referral
+          - link "Connect on LinkedIn" [ref=f23e205] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/gigabyte/?utm_source=gigabyte&utm_medium=referral
+          - generic "Subscribe" [ref=f23e208] [cursor=pointer]
+        - link "Global (English)" [ref=f23e212] [cursor=pointer]:
+          - /url: /language
+        - navigation [ref=f23e216]:
+          - generic [ref=f23e217]:
+            - generic [ref=f23e218]: Company
+            - list [ref=f23e220]
+          - generic [ref=f23e235]:
+            - link "Consumer" [ref=f23e237] [cursor=pointer]:
+              - /url: /Consumer
+            - list [ref=f23e238]
+          - generic [ref=f23e253]:
+            - link "Enterprise" [ref=f23e255] [cursor=pointer]:
+              - /url: /Enterprise
+            - list [ref=f23e256]
+          - generic [ref=f23e277]:
+            - generic [ref=f23e278]: Solution
+            - list [ref=f23e280]
+          - generic [ref=f23e297]:
+            - generic [ref=f23e298]: Service / Support
+            - list [ref=f23e300]
+          - generic [ref=f23e311]:
+            - generic [ref=f23e312]: Resource
+            - list [ref=f23e314]
+        - generic [ref=f23e328]:
+          - text: ©2026 GIGA-BYTE Technology Co., Ltd. All rights reserved.
+          - generic [ref=f23e329]:
+            - generic [ref=f23e330]
+            - generic [ref=f23e333]
+            - generic [ref=f23e349]
+            - generic [ref=f23e335]

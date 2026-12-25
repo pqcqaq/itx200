@@ -1,0 +1,24 @@
+parameter,value,unit,evidence
+board_width,170,mm,Mini-ITX envelope used by model and user board image
+board_height,170,mm,Mini-ITX envelope used by model and user board image
+pcb_thickness,1.6,mm,CAD board substrate assumption
+mounting_hole_count,4,count,Mini-ITX pattern and modeled standoffs
+socket,AM4,,user layout and board photograph
+socket_center_approx,86.2 x 59.2,mm,model local socket envelope
+am4_retention_pitch,54 x 90,mm,user board photograph / AM4 mounting geometry
+memory_slots,2,count,user layout drawing DDR4_A1 and DDR4_B1
+memory_type,DDR4,,user layout drawing
+pcie_slot,PCIe 4.0 x16,,user photograph and layout drawing
+m2_slots,2,count,layout labels M2B_SOCKET and M2A_SOCKET
+sata_ports,4,count,layout drawing SATA3 0/1/2/3
+rear_display,2 HDMI + 1 DP,,rear I/O photograph and layout drawing
+rear_usb,USB 3.x + USB-C,,rear I/O photograph and layout drawing
+rear_network,1 GbE RJ45,,rear I/O photograph and layout drawing
+rear_wifi,2 SMA,,rear I/O photograph and layout drawing
+rear_audio,3 x 3.5 mm,,rear I/O photograph and layout drawing
+atx_header,24-pin,,layout drawing at right edge
+cpu_power,8-pin ATX_12V,,layout drawing upper left
+front_usb_header,19-pin USB 3.2 Gen 1,,layout drawing F_USB30
+front_panel,F_PANEL,,layout drawing next to ATX header
+fan_headers,CPU_FAN + SYS_FAN1 + SYS_FAN2,,layout drawing
+board_revision,REV: 1.0,,user supplied top side photograph

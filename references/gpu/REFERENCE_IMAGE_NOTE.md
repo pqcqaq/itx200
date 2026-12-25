@@ -1,0 +1,1 @@
+Reference page screenshot was captured locally because product image assets are served dynamically by the vendor page. The screenshot is [gigabyte_gv_n4060oc_8gl_page.png](gigabyte_gv_n4060oc_8gl_page.png), and the accessibility extraction containing the official 182 x 69 x 40 mm values is [gigabyte_gv_n4060oc_8gl_find.yml](gigabyte_gv_n4060oc_8gl_find.yml).

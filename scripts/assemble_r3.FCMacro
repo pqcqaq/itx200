@@ -1,0 +1,347 @@
+"""Upgrade a snapshot of the open ITX200_Fit assembly. All distances are in mm."""
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+folder = Path(__file__).resolve().parent
+for script in ('AORUS_R2.FCMacro', 'board_r3.py', 'front_r3.py'):
+    source = folder / script
+    exec(compile(source.read_text(encoding='utf-8-sig'), str(source), 'exec'))
+
+W = D = 200
+delta = 10
+fanY = (59.5, 140.5)
+
+
+def update_frame():
+    # Reuse the live model's driven rear openings, vent groups and intermediate plate.
+    doc.BottomGrill.Base = doc.FrontGrill
+    for name in ('Controls', 'ControlsTools', 'USBWindow', 'SwitchWindow'):
+        doc.removeObject(name)
+    hexagons = []
+    for i in range(13):
+        x = 49 + 9.8*i
+        for j in range(7):
+            z = 16 + 11.3*j + (i % 2)*5.65
+            if x >= 142 and z <= 39:
+                continue
+            hexagons.append(prism([(x+5.3*cos(k*pi/3), D-5, z+5.3*sin(k*pi/3))
+                                   for k in range(6)], Y*7))
+    doc.VentCells.Shape = Part.makeCompound(hexagons)
+    frame = doc.AssemblyFrame
+    frame.Source = front_panel(doc.BottomGrill, 3)
+    frame.Label = '02   一体机框   ·   200 × 200 × 100   /   双 USB-A'
+    colored(frame, (176, 112, 78), 'Flat Lines')
+    doc.recompute()
+    for obj in doc.Objects:
+        if obj.Name in ('AssemblyFrame', 'Dimensions'):
+            obj.Visibility = True
+        elif obj.TypeId.startswith('Part::') and not any(
+                p.TypeId == 'App::DocumentObjectGroup' for p in obj.InList):
+            obj.Visibility = False
+
+
+def pan_head(x, y, z, r):
+    screw = cyl(x, y, z, r, .75*r)
+    screw = screw.makeFillet(.32*r, [e for e in screw.Edges if e.CenterOfMass.z > z+.6*r])
+    slot = box(x-.66*r, y-.14*r, z+.4*r, 1.32*r, .28*r, r)
+    slot = slot.fuse(box(x-.14*r, y-.66*r, z+.4*r, .28*r, 1.32*r, r))
+    return screw.cut(slot)
+
+
+def gpu_rotor(cy, phase):
+    """Seven swept, pitched blades. The root meets the outer motor sleeve."""
+    hub = cyl(84, cy, 85.7, 10.85, 8.85)
+    blades = []
+    for i in range(7):
+        axis = phase + 2*pi*i/7
+        def p(r, a):
+            return V(84 + r*cos(axis+a), cy + r*sin(axis+a), 88.58)
+        a, b, c, d = p(10.45,-.34), p(25.28,-.06), p(25.28,.61), p(10.45,.24)
+        profile = Part.Wire([Part.Arc(a,p(18.65,-.285),b).toShape(),
+                             Part.Arc(b,p(25.28,.27),c).toShape(),
+                             Part.Arc(c,p(18.35,.28),d).toShape(),
+                             Part.Arc(d,p(10.45,-.06),a).toShape()])
+        blade = Part.Face(profile).extrude(Z*2.1)
+        blade.rotate(V(84,cy,89.63), V(cos(axis+.23),sin(axis+.23),0), 22)
+        blades.append(blade)
+    return hub.fuse(blades).removeSplitter()
+
+
+def refine_gpu():
+    g = doc.VideoCard
+    g.Label = '04   GIGABYTE   ·   半高三风扇   /   182 × 69 × 40'
+    # Blade hub silk-screen rotations follow the installed card photograph.
+    legends, rims, screws, flashes = [], [], [], []
+    for cy, ang in [(42, 166), (96, 22), (150, -87)]:
+        text = marking('GIGABYTE', 2.02, V(84, cy, 95.245), -Y, -X)
+        text.rotate(V(84, cy, 0), Z, ang)
+        legends.append(text)
+        rims.append(cyl(84, cy, 95.2, 9.38, .04).cut(cyl(84, cy, 95, 9.17, 1)))
+        for dx, dy in ((-22, -16), (21.7, 16.4)):
+            screws.append(pan_head(84+dx, cy+dy, 96.7, .86))
+        for j in range(3):
+            y = cy-26 + j*1.6
+            flashes.append(prism([(x, v, 96.7) for x,v in
+                                   [(58, y+3), (62, y), (62, y+.67), (58, y+3.67)]], Z*.11))
+    item(g, 'GpuBrand', '三枚轮毂丝印', legends, (38, 40, 44))
+    item(g, 'GpuHubEdge', '轮毂金属亮边', rims, (223, 221, 210))
+    item(g, 'CoverScrews', '导风罩螺钉', screws, black)
+    item(g, 'CoverSlashes', '斜切饰线', flashes, (110, 115, 121))
+    wheels = [gpu_rotor(cy, phase) for cy,phase in [(42,.4), (96,.73), (150,.16)]]
+    doc.Impellers.Shape = Part.makeCompound(wheels).mirror(V(0,D/2,0),Y)
+    rails = []
+    for cy in (69,123):
+        for sign in (-1,1):
+            pts = [(84+sign*x,cy+y,96.7) for x,y in [(12,-2.9), (12,2.9), (15,4.6),
+                                                     (21,10), (23,11.1), (23,-11.1),
+                                                     (21,-10), (15,-4.6)]]
+            rails.append(prism(pts, Z*.24).cut(Part.makeCompound(screws+flashes)))
+    item(g, 'GpuSidePlates', '风罩斜面装饰', rails, (49, 52, 57))
+    ridges = [prism([(x, y+offset, 97.1) for x,offset in
+                    [(56.7,0),(57.7,.63),(57.7,1.06),(56.7,.43)]], Z*.08)
+              for y in range(15,178,2)]
+    item(g, 'EdgeRidges', '防滑饰纹', ridges, (79, 82, 88))
+    doc.Trim.Placement = App.Placement(V(0, 0, .4), App.Rotation())
+    colored(doc.Trim, (39, 41, 44))
+    colored(doc.Shroud, (62, 65, 71), 'Flat Lines')
+    colored(doc.Impellers, (40, 43, 48))
+    colored(doc.Hubs, (210, 207, 198))
+    colored(doc.Fins, (74, 78, 83))
+    item(g, 'CardLegend', 'PCB 丝印', marking('GIGABYTE', 1.9, V(50, 91, 58.345), Y, X), metal)
+    # LP rear bracket. Socket dimensions follow the shape of each mating plug.
+    bracket = box(44, 4.85, 58.5, 64, 1, 38)
+    grille, shells, tongues, ink = [], [], [], []
+    for x, z, kind in [(57, 63.3, 'DP'), (80, 63.3, 'HDMI'),
+                       (57, 74, 'DP'), (80, 74, 'HDMI')]:
+        def outline(offset, y, depth):
+            a = (8.55 if kind == 'DP' else 7.62) - offset
+            b = 3.08 - offset
+            pts = [(-a,-b), (a,-b), (a,b-1.35), (a-1.35,b)]
+            pts += [(-a+1.35,b),(-a,b-1.35)] if kind == 'HDMI' else [(-a,b)]
+            return prism([(x+dx,y,z+dz) for dx,dz in pts], Y*depth)
+        grille.append(outline(-.32, 4, 3))
+        shells.append(outline(0, .38, 5.62).cut(outline(.48, -.3, 5.5)))
+        tongues.append(box(x-5.7, 1, z-.52, 11.4, 4.2, 1.04))
+        ink.append(marking(kind, 1.12, V(x, 4.80, z+4.71), X, -Z))
+    for z in (81.3, 85.5, 89.7, 93.9):
+        for x in range(48, 102, 9):
+            grille.append(rounded(box(x, 4, z-1.18, 7.48, 3, 2.36), 1.16, 'y'))
+    for x in (95, 100):
+        for z in range(61, 77, 4):
+            grille.append(rounded(box(x, 4, z, 3.4, 3, 2.3), .98, 'y'))
+    doc.SlotBracket.Shape = bracket.cut(Part.makeCompound(grille)).mirror(V(0, D/2, 0), Y)
+    item(g, 'VideoJacks', 'DP × 2   /   HDMI × 2   ·   位置估算', shells, metal, True)
+    item(g, 'VideoTongues', '显卡视频口绝缘芯', tongues, dark)
+    item(g, 'VideoLegend', '挡片标记', ink, (53, 58, 62))
+
+
+def refine_supply():
+    g = doc.Flex
+    g.Label = '05   FLEX-500W   ·   150 × 81.5 × 40.5   /   外形参考'
+    colored(doc.SupplyLabel, (45, 48, 52))
+    colored(doc.PSU, (39, 42, 47), 'Flat Lines')
+    colored(doc.LabelRules, (88, 92, 96))
+    colored(doc.Stripe, (215, 77, 44))
+    white = (192, 194, 190)
+    item(g, 'FlexLogo', '电源型号', marking('FLEX-500W', 4.4, V(161, 23.5, 97.28), X, -Y), dark)
+    item(g, 'FlexIcon', '电源标签', marking('FLEX', 2.95, V(130, 23.5, 97.28), X, -Y, True), dark)
+    table = [(130, 31, 'POWER SUPPLY'), (157, 31, 'AC / DC'), (174, 31, '500 W'),
+             (130, 37.5, 'AC INPUT'), (152, 37.5, 'VOLTAGE'), (174, 37.5, 'FREQUENCY'),
+             (130, 44.5, 'DC OUTPUT'), (152, 44.5, 'CURRENT'), (174, 44.5, 'POWER'),
+             (130, 51.5, '+3.3 V'), (130, 58.5, '+5 V'), (130, 65.5, '+12 V'),
+             (130, 72.5, '+5 VSB'), (174, 65.5, '500 W MAX'), (151, 81, 'FLEX ATX')]
+    item(g, 'FlexTable', '电源丝印   ·   示意',
+         [marking(s, 1.45, V(x, y, 97.195), X, -Y) for x,y,s in table], (138, 141, 143))
+    item(g, 'Caution', '警示条', marking('CAUTION    HIGH VOLTAGE', 1.6, V(151, 88, 97.28), X, -Y), white)
+    item(g, 'FlexInfo', '规格标签', marking('ATX   /   1U', 1.6, V(137, 94, 97.28), X, -Y), black)
+    fan = rotor(0, 0, -3.5, 16.7, 7, 7)
+    fan.rotate(V(), X, -90)
+    fan.translate(V(135.5, 10.65, 77))
+    item(g, 'PsuFan', '后置风扇叶轮', fan, (29, 31, 35))
+    screws = []
+    for x,z in psuholes:
+        head = pan_head(0, 0, 0, 2.78)
+        head.rotate(V(), X, 90)
+        head.translate(V(x, 0, z))
+        screws.append(head.fuse(cyl(x, 0, z, 1.48, 6.2, Y)))
+    item(g, 'PsuScrews', 'Flex 三点安装螺钉', screws, nickel, True)
+    item(g, 'LoomBoot', '线束护套',
+         [rounded(box(x-3.6, 154.8, 58.5, 7.2, .2, 35), .95, 'y') for x in (129,174)], graphite)
+
+
+def fan_sides():
+    # An H section splits each long side opening into four rounded vents.
+    # The inner relief follows the existing fan bore so it clears the rotor.
+    for frame, cy in zip((doc.FanFrame, doc.FanFrame001), fanY):
+        outer = rounded(box(3,cy-40,15,15,80,80), 4, 'x')
+        bore = cyl(2,cy,55,38.4,18,X)
+        vents = [rounded(box(x,cy+y,z,2.82,18.4,7.5), .6)
+                 for x in (6.94,11.24) for y in (-29.1,10.7) for z in (14,88.5)]
+        holes = [cyl(2,cy+y,55+z,2.15,18,X)
+                 for y in (-35.75,35.75) for z in (-35.75,35.75)]
+        shell = outer.cut(bore).cut(Part.makeCompound(holes)).cut(Part.makeCompound(vents))
+        frame.Shape = shell.mirror(V(0,D/2,0),Y)
+        frame.Label = '米白 8015   ·   双排通风格与中间支撑筋'
+
+
+def refine_fans():
+    g = doc.Fans
+    fan_sides()
+    pads, spokes, fasteners = [], [], []
+    for cy in fanY:
+        spokes.append(cyl(3.14, cy, 55, 14.4, 1.34, X))
+        for angle in (29, 119, 209, 299):
+            arm = box(3.15, cy+12, 53.7, 1.3, 27.3, 2.6)
+            arm.rotate(V(0,cy,55), X, angle)
+            usable = cyl(3,cy,55,38.4,2,X).cut(cyl(2,cy,55,14.4,4,X))
+            spokes.append(arm.common(usable))
+        pads.append(cyl(3, cy, 55, 12.7, .14, X))
+        for y in (cy-35.75, cy+35.75):
+            for z in (19.25,90.75):
+                head = pan_head(0,0,0,3.2)
+                head.rotate(V(),Y,-90)
+                head.translate(V(0,y,z))
+                fasteners.append(head.fuse(cyl(0,y,z,1.94,16,X)))
+    item(g, 'FanBraces', '双风扇电机支架', spokes, ivory)
+    item(g, 'FanSticker', '风扇轴心贴纸', pads, (96, 59, 42))
+    item(g, 'FanBolts', '八枚风扇安装螺钉', fasteners, nickel, True)
+
+
+def refine_riser():
+    g = doc.Riser
+    g.Label = '07   PCIe 转接板   ·   安装孔距 107'
+    doc.Fix.Shape = Part.makeCompound([pan_head(29, y, 58.6, 2.9)
+                                        for y in (33,140)]).mirror(V(0,D/2,0),Y)
+    colored(doc.Fix, (46, 45, 45))
+    lands, solder, printmarks = [], [], []
+    for y in (33,140):
+        lands.append(cyl(29,y,58.6,3.65,.04).cut(cyl(29,y,58,2.91,1)))
+        printmarks.append(marking('GEN 4',1.05,V(24.83,y+4,58.645),Y,X))
+    for i in range(20):
+        solder.append(box(28,41+4.1*i,58.6,1.86,.69,.16))
+    item(g, 'RiserLands', '固定孔金环', lands, brass)
+    item(g, 'RiserSolder', '转接板焊点', solder, nickel)
+    item(g, 'RiserPrint', 'PCB 代号', printmarks, ivory)
+
+
+def riser_flex():
+    g = group('RiserFlex', '12a  PCIe 软排线   ·   折弯路径示意')
+    # The PCIe slot is on the far edge of this board. Wrap the flex around
+    # the PCB and cross the tray at the full-width opening.
+    def strip(y, width):
+        def pt(x,z):
+            return V(x,y,z)
+        def curve(r):
+            m = r/math.sqrt(2)
+            return [Part.makeLine(pt(186-r,29.5),pt(186-r,27)),
+                    Part.Arc(pt(186-r,27),pt(186-m,27-m),pt(186,27-r)).toShape(),
+                    Part.makeLine(pt(186,27-r),pt(191,27-r)),
+                    Part.Arc(pt(191,27-r),pt(191+m,27-m),pt(191+r,27)).toShape(),
+                    Part.makeLine(pt(191+r,27),pt(191+r,46)),
+                    Part.Arc(pt(191+r,46),pt(191+m,46+m),pt(191,46+r)).toShape(),
+                    Part.makeLine(pt(191,46+r),pt(35,46+r)),
+                    Part.Arc(pt(35,46+r),pt(35-(7-r)/math.sqrt(2),53-(7-r)/math.sqrt(2)),pt(28+r,53)).toShape(),
+                    Part.makeLine(pt(28+r,53),pt(28+r,57))]
+        edges = curve(3.15)+curve(3.85)
+        edges += [Part.makeLine(pt(182.15,29.5),pt(182.85,29.5)),
+                  Part.makeLine(pt(31.15,57),pt(31.85,57))]
+        return Part.Face(Part.Wire(Part.sortEdges(edges)[0])).extrude(Y*width)
+    item(g, 'FlexRibbon', '软排线  ·  厚 0.7', [strip(54+i*8.95,8.46) for i in range(8)], (35,36,40), True)
+    item(g, 'FlexLug', '转接插头外形', rounded(box(180.25,52.1,29.5,4.5,83.8,1.9),.6), graphite)
+    pcie_connector(g)
+    return g
+
+
+def memory():
+    g = group('MemoryKit','13   装机参考   ·   双 DDR4 UDIMM')
+    cards, chips, fingers, caps = [], [], [], []
+    for y in (147.1,155.7):
+        pcb = box(28.35, y-.64, 1.2, 133.35, 1.28, 31.25)
+        cards.append(pcb.cut(box(93.3, y-1, 29, 2.4, 2, 5)))
+        for side in (-1,1):
+            for x in [32,47,62,77,100,115,130,145]:
+                chips.append(rounded(box(x, y+(.64 if side>0 else -1.71), 6, 12.5, 1.07, 15.2), .35, 'y'))
+                caps.append(box(x, y+(.64 if side>0 else -1.18), 23.5, 2.1, .54, 1))
+            fingers.extend(box(30+i*.9, y+(.64 if side>0 else -.71), 28.3, .61, .07, 4.15)
+                           for i in range(145) if not 69 <= i <= 73)
+    item(g, 'RamCards', '133.35 × 31.25  ·  1.28 mm PCB', cards, (44,63,61))
+    item(g, 'Dram', 'DDR4 存储芯片', chips, black, True)
+    item(g, 'RamContacts', '金手指示意', fingers, brass)
+    item(g, 'RamCaps', '贴片电容', caps, nickel)
+    return g
+
+
+def cpu_kit():
+    g = group('CpuKit', '14   装机参考   ·   AM4 与 32 mm 下压散热器')
+    x,y = 79.7,92.3
+    item(g, 'Processor', 'AM4 基板', rounded(box(x-20,y-20,36.9,40,40,1.25), .95), (44,77,68))
+    item(g, 'IHS', 'CPU 金属顶盖', rounded(box(x-18.7,y-18.7,34.6,37.4,37.4,2.3), 1.8), metal)
+    item(g, 'ColdPlate', '散热器铜底', rounded(box(x-18,y-18,29,36,36,5.6),1.8), (192,126,78))
+    fins = [box(x-41, y-41+i*1.62, 14.6, 82, .55, 14.4) for i in range(51)]
+    item(g, 'CpuFins', '51 片铝鳍片', fins, nickel)
+    rim = rounded(box(x-46,y-46,2.6,92,92,12),5)
+    rim = rim.cut(cyl(x,y,1,43.85,15))
+    screws = []
+    for dx in (-41.25,41.25):
+        for dy in (-41.25,41.25):
+            rim = rim.cut(cyl(x+dx,y+dy,1,2,15))
+            head = pan_head(0,0,0,2.75)
+            head.rotate(V(),X,180)
+            head.translate(V(x+dx,y+dy,2.6))
+            screws.append(head)
+    item(g, 'CpuFanFrame', '92 × 92 × 12 风扇', rim, graphite, True)
+    item(g, 'CpuFasteners', '风扇紧固件', screws, nickel)
+    wheel = rotor(x,y,5.45,41.8,4.8,9)
+    item(g, 'CpuFan', '九叶叶轮', cyl(x,y,4.5,17.75,7).fuse(wheel.Solids[1:]), black)
+    item(g, 'CpuFanCap', '风扇轴心', cyl(x,y,4.1,14.3,.4), (74,78,81))
+    return g
+
+
+def integrate(snapshot):
+    global doc, mbholes, psuholes
+    doc = App.openDocument(str(snapshot))
+    mbholes = [(p.Placement.Base.x,p.Placement.Base.y) for p in doc.BoardMountTools.Links]
+    psuholes = [(p.Placement.Base.x,p.Placement.Base.z) for p in doc.PowerScrewsTools.Links]
+    doc.Label = 'ITX200 Fit   ·   X570 I AORUS PRO WIFI'
+    loom = group('Loom', '11   Flex 线束预留')
+    loom.addObject(doc.Bundle)
+    for g in [doc.Mainboard,doc.PanelComponents]:
+        for obj in g.Group:
+            doc.removeObject(obj.Name)
+        doc.removeObject(g.Name)
+    update_frame()
+    board()
+    button()
+    front_usb()
+    refine_gpu()
+    refine_supply()
+    refine_fans()
+    refine_riser()
+    for g in (riser_flex(), memory(), cpu_kit()):
+        g.Visibility = False
+    doc.recompute()
+    return doc
+
+
+def build():
+    source_doc = App.getDocument('ITX200_Fit')
+    target = folder.parent / 'build' / 'ITX200_Fit_AORUS.FCStd'
+    target.parent.mkdir(exist_ok=True)
+    if target.exists():
+        raise FileExistsError(target)
+    with TemporaryDirectory(prefix='itx_assembly_', dir=target.parent) as temp:
+        baseline = Path(temp)/target.name
+        source_doc.saveCopy(str(baseline))
+        result = integrate(baseline)
+        failed = [o.Name for o in result.Objects if 'Invalid' in o.State]
+        if failed or not result.AssemblyFrame.Shape.isValid() or len(result.AssemblyFrame.Shape.Solids) != 1:
+            raise ValueError('Invalid assembly', failed)
+        view = Gui.activeDocument().activeView()
+        view.setCameraOrientation(App.Rotation(-Y,-X,V(.25,-.56,-1),'ZYX'))
+        view.fitAll()
+        result.saveAs(str(target))
+        return result
+
+
+if __name__ == '__main__':
+    build()
