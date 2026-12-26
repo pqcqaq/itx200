@@ -1,0 +1,930 @@
+{
+  "all_pass": true,
+  "generated_at_local": "2026-12-26 15:08:24",
+  "verify_elapsed_s": 122.16,
+  "component_file": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/cad/components/verified_parts/PCIe_Riser_Assembly.FCStd",
+  "component_key": "PCIe_Riser_Assembly",
+  "root_label": "PCIe 4.0 双反向显卡延长线（GIGA-MEGA 风格 LOTES 母座+三股圆线排+公头）",
+  "placement_t": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_q": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "placement_note": "ComponentRoot placement is identity [0,0,0] with unit rotation; feature shapes are in world coordinates (verified global placement == local placement).",
+  "reference_sources": {
+    "user_reference_image": "references/pcie_riser/user_gigamega_pcie4_dual_reverse_ref.jpg",
+    "research_sources_md": "references/pcie_riser/SOURCES.md",
+    "supplementary_images": [
+      "references/pcie_riser/_amzdim_bottom.png (LOTES slot 108mm hole spacing, 117mm ear-to-ear, double gold-ringed ears, square tooth row)",
+      "references/pcie_riser/_amzdim_top.png (male gold finger board 95mm wide with black caps, Phillips screws and right-side JDVE/ROHS label pull tab)",
+      "references/pcie_riser/_smzdm_hi_1.jpg (buyer photo of GIGA-MEGA black 3-strand round-conductor ribbon with white AWM/E-number/105C/150V silkscreen)",
+      "references/pcie_riser/_smzdm_hi_2.jpg (buyer photo of black male clamp bar and round-conductor ridges)",
+      "references/pcie_riser/_lotes_g1093a.png (LOTES PCIe slot vertical rib side profile)"
+    ],
+    "brand_and_spec": "GIGA-MEGA 京兆 PCIe 4.0 双反向 (dual reverse) ITX x16 riser; LOTES x16 female slot end with 108.0 mm mounting-ear hole spacing, 3 parallel round-conductor black ribbon strands with white ink code on leftmost strand, x16 gold-finger male plug with key notch, black boot/frame and pull tab."
+  },
+  "checks": {
+    "root_exists": true,
+    "component_key_ok": true,
+    "root_placement_identity": true,
+    "root_placement_t": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "root_rotation_q": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "feature_count": 17,
+    "all_features_in_root_group": true,
+    "legacy_removed": {
+      "PCIe_Riser_Assembly_P000": true,
+      "PCIe_Riser_Assembly_P001": true,
+      "PCIe_Riser_Assembly_P002": true
+    },
+    "legacy_P002_absent": true,
+    "all_shape_nonempty": true,
+    "all_shape_isValid": true,
+    "all_visibility_true": true,
+    "all_have_basecolor": true,
+    "all_inside_case_envelope": true,
+    "all_global_eq_local": true,
+    "total_faces": 8353,
+    "total_solids": 113,
+    "total_faces_under_200k": true,
+    "ear_hole_centers": [
+      [
+        36.75,
+        64.0
+      ],
+      [
+        36.75,
+        172.0
+      ]
+    ],
+    "ear_hole_radius_mm": [
+      2.1,
+      2.1
+    ],
+    "ear_hole_spacing_mm": 108.0,
+    "ear_hole_spacing_108_ok": true,
+    "ear_through_holes_open": true,
+    "official_w_check_total_vol": 0.0,
+    "official_w_check_by_key": {},
+    "official_w_check_n_hit_pairs": 0,
+    "official_w_check_zero": true,
+    "lotes_body_vs_gpu_direct_common_vol": 0.0,
+    "strand_pairwise_max_common_vol": 0.0,
+    "strand_pairwise_zero": true,
+    "logo_vs_silver_bar_internal_common_vol": 0.0,
+    "silkscreen_vs_strand1_internal_common_vol": 0.0,
+    "strands_continuous": true,
+    "strands_embed_ge_2mm": true,
+    "strand_tips_buried": true,
+    "cavity_insertion_channel_clear": true
+  },
+  "component_world_bbox": [
+    23.5,
+    57.65,
+    23.16,
+    194.84,
+    177.5,
+    63.85
+  ],
+  "component_occt_boundbox_raw": [
+    23.5,
+    57.65,
+    22.8436,
+    195.1564,
+    177.5,
+    63.85
+  ],
+  "bbox_note": "bbox fields use optimalBoundingBox() (tight exact bounds). Component internal feature bbox (e.g. Riser_Mounting_Ears/Riser_Base_Screws/RiserRibbon_Strand1 etc.) uses OCCT conservative BoundBox on curved faces.",
+  "features": [
+    {
+      "Name": "Riser_MalePlug_Body",
+      "Label": "主板端 PCIe x16 公头黑色护框本体（插入主板槽）",
+      "BaseColor": [
+        0.1216,
+        0.1216,
+        0.1412
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 1,
+      "n_faces": 368,
+      "volume_mm3": 1552.615,
+      "bbox": [
+        180.25,
+        64.1,
+        29.5,
+        184.75,
+        148.8,
+        37.9
+      ],
+      "occt_boundbox_raw": [
+        180.25,
+        64.1,
+        29.5,
+        184.75,
+        148.8,
+        37.9
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "Riser_MalePlug_GoldFingers",
+      "Label": "公头双面 PCIe x16 金手指触点（带防呆缺口）",
+      "BaseColor": [
+        0.902,
+        0.702,
+        0.2
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 4,
+      "n_faces": 1336,
+      "volume_mm3": 65.13,
+      "bbox": [
+        181.64,
+        65.59,
+        31.8,
+        183.36,
+        148.65,
+        37.6
+      ],
+      "occt_boundbox_raw": [
+        181.64,
+        65.59,
+        31.8,
+        183.36,
+        148.65,
+        37.6
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "Riser_MalePlug_Boot",
+      "Label": "公头底部三股排线注塑护套",
+      "BaseColor": [
+        0.1098,
+        0.1098,
+        0.1216
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 1,
+      "n_faces": 6,
+      "volume_mm3": 132.512,
+      "bbox": [
+        181.45,
+        80.4,
+        28.4,
+        183.55,
+        136.74,
+        29.52
+      ],
+      "occt_boundbox_raw": [
+        181.45,
+        80.4,
+        28.4,
+        183.55,
+        136.74,
+        29.52
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "Riser_MalePlug_PullTab",
+      "Label": "公头黑色标签拉片",
+      "BaseColor": [
+        0.102,
+        0.102,
+        0.1098
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 1,
+      "n_faces": 6,
+      "volume_mm3": 38.861,
+      "bbox": [
+        180.9,
+        147.2,
+        29.62,
+        184.1,
+        156.4,
+        30.94
+      ],
+      "occt_boundbox_raw": [
+        180.9,
+        147.2,
+        29.62,
+        184.1,
+        156.4,
+        30.94
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "Riser_MalePlug_PullTab_Text",
+      "Label": "公头拉片白色 PCIe 4.0 字样",
+      "BaseColor": [
+        0.8588,
+        0.8588,
+        0.8588
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 7,
+      "n_faces": 114,
+      "volume_mm3": 0.093,
+      "bbox": [
+        181.9921,
+        149.6799,
+        30.93,
+        183.0079,
+        154.8401,
+        30.975
+      ],
+      "occt_boundbox_raw": [
+        181.9921,
+        149.6799,
+        30.93,
+        183.0079,
+        154.8401,
+        30.975
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "Lotes_Slot_Body",
+      "Label": "LOTES PCIe x16 显卡母槽本体（含卡扣、侧齿纹与内腔）",
+      "BaseColor": [
+        0.1098,
+        0.1098,
+        0.1216
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 1,
+      "n_faces": 545,
+      "volume_mm3": 6859.29,
+      "bbox": [
+        32.35,
+        71.6,
+        55.05,
+        45.2,
+        164.2,
+        63.85
+      ],
+      "occt_boundbox_raw": [
+        32.35,
+        71.6,
+        55.05,
+        45.2,
+        164.2,
+        63.85
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "Lotes_Slot_Logo",
+      "Label": "LOTES 母槽银色品牌字标",
+      "BaseColor": [
+        0.8,
+        0.8118,
+        0.8392
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 5,
+      "n_faces": 84,
+      "volume_mm3": 1.087,
+      "bbox": [
+        32.85,
+        79.1406,
+        59.2935,
+        33.05,
+        86.4594,
+        60.9865
+      ],
+      "occt_boundbox_raw": [
+        32.85,
+        79.1406,
+        59.2935,
+        33.05,
+        86.4594,
+        60.9865
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "Lotes_Slot_ShieldBar",
+      "Label": "母槽侧面银色金属卡簧亮条（带细齿纹）",
+      "BaseColor": [
+        0.8196,
+        0.8392,
+        0.8784
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 1,
+      "n_faces": 461,
+      "volume_mm3": 38.396,
+      "bbox": [
+        32.32,
+        74.0,
+        58.55,
+        33.05,
+        162.0,
+        59.22
+      ],
+      "occt_boundbox_raw": [
+        32.32,
+        74.0,
+        58.55,
+        33.05,
+        162.0,
+        59.22
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "Riser_Daughterboard_PCB",
+      "Label": "显卡母座底部黑色转接 PCB 底座（凸台避让开孔）",
+      "BaseColor": [
+        0.0902,
+        0.1098,
+        0.102
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 1,
+      "n_faces": 14,
+      "volume_mm3": 1669.184,
+      "bbox": [
+        23.5,
+        61.0,
+        55.05,
+        33.2,
+        175.0,
+        56.65
+      ],
+      "occt_boundbox_raw": [
+        23.5,
+        61.0,
+        55.05,
+        33.2,
+        175.0,
+        56.65
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "Riser_Mounting_Ears",
+      "Label": "两端钢银金属固定安装耳（孔距 108.0 mm，Ø4.2 通孔）",
+      "BaseColor": [
+        0.7412,
+        0.7608,
+        0.8
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 2,
+      "n_faces": 14,
+      "volume_mm3": 285.728,
+      "bbox": [
+        33.0,
+        58.5,
+        55.2,
+        40.5,
+        177.5,
+        56.5
+      ],
+      "occt_boundbox_raw": [
+        33.0,
+        58.5,
+        55.2,
+        40.5,
+        177.5,
+        56.5
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "Riser_Ear_CopperRings",
+      "Label": "固定耳铜黄圆环衬垫（Ø6.8 外径 / Ø4.2 内孔）",
+      "BaseColor": [
+        0.7804,
+        0.6196,
+        0.251
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 2,
+      "n_faces": 8,
+      "volume_mm3": 68.286,
+      "bbox": [
+        33.35,
+        60.6,
+        55.1,
+        40.15,
+        175.4,
+        56.62
+      ],
+      "occt_boundbox_raw": [
+        33.35,
+        60.6,
+        55.1,
+        40.15,
+        175.4,
+        56.62
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "Riser_Base_Screws",
+      "Label": "底座与固定耳十字圆头螺钉组",
+      "BaseColor": [
+        0.7412,
+        0.7608,
+        0.8
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 12,
+      "n_faces": 248,
+      "volume_mm3": 103.611,
+      "bbox": [
+        23.75,
+        57.65,
+        53.0,
+        37.75,
+        169.35,
+        59.25
+      ],
+      "occt_boundbox_raw": [
+        23.75,
+        57.65,
+        53.0,
+        37.75,
+        169.35,
+        59.25
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "Riser_Female_BootHood",
+      "Label": "母座端排线注塑护线罩壳",
+      "BaseColor": [
+        0.1098,
+        0.1098,
+        0.1216
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 1,
+      "n_faces": 6,
+      "volume_mm3": 1243.987,
+      "bbox": [
+        25.2,
+        80.4,
+        55.05,
+        31.6,
+        136.74,
+        58.5
+      ],
+      "occt_boundbox_raw": [
+        25.2,
+        80.4,
+        55.05,
+        31.6,
+        136.74,
+        58.5
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "RiserRibbon_Strand1",
+      "Label": "RiserRibbon_Strand1（左侧喷码股，22 芯平行圆导线扁平排线）",
+      "BaseColor": [
+        0.1098,
+        0.1098,
+        0.1216
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 15,
+      "n_faces": 1410,
+      "volume_mm3": 1761.78,
+      "bbox": [
+        27.96,
+        81.56,
+        23.16,
+        194.84,
+        97.02,
+        58.05
+      ],
+      "occt_boundbox_raw": [
+        27.6024,
+        81.56,
+        22.8436,
+        195.1564,
+        97.02,
+        58.05
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "RiserRibbon_Strand2",
+      "Label": "RiserRibbon_Strand2（中间股，25 芯平行圆导线扁平排线）",
+      "BaseColor": [
+        0.1098,
+        0.1098,
+        0.1216
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 15,
+      "n_faces": 1590,
+      "volume_mm3": 2001.6,
+      "bbox": [
+        27.96,
+        98.74,
+        23.16,
+        194.84,
+        116.3,
+        58.05
+      ],
+      "occt_boundbox_raw": [
+        27.6024,
+        98.74,
+        22.8436,
+        195.1564,
+        116.3,
+        58.05
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "RiserRibbon_Strand3",
+      "Label": "RiserRibbon_Strand3（右侧股，25 芯平行圆导线扁平排线）",
+      "BaseColor": [
+        0.1098,
+        0.1098,
+        0.1216
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 15,
+      "n_faces": 1590,
+      "volume_mm3": 2001.6,
+      "bbox": [
+        27.96,
+        118.02,
+        23.16,
+        194.84,
+        135.58,
+        58.05
+      ],
+      "occt_boundbox_raw": [
+        27.6024,
+        118.02,
+        22.8436,
+        195.1564,
+        135.58,
+        58.05
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    },
+    {
+      "Name": "Ribbon_Silkscreen_White",
+      "Label": "排线白色油墨认证喷码（E32532 / AWM2678 / 105C 150V / VER:1.4）",
+      "BaseColor": [
+        0.8588,
+        0.8588,
+        0.8588
+      ],
+      "Visibility": true,
+      "isValid": true,
+      "non_empty": true,
+      "n_solids": 29,
+      "n_faces": 553,
+      "volume_mm3": 1.174,
+      "bbox": [
+        73.811,
+        86.2435,
+        51.152,
+        167.7849,
+        87.9365,
+        51.212
+      ],
+      "occt_boundbox_raw": [
+        73.811,
+        86.2435,
+        51.152,
+        167.7849,
+        87.9365,
+        51.212
+      ],
+      "inside_case_envelope": true,
+      "global_placement_matches_local": true
+    }
+  ],
+  "ear_assembly": {
+    "hole_centers_xy": [
+      [
+        36.75,
+        64.0
+      ],
+      [
+        36.75,
+        172.0
+      ]
+    ],
+    "hole_spacing_mm_measured": 108.0,
+    "hole_diameter_mm": 4.2,
+    "steel_ear_plate_bbox": [
+      33.0,
+      58.5,
+      55.2,
+      40.5,
+      177.5,
+      56.5
+    ],
+    "steel_color": [
+      0.7412,
+      0.7608,
+      0.8
+    ],
+    "copper_ring_outer_diameter_mm": 6.8,
+    "copper_ring_inner_diameter_mm": 4.2,
+    "copper_ring_color": [
+      0.7804,
+      0.6196,
+      0.251
+    ]
+  },
+  "gpu_lotes_mating": {
+    "gpu_pcb_bbox": [
+      42.0,
+      13.0,
+      56.7,
+      111.0,
+      195.0,
+      58.3
+    ],
+    "gpu_gold_fingers_bbox": [
+      42.0,
+      76.5,
+      56.665,
+      49.0,
+      160.2,
+      58.335
+    ],
+    "slot_cavity_box_mm": [
+      37.8,
+      44.5,
+      75.0,
+      161.0,
+      56.45,
+      58.55
+    ],
+    "slot_mouth_x_mm": 44.5,
+    "card_insertion_x_range_mm": [
+      42.0,
+      44.5
+    ],
+    "card_engagement_depth_mm": 2.5,
+    "insertion_channel_blocked_vol_mm3": 0.0,
+    "lotes_body_common_with_gpu_vol_mm3": 0.0
+  },
+  "mainboard_plug_mating": {
+    "male_body_bbox": [
+      180.25,
+      64.1,
+      29.5,
+      184.75,
+      148.8,
+      37.9
+    ],
+    "gold_fingers_bbox": [
+      181.64,
+      65.59,
+      31.8,
+      183.36,
+      148.65,
+      37.6
+    ],
+    "gold_finger_groups": 4,
+    "gold_finger_pitch_mm": 1.0,
+    "contacts_per_side": 82,
+    "key_notch_y_mm_approx": [
+      136.15,
+      138.09
+    ],
+    "insertion_z_range_mm": [
+      31.4,
+      37.9
+    ],
+    "pull_tab_bbox": [
+      180.9,
+      147.2,
+      29.62,
+      184.1,
+      156.4,
+      30.94
+    ],
+    "pull_tab_text_present": true,
+    "boot_bbox": [
+      181.45,
+      80.4,
+      28.4,
+      183.55,
+      136.74,
+      29.52
+    ],
+    "union_bbox": [
+      180.25,
+      64.1,
+      29.5,
+      184.75,
+      148.8,
+      37.9
+    ],
+    "plug_union_vs_old_P000_extra_vol_mm3": 5.9136,
+    "plug_union_vs_old_P000_missing_vol_mm3": 0.0,
+    "plug_union_extra_bbox": [
+      181.685,
+      66.15,
+      31.9,
+      183.315,
+      148.09,
+      37.5
+    ],
+    "plug_union_missing_bbox": null
+  },
+  "ribbon_details": {
+    "architecture": "3 parallel strands of round-conductor black ribbon; each strand is a single-layer row of parallel round wires bonded on a thin insulating web (both faces show round wire ridges), segmented along a G1 smooth XZ path into touching segment solids.",
+    "strand_wire_counts": [
+      22,
+      25,
+      25
+    ],
+    "wire_radius_mm": 0.34,
+    "wire_pitch_mm": 0.7,
+    "strand_gaps_mm": [
+      1.8,
+      1.8
+    ],
+    "strands": [
+      {
+        "name": "RiserRibbon_Strand1",
+        "bbox": [
+          27.6024,
+          81.56,
+          22.8436,
+          195.1564,
+          97.02,
+          58.05
+        ],
+        "optimal_bbox": [
+          27.96,
+          81.56,
+          23.16,
+          194.84,
+          97.02,
+          58.05
+        ],
+        "vol_below_z23.15_mm3": 0.0,
+        "n_solids": 15,
+        "n_connected_groups": 1,
+        "continuous_touching_chain": true,
+        "male_embed_length_mm": 2.7,
+        "female_embed_length_mm": 3.0,
+        "all_wire_tips_buried_inside_connectors": true,
+        "profile_cross_section_area_mm2": 8.186
+      },
+      {
+        "name": "RiserRibbon_Strand2",
+        "bbox": [
+          27.6024,
+          98.74,
+          22.8436,
+          195.1564,
+          116.3,
+          58.05
+        ],
+        "optimal_bbox": [
+          27.96,
+          98.74,
+          23.16,
+          194.84,
+          116.3,
+          58.05
+        ],
+        "vol_below_z23.15_mm3": 0.0,
+        "n_solids": 15,
+        "n_connected_groups": 1,
+        "continuous_touching_chain": true,
+        "male_embed_length_mm": 2.7,
+        "female_embed_length_mm": 3.0,
+        "all_wire_tips_buried_inside_connectors": true,
+        "profile_cross_section_area_mm2": 9.3
+      },
+      {
+        "name": "RiserRibbon_Strand3",
+        "bbox": [
+          27.6024,
+          118.02,
+          22.8436,
+          195.1564,
+          135.58,
+          58.05
+        ],
+        "optimal_bbox": [
+          27.96,
+          118.02,
+          23.16,
+          194.84,
+          135.58,
+          58.05
+        ],
+        "vol_below_z23.15_mm3": 0.0,
+        "n_solids": 15,
+        "n_connected_groups": 1,
+        "continuous_touching_chain": true,
+        "male_embed_length_mm": 2.7,
+        "female_embed_length_mm": 3.0,
+        "all_wire_tips_buried_inside_connectors": true,
+        "profile_cross_section_area_mm2": 9.3
+      }
+    ],
+    "silkscreen_texts": [
+      "E32532",
+      "AWM2678",
+      "105C 150V",
+      "VER:1.4"
+    ],
+    "silkscreen_color": [
+      0.8588,
+      0.8588,
+      0.8588
+    ]
+  },
+  "world_overlap_verification": {
+    "method": "Official shared WorldObstacles.check() on reopened FCStd features in a fresh freecadcmd process (exact per-solid OCCT common with numpy bbox prefilter).",
+    "ignore_keys": [
+      "Memory_DDR4_Kit",
+      "PCIe_Riser_Assembly",
+      "PSU_Power_Cables"
+    ],
+    "ignored_note": "Only legacy riser itself, concurrently-remade Memory_DDR4_Kit, and hidden PSU_Power_Cables ignored. Case_Frame, Mainboard_X570 (incl. slot & 164 contacts), GPU_Gigabyte_4060LP (PCB + gold fingers + cooler), Board_Backplate_Armor, CPU_Cooler_IS53XT, CPU, PSU_FLEX_500W, Noctua fans, VRM & chipset coolers, RearIO all checked.",
+    "total_vol": 0.0,
+    "n_hit_pairs": 0,
+    "by_key": {},
+    "hits": [],
+    "official_check_duration_s": 38.71
+  }
+}

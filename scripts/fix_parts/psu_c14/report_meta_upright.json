@@ -1,0 +1,73 @@
+{
+  "revision": "v2_upright_pin_正后视品字_整体置于PSU侧",
+  "revision_note": "在 v1（绕 Y 转 -90° 横品、护框伸进机框窗到 Y=200.5）基础上按主代理 GUI 正视目检意见修正：取消绕 Y 旋转，保持标准正向品字（u->世界+X，v->世界+Z，w->世界+Y），将整个 C14 置于电源壳侧（YMax=195.10 <= 195.15，位于机框后板内面 195.2 之内），护框前端口（啮合面 plane A-A）在 Y=195.10 朝向 +Y，外部 C13 插头穿过机框后板窗沿 -Y 插入品字口。P000 先从 flat_world 只读快照恢复原始未切钢壳（与 v0 before_snapshot 体积/面积/bbox/面数完全一致），再切新方向安装孔，旧 90° 孔完全消除。",
+  "adopted_dimensions": {
+    "standard": "IS/IEC 60320-1:2001 (identical with IEC 60320-1:2001) STANDARD SHEET C14 (book page 58, PDF page 64); Fig. 9G (PDF p.94), Sheet C13 (PDF p.63) cross-checked",
+    "pin_cross_section_world_xz": {
+      "along_X_thickness_mm": {"value": 2.0, "tolerance": "2 +/- 0.05 mm (Sheet C14) / 2 (0/-0.05) (Fig 9G)", "direction": "u -> world X"},
+      "along_Z_width_mm": {"value": 4.0, "tolerance": "4 +/- 0.1 mm", "direction": "v -> world Z"},
+      "orientation": "三根扁片均为 X 厚 2.0、Z 高 4.0 的竖直扁片，长轴沿 Z 竖直且互相平行"
+    },
+    "pin_tip_chamfer": {"axial_mm": 0.5, "tip_flat_x_by_z_mm": [1.0, 3.0]},
+    "ln_center_pitch_X_mm": {"value": 14.0, "tolerance": "14 +/- 0.2 mm"},
+    "earth_vertical_offset_Z_mm": {"value": 4.0, "tolerance": "4 (+0.2/0) mm"},
+    "shroud_inner_cavity_mm": {"width_X_u": 24.0, "height_Z_v": 16.0, "tolerance": "24/16 (+0.5/0) mm"},
+    "inner_cavity_profile": {
+      "bottom_flat_Z_mm": 65.95,
+      "top_flat_Z_mm": 81.95,
+      "top_45deg_chamfer_leg_mm": 5.0,
+      "top_flat_width_X_mm": 14.0,
+      "bottom_fillet_r_mm": 2.0,
+      "chamfer_transition_fillet_r_mm": 1.0
+    },
+    "shroud_wall_thickness_mm": 2.0,
+    "shroud_outer_cross_section_mm": {"width_X": 28.0, "height_Z": 20.0},
+    "cavity_depth_mm": {"value": 17.0, "tolerance": "17 (0/-1) mm", "y_from": 178.10, "y_to": 195.10},
+    "base_body_Y": [174.0, 178.1],
+    "base_body_thickness_mm": 4.1,
+    "pin_lengths_from_floor_mm": {
+      "N": {"value": 12.0, "tolerance": "12 (+1/-0.5)", "tip_y_mm": 190.10, "recess_from_mouth_mm": 5.0},
+      "L": {"value": 12.0, "tolerance": "12 (+1/-0.5)", "tip_y_mm": 190.10, "recess_from_mouth_mm": 5.0},
+      "E": {"value": 15.0, "tolerance": "15 (+0.5/0)", "tip_y_mm": 193.10, "recess_from_mouth_mm": 2.0}
+    },
+    "pin_length_choice_note": "沿用 v1 从 Standard Sheet C14 剖面图直接核实的长度组合（L/N 12.0 mm、E 15.0 mm；E 脚先接后断长 3 mm），未采用 SOURCES.md 三脚统一 15 mm 的建议，符合任务许可。",
+    "mouth_entry_funnel": {"radial_mm": 0.5, "axial_mm": 0.7, "rim_wall_mm": 1.5}
+  },
+  "source_urls": [
+    "https://law.resource.org/pub/in/bis/S05/is.iec.60320.1.2001.pdf",
+    "https://webstore.iec.ch/en/publication/1451",
+    "https://www.interpower.com/drawings/83030100.pdf",
+    "https://www.interpower.com/drawings/83030800.pdf",
+    "https://www.kitguru.net/components/power-supplies/aris-bitziopoulos/corsair-rm850x-2018-psu-review/",
+    "https://www.techpowerup.com/review/seasonic-focus-gx-atx-3-0-850-w/"
+  ],
+  "local_reference_files": [
+    "references/iec_c14/is_iec_60320_1_2001_standard.pdf",
+    "references/iec_c14/iec60320_1_page64.png",
+    "references/iec_c14/c14_front_view_400dpi.png",
+    "references/iec_c14/c14_section_view_400dpi.png",
+    "references/iec_c14/iec60320_1_page94.png",
+    "references/iec_c14/iec60320_1_page63.png",
+    "references/iec_c14/interpower_83030100_drawing.png",
+    "references/iec_c14/_c14_psu_kg_rot90ccw.png",
+    "references/iec_c14/SOURCES.md"
+  ],
+  "sources_md_consistency_notes": {
+    "agreements": [
+      "L-N 中心距 14.0 mm、地脚偏距 4.0 mm 且在中垂线上、三扁片平行（长边 4.0 沿 v、厚沿 u）、内腔 24x16、壁厚 2.0、外护框 28x20、腔深 17 mm。",
+      "截面厚度数值沿用 v1 已核实的 2.0 mm（本任务明确允许 X 宽 2.0 mm 或 1.8 mm 沿用已核实值），方向按 v->Z 改为 X 厚 2.0、Z 高 4.0。"
+    ],
+    "differences_and_rulings": [
+      "脚厚 1.8 vs 2.0：SOURCES.md 取 Interpower 图标内框量测 1.8 mm，本模型沿用 v1 按 IEC Sheet C14 '2 +/- 0.05' 与 Fig 9G '2 (0/-0.05)' 核实的 2.0 mm（任务明确允许 2.0 或 1.8 沿用已核实值）。",
+      "脚长：SOURCES.md 取三脚统一 15 mm，本模型按任务许可沿用 v1 从 Sheet C14 剖面图核实且符合接地先接后断的 L/N 12.0 mm、E 15.0 mm。"
+    ]
+  },
+  "rotation_description": "不绕 Y 旋转（0° 安装，正向品字）：标准局部 u（N-L 连线方向）-> 世界 +X，局部 v（指向地脚方向）-> 世界 +Z，插脚伸出轴 w -> 世界 +Y。正后视（沿 -Y 看 XZ 面）下：E 地脚在上中（X=180.0, Z=75.95），N 左下（X=173.0, Z=71.95），L 右下（X=187.0, Z=71.95），三根 2(宽 X)×4(高 Z) 竖直扁片呈标准 1 上 2 下中文“品”字轮廓。C14 整体位于电源壳侧（Y 最大 195.10，小于机框后板内面 195.2），护框外宽 28 mm 无需塞进 24.5 mm 机框窗，从机框后方透过窗洞可完整直视整个 24×16 品字内腔口与三脚。",
+  "pin_centers_world_mm": {
+    "N": {"axis_x_mm": 173.0, "axis_z_mm": 71.95, "y_from_floor_mm": 178.10, "tip_y_mm": 190.10, "cross_section_x_by_z_mm": [2.0, 4.0]},
+    "L": {"axis_x_mm": 187.0, "axis_z_mm": 71.95, "y_from_floor_mm": 178.10, "tip_y_mm": 190.10, "cross_section_x_by_z_mm": [2.0, 4.0]},
+    "E": {"axis_x_mm": 180.0, "axis_z_mm": 75.95, "y_from_floor_mm": 178.10, "tip_y_mm": 193.10, "cross_section_x_by_z_mm": [2.0, 4.0]}
+  },
+  "pin_labels_world": "正后视（从 +Y 朝 -Y 看）：N 在左下 (X=173.0, Z=71.95)，L 在右下 (X=187.0, Z=71.95)，E 在上中 (X=180.0, Z=75.95)，接地脚 ⏚ 位置即上方 E 脚。",
+  "p000_cutout_note": "P000 从 flat_world 只读快照（PSU_FLEX_500W_0000）精确恢复原始未切形状（体积 51342.4582、面积 80583.9809、bbox [112,45.2,56.5,193.5,195.2,97.0] 与 v0 快照逐项一致），彻底消除 v1 旋转 90° 时的旧孔；再切除新 C14 安装嵌入包络（C14 外护框轮廓平行外扩 0.25 mm、沿 Y 从 173.5 到 196.0 拉伸的连续包络与 P000 的交集），包络覆盖 C14 全部嵌入段（Y 174.0..195.10），因此 P000 与新 C14 所有零件 common 体积严格为 0。切后 P000 仍为 1 个有效 solid，外 bbox 不变，移除体积约 1118.83 mm³。"
+}

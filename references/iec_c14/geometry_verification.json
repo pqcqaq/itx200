@@ -1,0 +1,314 @@
+{
+  "tool": "freecadcmd headless",
+  "checks": {
+    "shroud_valid": {
+      "pass": true,
+      "detail": {
+        "volume_mm3": 5563.25
+      }
+    },
+    "pins_valid": {
+      "pass": true,
+      "detail": {
+        "L": 96.0,
+        "N": 96.0,
+        "PE": 120.0
+      }
+    },
+    "wall_thickness_min_3mm": {
+      "pass": true,
+      "detail": {
+        "nominal_side_and_top": 3.25,
+        "min_at_max_inner_24p5x16p5": 3.0
+      }
+    },
+    "pins_no_collision_with_shroud": {
+      "pass": true,
+      "detail": {
+        "L": {
+          "overlap_volume_mm3": 0.0,
+          "min_clearance_mm": 4.0
+        },
+        "N": {
+          "overlap_volume_mm3": 0.0,
+          "min_clearance_mm": 4.0
+        },
+        "PE": {
+          "overlap_volume_mm3": 0.0,
+          "min_clearance_mm": 4.0
+        }
+      }
+    },
+    "pins_min_wall_clearance_4mm": {
+      "pass": true,
+      "detail": {
+        "L": {
+          "overlap_volume_mm3": 0.0,
+          "min_clearance_mm": 4.0
+        },
+        "N": {
+          "overlap_volume_mm3": 0.0,
+          "min_clearance_mm": 4.0
+        },
+        "PE": {
+          "overlap_volume_mm3": 0.0,
+          "min_clearance_mm": 4.0
+        }
+      }
+    },
+    "pairwise_pin_distances": {
+      "pass": true,
+      "detail": {
+        "L-N": 12.0,
+        "L-PE": 5.0,
+        "N-PE": 5.0
+      }
+    },
+    "pins_contained_in_inner_cavity": {
+      "pass": true,
+      "detail": {
+        "L": 0.0,
+        "N": 0.0,
+        "PE": 0.0
+      }
+    },
+    "pin_tips_recessed_below_plane_AA_worst_case": {
+      "pass": true,
+      "detail": {
+        "PE_max_pin_15p5_vs_min_rim_16p0_margin_mm": 0.5,
+        "LN_max_pin_13p0_vs_min_rim_16p0_margin_mm": 3.0,
+        "gauge_9H_LN_slot_depth_range_mm": [
+          13.0,
+          13.1
+        ],
+        "gauge_9H_PE_slot_depth_range_mm": [
+          15.9,
+          16.0
+        ],
+        "nominal_pin_tip_clearance_in_9H_slots_mm": {
+          "LN": 1.0,
+          "PE": 1.0
+        },
+        "worst_case_pin_tip_clearance_in_9H_slots_mm": {
+          "LN": 0.0,
+          "PE": 0.4
+        },
+        "plane_AA_range_mm": [
+          16.0,
+          17.0
+        ],
+        "gauge_9H_BB_to_CC_range_mm": [
+          16.0,
+          17.0
+        ]
+      }
+    },
+    "pins_fit_9H_gauge_slots_worst_case": {
+      "pass": true,
+      "detail": {
+        "PE_max_pin_15p5_vs_min_rim_16p0_margin_mm": 0.5,
+        "LN_max_pin_13p0_vs_min_rim_16p0_margin_mm": 3.0,
+        "gauge_9H_LN_slot_depth_range_mm": [
+          13.0,
+          13.1
+        ],
+        "gauge_9H_PE_slot_depth_range_mm": [
+          15.9,
+          16.0
+        ],
+        "nominal_pin_tip_clearance_in_9H_slots_mm": {
+          "LN": 1.0,
+          "PE": 1.0
+        },
+        "worst_case_pin_tip_clearance_in_9H_slots_mm": {
+          "LN": 0.0,
+          "PE": 0.4
+        },
+        "plane_AA_range_mm": [
+          16.0,
+          17.0
+        ],
+        "gauge_9H_BB_to_CC_range_mm": [
+          16.0,
+          17.0
+        ]
+      }
+    },
+    "plane_AA_between_gauge_BB_and_CC": {
+      "pass": true,
+      "detail": {
+        "PE_max_pin_15p5_vs_min_rim_16p0_margin_mm": 0.5,
+        "LN_max_pin_13p0_vs_min_rim_16p0_margin_mm": 3.0,
+        "gauge_9H_LN_slot_depth_range_mm": [
+          13.0,
+          13.1
+        ],
+        "gauge_9H_PE_slot_depth_range_mm": [
+          15.9,
+          16.0
+        ],
+        "nominal_pin_tip_clearance_in_9H_slots_mm": {
+          "LN": 1.0,
+          "PE": 1.0
+        },
+        "worst_case_pin_tip_clearance_in_9H_slots_mm": {
+          "LN": 0.0,
+          "PE": 0.4
+        },
+        "plane_AA_range_mm": [
+          16.0,
+          17.0
+        ],
+        "gauge_9H_BB_to_CC_range_mm": [
+          16.0,
+          17.0
+        ]
+      }
+    },
+    "c13_nose_fits_inside_c14_shroud_no_collision": {
+      "pass": true,
+      "detail": {
+        "c13_bevel_leg_mm": 4.9,
+        "nose_outer_overlap_volume_with_shroud_mm3": 0.0,
+        "min_clearance_nose_to_shroud_mm": 0.1
+      }
+    },
+    "c14_pins_enter_c13_mouths_without_plastic_collision": {
+      "pass": true,
+      "detail": {
+        "L": {
+          "pin_volume_inside_c13_plastic_mm3": 0.0
+        },
+        "N": {
+          "pin_volume_inside_c13_plastic_mm3": 0.0
+        },
+        "PE": {
+          "pin_volume_inside_c13_plastic_mm3": 0.0
+        }
+      }
+    },
+    "mouth_clearance_positive": {
+      "pass": true,
+      "detail": {
+        "X_per_side": 0.25,
+        "Y_per_side": 0.5,
+        "insertion_pin_section_mm": "2.0 (X thickness) x 4.0 (Y width); upright earth-up view: blades vertical 4mm along Y, 2mm along X"
+      }
+    },
+    "panel_cutout_fits_body_and_covered_by_flange": {
+      "pass": true,
+      "detail": {
+        "snap_in_cutout_27p5x20p0_vs_cavity_24x16": [
+          3.5,
+          4.0
+        ],
+        "snap_in_flange_31x23_vs_cutout_27p5x20p0": [
+          3.5,
+          3.0
+        ],
+        "screw_mount_hole_pitch_40_hole_dia_3p5": 36.5,
+        "screw_mount_flange_49p64x23": [
+          49.64,
+          23.0
+        ]
+      }
+    }
+  },
+  "numbers": {
+    "wall_thickness_mm": {
+      "nominal_side_and_top": 3.25,
+      "min_at_max_inner_24p5x16p5": 3.0
+    },
+    "pin_to_shroud_clearance": {
+      "L": {
+        "overlap_volume_mm3": 0.0,
+        "min_clearance_mm": 4.0
+      },
+      "N": {
+        "overlap_volume_mm3": 0.0,
+        "min_clearance_mm": 4.0
+      },
+      "PE": {
+        "overlap_volume_mm3": 0.0,
+        "min_clearance_mm": 4.0
+      }
+    },
+    "pairwise_pin_min_distance_mm": {
+      "L-N": 12.0,
+      "L-PE": 5.0,
+      "N-PE": 5.0
+    },
+    "pin_volume_outside_inner_cavity_mm3": {
+      "L": 0.0,
+      "N": 0.0,
+      "PE": 0.0
+    },
+    "axial_tolerance_checks": {
+      "PE_max_pin_15p5_vs_min_rim_16p0_margin_mm": 0.5,
+      "LN_max_pin_13p0_vs_min_rim_16p0_margin_mm": 3.0,
+      "gauge_9H_LN_slot_depth_range_mm": [
+        13.0,
+        13.1
+      ],
+      "gauge_9H_PE_slot_depth_range_mm": [
+        15.9,
+        16.0
+      ],
+      "nominal_pin_tip_clearance_in_9H_slots_mm": {
+        "LN": 1.0,
+        "PE": 1.0
+      },
+      "worst_case_pin_tip_clearance_in_9H_slots_mm": {
+        "LN": 0.0,
+        "PE": 0.4
+      },
+      "plane_AA_range_mm": [
+        16.0,
+        17.0
+      ],
+      "gauge_9H_BB_to_CC_range_mm": [
+        16.0,
+        17.0
+      ]
+    },
+    "c13_to_c14_shroud_fit": {
+      "c13_bevel_leg_mm": 4.9,
+      "nose_outer_overlap_volume_with_shroud_mm3": 0.0,
+      "min_clearance_nose_to_shroud_mm": 0.1
+    },
+    "pin_to_c13_mouth_fit": {
+      "L": {
+        "pin_volume_inside_c13_plastic_mm3": 0.0
+      },
+      "N": {
+        "pin_volume_inside_c13_plastic_mm3": 0.0
+      },
+      "PE": {
+        "pin_volume_inside_c13_plastic_mm3": 0.0
+      }
+    },
+    "mouth_xy_clearance_per_side_mm": {
+      "X_per_side": 0.25,
+      "Y_per_side": 0.5,
+      "insertion_pin_section_mm": "2.0 (X thickness) x 4.0 (Y width); upright earth-up view: blades vertical 4mm along Y, 2mm along X"
+    },
+    "mounting_envelope_checks_mm": {
+      "snap_in_cutout_27p5x20p0_vs_cavity_24x16": [
+        3.5,
+        4.0
+      ],
+      "snap_in_flange_31x23_vs_cutout_27p5x20p0": [
+        3.5,
+        3.0
+      ],
+      "screw_mount_hole_pitch_40_hole_dia_3p5": 36.5,
+      "screw_mount_flange_49p64x23": [
+        49.64,
+        23.0
+      ]
+    }
+  },
+  "ok": true,
+  "summary_pass": 14,
+  "summary_total": 14
+}

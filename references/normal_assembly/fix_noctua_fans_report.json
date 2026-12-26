@@ -1,0 +1,2604 @@
+{
+  "passed": true,
+  "checks": {
+    "root_exists": true,
+    "component_key_preserved": true,
+    "root_label_exact": true,
+    "root_placement_identity": true,
+    "old_P000_to_P007_all_deleted": true,
+    "feature_count_and_names_exact_5": true,
+    "all_features_valid_and_Solids_ge_1_no_open_shells": true,
+    "all_features_visible_with_BaseColor": true,
+    "no_Solids0_features_remaining": true,
+    "frames_thickness_15_and_plane_80_within_tol": true,
+    "impellers_solid_closed_inside_frame_zero_overlap": true,
+    "hole_pitch_71_5_and_exact_8_case_hole_alignment": true,
+    "plane_holes_unchanged_from_scaling_pre_vs_post": true,
+    "screws_8_valid_at_exact_positions_no_head_embed": true,
+    "internal_commons_all_zero": true,
+    "w_check_total_vol_zero_all": true,
+    "w_check_Case_Frame_overlap_zero_frames_screws_impellers": true,
+    "derived_STEP_4_valid_solids": true
+  },
+  "summary": {
+    "official_step": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT\\references\\noctua\\Noctua_NF-A8_PWM_official.step",
+    "scale_factor_axial_25_to_15": 0.6,
+    "scale_factors_plane": [
+      1.0,
+      1.0
+    ],
+    "frame_A_X_range_optBB_mm": [
+      3.0,
+      18.000054
+    ],
+    "frame_B_X_range_optBB_mm": [
+      3.0,
+      18.000054
+    ],
+    "frame_plane_dims_mm": [
+      80.00101294856029,
+      80.00006986568089
+    ],
+    "impellers_solids_counts": [
+      1,
+      1
+    ],
+    "impeller_A_X_range_optBB_mm": [
+      4.7999999,
+      15.27157833262885
+    ],
+    "impeller_B_X_range_optBB_mm": [
+      4.7999999,
+      15.27157833262885
+    ],
+    "fan_A_center_YZ": [
+      59.5,
+      55.0
+    ],
+    "fan_B_center_YZ": [
+      140.5,
+      55.0
+    ],
+    "screw_positions_YZ": [
+      [
+        23.75,
+        19.25
+      ],
+      [
+        95.25,
+        19.25
+      ],
+      [
+        23.75,
+        90.75
+      ],
+      [
+        95.25,
+        90.75
+      ],
+      [
+        104.75,
+        19.25
+      ],
+      [
+        176.25,
+        19.25
+      ],
+      [
+        104.75,
+        90.75
+      ],
+      [
+        176.25,
+        90.75
+      ]
+    ],
+    "w_check_total_vol": 0.0,
+    "w_check_by_key": {},
+    "output_fcstd": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\Case_Fans_Noctua_8015.FCStd",
+    "derived_step": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT\\cad\\components\\Noctua_NF_A8_15mm_from_official.STEP"
+  },
+  "build": {
+    "official_source": {
+      "product": "Noctua NF-A8 PWM (80×80×25 mm)",
+      "official_download_page": "https://www.noctua.at/en/products/nf-a8-pwm/downloads",
+      "official_3d_cad_page": "https://www.noctua.at/en/3d-cad-models",
+      "official_general_downloads": "https://www.noctua.at/en/support/downloads",
+      "zip_archive": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT\\references\\noctua\\NF-A8_Public-CAD.zip",
+      "zip_member": "NF-A8_Public-CAD.stp (Solid Edge STEP AP214 public CAD from Noctua)",
+      "local_step_path": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT\\references\\noctua\\Noctua_NF-A8_PWM_official.step",
+      "local_step_size_bytes": 3006013,
+      "local_step_sha256": "b6dbbc33922844d38642564fdabcf52d54a8769e69123471472242e18bb0e0ef",
+      "public_cad_note": "Noctua public CAD README notes impeller geometry is slightly modified for IP protection while mounting and outer dimensions remain accurate."
+    },
+    "old_component_features_removed": [
+      {
+        "Name": "Case_Fans_Noctua_8015_P000",
+        "Label": "NF-A8 public CAD frame, axially trimmed to 15 mm",
+        "Solids": 1,
+        "Shells": 1,
+        "isValid": true,
+        "optBB": {
+          "XMin": 3.0,
+          "XMax": 18.0,
+          "XLength": 15.0,
+          "YMin": 19.499494,
+          "YMax": 99.6,
+          "YLength": 80.100507,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "plainBB": {
+          "XMin": 3.0,
+          "XMax": 18.000344,
+          "XLength": 15.000344,
+          "YMin": 18.730769,
+          "YMax": 100.269231,
+          "YLength": 81.538462,
+          "ZMin": 14.230769,
+          "ZMax": 95.769231,
+          "ZLength": 81.538462
+        }
+      },
+      {
+        "Name": "Case_Fans_Noctua_8015_P001",
+        "Label": "NF-A8 public CAD corner anti-vibration pads, axially trimmed",
+        "Solids": 8,
+        "Shells": 8,
+        "isValid": true,
+        "optBB": {
+          "XMin": 3.0,
+          "XMax": 18.0,
+          "XLength": 15.0,
+          "YMin": 19.0,
+          "YMax": 100.0,
+          "YLength": 81.0,
+          "ZMin": 14.5,
+          "ZMax": 95.5,
+          "ZLength": 81.0
+        },
+        "plainBB": {
+          "XMin": 3.0,
+          "XMax": 18.0,
+          "XLength": 15.0,
+          "YMin": 19.0,
+          "YMax": 100.0,
+          "YLength": 81.0,
+          "ZMin": 14.5,
+          "ZMax": 95.5,
+          "ZLength": 81.0
+        }
+      },
+      {
+        "Name": "Case_Fans_Noctua_8015_P002",
+        "Label": "NF-A8 public CAD rotor and curved seven-blade impeller, axially trimmed",
+        "Solids": 0,
+        "Shells": 1,
+        "isValid": true,
+        "optBB": {
+          "XMin": 2.999999,
+          "XMax": 18.0,
+          "XLength": 15.000001,
+          "YMin": 22.537432,
+          "YMax": 96.031906,
+          "YLength": 73.494474,
+          "ZMin": 18.707858,
+          "ZMax": 91.664255,
+          "ZLength": 72.956396
+        },
+        "plainBB": {
+          "XMin": 2.289082,
+          "XMax": 19.651092,
+          "XLength": 17.36201,
+          "YMin": 22.40015,
+          "YMax": 96.639758,
+          "YLength": 74.239608,
+          "ZMin": 17.853606,
+          "ZMax": 92.972938,
+          "ZLength": 75.119331
+        }
+      },
+      {
+        "Name": "Case_Fans_Noctua_8015_P003",
+        "Label": "Four removable mounting screws | 71.5 mm pitch",
+        "Solids": 4,
+        "Shells": 4,
+        "isValid": true,
+        "optBB": {
+          "XMin": -1.6,
+          "XMax": 18.4,
+          "XLength": 20.0,
+          "YMin": 20.75,
+          "YMax": 98.25,
+          "YLength": 77.5,
+          "ZMin": 16.25,
+          "ZMax": 93.75,
+          "ZLength": 77.5
+        },
+        "plainBB": {
+          "XMin": -1.6,
+          "XMax": 18.4,
+          "XLength": 20.0,
+          "YMin": 20.75,
+          "YMax": 98.25,
+          "YLength": 77.5,
+          "ZMin": 16.25,
+          "ZMax": 93.75,
+          "ZLength": 77.5
+        }
+      },
+      {
+        "Name": "Case_Fans_Noctua_8015_P004",
+        "Label": "NF-A8 public CAD frame, axially trimmed to 15 mm001",
+        "Solids": 1,
+        "Shells": 1,
+        "isValid": true,
+        "optBB": {
+          "XMin": 3.0,
+          "XMax": 18.0,
+          "XLength": 15.0,
+          "YMin": 100.499494,
+          "YMax": 180.6,
+          "YLength": 80.100507,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "plainBB": {
+          "XMin": 3.0,
+          "XMax": 18.000344,
+          "XLength": 15.000344,
+          "YMin": 99.730769,
+          "YMax": 181.269231,
+          "YLength": 81.538462,
+          "ZMin": 14.230769,
+          "ZMax": 95.769231,
+          "ZLength": 81.538462
+        }
+      },
+      {
+        "Name": "Case_Fans_Noctua_8015_P005",
+        "Label": "NF-A8 public CAD corner anti-vibration pads, axially trimmed001",
+        "Solids": 8,
+        "Shells": 8,
+        "isValid": true,
+        "optBB": {
+          "XMin": 3.0,
+          "XMax": 18.0,
+          "XLength": 15.0,
+          "YMin": 100.0,
+          "YMax": 181.0,
+          "YLength": 81.0,
+          "ZMin": 14.5,
+          "ZMax": 95.5,
+          "ZLength": 81.0
+        },
+        "plainBB": {
+          "XMin": 3.0,
+          "XMax": 18.0,
+          "XLength": 15.0,
+          "YMin": 100.0,
+          "YMax": 181.0,
+          "YLength": 81.0,
+          "ZMin": 14.5,
+          "ZMax": 95.5,
+          "ZLength": 81.0
+        }
+      },
+      {
+        "Name": "Case_Fans_Noctua_8015_P006",
+        "Label": "NF-A8 public CAD rotor and curved seven-blade impeller, axially trimmed001",
+        "Solids": 0,
+        "Shells": 1,
+        "isValid": true,
+        "optBB": {
+          "XMin": 2.999999,
+          "XMax": 18.332132,
+          "XLength": 15.332132,
+          "YMin": 103.537432,
+          "YMax": 177.031906,
+          "YLength": 73.494474,
+          "ZMin": 18.707858,
+          "ZMax": 91.664255,
+          "ZLength": 72.956396
+        },
+        "plainBB": {
+          "XMin": 2.289082,
+          "XMax": 19.651092,
+          "XLength": 17.36201,
+          "YMin": 103.40015,
+          "YMax": 177.639758,
+          "YLength": 74.239608,
+          "ZMin": 17.853606,
+          "ZMax": 92.972938,
+          "ZLength": 75.119331
+        }
+      },
+      {
+        "Name": "Case_Fans_Noctua_8015_P007",
+        "Label": "Four removable mounting screws | 71.5 mm pitch001",
+        "Solids": 4,
+        "Shells": 4,
+        "isValid": true,
+        "optBB": {
+          "XMin": -1.6,
+          "XMax": 18.4,
+          "XLength": 20.0,
+          "YMin": 101.75,
+          "YMax": 179.25,
+          "YLength": 77.5,
+          "ZMin": 16.25,
+          "ZMax": 93.75,
+          "ZLength": 77.5
+        },
+        "plainBB": {
+          "XMin": -1.6,
+          "XMax": 18.4,
+          "XLength": 20.0,
+          "YMin": 101.75,
+          "YMax": 179.25,
+          "YLength": 77.5,
+          "ZMin": 16.25,
+          "ZMax": 93.75,
+          "ZLength": 77.5
+        }
+      }
+    ],
+    "official_step_objects": [
+      {
+        "Name": "Part__Feature",
+        "Label": "NF-A8_impeller-public",
+        "TypeId": "Part::Feature",
+        "ShapeType": "Solid",
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 31,
+        "isValid": true,
+        "Volume_mm3": 73.411,
+        "optBB": {
+          "XMin": -14.95,
+          "XMax": 14.95,
+          "XLength": 29.9,
+          "YMin": -14.95,
+          "YMax": 14.95,
+          "YLength": 29.9,
+          "ZMin": -15.1,
+          "ZMax": -14.000001,
+          "ZLength": 1.099999
+        },
+        "role": "EXCLUDED separate small inner hub disc solid: fully contained inside sewn impeller solid interior (common volume == disc volume), including separately would duplicate overlapping material"
+      },
+      {
+        "Name": "Part__Feature001",
+        "Label": "NF-A8_impeller-public001",
+        "TypeId": "Part::Feature",
+        "ShapeType": "Shell",
+        "Solids": 0,
+        "Shells": 1,
+        "Faces": 150,
+        "isValid": true,
+        "Volume_mm3": 18917.771,
+        "optBB": {
+          "XMin": -36.962568,
+          "XMax": 36.531906,
+          "XLength": 73.494474,
+          "YMin": -36.292142,
+          "YMax": 36.664255,
+          "YLength": 72.956396,
+          "ZMin": -16.0,
+          "ZMax": 1.489251,
+          "ZLength": 17.489252
+        },
+        "role": "KEPT impeller blade/hub shell (will be scaled, sewn and solidified into closed Solid)"
+      },
+      {
+        "Name": "NF_A8_impeller_public",
+        "Label": "NF-A8_impeller-public002",
+        "TypeId": "App::Part"
+      },
+      {
+        "Name": "Origin",
+        "Label": "Origin",
+        "TypeId": "App::Origin"
+      },
+      {
+        "Name": "X_Axis",
+        "Label": "X-axis",
+        "TypeId": "App::Line"
+      },
+      {
+        "Name": "Y_Axis",
+        "Label": "Y-axis",
+        "TypeId": "App::Line"
+      },
+      {
+        "Name": "Z_Axis",
+        "Label": "Z-axis",
+        "TypeId": "App::Line"
+      },
+      {
+        "Name": "XY_Plane",
+        "Label": "XY-plane",
+        "TypeId": "App::Plane"
+      },
+      {
+        "Name": "XZ_Plane",
+        "Label": "XZ-plane",
+        "TypeId": "App::Plane"
+      },
+      {
+        "Name": "YZ_Plane",
+        "Label": "YZ-plane",
+        "TypeId": "App::Plane"
+      },
+      {
+        "Name": "Origin001",
+        "Label": "Origin-Point",
+        "TypeId": "App::Point"
+      },
+      {
+        "Name": "Part__Feature002",
+        "Label": "NA-AVP5",
+        "TypeId": "Part::Feature",
+        "ShapeType": "Solid",
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 73,
+        "isValid": true,
+        "Volume_mm3": 554.735,
+        "optBB": {
+          "XMin": -40.5,
+          "XMax": -27.0,
+          "XLength": 13.5,
+          "YMin": -40.5,
+          "YMax": -27.0,
+          "YLength": 13.5,
+          "ZMin": -20.0,
+          "ZMax": -7.0,
+          "ZLength": 13.0
+        },
+        "role": "EXCLUDED removable NA-AVP silicone anti-vibration corner mount accessory (protrudes Z=-20..+7 beyond 25 mm frame Z=-19..+6, outer span 81x81)"
+      },
+      {
+        "Name": "Part__Feature003",
+        "Label": "NA-AVP001",
+        "TypeId": "Part::Feature",
+        "ShapeType": "Solid",
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 73,
+        "isValid": true,
+        "Volume_mm3": 554.735,
+        "optBB": {
+          "XMin": -40.5,
+          "XMax": -27.0,
+          "XLength": 13.5,
+          "YMin": 27.0,
+          "YMax": 40.5,
+          "YLength": 13.5,
+          "ZMin": -20.0,
+          "ZMax": -7.0,
+          "ZLength": 13.0
+        },
+        "role": "EXCLUDED removable NA-AVP silicone anti-vibration corner mount accessory (protrudes Z=-20..+7 beyond 25 mm frame Z=-19..+6, outer span 81x81)"
+      },
+      {
+        "Name": "Part__Feature004",
+        "Label": "NA-AVP002",
+        "TypeId": "Part::Feature",
+        "ShapeType": "Solid",
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 73,
+        "isValid": true,
+        "Volume_mm3": 554.735,
+        "optBB": {
+          "XMin": 27.0,
+          "XMax": 40.5,
+          "XLength": 13.5,
+          "YMin": 27.0,
+          "YMax": 40.5,
+          "YLength": 13.5,
+          "ZMin": -20.0,
+          "ZMax": -7.0,
+          "ZLength": 13.0
+        },
+        "role": "EXCLUDED removable NA-AVP silicone anti-vibration corner mount accessory (protrudes Z=-20..+7 beyond 25 mm frame Z=-19..+6, outer span 81x81)"
+      },
+      {
+        "Name": "Part__Feature005",
+        "Label": "NA-AVP003",
+        "TypeId": "Part::Feature",
+        "ShapeType": "Solid",
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 73,
+        "isValid": true,
+        "Volume_mm3": 554.735,
+        "optBB": {
+          "XMin": 27.0,
+          "XMax": 40.5,
+          "XLength": 13.5,
+          "YMin": -40.5,
+          "YMax": -27.0,
+          "YLength": 13.5,
+          "ZMin": -20.0,
+          "ZMax": -7.0,
+          "ZLength": 13.0
+        },
+        "role": "EXCLUDED removable NA-AVP silicone anti-vibration corner mount accessory (protrudes Z=-20..+7 beyond 25 mm frame Z=-19..+6, outer span 81x81)"
+      },
+      {
+        "Name": "Part__Feature006",
+        "Label": "NA-AVP004",
+        "TypeId": "Part::Feature",
+        "ShapeType": "Solid",
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 73,
+        "isValid": true,
+        "Volume_mm3": 554.735,
+        "optBB": {
+          "XMin": -40.5,
+          "XMax": -27.0,
+          "XLength": 13.5,
+          "YMin": -40.5,
+          "YMax": -27.0,
+          "YLength": 13.5,
+          "ZMin": -6.0,
+          "ZMax": 7.0,
+          "ZLength": 13.0
+        },
+        "role": "EXCLUDED removable NA-AVP silicone anti-vibration corner mount accessory (protrudes Z=-20..+7 beyond 25 mm frame Z=-19..+6, outer span 81x81)"
+      },
+      {
+        "Name": "Part__Feature007",
+        "Label": "NF-A8_frame-public-2",
+        "TypeId": "Part::Feature",
+        "ShapeType": "Solid",
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 806,
+        "isValid": true,
+        "Volume_mm3": 26817.318,
+        "optBB": {
+          "XMin": -40.000506,
+          "XMax": 40.1,
+          "XLength": 80.100506,
+          "YMin": -40.00007,
+          "YMax": 40.0,
+          "YLength": 80.00007,
+          "ZMin": -19.0,
+          "ZMax": 6.500045,
+          "ZLength": 25.500045
+        },
+        "role": "KEPT frame body"
+      },
+      {
+        "Name": "Part__Feature008",
+        "Label": "NA-AVP005",
+        "TypeId": "Part::Feature",
+        "ShapeType": "Solid",
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 73,
+        "isValid": true,
+        "Volume_mm3": 554.735,
+        "optBB": {
+          "XMin": -40.5,
+          "XMax": -27.0,
+          "XLength": 13.5,
+          "YMin": 27.0,
+          "YMax": 40.5,
+          "YLength": 13.5,
+          "ZMin": -6.0,
+          "ZMax": 7.0,
+          "ZLength": 13.0
+        },
+        "role": "EXCLUDED removable NA-AVP silicone anti-vibration corner mount accessory (protrudes Z=-20..+7 beyond 25 mm frame Z=-19..+6, outer span 81x81)"
+      },
+      {
+        "Name": "Part__Feature009",
+        "Label": "NA-AVP006",
+        "TypeId": "Part::Feature",
+        "ShapeType": "Solid",
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 73,
+        "isValid": true,
+        "Volume_mm3": 554.735,
+        "optBB": {
+          "XMin": 27.0,
+          "XMax": 40.5,
+          "XLength": 13.5,
+          "YMin": 27.0,
+          "YMax": 40.5,
+          "YLength": 13.5,
+          "ZMin": -6.0,
+          "ZMax": 7.0,
+          "ZLength": 13.0
+        },
+        "role": "EXCLUDED removable NA-AVP silicone anti-vibration corner mount accessory (protrudes Z=-20..+7 beyond 25 mm frame Z=-19..+6, outer span 81x81)"
+      },
+      {
+        "Name": "Part__Feature010",
+        "Label": "NA-AVP007",
+        "TypeId": "Part::Feature",
+        "ShapeType": "Solid",
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 73,
+        "isValid": true,
+        "Volume_mm3": 554.735,
+        "optBB": {
+          "XMin": 27.0,
+          "XMax": 40.5,
+          "XLength": 13.5,
+          "YMin": -40.5,
+          "YMax": -27.0,
+          "YLength": 13.5,
+          "ZMin": -6.0,
+          "ZMax": 7.0,
+          "ZLength": 13.0
+        },
+        "role": "EXCLUDED removable NA-AVP silicone anti-vibration corner mount accessory (protrudes Z=-20..+7 beyond 25 mm frame Z=-19..+6, outer span 81x81)"
+      },
+      {
+        "Name": "Part__Feature011",
+        "Label": "Fan-Label-D29mm-Regular",
+        "TypeId": "Part::Feature",
+        "ShapeType": "Solid",
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 157,
+        "isValid": true,
+        "Volume_mm3": 328.079,
+        "optBB": {
+          "XMin": -14.5,
+          "XMax": 14.5,
+          "XLength": 29.0,
+          "YMin": -14.5,
+          "YMax": 14.5,
+          "YLength": 29.0,
+          "ZMin": 5.9,
+          "ZMax": 6.4,
+          "ZLength": 0.5
+        },
+        "role": "EXCLUDED D29 hub label sticker accessory (Z=5.9..6.4 protrudes above frame top Z=6.0; scaling would push it past X=18.0 to X=18.24)"
+      },
+      {
+        "Name": "NF_A8_Public_CAD",
+        "Label": "NF-A8_Public-CAD",
+        "TypeId": "App::Part"
+      },
+      {
+        "Name": "Origin002",
+        "Label": "Origin001",
+        "TypeId": "App::Origin"
+      },
+      {
+        "Name": "X_Axis001",
+        "Label": "X-axis001",
+        "TypeId": "App::Line"
+      },
+      {
+        "Name": "Y_Axis001",
+        "Label": "Y-axis001",
+        "TypeId": "App::Line"
+      },
+      {
+        "Name": "Z_Axis001",
+        "Label": "Z-axis001",
+        "TypeId": "App::Line"
+      },
+      {
+        "Name": "XY_Plane001",
+        "Label": "XY-plane001",
+        "TypeId": "App::Plane"
+      },
+      {
+        "Name": "XZ_Plane001",
+        "Label": "XZ-plane001",
+        "TypeId": "App::Plane"
+      },
+      {
+        "Name": "YZ_Plane001",
+        "Label": "YZ-plane001",
+        "TypeId": "App::Plane"
+      },
+      {
+        "Name": "Origin003",
+        "Label": "Origin-Point001",
+        "TypeId": "App::Point"
+      }
+    ],
+    "excluded_summary": {
+      "na_avp_silicone_mounts_excluded_count": 8,
+      "sticker_disc_excluded": true,
+      "impeller_inner_disc_excluded_as_internal_duplicate": true,
+      "no_screws_in_official_step": true
+    },
+    "original_frame_measured_main_planes_Z_mm": {
+      "all_large_horizontal_plane_Z_values": [
+        -19.0,
+        -17.0,
+        -14.0,
+        1.0,
+        1.6,
+        2.8,
+        3.3,
+        4.0,
+        5.9,
+        6.0
+      ],
+      "bottom_main_face_Z": -19.0,
+      "top_main_face_Z": 6.0,
+      "axial_thickness_mm": 25.0
+    },
+    "pre_scale_mounting_holes_source_XY": [
+      {
+        "x_src": -35.75,
+        "y_src": -35.75,
+        "r_mm": 2.15,
+        "r_max": 2.15
+      },
+      {
+        "x_src": 35.75,
+        "y_src": -35.75,
+        "r_mm": 2.15,
+        "r_max": 2.15
+      },
+      {
+        "x_src": -35.75,
+        "y_src": 35.75,
+        "r_mm": 2.15,
+        "r_max": 2.15
+      },
+      {
+        "x_src": 35.75,
+        "y_src": 35.75,
+        "r_mm": 2.15,
+        "r_max": 2.15
+      }
+    ],
+    "pre_scale_hole_pitch_mm": [
+      71.5,
+      71.5,
+      71.5,
+      71.5,
+      101.11627,
+      101.11627
+    ],
+    "source_frame_bbox_normalization_trims": {
+      "purpose": "Remove 0.1 mm side embossed airflow arrow (X=40..40.1) so plane size is exact 80.0x80.0; trim 3 tiny inner-rim fillet UV patches whose UV rectangle extrapolates to Z_src=6.5 despite zero solid material above Z=6.0, so post-GTransform optimalBoundingBox is exact 15.0 mm thick. Mounting holes (±35.75) and impeller region untouched.",
+      "arrow_vol_removed_mm3": 3.3961,
+      "uv_patch_trims": [
+        {
+          "src_box_XYZ": [
+            11.048,
+            12.303,
+            -36.741,
+            -35.594,
+            5.4,
+            7.0
+          ],
+          "vol_removed_mm3": 0.56859
+        },
+        {
+          "src_box_XYZ": [
+            -36.741,
+            -35.594,
+            -12.303,
+            -11.048,
+            5.4,
+            7.0
+          ],
+          "vol_removed_mm3": 0.5782
+        },
+        {
+          "src_box_XYZ": [
+            -12.303,
+            -11.048,
+            35.594,
+            36.741,
+            5.4,
+            7.0
+          ],
+          "vol_removed_mm3": 0.58019
+        }
+      ],
+      "uv_patch_total_vol_removed_mm3": 1.72698,
+      "frame_clean_isValid": true,
+      "frame_clean_optBB_no_tri": {
+        "XMin": -40.000506,
+        "XMax": 40.000506,
+        "XLength": 80.001013,
+        "YMin": -40.00007,
+        "YMax": 40.0,
+        "YLength": 80.00007,
+        "ZMin": -19.0,
+        "ZMax": 6.000091,
+        "ZLength": 25.000091
+      }
+    },
+    "scaling": {
+      "scale_factor_axial": 0.6,
+      "scale_factors_plane": [
+        1.0,
+        1.0
+      ],
+      "source_axial_axis": "Z",
+      "target_axial_axis": "X (world, toward case interior +X)",
+      "axis_mapping": {
+        "X_world": "0.6 * Z_src + 14.4",
+        "Y_world": "X_src + center_Y",
+        "Z_world": "Y_src + center_Z"
+      },
+      "z_src_to_x_world_check": {
+        "Z_src=-19 -> X_world": 3.0,
+        "Z_src=6 -> X_world": 18.0
+      },
+      "determinant_linear_3x3": 0.6,
+      "matrix_FanA": [
+        [
+          0.0,
+          0.0,
+          0.6,
+          14.4
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          59.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          55.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_FanB": [
+        [
+          0.0,
+          0.0,
+          0.6,
+          14.4
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          140.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          55.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "note_on_mB": "Direct mB for Fan B if valid after bore cuts; otherwise rigid translation (+81.0 mm in Y) of Fan A geometry.",
+      "fanB_construction": "direct transformGeometry(mB) + analytic bore cut"
+    },
+    "frA_transformGeometry_isValid_before_bore": true,
+    "impeller_solidification": {
+      "official_impeller_was_open_shell": true,
+      "official_impeller_shell_Solids": 0,
+      "official_impeller_shell_Faces": 150,
+      "sew_tolerance_mm": 0.0001,
+      "note": "Official public STEP impeller blade/hub object is an open Shell (Solids=0) with 3 seam edges; scaling shell with transformGeometry, sewing with sewShape(0.0001) and Part.Solid produces a closed valid Solid (Solids=1). The separate small hub disc solid NF-A8_impeller-public (73.411 mm3) lies entirely inside this enclosed impeller volume (verified common == full disc volume).",
+      "impB_construction": "direct transformGeometry(mB) + sewShape(1e-4) + Part.Solid",
+      "impA_volume_mm3": 11353.705,
+      "impB_volume_mm3": 11353.705,
+      "impA_shell_isClosed": true,
+      "impB_shell_isClosed": true,
+      "impA_isValid": true,
+      "impB_isValid": true,
+      "impA_Solids": 1,
+      "impB_Solids": 1
+    },
+    "screws_design": {
+      "count": 8,
+      "Solids": 8,
+      "isValid": true,
+      "positions_YZ": [
+        [
+          23.75,
+          19.25
+        ],
+        [
+          23.75,
+          90.75
+        ],
+        [
+          95.25,
+          19.25
+        ],
+        [
+          95.25,
+          90.75
+        ],
+        [
+          104.75,
+          19.25
+        ],
+        [
+          104.75,
+          90.75
+        ],
+        [
+          176.25,
+          19.25
+        ],
+        [
+          176.25,
+          90.75
+        ]
+      ],
+      "head": {
+        "X_range_mm": [
+          -1.8,
+          0.0
+        ],
+        "outer_radius_mm": 3.0,
+        "note": "Inner face at X=0 flush on case outer wall surface, head protrudes outward to X=-1.8 (never embedded in wall)"
+      },
+      "shank_exposed": {
+        "X_range_mm": [
+          0.0,
+          17.2
+        ],
+        "radius_mm": 1.65,
+        "diameter_mm": 3.3
+      },
+      "cross_slot": "shallow Phillips cross slot on outer head face, depth 0.5 mm, width 0.55 mm",
+      "brown_L_anti_vibration_brackets": "ALL REMOVED - none created"
+    },
+    "in_memory_bore_cylinders_A": [
+      {
+        "Y": 23.75,
+        "Z": 19.25,
+        "r_min": 2.2,
+        "r_max": 2.2,
+        "n_cyl_faces": 2,
+        "offset_from_center_YZ": [
+          -35.75,
+          -35.75
+        ]
+      },
+      {
+        "Y": 23.75,
+        "Z": 90.75,
+        "r_min": 2.2,
+        "r_max": 2.2,
+        "n_cyl_faces": 2,
+        "offset_from_center_YZ": [
+          -35.75,
+          35.75
+        ]
+      },
+      {
+        "Y": 95.25,
+        "Z": 19.25,
+        "r_min": 2.2,
+        "r_max": 2.2,
+        "n_cyl_faces": 2,
+        "offset_from_center_YZ": [
+          35.75,
+          -35.75
+        ]
+      },
+      {
+        "Y": 95.25,
+        "Z": 90.75,
+        "r_min": 2.2,
+        "r_max": 2.2,
+        "n_cyl_faces": 2,
+        "offset_from_center_YZ": [
+          35.75,
+          35.75
+        ]
+      }
+    ],
+    "in_memory_bore_cylinders_B": [
+      {
+        "Y": 104.75,
+        "Z": 19.25,
+        "r_min": 2.2,
+        "r_max": 2.2,
+        "n_cyl_faces": 2,
+        "offset_from_center_YZ": [
+          -35.75,
+          -35.75
+        ]
+      },
+      {
+        "Y": 104.75,
+        "Z": 90.75,
+        "r_min": 2.2,
+        "r_max": 2.2,
+        "n_cyl_faces": 2,
+        "offset_from_center_YZ": [
+          -35.75,
+          35.75
+        ]
+      },
+      {
+        "Y": 176.25,
+        "Z": 19.25,
+        "r_min": 2.2,
+        "r_max": 2.2,
+        "n_cyl_faces": 2,
+        "offset_from_center_YZ": [
+          35.75,
+          -35.75
+        ]
+      },
+      {
+        "Y": 176.25,
+        "Z": 90.75,
+        "r_min": 2.2,
+        "r_max": 2.2,
+        "n_cyl_faces": 2,
+        "offset_from_center_YZ": [
+          35.75,
+          35.75
+        ]
+      }
+    ],
+    "plane_hole_positions_unchanged_check": {
+      "pre_scale_source_offsets_XY": [
+        [
+          -35.75,
+          -35.75
+        ],
+        [
+          -35.75,
+          35.75
+        ],
+        [
+          35.75,
+          -35.75
+        ],
+        [
+          35.75,
+          35.75
+        ]
+      ],
+      "post_scale_offsets_YZ_FanA": [
+        [
+          -35.75,
+          -35.75
+        ],
+        [
+          -35.75,
+          35.75
+        ],
+        [
+          35.75,
+          -35.75
+        ],
+        [
+          35.75,
+          35.75
+        ]
+      ],
+      "post_scale_offsets_YZ_FanB": [
+        [
+          -35.75,
+          -35.75
+        ],
+        [
+          -35.75,
+          35.75
+        ],
+        [
+          35.75,
+          -35.75
+        ],
+        [
+          35.75,
+          35.75
+        ]
+      ],
+      "plane_scale_factor_1_so_identical": true,
+      "max_abs_offset_difference_mm": 0.0
+    },
+    "saved_fcstd": {
+      "path": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/cad/components/verified_parts/Case_Fans_Noctua_8015.FCStd",
+      "exists": true,
+      "size_bytes": 2840024,
+      "removed_old_feature_names": [
+        "Case_Fans_Noctua_8015_P000",
+        "Case_Fans_Noctua_8015_P001",
+        "Case_Fans_Noctua_8015_P002",
+        "Case_Fans_Noctua_8015_P003",
+        "Case_Fans_Noctua_8015_P004",
+        "Case_Fans_Noctua_8015_P005",
+        "Case_Fans_Noctua_8015_P006",
+        "Case_Fans_Noctua_8015_P007"
+      ],
+      "new_features_pre_save": [
+        {
+          "Name": "NF_A8_Official_Frame_A",
+          "Label": "Noctua NF-A8 官方外框 A（轴向缩放 15mm，71.5 孔距）",
+          "isValid": true,
+          "Solids": 1,
+          "Faces": 796,
+          "Visibility": true,
+          "BaseColor": [
+            0.82,
+            0.78,
+            0.62,
+            1.0
+          ],
+          "Placement_Base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Placement_Rot": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "optBB": {
+            "XMin": 3.0,
+            "XMax": 18.000054,
+            "XLength": 15.000055,
+            "YMin": 19.499494,
+            "YMax": 99.500506,
+            "YLength": 80.001013,
+            "ZMin": 14.99993,
+            "ZMax": 95.0,
+            "ZLength": 80.00007
+          }
+        },
+        {
+          "Name": "NF_A8_Official_Frame_B",
+          "Label": "Noctua NF-A8 官方外框 B（轴向缩放 15mm，71.5 孔距）",
+          "isValid": true,
+          "Solids": 1,
+          "Faces": 796,
+          "Visibility": true,
+          "BaseColor": [
+            0.82,
+            0.78,
+            0.62,
+            1.0
+          ],
+          "Placement_Base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Placement_Rot": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "optBB": {
+            "XMin": 3.0,
+            "XMax": 18.000054,
+            "XLength": 15.000055,
+            "YMin": 100.499494,
+            "YMax": 180.500506,
+            "YLength": 80.001013,
+            "ZMin": 14.99993,
+            "ZMax": 95.0,
+            "ZLength": 80.00007
+          }
+        },
+        {
+          "Name": "NF_A8_Official_Impeller_A",
+          "Label": "Noctua NF-A8 官方叶轮 A（缩放封口实体，棕色）",
+          "isValid": true,
+          "Solids": 1,
+          "Faces": 150,
+          "Visibility": true,
+          "BaseColor": [
+            0.32,
+            0.18,
+            0.11,
+            1.0
+          ],
+          "Placement_Base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Placement_Rot": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "optBB": {
+            "XMin": 4.8,
+            "XMax": 15.271578,
+            "XLength": 10.471578,
+            "YMin": 22.537432,
+            "YMax": 96.031906,
+            "YLength": 73.494474,
+            "ZMin": 18.707858,
+            "ZMax": 91.664255,
+            "ZLength": 72.956396
+          }
+        },
+        {
+          "Name": "NF_A8_Official_Impeller_B",
+          "Label": "Noctua NF-A8 官方叶轮 B（缩放封口实体，棕色）",
+          "isValid": true,
+          "Solids": 1,
+          "Faces": 150,
+          "Visibility": true,
+          "BaseColor": [
+            0.32,
+            0.18,
+            0.11,
+            1.0
+          ],
+          "Placement_Base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Placement_Rot": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "optBB": {
+            "XMin": 4.8,
+            "XMax": 15.271578,
+            "XLength": 10.471578,
+            "YMin": 103.537432,
+            "YMax": 177.031906,
+            "YLength": 73.494474,
+            "ZMin": 18.707858,
+            "ZMax": 91.664255,
+            "ZLength": 72.956396
+          }
+        },
+        {
+          "Name": "NF_A8_Mount_Screws",
+          "Label": "猫扇安装自攻钢螺丝 8 颗（银色，无减振支架）",
+          "isValid": true,
+          "Solids": 8,
+          "Faces": 144,
+          "Visibility": true,
+          "BaseColor": [
+            0.72,
+            0.74,
+            0.78,
+            1.0
+          ],
+          "Placement_Base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Placement_Rot": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "optBB": {
+            "XMin": -1.8,
+            "XMax": 17.2,
+            "XLength": 19.0,
+            "YMin": 20.75,
+            "YMax": 179.25,
+            "YLength": 158.5,
+            "ZMin": 16.25,
+            "ZMax": 93.75,
+            "ZLength": 77.5
+          }
+        }
+      ],
+      "root_ComponentKey": "Case_Fans_Noctua_8015",
+      "root_Label": "机箱双 80×15 猫扇风扇（Noctua 官方 NF-A8 STEP 轴向缩放 15mm）",
+      "root_Placement_Base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "root_Placement_Rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "derived_step": {
+      "path": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT\\cad\\components\\Noctua_NF_A8_15mm_from_official.STEP",
+      "exists": true,
+      "size_bytes": 6393708,
+      "contents": "4 solids: NF_A8_Official_Frame_A, NF_A8_Official_Frame_B, NF_A8_Official_Impeller_A, NF_A8_Official_Impeller_B (15mm scaled frames and solidified impellers at target local/world coordinates, without screws)"
+    },
+    "build_time_s": 24.18
+  },
+  "reopen_fresh_process": {
+    "root_Group_PartFeature_names": [
+      "NF_A8_Official_Frame_A",
+      "NF_A8_Official_Frame_B",
+      "NF_A8_Official_Impeller_A",
+      "NF_A8_Official_Impeller_B",
+      "NF_A8_Mount_Screws"
+    ],
+    "root_Group_all_names_and_types": [
+      [
+        "NF_A8_Official_Frame_A",
+        "Part::Feature"
+      ],
+      [
+        "NF_A8_Official_Frame_B",
+        "Part::Feature"
+      ],
+      [
+        "NF_A8_Official_Impeller_A",
+        "Part::Feature"
+      ],
+      [
+        "NF_A8_Official_Impeller_B",
+        "Part::Feature"
+      ],
+      [
+        "NF_A8_Mount_Screws",
+        "Part::Feature"
+      ]
+    ],
+    "doc_all_PartFeature_count": 5,
+    "old_features_remaining": [],
+    "features": {
+      "NF_A8_Official_Frame_A": {
+        "Label": "Noctua NF-A8 官方外框 A（轴向缩放 15mm，71.5 孔距）",
+        "ShapeType": "Solid",
+        "isValid": true,
+        "non_null": true,
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 796,
+        "Visibility": true,
+        "BaseColor": [
+          0.8196,
+          0.7804,
+          0.6196,
+          1.0
+        ],
+        "Placement_Base": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Placement_Rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Volume_mm3": 15828.699,
+        "optBB_local_before_tess": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 19.499494,
+          "YMax": 99.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "world_optBB_before_tess": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 19.499494,
+          "YMax": 99.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "world_optBB_useTriangulationFalse": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 19.499494,
+          "YMax": 99.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "world_tessellated_bounds": {
+          "XMin": 3.0,
+          "XMax": 18.0,
+          "XLength": 15.0,
+          "YMin": 19.49974,
+          "YMax": 99.50026,
+          "YLength": 80.00052,
+          "ZMin": 14.99996,
+          "ZMax": 95.0,
+          "ZLength": 80.00004,
+          "tessellate_deflection_mm": 0.02,
+          "n_points": 593542
+        }
+      },
+      "NF_A8_Official_Frame_B": {
+        "Label": "Noctua NF-A8 官方外框 B（轴向缩放 15mm，71.5 孔距）",
+        "ShapeType": "Solid",
+        "isValid": true,
+        "non_null": true,
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 796,
+        "Visibility": true,
+        "BaseColor": [
+          0.8196,
+          0.7804,
+          0.6196,
+          1.0
+        ],
+        "Placement_Base": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Placement_Rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Volume_mm3": 15828.699,
+        "optBB_local_before_tess": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 100.499494,
+          "YMax": 180.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "world_optBB_before_tess": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 100.499494,
+          "YMax": 180.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "world_optBB_useTriangulationFalse": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 100.499494,
+          "YMax": 180.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "world_tessellated_bounds": {
+          "XMin": 3.0,
+          "XMax": 18.0,
+          "XLength": 15.0,
+          "YMin": 100.49974,
+          "YMax": 180.50026,
+          "YLength": 80.00052,
+          "ZMin": 14.99996,
+          "ZMax": 95.0,
+          "ZLength": 80.00004,
+          "tessellate_deflection_mm": 0.02,
+          "n_points": 593558
+        }
+      },
+      "NF_A8_Official_Impeller_A": {
+        "Label": "Noctua NF-A8 官方叶轮 A（缩放封口实体，棕色）",
+        "ShapeType": "Solid",
+        "isValid": true,
+        "non_null": true,
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 150,
+        "Visibility": true,
+        "BaseColor": [
+          0.3216,
+          0.1804,
+          0.1098,
+          1.0
+        ],
+        "Placement_Base": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Placement_Rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Volume_mm3": 11354.159,
+        "optBB_local_before_tess": {
+          "XMin": 4.8,
+          "XMax": 15.271578,
+          "XLength": 10.471578,
+          "YMin": 22.537432,
+          "YMax": 96.031906,
+          "YLength": 73.494474,
+          "ZMin": 18.707858,
+          "ZMax": 91.664255,
+          "ZLength": 72.956396
+        },
+        "world_optBB_before_tess": {
+          "XMin": 4.8,
+          "XMax": 15.271578,
+          "XLength": 10.471578,
+          "YMin": 22.537432,
+          "YMax": 96.031906,
+          "YLength": 73.494474,
+          "ZMin": 18.707858,
+          "ZMax": 91.664255,
+          "ZLength": 72.956396
+        },
+        "world_optBB_useTriangulationFalse": {
+          "XMin": 4.8,
+          "XMax": 15.271578,
+          "XLength": 10.471578,
+          "YMin": 22.537432,
+          "YMax": 96.031906,
+          "YLength": 73.494474,
+          "ZMin": 18.707858,
+          "ZMax": 91.664255,
+          "ZLength": 72.956396
+        },
+        "world_tessellated_bounds": {
+          "XMin": 4.8,
+          "XMax": 15.24138,
+          "XLength": 10.44138,
+          "YMin": 22.53743,
+          "YMax": 96.03014,
+          "YLength": 73.4927,
+          "ZMin": 18.70831,
+          "ZMax": 91.65917,
+          "ZLength": 72.95087,
+          "tessellate_deflection_mm": 0.02,
+          "n_points": 101457
+        }
+      },
+      "NF_A8_Official_Impeller_B": {
+        "Label": "Noctua NF-A8 官方叶轮 B（缩放封口实体，棕色）",
+        "ShapeType": "Solid",
+        "isValid": true,
+        "non_null": true,
+        "Solids": 1,
+        "Shells": 1,
+        "Faces": 150,
+        "Visibility": true,
+        "BaseColor": [
+          0.3216,
+          0.1804,
+          0.1098,
+          1.0
+        ],
+        "Placement_Base": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Placement_Rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Volume_mm3": 11354.159,
+        "optBB_local_before_tess": {
+          "XMin": 4.8,
+          "XMax": 15.271578,
+          "XLength": 10.471578,
+          "YMin": 103.537432,
+          "YMax": 177.031906,
+          "YLength": 73.494474,
+          "ZMin": 18.707858,
+          "ZMax": 91.664255,
+          "ZLength": 72.956396
+        },
+        "world_optBB_before_tess": {
+          "XMin": 4.8,
+          "XMax": 15.271578,
+          "XLength": 10.471578,
+          "YMin": 103.537432,
+          "YMax": 177.031906,
+          "YLength": 73.494474,
+          "ZMin": 18.707858,
+          "ZMax": 91.664255,
+          "ZLength": 72.956396
+        },
+        "world_optBB_useTriangulationFalse": {
+          "XMin": 4.8,
+          "XMax": 15.271578,
+          "XLength": 10.471578,
+          "YMin": 103.537432,
+          "YMax": 177.031906,
+          "YLength": 73.494474,
+          "ZMin": 18.707858,
+          "ZMax": 91.664255,
+          "ZLength": 72.956396
+        },
+        "world_tessellated_bounds": {
+          "XMin": 4.8,
+          "XMax": 15.24138,
+          "XLength": 10.44138,
+          "YMin": 103.53743,
+          "YMax": 177.03014,
+          "YLength": 73.4927,
+          "ZMin": 18.70831,
+          "ZMax": 91.65917,
+          "ZLength": 72.95087,
+          "tessellate_deflection_mm": 0.02,
+          "n_points": 101456
+        }
+      },
+      "NF_A8_Mount_Screws": {
+        "Label": "猫扇安装自攻钢螺丝 8 颗（银色，无减振支架）",
+        "ShapeType": "Compound",
+        "isValid": true,
+        "non_null": true,
+        "Solids": 8,
+        "Shells": 8,
+        "Faces": 144,
+        "Visibility": true,
+        "BaseColor": [
+          0.7216,
+          0.7412,
+          0.7804,
+          1.0
+        ],
+        "Placement_Base": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Placement_Rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Volume_mm3": 1568.531,
+        "optBB_local_before_tess": {
+          "XMin": -1.8,
+          "XMax": 17.2,
+          "XLength": 19.0,
+          "YMin": 20.75,
+          "YMax": 179.25,
+          "YLength": 158.5,
+          "ZMin": 16.25,
+          "ZMax": 93.75,
+          "ZLength": 77.5
+        },
+        "world_optBB_before_tess": {
+          "XMin": -1.8,
+          "XMax": 17.2,
+          "XLength": 19.0,
+          "YMin": 20.75,
+          "YMax": 179.25,
+          "YLength": 158.5,
+          "ZMin": 16.25,
+          "ZMax": 93.75,
+          "ZLength": 77.5
+        },
+        "world_optBB_useTriangulationFalse": {
+          "XMin": -1.8,
+          "XMax": 17.2,
+          "XLength": 19.0,
+          "YMin": 20.75,
+          "YMax": 179.25,
+          "YLength": 158.5,
+          "ZMin": 16.25,
+          "ZMax": 93.75,
+          "ZLength": 77.5
+        },
+        "world_tessellated_bounds": {
+          "XMin": -1.8,
+          "XMax": 17.2,
+          "XLength": 19.0,
+          "YMin": 20.75093,
+          "YMax": 179.24907,
+          "YLength": 158.49814,
+          "ZMin": 16.25,
+          "ZMax": 93.75,
+          "ZLength": 77.5,
+          "tessellate_deflection_mm": 0.02,
+          "n_points": 4224
+        }
+      }
+    },
+    "frame_thickness_and_dims": {
+      "A": {
+        "optBB_before_tess": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 19.499494,
+          "YMax": 99.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "optBB_useTriangulationFalse": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 19.499494,
+          "YMax": 99.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "optBB": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 19.499494,
+          "YMax": 99.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "tessellated_bounds": {
+          "XMin": 3.0,
+          "XMax": 18.0,
+          "XLength": 15.0,
+          "YMin": 19.49974,
+          "YMax": 99.50026,
+          "YLength": 80.00052,
+          "ZMin": 14.99996,
+          "ZMax": 95.0,
+          "ZLength": 80.00004,
+          "tessellate_deflection_mm": 0.02,
+          "n_points": 593542
+        },
+        "thickness_mm_optBB": 15.000054518006792,
+        "thickness_err_from_15_mm": 5.5e-05,
+        "plane_Y_length_mm": 80.00101294856029,
+        "plane_Z_length_mm": 80.00006986568089,
+        "real_solid_volume_outside_X_3_18_mm3": {
+          "X_gt_18": 0.0,
+          "X_lt_3": 0.0
+        },
+        "pass": true
+      },
+      "B": {
+        "optBB_before_tess": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 100.499494,
+          "YMax": 180.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "optBB_useTriangulationFalse": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 100.499494,
+          "YMax": 180.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "optBB": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 100.499494,
+          "YMax": 180.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        },
+        "tessellated_bounds": {
+          "XMin": 3.0,
+          "XMax": 18.0,
+          "XLength": 15.0,
+          "YMin": 100.49974,
+          "YMax": 180.50026,
+          "YLength": 80.00052,
+          "ZMin": 14.99996,
+          "ZMax": 95.0,
+          "ZLength": 80.00004,
+          "tessellate_deflection_mm": 0.02,
+          "n_points": 593558
+        },
+        "thickness_mm_optBB": 15.000054518006792,
+        "thickness_err_from_15_mm": 5.5e-05,
+        "plane_Y_length_mm": 80.00101294856029,
+        "plane_Z_length_mm": 80.00006986568089,
+        "real_solid_volume_outside_X_3_18_mm3": {
+          "X_gt_18": 0.0,
+          "X_lt_3": 0.0
+        },
+        "pass": true
+      }
+    },
+    "impeller_containment_and_solids": {
+      "A": {
+        "Solids": 1,
+        "isValid": true,
+        "shell_isClosed": true,
+        "optBB_X_range": [
+          4.7999999,
+          15.27157833262885
+        ],
+        "plainBB_X_range": [
+          4.8,
+          15.24138
+        ],
+        "tessellated_X_range": [
+          4.8,
+          15.24138
+        ],
+        "inside_frame_X_3_18_and_plane": true,
+        "common_with_frame_mm3": 0
+      },
+      "B": {
+        "Solids": 1,
+        "isValid": true,
+        "shell_isClosed": true,
+        "optBB_X_range": [
+          4.7999999,
+          15.27157833262885
+        ],
+        "plainBB_X_range": [
+          4.8,
+          15.24138
+        ],
+        "tessellated_X_range": [
+          4.8,
+          15.24138
+        ],
+        "inside_frame_X_3_18_and_plane": true,
+        "common_with_frame_mm3": 0
+      }
+    },
+    "mounting_holes_verification": {
+      "A": {
+        "bores_cylinders": [
+          {
+            "Y": 23.75,
+            "Z": 19.25,
+            "radius_mm": 2.2,
+            "r_min": 2.2,
+            "r_max": 2.2,
+            "offset_from_center_YZ": [
+              -35.75,
+              -35.75
+            ],
+            "n_cyl_faces": 2
+          },
+          {
+            "Y": 23.75,
+            "Z": 90.75,
+            "radius_mm": 2.2,
+            "r_min": 2.2,
+            "r_max": 2.2,
+            "offset_from_center_YZ": [
+              -35.75,
+              35.75
+            ],
+            "n_cyl_faces": 2
+          },
+          {
+            "Y": 95.25,
+            "Z": 19.25,
+            "radius_mm": 2.2,
+            "r_min": 2.2,
+            "r_max": 2.2,
+            "offset_from_center_YZ": [
+              35.75,
+              -35.75
+            ],
+            "n_cyl_faces": 2
+          },
+          {
+            "Y": 95.25,
+            "Z": 90.75,
+            "radius_mm": 2.2,
+            "r_min": 2.2,
+            "r_max": 2.2,
+            "offset_from_center_YZ": [
+              35.75,
+              35.75
+            ],
+            "n_cyl_faces": 2
+          }
+        ],
+        "hole_centers_YZ": [
+          [
+            23.75,
+            19.25
+          ],
+          [
+            23.75,
+            90.75
+          ],
+          [
+            95.25,
+            19.25
+          ],
+          [
+            95.25,
+            90.75
+          ]
+        ],
+        "expected_case_hole_centers_YZ": [
+          [
+            23.75,
+            19.25
+          ],
+          [
+            23.75,
+            90.75
+          ],
+          [
+            95.25,
+            19.25
+          ],
+          [
+            95.25,
+            90.75
+          ]
+        ],
+        "max_deviation_from_case_holes_mm": 0.0,
+        "pairwise_distances_mm": [
+          71.5,
+          71.5,
+          71.5,
+          71.5,
+          101.11627,
+          101.11627
+        ],
+        "four_side_pitches_mm": [
+          71.5,
+          71.5,
+          71.5,
+          71.5
+        ],
+        "hole_spacing_71_5_pass": true,
+        "bore_clear_radii_mm": {
+          "23.75,19.25": 2.1997,
+          "23.75,90.75": 2.1997,
+          "95.25,19.25": 2.1997,
+          "95.25,90.75": 2.1997
+        },
+        "shank_r1_65_min_clearance_margin_to_bore_mm": 0.5497,
+        "pass": true
+      },
+      "B": {
+        "bores_cylinders": [
+          {
+            "Y": 104.75,
+            "Z": 19.25,
+            "radius_mm": 2.2,
+            "r_min": 2.2,
+            "r_max": 2.2,
+            "offset_from_center_YZ": [
+              -35.75,
+              -35.75
+            ],
+            "n_cyl_faces": 2
+          },
+          {
+            "Y": 104.75,
+            "Z": 90.75,
+            "radius_mm": 2.2,
+            "r_min": 2.2,
+            "r_max": 2.2,
+            "offset_from_center_YZ": [
+              -35.75,
+              35.75
+            ],
+            "n_cyl_faces": 2
+          },
+          {
+            "Y": 176.25,
+            "Z": 19.25,
+            "radius_mm": 2.2,
+            "r_min": 2.2,
+            "r_max": 2.2,
+            "offset_from_center_YZ": [
+              35.75,
+              -35.75
+            ],
+            "n_cyl_faces": 2
+          },
+          {
+            "Y": 176.25,
+            "Z": 90.75,
+            "radius_mm": 2.2,
+            "r_min": 2.2,
+            "r_max": 2.2,
+            "offset_from_center_YZ": [
+              35.75,
+              35.75
+            ],
+            "n_cyl_faces": 2
+          }
+        ],
+        "hole_centers_YZ": [
+          [
+            104.75,
+            19.25
+          ],
+          [
+            104.75,
+            90.75
+          ],
+          [
+            176.25,
+            19.25
+          ],
+          [
+            176.25,
+            90.75
+          ]
+        ],
+        "expected_case_hole_centers_YZ": [
+          [
+            104.75,
+            19.25
+          ],
+          [
+            104.75,
+            90.75
+          ],
+          [
+            176.25,
+            19.25
+          ],
+          [
+            176.25,
+            90.75
+          ]
+        ],
+        "max_deviation_from_case_holes_mm": 0.0,
+        "pairwise_distances_mm": [
+          71.5,
+          71.5,
+          71.5,
+          71.5,
+          101.11627,
+          101.11627
+        ],
+        "four_side_pitches_mm": [
+          71.5,
+          71.5,
+          71.5,
+          71.5
+        ],
+        "hole_spacing_71_5_pass": true,
+        "bore_clear_radii_mm": {
+          "104.75,19.25": 2.1997,
+          "104.75,90.75": 2.1997,
+          "176.25,19.25": 2.1997,
+          "176.25,90.75": 2.1997
+        },
+        "shank_r1_65_min_clearance_margin_to_bore_mm": 0.5497,
+        "pass": true
+      }
+    },
+    "overall_max_hole_center_deviation_mm": 0.0,
+    "case_8_holes_reference_YZ": [
+      [
+        23.75,
+        19.25
+      ],
+      [
+        95.25,
+        19.25
+      ],
+      [
+        23.75,
+        90.75
+      ],
+      [
+        95.25,
+        90.75
+      ],
+      [
+        104.75,
+        19.25
+      ],
+      [
+        176.25,
+        19.25
+      ],
+      [
+        104.75,
+        90.75
+      ],
+      [
+        176.25,
+        90.75
+      ]
+    ],
+    "pre_vs_post_plane_holes_comparison": {
+      "pre_scale_source_offsets_XY": [
+        [
+          -35.75,
+          -35.75
+        ],
+        [
+          -35.75,
+          35.75
+        ],
+        [
+          35.75,
+          -35.75
+        ],
+        [
+          35.75,
+          35.75
+        ]
+      ],
+      "post_scale_offsets_YZ_FanA": [
+        [
+          -35.75,
+          -35.75
+        ],
+        [
+          -35.75,
+          35.75
+        ],
+        [
+          35.75,
+          -35.75
+        ],
+        [
+          35.75,
+          35.75
+        ]
+      ],
+      "post_scale_offsets_YZ_FanB": [
+        [
+          -35.75,
+          -35.75
+        ],
+        [
+          -35.75,
+          35.75
+        ],
+        [
+          35.75,
+          -35.75
+        ],
+        [
+          35.75,
+          35.75
+        ]
+      ],
+      "plane_scale_factor_1_so_identical": true,
+      "max_abs_offset_difference_mm": 0.0
+    },
+    "screws_verification": {
+      "total_Solids": 8,
+      "isValid": true,
+      "per_screw": [
+        {
+          "solid_idx": 0,
+          "isValid": true,
+          "nearest_case_hole_YZ": [
+            23.75,
+            19.25
+          ],
+          "axis_YZ_center_from_bbox": [
+            23.75,
+            19.25
+          ],
+          "axis_center_deviation_mm": 0.0,
+          "shank_cyl_face_X_range_mm": [
+            -0.0005,
+            17.2005
+          ],
+          "head_cyl_face_X_range_mm": [
+            -1.8009,
+            0.0009
+          ],
+          "optBB": {
+            "XMin": -1.800933,
+            "XMax": 17.200513,
+            "XLength": 19.001446,
+            "YMin": 20.75,
+            "YMax": 26.75,
+            "YLength": 6.0,
+            "ZMin": 16.249067,
+            "ZMax": 22.250933,
+            "ZLength": 6.001865
+          },
+          "Volume_mm3": 196.066
+        },
+        {
+          "solid_idx": 1,
+          "isValid": true,
+          "nearest_case_hole_YZ": [
+            23.75,
+            90.75
+          ],
+          "axis_YZ_center_from_bbox": [
+            23.75,
+            90.75
+          ],
+          "axis_center_deviation_mm": 0.0,
+          "shank_cyl_face_X_range_mm": [
+            -0.0005,
+            17.2005
+          ],
+          "head_cyl_face_X_range_mm": [
+            -1.8009,
+            0.0009
+          ],
+          "optBB": {
+            "XMin": -1.800933,
+            "XMax": 17.200513,
+            "XLength": 19.001446,
+            "YMin": 20.75,
+            "YMax": 26.75,
+            "YLength": 6.0,
+            "ZMin": 87.749067,
+            "ZMax": 93.750933,
+            "ZLength": 6.001865
+          },
+          "Volume_mm3": 196.066
+        },
+        {
+          "solid_idx": 2,
+          "isValid": true,
+          "nearest_case_hole_YZ": [
+            95.25,
+            19.25
+          ],
+          "axis_YZ_center_from_bbox": [
+            95.25,
+            19.25
+          ],
+          "axis_center_deviation_mm": 0.0,
+          "shank_cyl_face_X_range_mm": [
+            -0.0005,
+            17.2005
+          ],
+          "head_cyl_face_X_range_mm": [
+            -1.8009,
+            0.0009
+          ],
+          "optBB": {
+            "XMin": -1.800933,
+            "XMax": 17.200513,
+            "XLength": 19.001446,
+            "YMin": 92.25,
+            "YMax": 98.25,
+            "YLength": 6.0,
+            "ZMin": 16.249067,
+            "ZMax": 22.250933,
+            "ZLength": 6.001865
+          },
+          "Volume_mm3": 196.066
+        },
+        {
+          "solid_idx": 3,
+          "isValid": true,
+          "nearest_case_hole_YZ": [
+            95.25,
+            90.75
+          ],
+          "axis_YZ_center_from_bbox": [
+            95.25,
+            90.75
+          ],
+          "axis_center_deviation_mm": 0.0,
+          "shank_cyl_face_X_range_mm": [
+            -0.0005,
+            17.2005
+          ],
+          "head_cyl_face_X_range_mm": [
+            -1.8009,
+            0.0009
+          ],
+          "optBB": {
+            "XMin": -1.800933,
+            "XMax": 17.200513,
+            "XLength": 19.001446,
+            "YMin": 92.25,
+            "YMax": 98.25,
+            "YLength": 6.0,
+            "ZMin": 87.749067,
+            "ZMax": 93.750933,
+            "ZLength": 6.001865
+          },
+          "Volume_mm3": 196.066
+        },
+        {
+          "solid_idx": 4,
+          "isValid": true,
+          "nearest_case_hole_YZ": [
+            104.75,
+            19.25
+          ],
+          "axis_YZ_center_from_bbox": [
+            104.75,
+            19.25
+          ],
+          "axis_center_deviation_mm": 0.0,
+          "shank_cyl_face_X_range_mm": [
+            -0.0005,
+            17.2005
+          ],
+          "head_cyl_face_X_range_mm": [
+            -1.8009,
+            0.0009
+          ],
+          "optBB": {
+            "XMin": -1.800933,
+            "XMax": 17.200513,
+            "XLength": 19.001446,
+            "YMin": 101.75,
+            "YMax": 107.75,
+            "YLength": 6.0,
+            "ZMin": 16.249067,
+            "ZMax": 22.250933,
+            "ZLength": 6.001865
+          },
+          "Volume_mm3": 196.066
+        },
+        {
+          "solid_idx": 5,
+          "isValid": true,
+          "nearest_case_hole_YZ": [
+            104.75,
+            90.75
+          ],
+          "axis_YZ_center_from_bbox": [
+            104.75,
+            90.75
+          ],
+          "axis_center_deviation_mm": 0.0,
+          "shank_cyl_face_X_range_mm": [
+            -0.0005,
+            17.2005
+          ],
+          "head_cyl_face_X_range_mm": [
+            -1.8009,
+            0.0009
+          ],
+          "optBB": {
+            "XMin": -1.800933,
+            "XMax": 17.200513,
+            "XLength": 19.001446,
+            "YMin": 101.75,
+            "YMax": 107.75,
+            "YLength": 6.0,
+            "ZMin": 87.749067,
+            "ZMax": 93.750933,
+            "ZLength": 6.001865
+          },
+          "Volume_mm3": 196.066
+        },
+        {
+          "solid_idx": 6,
+          "isValid": true,
+          "nearest_case_hole_YZ": [
+            176.25,
+            19.25
+          ],
+          "axis_YZ_center_from_bbox": [
+            176.25,
+            19.25
+          ],
+          "axis_center_deviation_mm": 0.0,
+          "shank_cyl_face_X_range_mm": [
+            -0.0005,
+            17.2005
+          ],
+          "head_cyl_face_X_range_mm": [
+            -1.8009,
+            0.0009
+          ],
+          "optBB": {
+            "XMin": -1.800933,
+            "XMax": 17.200513,
+            "XLength": 19.001446,
+            "YMin": 173.25,
+            "YMax": 179.25,
+            "YLength": 6.0,
+            "ZMin": 16.249067,
+            "ZMax": 22.250933,
+            "ZLength": 6.001865
+          },
+          "Volume_mm3": 196.066
+        },
+        {
+          "solid_idx": 7,
+          "isValid": true,
+          "nearest_case_hole_YZ": [
+            176.25,
+            90.75
+          ],
+          "axis_YZ_center_from_bbox": [
+            176.25,
+            90.75
+          ],
+          "axis_center_deviation_mm": 0.0,
+          "shank_cyl_face_X_range_mm": [
+            -0.0005,
+            17.2005
+          ],
+          "head_cyl_face_X_range_mm": [
+            -1.8009,
+            0.0009
+          ],
+          "optBB": {
+            "XMin": -1.800933,
+            "XMax": 17.200513,
+            "XLength": 19.001446,
+            "YMin": 173.25,
+            "YMax": 179.25,
+            "YLength": 6.0,
+            "ZMin": 87.749067,
+            "ZMax": 93.750933,
+            "ZLength": 6.001865
+          },
+          "Volume_mm3": 196.066
+        }
+      ],
+      "positions_all_8_at_case_holes_pass": true,
+      "head_X_m1p8_to_0_shank_exposed_0_to_17p2_pass": true,
+      "no_L_brackets_Solids_exactly_8": true
+    },
+    "internal_common_volumes_world": {
+      "impellerA_vs_frameA_mm3": 0,
+      "impellerB_vs_frameB_mm3": 0,
+      "screws_vs_frameA_mm3": 0,
+      "screws_vs_frameB_mm3": 0,
+      "screws_vs_impellerA_mm3": 0,
+      "screws_vs_impellerB_mm3": 0
+    },
+    "world_overlap_check": {
+      "ignore_keys": [
+        "Case_Fans_Noctua_8015",
+        "Memory_DDR4_Kit",
+        "PCIe_Riser_Assembly",
+        "PSU_Power_Cables"
+      ],
+      "all_fan_component_shapes": {
+        "total_vol": 0.0,
+        "n_hit_pairs": 0,
+        "by_key": {},
+        "hits": []
+      },
+      "screws_only": {
+        "total_vol": 0.0,
+        "n_hit_pairs": 0,
+        "by_key": {},
+        "hits": []
+      },
+      "frames_only": {
+        "total_vol": 0.0,
+        "n_hit_pairs": 0,
+        "by_key": {},
+        "hits": []
+      },
+      "impellers_only": {
+        "total_vol": 0.0,
+        "n_hit_pairs": 0,
+        "by_key": {},
+        "hits": []
+      }
+    }
+  },
+  "derived_step_reopen_check": {
+    "path": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT\\cad\\components\\Noctua_NF_A8_15mm_from_official.STEP",
+    "exists": true,
+    "size_bytes": 6393708,
+    "Solids_count": 4,
+    "Shape_isValid": true,
+    "all_solids_valid": true,
+    "per_solid": [
+      {
+        "isValid": true,
+        "Volume_mm3": 15815.06,
+        "optBB": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 19.499494,
+          "YMax": 99.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        }
+      },
+      {
+        "isValid": true,
+        "Volume_mm3": 15815.06,
+        "optBB": {
+          "XMin": 3.0,
+          "XMax": 18.000054,
+          "XLength": 15.000055,
+          "YMin": 100.499494,
+          "YMax": 180.500506,
+          "YLength": 80.001013,
+          "ZMin": 14.99993,
+          "ZMax": 95.0,
+          "ZLength": 80.00007
+        }
+      },
+      {
+        "isValid": true,
+        "Volume_mm3": 11345.221,
+        "optBB": {
+          "XMin": 4.8,
+          "XMax": 15.293551,
+          "XLength": 10.493551,
+          "YMin": 22.537432,
+          "YMax": 96.031906,
+          "YLength": 73.494474,
+          "ZMin": 18.707858,
+          "ZMax": 91.664255,
+          "ZLength": 72.956396
+        }
+      },
+      {
+        "isValid": true,
+        "Volume_mm3": 11345.221,
+        "optBB": {
+          "XMin": 4.8,
+          "XMax": 15.293551,
+          "XLength": 10.493551,
+          "YMin": 103.537432,
+          "YMax": 177.031906,
+          "YLength": 73.494474,
+          "ZMin": 18.707858,
+          "ZMax": 91.664255,
+          "ZLength": 72.956396
+        }
+      }
+    ]
+  },
+  "reopen_and_verify_time_s": 57.56
+}

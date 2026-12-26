@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta name="google-site-verification" content="NFzedmil8SrcGJsDIhLoIhogD7t6AbcT0zGcV8bgndc" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1" name="viewport" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<title>pcie power | dghoyato.com</title>
+<meta name="description" content="PCIe Power connector is designed to deliver robust and stable power to your components, ensuring optimal performance and reliability.">
+<meta name="keywords" content="pcie power">
+
+<script>
+
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() { dataLayer.push(arguments); }
+
+
+    // 1. 每个页面先默认 不同意追踪 及 不接受 cookie
+
+    gtag('consent', 'default', {
+
+        analytics_storage: 'denied',
+
+        ad_storage: 'denied',
+
+        ad_user_data: 'denied',
+
+        ad_personalization: 'denied',
+
+        wait_for_update: 500, // if has CMP, wait 500ms for CMP to update
+
+        region: [
+
+            'AT', 'BE', 'BG', 'CY', 'CZ', 'DE', 'DK', 'EE', 'ES', 'FI', 'FR', 'GR', 'HR', 'HU', 'IE', 'IS', 'IT', 'LI', 'LT', 'LU', 'LV', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SE', 'SI', 'SK'
+
+        ], // apply default to specific regions only
+
+    });
+
+
+    // 1.a 其它可选的设置
+
+    gtag('set', 'url_passthrough', true); // improve tracking via querystring info when consent is denied
+
+    gtag('set', 'ads_data_redaction', true); // further remove ads click info when ad_storage is denied
+
+</script>
+
+
+<script>
+
+    // 2. 根据用户之前是否同意的选项 在每个页面自动触发 代码同意追踪 及 cookie
+
+    if (localStorage['gtag.consent.option'] !== undefined) {
+
+        const option = JSON.parse(localStorage['gtag.consent.option']);
+
+        gtag('consent', 'update', option);
+
+    }
+
+</script>
+
+
+
+<script>
+
+    // 按钮的代码 给用户 同意 cookie
+
+    document.addEventListener('click', function (e) {
+
+        const btnAcceptCookie = e.target.closest('[class="cookie-btn cookie-ok"]'); //同意按钮
+
+        if (btnAcceptCookie === null) return;
+
+
+        const option = {
+
+            'analytics_storage': 'granted',
+
+            'ad_storage': 'granted',
+
+            'ad_user_data': 'granted',
+
+            'ad_personalization': 'granted'
+
+        };
+
+        gtag('consent', 'update', option);
+
+
+        // 3. 保存并记录用户是否同意的选项 以便下一页面自动选择是否同意 cookie
+
+        localStorage['gtag.consent.option'] = JSON.stringify(option);
+
+    });
+
+</script>
+
+
+
+<script>
+
+    // 按钮的代码 给用户 拒绝 cookie
+
+    document.addEventListener('click', function (e) {
+
+        const btnRejectCookie = e.target.closest('[class="cookie-btn cookie-over"]'); //拒绝按钮
+
+        if (btnRejectCookie === null) return;
+
+
+        const option = {
+
+            'analytics_storage': 'denied',
+
+            'ad_storage': 'denied',
+
+            'ad_user_data': 'denied',
+
+            'ad_personalization': 'denied'
+
+        };
+
+        gtag('consent', 'update', option);
+
+
+        // 3b. 移除之前保存的用户同意选项的记录 以便下一页面不再自动同意 cookie
+
+        localStorage.removeItem('gtag.consent.option');
+
+    });
+
+</script>
+<script src="https://www.dghoyato.com/wp-content/themes/lanbo/js/all.js" type="text/javascript"></script>
+<link href="https://www.dghoyato.com/wp-content/themes/lanbo/css/style2023.css?v=20241210" rel="stylesheet" type="text/css">
+<link href="https://www.dghoyato.com/wp-content/themes/lanbo/css/style.css" rel="stylesheet" type="text/css">
+<link href="https://www.dghoyato.com/wp-content/themes/lanbo/css/all.css" rel="stylesheet" type="text/css">
+<link media="screen and (max-device-width:768px)" href="https://www.dghoyato.com/wp-content/themes/lanbo/css/mobile.css" rel="stylesheet" type="text/css">
+<script src="https://www.dghoyato.com/wp-content/themes/lanbo/js/show.js" type="text/javascript"></script>
+<script src="https://www.dghoyato.com/wp-content/themes/lanbo/js/layer/layer.js"></script>
+<script src="https://www.dghoyato.com/wp-content/themes/lanbo/js/lazyimg.js" type="text/javascript"></script>
+<link href="https://www.dghoyato.com/wp-content/themes/lanbo/css/swiper.min.css" rel="stylesheet">
+<script src="https://www.dghoyato.com/wp-content/themes/lanbo/js/swiper.min.js"></script>
+<!-- begin XHL code-->
+<script>
+if(!window._XHL){
+    (function (x, h, l, j, s) {
+        x[j] = x[j] || function () {
+            (x[j].a = x[j].a || []).push(arguments)
+        };
+        s = h.createElement(l);
+        z = h.getElementsByTagName(l)[0];
+        s.async = true;
+        s.charset = 'UTF-8';
+        s.src = 'https://libtx.leadscloud.com/xhltrackingwithchat.js';
+        z.parentNode.insertBefore(s, z);
+    })(window, document, 'script', '_XHL');
+    _XHL("entID", 200834)
+}
+</script>
+<!--end XHL code-->
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO plugin v24.6 - https://yoast.com/wordpress/plugins/seo/ -->
+	<link rel="canonical" href="http://www.dghoyato.com/pci-e-edge-card-micro-bit-connectors/pci-express-connector/pci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="PCI Express Connector 164 Pin PCIE 4.0 Slots Card Edge Connector - HOYATO" />
+	<meta property="og:url" content="http://www.dghoyato.com/pci-e-edge-card-micro-bit-connectors/pci-express-connector/pci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector/" />
+	<meta property="og:site_name" content="HOYATO" />
+	<meta property="article:publisher" content="https://www.facebook.com/profile.php?id=100088656882029" />
+	<meta property="article:published_time" content="2023-11-29T03:46:20+00:00" />
+	<meta property="article:modified_time" content="2024-10-11T06:37:57+00:00" />
+	<meta name="author" content="lanbo_admin" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="lanbo_admin" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"http://www.dghoyato.com/pci-e-edge-card-micro-bit-connectors/pci-express-connector/pci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector/#article","isPartOf":{"@id":"http://www.dghoyato.com/pci-e-edge-card-micro-bit-connectors/pci-express-connector/pci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector/"},"author":{"name":"lanbo_admin","@id":"https://www.dghoyato.com/#/schema/person/29a7718291705d7f2daaca1f185bbe5f"},"headline":"PCI Express Connector 164 Pin PCIE 4.0 Slots Card Edge Connector","datePublished":"2023-11-29T03:46:20+00:00","dateModified":"2024-10-11T06:37:57+00:00","mainEntityOfPage":{"@id":"http://www.dghoyato.com/pci-e-edge-card-micro-bit-connectors/pci-express-connector/pci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector/"},"wordCount":9,"commentCount":0,"publisher":{"@id":"https://www.dghoyato.com/#organization"},"articleSection":["PCI-Express connector"],"inLanguage":"en-US","potentialAction":[{"@type":"CommentAction","name":"Comment","target":["http://www.dghoyato.com/pci-e-edge-card-micro-bit-connectors/pci-express-connector/pci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector/#respond"]}]},{"@type":"WebPage","@id":"http://www.dghoyato.com/pci-e-edge-card-micro-bit-connectors/pci-express-connector/pci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector/","url":"http://www.dghoyato.com/pci-e-edge-card-micro-bit-connectors/pci-express-connector/pci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector/","name":"PCI Express Connector 164 Pin PCIE 4.0 Slots Card Edge Connector - HOYATO","isPartOf":{"@id":"https://www.dghoyato.com/#website"},"datePublished":"2023-11-29T03:46:20+00:00","dateModified":"2024-10-11T06:37:57+00:00","breadcrumb":{"@id":"http://www.dghoyato.com/pci-e-edge-card-micro-bit-connectors/pci-express-connector/pci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["http://www.dghoyato.com/pci-e-edge-card-micro-bit-connectors/pci-express-connector/pci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector/"]}]},{"@type":"BreadcrumbList","@id":"http://www.dghoyato.com/pci-e-edge-card-micro-bit-connectors/pci-express-connector/pci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://www.dghoyato.com/"},{"@type":"ListItem","position":2,"name":"PCI Express Connector 164 Pin PCIE 4.0 Slots Card Edge Connector"}]},{"@type":"WebSite","@id":"https://www.dghoyato.com/#website","url":"https://www.dghoyato.com/","name":"HOYATO","description":"又一个WordPress站点","publisher":{"@id":"https://www.dghoyato.com/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.dghoyato.com/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https://www.dghoyato.com/#organization","name":"HOYATO","url":"https://www.dghoyato.com/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://www.dghoyato.com/#/schema/logo/image/","url":"https://www.dghoyato.com/wp-content/uploads/2025/03/HOYATO.jpg","contentUrl":"https://www.dghoyato.com/wp-content/uploads/2025/03/HOYATO.jpg","width":860,"height":194,"caption":"HOYATO"},"image":{"@id":"https://www.dghoyato.com/#/schema/logo/image/"},"sameAs":["https://www.facebook.com/profile.php?id=100088656882029"]},{"@type":"Person","@id":"https://www.dghoyato.com/#/schema/person/29a7718291705d7f2daaca1f185bbe5f","name":"lanbo_admin","image":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://www.dghoyato.com/#/schema/person/image/","url":"https://secure.gravatar.com/avatar/2551fb3ee3e1890c5a5a3804c37d4101ec00bfe7aa7eaabb4e3cd9dfc99ff7be?s=96&d=mm&r=g","contentUrl":"https://secure.gravatar.com/avatar/2551fb3ee3e1890c5a5a3804c37d4101ec00bfe7aa7eaabb4e3cd9dfc99ff7be?s=96&d=mm&r=g","caption":"lanbo_admin"},"url":"https://www.dghoyato.com/author/lanbo_admin/"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel="alternate" type="application/rss+xml" title="HOYATO &raquo; PCI Express Connector 164 Pin PCIE 4.0 Slots Card Edge Connector Comments Feed" href="http://www.dghoyato.com/pci-e-edge-card-micro-bit-connectors/pci-express-connector/pci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector/feed/" />
+<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/www.dghoyato.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.13"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://www.dghoyato.com/wp-includes/css/dist/block-library/style.min.css?ver=6.8.13' type='text/css' media='all' />
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='contact-form-7-css' href='https://www.dghoyato.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=5.0.2' type='text/css' media='all' />
+<script type="text/javascript" src="https://www.dghoyato.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://www.dghoyato.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<link rel="https://api.w.org/" href="https://www.dghoyato.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.dghoyato.com/wp-json/wp/v2/posts/1340" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.dghoyato.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.8.13" />
+<link rel='shortlink' href='https://www.dghoyato.com/?p=1340' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.dghoyato.com/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fwww.dghoyato.com%2Fpci-e-edge-card-micro-bit-connectors%2Fpci-express-connector%2Fpci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.dghoyato.com/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fwww.dghoyato.com%2Fpci-e-edge-card-micro-bit-connectors%2Fpci-express-connector%2Fpci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector%2F&#038;format=xml" />
+<script id='nitro-telemetry-meta' nitro-exclude>window.NPTelemetryMetadata={missReason: (!window.NITROPACK_STATE ? 'cache not found' : 'hit'),pageType: 'post',isEligibleForOptimization: true,}</script><script id='nitro-generic' nitro-exclude>(()=>{if(window.NitroPack=window.NitroPack||{coreVersion:"na",isCounted:!1},!window.NitroPack.isCounted){window.NitroPack.isCounted=!0;const e=()=>{let e=performance?.getEntriesByType?.("navigation")?.[0];return document.prerendering||e?.activationStart>0?"_prr":"navigational-prefetch"===e?.deliveryType||void 0===e?.deliveryType&&e&&e.responseStart-e.requestStart<=5?"_pre":"_dow"},t="nitro_prefetched_urls",r={immediate:"SR_IMMEDIATE",moderate:"SR_MODERATE",conservative:"SR_CONSERVATIVE"},n={SR_IMMEDIATE:"sri",SR_MODERATE:"srm",SR_CONSERVATIVE:"src",HOVER:"pf",TOUCH:"pf",LCP:"pf",LCP_MUTATION:"pf"},i=e=>{try{const t=new URL(e,window.location.href);return t.hash="",t.href}catch(e){return""}},o=()=>{try{const e=JSON.parse(sessionStorage.getItem(t));return e&&"object"==typeof e?e:{}}catch(e){return{}}},a=()=>{const e=o();for(const t in e)String(e[t]?.initiator).startsWith("SR_")&&delete e[t];const n=i(window.location.href);document.querySelectorAll('script[type="speculationrules"]').forEach(t=>{let o;try{o=JSON.parse(t.textContent)}catch(e){return}["prerender","prefetch"].forEach(t=>{(Array.isArray(o?.[t])?o[t]:[]).forEach(t=>{const o=r[t?.eagerness];"list"===t?.source&&o&&Array.isArray(t.urls)&&t.urls.forEach(t=>{const r=i(t);r&&(e[r]={initiator:o,src:n})})})})});try{sessionStorage.setItem(t,JSON.stringify(e))}catch(e){}},s=()=>{const e=o(),t=e[window.location.href]||e[i(window.location.href)],r=n[t?.initiator];if(!r)return"";const a=document.referrer?i(document.referrer):"";return t.src&&t.src!==a?"":t.both?"both":r},c=(e,t)=>{navigator.sendBeacon("https://to.getnitropack.com/p",JSON.stringify({siteId:"tuNdYTfyhgBZPtzqGDqhxRByiTCZyGfx",url:window.location.href,referrer:t||"",isOptimized:!!window.IS_NITROPACK,coreVersion:"na",missReason:window.NPTelemetryMetadata?.missReason||"",pageType:window.NPTelemetryMetadata?.pageType||"",isEligibleForOptimization:!!window.NPTelemetryMetadata?.isEligibleForOptimization||!1,pageLoadMode:e}))};(async()=>{await new Promise(e=>{document.prerendering?document.addEventListener("prerenderingchange",e,{once:!0}):e()});const t=s();await new Promise(e=>{"loading"!==document.readyState?e():document.addEventListener("DOMContentLoaded",e,{once:!0})}),a(),await new Promise(e=>{"complete"===document.readyState?e():window.addEventListener("load",e)});const r=e();c("_prr"!==r&&"_pre"!==r||!t?r:`${r}.${t}`,document.referrer)})(),window.addEventListener("pageshow",e=>{if(e.persisted){a();let e=document.prerendering||self.performance?.getEntriesByType?.("navigation")[0]?.activationStart>0;"visible"!==document.visibilityState||e||c("_bfr","")}})}})();</script><script id='nitro-web-vitals-telemetry' nitro-exclude>(function() {var webVitals=function(t){"use strict";class e{t;i=0;o=[];u(t){if(t.hadRecentInput)return;const e=this.o[0],n=this.o.at(-1);this.i&&e&&n&&t.startTime-n.startTime<1e3&&t.startTime-e.startTime<5e3?(this.i+=t.value,this.o.push(t)):(this.i=t.value,this.o=[t]),this.t?.(t)}}const n=()=>{const t=performance.getEntriesByType("navigation")[0];if(t&&t.responseStart>0&&t.responseStart<performance.now())return t},i=t=>{if("loading"===document.readyState)return"loading";const e=n();if(e){if(t<e.domInteractive)return"loading";if(0===e.domContentLoadedEventStart||t<e.domContentLoadedEventStart)return"dom-interactive";if(0===e.domComplete||t<e.domComplete)return"dom-content-loaded"}return"complete"},o=t=>{const e=t.nodeName;return 1===t.nodeType?e.toLowerCase():e.toUpperCase().replace(/^#/,"")},r=t=>{let e="";try{for(;9!==t?.nodeType;){const n=t,i=n.id?"#"+n.id:[o(n),...Array.from(n.classList).sort()].join(".");if(e.length+i.length>99)return e||i;if(e=e?i+">"+e:i,n.id)break;t=n.parentNode}}catch{}return e},s=new WeakMap;function a(t,e){let n=s.get(e);return n||(n=new WeakMap,s.set(e,n)),n.get(t)||n.set(t,new e),n.get(t)}let c=-1;const u=()=>c,f=t=>{addEventListener("pageshow",e=>{e.persisted&&(c=e.timeStamp,t(e))},!0)},l=(t,e,n,i)=>{let o,r;return s=>{e.value>=0&&(s||i)&&(r=e.value-(o??0),(r||void 0===o)&&(o=e.value,e.delta=r,e.rating=((t,e)=>t>e[1]?"poor":t>e[0]?"needs-improvement":"good")(e.value,n),t(e)))}},d=t=>{requestAnimationFrame(()=>requestAnimationFrame(t))},h=()=>n()?.activationStart??0,m=(t,e=-1)=>{const i=n();let o="navigate";u()>=0?o="back-forward-cache":i&&(document.prerendering||h()>0?o="prerender":document.wasDiscarded?o="restore":i.type&&(o=i.type.replace(/_/g,"-")));return{name:t,value:e,rating:"good",delta:0,entries:[],id:`v5-${Date.now()}-${Math.floor(8999999999999*Math.random())+1e12}`,navigationType:o}},g=(t,e,n={})=>{try{if(PerformanceObserver.supportedEntryTypes.includes(t)){const i=new PerformanceObserver(t=>{queueMicrotask(()=>{e(t.getEntries())})});return i.observe({type:t,buffered:!0,...n}),i}}catch{}},p=t=>{let e=!1;return()=>{e||(t(),e=!0)}};let y=-1;const v=new Set,b=()=>"hidden"!==document.visibilityState||document.prerendering?1/0:0,M=t=>{if("hidden"===document.visibilityState){if("visibilitychange"===t.type)for(const t of v)t();isFinite(y)||(y="visibilitychange"===t.type?t.timeStamp:0,removeEventListener("prerenderingchange",M,!0))}},T=()=>{if(y<0){const t=h(),e=document.prerendering?void 0:globalThis.performance.getEntriesByType("visibility-state").find(e=>"hidden"===e.name&&e.startTime>=t)?.startTime;y=e??b(),addEventListener("visibilitychange",M,!0),addEventListener("prerenderingchange",M,!0),f(()=>{setTimeout(()=>{y=b()})})}return{get firstHiddenTime(){return y},onHidden(t){v.add(t)}}},E=t=>{document.prerendering?addEventListener("prerenderingchange",t,!0):t()},D=[1800,3e3],L=(t,e={})=>{E(()=>{const n=T();let i,o=m("FCP");const r=g("paint",t=>{for(const e of t)"first-contentful-paint"===e.name&&(r.disconnect(),e.startTime<n.firstHiddenTime&&(o.value=Math.max(e.startTime-h(),0),o.entries.push(e),i(!0)))});r&&(i=l(t,o,D,e.reportAllChanges),f(n=>{o=m("FCP"),i=l(t,o,D,e.reportAllChanges),d(()=>{o.value=performance.now()-n.timeStamp,i(!0)})}))})},S=[.1,.25],P=t=>t.find(t=>1===t.node?.nodeType)||t[0];let w=0,k=1/0,_=0;const F=t=>{for(const e of t)e.interactionId&&(k=Math.min(k,e.interactionId),_=Math.max(_,e.interactionId),w=_?(_-k)/7+1:0)};let B;const C=()=>B?w:performance.interactionCount??0,O=()=>{"interactionCount"in performance||B||(B=g("event",F,{durationThreshold:0}))};let j=0;class I{l=[];h=new Map;m;p;v(){j=C(),this.l.length=0,this.h.clear()}M(){const t=Math.min(this.l.length-1,Math.floor((C()-j)/50));return this.l[t]}u(t){if(this.m?.(t),!t.interactionId&&"first-input"!==t.entryType)return;const e=this.l.at(-1);let n=this.h.get(t.interactionId);if(n||this.l.length<10||t.duration>e.T){if(n?t.duration>n.T?(n.entries=[t],n.T=t.duration):t.duration===n.T&&t.startTime===n.entries[0].startTime&&n.entries.push(t):(n={id:t.interactionId,entries:[t],T:t.duration},this.h.set(n.id,n),this.l.push(n)),this.l.sort((t,e)=>e.T-t.T),this.l.length>10){const t=this.l.splice(10);for(const e of t)this.h.delete(e.id)}this.p?.(n)}}}const A=t=>{const e=globalThis.requestIdleCallback||setTimeout,n=globalThis.cancelIdleCallback||clearTimeout;if("hidden"===document.visibilityState)t();else{const i=p(t);let o=-1;const r=()=>{n(o),i()};addEventListener("visibilitychange",r,{once:!0,capture:!0}),o=e(()=>{removeEventListener("visibilitychange",r,{capture:!0}),i()})}},W=[200,500];class q{m;u(t){this.m?.(t)}}const N=[2500,4e3],V=[800,1800],$=t=>{document.prerendering?E(()=>$(t)):"complete"!==document.readyState?addEventListener("load",()=>$(t),!0):setTimeout(t)};return t.CLSThresholds=S,t.FCPThresholds=D,t.INPThresholds=W,t.LCPThresholds=N,t.TTFBThresholds=V,t.onCLS=(t,n={})=>{const o=a(n=Object.assign({},n),e),s=new WeakMap;o.t=t=>{if(t?.sources?.length){const e=P(t.sources),i=e?.node;if(i){const t=n.generateTarget?.(i)??r(i);s.set(e,t)}}};((t,n={})=>{const i=T();L(p(()=>{let o,r=m("CLS",0);const s=a(n,e),c=t=>{for(const e of t)s.u(e);s.i>r.value&&(r.value=s.i,r.entries=s.o,o())},u=g("layout-shift",c);u&&(o=l(t,r,S,n.reportAllChanges),i.onHidden(()=>{c(u.takeRecords()),o(!0)}),f(()=>{s.i=0,r=m("CLS",0),o=l(t,r,S,n.reportAllChanges),d(o)}),setTimeout(o))}))})(e=>{t((t=>{let e={};if(t.entries.length){const n=t.entries.reduce((t,e)=>t.value>e.value?t:e);if(n?.sources?.length){const t=P(n.sources);t&&(e={largestShiftTarget:s.get(t),largestShiftTime:n.startTime,largestShiftValue:n.value,largestShiftSource:t,largestShiftEntry:n,loadState:i(n.startTime)})}}return Object.assign(t,{attribution:e})})(e))},n)},t.onFCP=(t,e={})=>{L(e=>{t((t=>{let e={timeToFirstByte:0,firstByteToFCP:t.value,loadState:i(u())};if(t.entries.length){const o=n(),r=t.entries.at(-1);if(o){const n=o.activationStart||0,s=Math.max(0,o.responseStart-n);e={timeToFirstByte:s,firstByteToFCP:t.value-s,loadState:i(t.entries[0].startTime),navigationEntry:o,fcpEntry:r}}}return Object.assign(t,{attribution:e})})(e))},e)},t.onINP=(t,e={})=>{const n=a(e=Object.assign({},e),I);let o=[],s=[],c=0;const u=new WeakMap,d=new WeakMap;let h=!1;const p=()=>{h||(A(y),h=!0)},y=()=>{const t=new Set(n.l.map(t=>u.get(t.entries[0]))),e=s.length-10;s=s.filter((n,i)=>i>=e||t.has(n));const i=new Set;for(const t of s){const e=v(t.startTime,t.processingEnd);for(const t of e)i.add(t)}o=o.filter(t=>t.startTime>c||i.has(t)),h=!1};n.m=t=>{const n=t.startTime+t.duration;let i;c=Math.max(c,t.processingEnd);for(let o=s.length-1;o>=0;o--){const r=s[o];if(Math.abs(n-r.renderTime)<=8){i=r,i.startTime=Math.min(t.startTime,i.startTime),i.processingStart=Math.min(t.processingStart,i.processingStart),i.processingEnd=Math.max(t.processingEnd,i.processingEnd),!1!==e.includeProcessedEventEntries&&i.entries.push(t);break}}i||(i={startTime:t.startTime,processingStart:t.processingStart,processingEnd:t.processingEnd,renderTime:n,entries:!1!==e.includeProcessedEventEntries?[t]:[]},s.push(i)),(t.interactionId||"first-input"===t.entryType)&&u.set(t,i),p()},n.p=t=>{if(!d.get(t)){const n=t.entries.find(t=>t.target)?.target;if(n){const i=e.generateTarget?.(n)??r(n);d.set(t,i)}else{const e=t.entries.find(t=>t.targetSelector)?.targetSelector;e&&d.set(t,e)}}};const v=(t,e)=>{const n=[];for(const i of o)if(!(i.startTime+i.duration<t)){if(i.startTime>e)break;n.push(i)}return n},b=t=>{const e=t.entries[0],o=u.get(e),r=e.processingStart,s=Math.max(e.startTime+e.duration,r),a=Math.min(o.processingEnd,s),c=o.entries.sort((t,e)=>t.processingStart-e.processingStart),f=v(e.startTime,a),l=n.h.get(e.interactionId),h={interactionTarget:d.get(l),interactionType:e.name.startsWith("key")?"keyboard":"pointer",interactionTime:e.startTime,nextPaintTime:s,processedEventEntries:c,longAnimationFrameEntries:f,inputDelay:r-e.startTime,processingDuration:a-r,presentationDelay:s-a,loadState:i(e.startTime),longestScript:void 0,totalScriptDuration:void 0,totalStyleAndLayoutDuration:void 0,totalPaintDuration:void 0,totalUnattributedDuration:void 0};return(t=>{if(!t.longAnimationFrameEntries?.length)return;const e=t.interactionTime,n=t.inputDelay,i=t.processingDuration;let o,r,s=0,a=0,c=0,u=0;for(const c of t.longAnimationFrameEntries){a=a+c.startTime+c.duration-c.styleAndLayoutStart;for(const t of c.scripts){const c=t.startTime+t.duration;if(c<e)continue;const f=c-Math.max(e,t.startTime),l=t.duration?f/t.duration*t.forcedStyleAndLayoutDuration:0;s+=f-l,a+=l,f>u&&(r=t.startTime<e+n?"input-delay":t.startTime>=e+n+i?"presentation-delay":"processing-duration",o=t,u=f)}}const f=t.longAnimationFrameEntries.at(-1),l=f?f.startTime+f.duration:0;l>=e+n+i&&(c=t.nextPaintTime-l),o&&r&&(t.longestScript={entry:o,subpart:r,intersectingDuration:u}),t.totalScriptDuration=s,t.totalStyleAndLayoutDuration=a,t.totalPaintDuration=c,t.totalUnattributedDuration=t.nextPaintTime-e-s-a-c})(h),Object.assign(t,{attribution:h})};g("long-animation-frame",t=>{o=o.concat(t),p()}),((t,e={})=>{if(!globalThis.PerformanceEventTiming||!("interactionId"in PerformanceEventTiming.prototype))return;const n=T();E(()=>{O();let i,o=m("INP");const r=a(e,I),s=t=>{A(()=>{for(const e of t)r.u(e);const e=r.M();e&&e.T!==o.value&&(o.value=e.T,o.entries=e.entries,i())})},c=g("event",s,{durationThreshold:e.durationThreshold??40});i=l(t,o,W,e.reportAllChanges),c&&(c.observe({type:"first-input",buffered:!0}),n.onHidden(()=>{s(c.takeRecords()),i(!0)}),f(()=>{r.v(),o=m("INP"),i=l(t,o,W,e.reportAllChanges)}))})})(e=>{t(b(e))},e)},t.onLCP=(t,e={})=>{const i=a(e=Object.assign({},e),q),o=new WeakMap;i.m=t=>{const n=t.element;if(n){const i=e.generateTarget?.(n)??r(n);o.set(t,i)}else t.id&&o.set(t,`#${t.id}`)};((t,e={})=>{E(()=>{const n=T();let i,o=m("LCP");const r=a(e,q),s=t=>{e.reportAllChanges||(t=t.slice(-1));for(const e of t)r.u(e),e.startTime<n.firstHiddenTime&&(o.value=Math.max(e.startTime-h(),0),o.entries=[e],i())},c=g("largest-contentful-paint",s);if(c){i=l(t,o,N,e.reportAllChanges);const n=p(()=>{s(c.takeRecords()),c.disconnect(),i(!0)}),r=t=>{t.isTrusted&&(A(n),removeEventListener(t.type,r,{capture:!0}))};for(const t of["keydown","click","visibilitychange"])addEventListener(t,r,{capture:!0});f(n=>{o=m("LCP"),i=l(t,o,N,e.reportAllChanges),d(()=>{o.value=performance.now()-n.timeStamp,i(!0)})})}})})(e=>{t((t=>{let e={timeToFirstByte:0,resourceLoadDelay:0,resourceLoadDuration:0,elementRenderDelay:t.value};if(t.entries.length){const i=t.entries.at(-1),r=i.url&&performance.getEntriesByType("resource").find(t=>t.name===i.url);e.target=o.get(i),e.lcpEntry=i,i.url&&(e.url=i.url),r&&(e.lcpResourceEntry=r);const s=n();if(s){const n=s.activationStart||0,i=Math.max(0,s.responseStart-n),o=Math.max(i,r?(r.requestStart||r.startTime)-n:0),a=Math.min(t.value,Math.max(o,r?r.responseEnd-n:0));e={...e,timeToFirstByte:i,resourceLoadDelay:o-i,resourceLoadDuration:a-o,elementRenderDelay:t.value-a,navigationEntry:s}}}return Object.assign(t,{attribution:e})})(e))},e)},t.onTTFB=(t,e={})=>{((t,e={})=>{let i=m("TTFB"),o=l(t,i,V,e.reportAllChanges);$(()=>{const r=n();r&&(i.value=Math.max(r.responseStart-h(),0),i.entries=[r],o(!0),f(()=>{i=m("TTFB",0),o=l(t,i,V,e.reportAllChanges),o(!0)}))})})(e=>{t((t=>{let e={waitingDuration:0,cacheDuration:0,dnsDuration:0,connectionDuration:0,requestDuration:0};if(t.entries.length){const n=t.entries[0],i=n.activationStart||0,o=Math.max((n.workerStart||n.fetchStart)-i,0),r=Math.max(n.domainLookupStart-i,0),s=Math.max(n.connectStart-i,0),a=Math.max(n.connectEnd-i,0);e={waitingDuration:o,cacheDuration:r-o,dnsDuration:s-r,connectionDuration:a-s,requestDuration:t.value-a,navigationEntry:n}}return Object.assign(t,{attribution:e})})(e))},e)},t}({});
+const nitroWebVitals=function(){const e="https://to.getnitropack.com/wvt";const t="tuNdYTfyhgBZPtzqGDqhxRByiTCZyGfx";const n="na";const r="aggressive";const o=performance.getEntriesByType("navigation")[0];function i(){const e=performance?.getEntriesByType?.("navigation")?.[0];if(document.prerendering||e?.activationStart>0){return"_prr"}if(e?.deliveryType==="navigational-prefetch"){return"_pre"}if(e?.deliveryType===undefined&&e&&e.responseStart-e.requestStart<=5){return"_pre"}return"_dow"}let l=i();let a=false;let s=null;let u=null;let c=null;let f=null;let p=[];let g=[];let h=[];const d=3;function T(){if(navigator.connection?.effectiveType){return navigator.connection.effectiveType}return"u"}function b(){if(o?.type){return o.type}return"u"}function y(){if(!o){return null}return Math.round(o.responseStart-o.connectEnd)}function v(){if(!o){return null}const e=o.activationStart||0;return Math.round(Math.max(o.responseStart-e,0))}function S(){let e="NONE";if(l==="_prr"||l==="_pre"){e="UNKNOWN"}try{const t=JSON.parse(globalThis.sessionStorage.getItem("nitro_prefetched_urls"));if(t!==null){const n=globalThis.location.href;if(t[n]){e=t[n].initiator}}}catch(e){if(m()){console.log("[nitroWebVitals]","malformed sessionStorage",e)}}return e}function m(){return document.cookie.includes("nitro-web-vitals-debug=")}function N(e,t){if(m()&&t.attribution){console.log("[nitroWebVitals]",e,t.value,t.attribution)}}function O(e){const t=e.nodeName;return e.nodeType===1?t.toLowerCase():t.toUpperCase().replace(/^#/,"")}function C(e){if(e?.nodeType!==1){return null}let t="";const n=100;try{let r=e;while(r?.nodeType!==9){const e=r.id?"#"+r.id:[O(r)].concat(Array.prototype.slice.call(r.classList).sort()).join(".");if(t.length+e.length>n-1){return t||e}t=t?e+">"+t:e;if(r.id){break}r=r.parentNode}}catch(e){if(m()){console.log("[nitroWebVitals]","selector error",e)}}return t||null}function M(e,t){if(t?.largestShiftEntry&&e.startTime===t.largestShiftEntry.startTime&&e.value===t.largestShiftEntry.value&&t.largestShiftTarget){return t.largestShiftTarget}if(!e?.sources.length){return null}let n=null;for(let t=0;t<e.sources.length;t++){if(e?.sources[t].node?.nodeType===1){n=e.sources[t];break}}if(!n){n=e.sources[0]}return n?.node?C(n.node):null}function E(e,t){if(!e?.length){return{targets:[],times:[],values:[]}}let n=e.slice().sort(function(e,t){return t.value-e.value});if(n.length>d){n=n.slice(0,d)}const r=[];const o=[];const i=[];for(let e=0;e<n.length;e++){const l=n[e];r.push(M(l,t));o.push(Math.round(l.startTime));i.push(Math.round(l.value*1e3))}return{targets:r,times:o,values:i}}function _(){if(!o){return""}const e=o.notRestoredReasons;if(e?.reasons){return JSON.stringify(e.reasons)}return""}function I(){return{siteId:t,url:globalThis.location.href.replace(globalThis.location.hash,globalThis.location.hash.substring(0,30)),connType:T(),navType:b(),coreVersion:n,optimizationMode:r,prefetchInitiator:S(),pageLoadMode:l,cacheNotEligibleReason:_(),isOptimized:!!globalThis.IS_NITROPACK,pageType:globalThis.NPTelemetryMetadata?.pageType||"",missReason:globalThis.NPTelemetryMetadata?.missReason||"",lcp:s===null?null:Math.round(s),inp:u===null?null:Math.round(u),cls:c===null?null:Math.round(c*1e3),largestShiftTarget:p,largestShiftTime:g,largestShiftValue:h,ttfb:y(),ttfbCrux:v(),fcp:f===null?null:Math.round(f),...m()?{debug:true}:{}}}function P(){if(a){return}a=true;const n=new FormData;n.append("key",t);n.append("beacon",JSON.stringify(I()));navigator.sendBeacon?.(e,n)||fetch(e,{body:n,method:"POST",keepalive:true})}globalThis.addEventListener("pageshow",function(e){if(e.persisted){l="_bfr";a=false}},true);globalThis.addEventListener("pagehide",function(){P()},true);if(typeof webVitals!=="undefined"){webVitals.onLCP(function(e){s=e.value;N("LCP",e)},{reportAllChanges:true});webVitals.onCLS(function(e){c=e.value;const t=E(e.entries,e.attribution);p=t.targets;g=t.times;h=t.values;N("CLS",e)},{reportAllChanges:true});webVitals.onFCP(function(e){f=e.value;N("FCP",e)});webVitals.onINP(function(e){u=e.value;N("INP",e)},{reportAllChanges:true})}return{}}();;})();</script>
+</head>
+<style>
+html{
+    margin-top: 0 !important;
+}
+	/* ==================================================
+   抬头中文公司名称
+   ================================================== */
+
+.header-cn-name{
+    font-size: 16px;
+    color: #222;
+    white-space: nowrap;
+    margin-left: 15px;
+    margin-right: 30px;
+    line-height: 1;
+    align-self: center;
+}
+
+/* 让 Logo、中文公司名、导航保持在同一行 */
+.sc_top_conment_2{
+    display: flex;
+    align-items: center;
+}
+
+/* Logo区域不要被压缩 */
+.sc_top_conment_2_left{
+    flex-shrink: 0;
+}
+
+/* 导航自动靠右 */
+.sc_top_conment_2_right{
+    margin-left: auto;
+}
+</style>
+<body>
+<div class="sc">
+    
+    <!--top-->
+    <div class="sc_top">
+        <div class="sc_top_conment">
+            <div class="cb"></div>
+            <div class="sc_top_conment_2">
+                <h1 class="sc_top_conment_2_left" style="background: url(https://www.dghoyato.com/wp-content/uploads/2023/11/logo.png);">
+                    <a href='/'>Dongguan Lanbo Electronics Technology Co., Ltd.</a>
+                </h1>
+				
+                <div class="sc_top_conment_2_right">
+                    <ul class="sc_top_nav">
+                        <li ><a href="/">Home</a></li>
+                        <li class="cur"><a href="http://www.dghoyato.com/products/">Product</a></li>
+                        <li ><a href="http://www.dghoyato.com/application/">Applications</a></li>
+                        <li ><a href="http://www.dghoyato.com/about-us/">About Us</a></li>
+                        <li ><a href="http://www.dghoyato.com/blog/">Blog</a></li>
+                        <li ><a href="http://www.dghoyato.com/contact/">Contact us</a></li>
+                        <li ><a href="http://www.dghoyato.com/e-catelog/">E-Catelog</a></li>
+                    </ul>
+                </div>
+               
+                <nav id="menuWap">
+                    <ul>
+                        <li class="cur"><a href="/">Home</a></li>
+                        <li><a href="http://www.dghoyato.com/products/">Product</a>
+                            <ul>
+                                                                        <li > <a href="http://www.dghoyato.com/category/truck-urea-pump-cable-and-obd/" >Truck Urea Pump Cable AND OBD</a>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/battery-connector/" >Battery Connector</a>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/i-oidc-d-sub-connector/card-edge-connector/" >Card edge Connector</a>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/board-to-board-connector/" >Board to Board connector</a>
+                                                                                            <ul>
+                                                                                                                <li><a href="http://www.dghoyato.com/wholesale/board-to-board-connector/0-5mm-board-to-board-connector/" >0.5mm Board to Board connector</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/board-to-board-connector/0-8mm-board-to-board-connector/" >0.8mm Board to Board connector</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/board-to-board-connector/1-0mm-board-to-board-connector/" >1.0mm Board to Board connector</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/board-to-board-connector/0-635mm-board-to-board-connector/" >0.635mm Board to Board connector</a></li>
+                                                                                                        </ul>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/spring-loaded-connector-pogo-pin/" >Spring Loaded connector pogo pin</a>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/" >Headers &amp; Wire Housings connector</a>
+                                                                                            <ul>
+                                                                                                                <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/9-0mm-pitch-wire-to-board/" >9.0mm Pitch Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/1-2mm-pitch-wire-to-board/" >1.2mm Pitch Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/3-68mm-pitch-wire-to-board/" >3.68mm Pitch Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/cwholesale/headers-wire-housings-connector/10-00mm-pitch-wire-to-board/" >10.00mm Pitch Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/5-0mm-pitch-wire-to-board/" >5.0mm Pitch Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/3-5-mm-pitch-wire-to-board/" >3.5 mm Pitch Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/4-14mm-pitch-wire-to-board/" >4.14mm Pitch Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/5-7mm-pitch-wire-to-board/" >5.7mm Pitch Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/1-27mm-wire-to-board/" >1.27mm Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/2-54mm-wire-to-board/" >2.54mm Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/3-96mm-wire-to-board/" >3.96mm Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/635mm-mate-n-lok-power-connector/" >6.35mm MATE-N-LOK Power connector</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/5-08mm-pitch-wire-to-board/" >5.08mm Pitch Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/4-2mm-pitch-wire-to-board/" >4.2mm Pitch Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/3mm-mirco-fit-wire-to-board/" >3.0mm MicroFit connector</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/nano-fit-power-connector/" >Nano fit power connector</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/2-0mm-pitch-wire-to-board/" >2.0mm Pitch Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/1-5mm-pitch-wire-to-board/" >1.5mm Pitch Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/1-25mm-pitch-wire-to-board/" >1.25mm Wire to Board connector</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/1-0mm-pitch-wire-to-board/" >1.0mm Pitch Wire to Board</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/headers-wire-housings-connector/0-80mm-pitch-wire-to-board/" >0.80mm Pitch Wire to Board</a></li>
+                                                                                                        </ul>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/ic-electronic-components-resistorscapacitors/" >IC/electronic components (resistors&amp;capacitors)</a>
+                                                                                            <ul>
+                                                                                                                <li><a href="http://www.dghoyato.com/wholesale/ic-electronic-components-resistorscapacitors/ic-chips-and-electronic-components/" >IC chips and electronic components</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/ic-electronic-components-resistorscapacitors/aluminum-electrolytic-capacitors/" >Aluminum electrolytic capacitors</a></li>
+                                                                                                        </ul>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/usb-connector/" >USB Connector</a>
+                                                                                            <ul>
+                                                                                                                <li><a href="http://www.dghoyato.com/wholesale/usb-connector/usb-3-1-rev-female-male/" >USB 3.1 Rev Female &amp; Male</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/usb-connector/usb-waterproof-female-male/" >USB Waterproof Female &amp; Male</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/usb-connector/usb-3-0-rev-female-male/" >USB 3.0 Rev Female &amp; Male</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/usb-connector/usb-2-0-rev-female-male/" >USB 2.0 Rev Female &amp; Male</a></li>
+                                                                                                        </ul>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/i-oidc-d-sub-connector/" >I/O(IDC/D-SUB) connector</a>
+                                                                                            <ul>
+                                                                                                                <li><a href="http://www.dghoyato.com/wholesale/i-oidc-d-sub-connector/m-series-circular-connector/" >M Series Circular connector</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/i-oidc-d-sub-connector/2-54mm-box-header/" >2.54mm Box header</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/i-oidc-d-sub-connector/2-0mm-box-header/" >2.0mm Box Header</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/i-oidc-d-sub-connector/1-27mm-box-header/" >1.27mm Box Header</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/i-oidc-d-sub-connector/2-54mm-idc-socket/" >2.54mm IDC Socket</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/i-oidc-d-sub-connector/2-0mm-idc-socket/" >2.0mm IDC Socket</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/i-oidc-d-sub-connector/1-27mm-idc-socket/" >1.27mm IDC Socket</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/i-oidc-d-sub-connector/sata-female-male/" >SATA Female &amp; Male</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/i-oidc-d-sub-connector/d-sub-hdmi-female-male/" >D-sub &amp; HDMI Female &amp; Male</a></li>
+                                                                                                        </ul>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/pin-header-female-header-connectors/" >Pin Header &amp; Female header connectors</a>
+                                                                                            <ul>
+                                                                                                                <li><a href="http://www.dghoyato.com/wholesale/pin-header-female-header-connectors/2-5mm-male-and-female-header/" >2.5mm Male and Female Header</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/pin-header-female-header-connectors/2-54mm-male-and-female-header/" >2.54mm Male and Female Header</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/pin-header-female-header-connectors/2-0mm-male-and-female-header/" >2.0mm Male and Female Header</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/pin-header-female-header-connectors/1-27mm-male-and-female-header/" >1.27mm Male and Female Header</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/pin-header-female-header-connectors/1-0mm-male-and-female-header/" >1.0mm Male and Female Header</a></li>
+                                                                                                        </ul>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/fpc-ffc-connector/" >FPC&amp;FFC Connector</a>
+                                                                                            <ul>
+                                                                                                                <li><a href="http://www.dghoyato.com/wholesale/fpc-ffc-connector/2-54mm-fpc-connector/" >2.54mm FPC Connector</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/fpc-ffc-connector/1-25mm-fpc-connector/" >1.25mm FPC Connector</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/fpc-ffc-connector/0-5mm-fpc-connector/" >0.5mm FPC Connector</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/fpc-ffc-connector/1-0mm-fpc-connector/" >1.0mm FPC Connector</a></li>
+                                                                                                        </ul>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/automobile-connector/" >Automobile connector</a>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/wire-harness-cable-assemblies/" >Wire harness &amp; Cable Assemblies</a>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/pci-e-edge-card-micro-bit-connectors/" >PCI-E &amp; Edge Card &amp; Micro bit connectors</a>
+                                                                                            <ul>
+                                                                                                                <li><a href="http://www.dghoyato.com/wholesale/pci-e-edge-card-micro-bit-connectors/pci-express-connector/" >PCI-Express connector</a></li>
+                                                                                                                    <li><a href="http://www.dghoyato.com/wholesale/pci-e-edge-card-micro-bit-connectors/40pin-micro-bit-connector/" >40Pin micro bit connector</a></li>
+                                                                                                        </ul>
+                                                                                    </li>
+                                                                            <li > <a href="https://www.dghoyato.com/category/terminal-block/" >Terminal Block</a>
+                                                                                            <ul>
+                                                                                                                <li><a href="https://www.dghoyato.com/category/terminal-block/5-08mm-terminal-block/" >5.08mm Terminal Block</a></li>
+                                                                                                                    <li><a href="https://www.dghoyato.com/category/terminal-block/3-81mm-terminal-block/" >3.81mm Terminal Block</a></li>
+                                                                                                                    <li><a href="https://www.dghoyato.com/category/terminal-block/3-5mm-terminal-block/" >3.5mm Terminal Block</a></li>
+                                                                                                        </ul>
+                                                                                    </li>
+                                                                            <li > <a href="http://www.dghoyato.com/wholesale/lvds-cable/" >LVDS Cable</a>
+                                                                                    </li>
+                                                                </ul>
+                        </li>
+                        <li><a href="http://www.dghoyato.com/application/">Applications</a>
+                            <ul>
+                                                                        <li > <a href="https://www.dghoyato.com/cases_category/automotive/" >Automotive</a>
+                                                                                    </li>
+                                                                            <li > <a href="https://www.dghoyato.com/cases_category/consumer/" >Consumer</a>
+                                                                                    </li>
+                                                                            <li > <a href="https://www.dghoyato.com/cases_category/energy/" >Energy</a>
+                                                                                    </li>
+                                                                            <li > <a href="https://www.dghoyato.com/cases_category/home-appliance/" >Home Appliance</a>
+                                                                                    </li>
+                                                                            <li > <a href="https://www.dghoyato.com/cases_category/industrial/" >Industrial</a>
+                                                                                    </li>
+                                                                            <li > <a href="https://www.dghoyato.com/cases_category/medical/" >Medical</a>
+                                                                                    </li>
+                                                                            <li > <a href="https://www.dghoyato.com/cases_category/pc-motherboards/" >PC Motherboards</a>
+                                                                                    </li>
+                                                                            <li > <a href="https://www.dghoyato.com/cases_category/tele-data-com/" >Tele/Data Com</a>
+                                                                                    </li>
+                                                                            <li > <a href="https://www.dghoyato.com/cases_category/waterproof/" >Waterproof</a>
+                                                                                    </li>
+                                                                </ul>
+                        </li>
+                        <li><a href="http://www.dghoyato.com/about-us/">About Us</a></li>
+                        <li><a href="http://www.dghoyato.com/blog/">Blog</a></li>
+                        <li><a href="http://www.dghoyato.com/contact/">Contact us</a></li>
+                        <li><a href="http://www.dghoyato.com/e-catelog/">E-Catelog</a></li>
+                    </ul>
+                </nav>
+
+                <div class="sc_top_conment_2_right_left">
+                    <!--                <div class="language-btn"></div>-->
+                    <div class="search-btn"></div>
+
+                    <!--手机端导航按钮 start-->
+                    <a rel="nofollow" href="#menuWap" class="btn-nav">
+                        <span class="icon-bar top"></span>
+                        <span class="icon-bar middle"></span>
+                        <span class="icon-bar bottom"></span>
+                    </a>
+                    <!--手机端导航按钮 end-->
+                </div>
+                <div class="cb"></div>
+            </div>
+        </div>
+        <div class="cb"></div>
+    </div>
+    <div class="mark"></div>
+    <div class="search-box">
+         <form action="/index.php" method="get" >
+            <input type="text" name="keyword" id="search" class="sc_top_ser_1" autocomplete="off" placeholder="Pitch,part no,describe">
+            <input name="submit" id="submit" type="submit" value="Search" class="sc_top_ser_2">
+        </form>
+    </div>
+    <!--jdt-->
+
+<!--top end-->
+<div class="sc_crumb">
+    <div class="sc_mid_tits">
+        <a href="/">Home</a> >
+        <a href="http://www.dghoyato.com/products/">Product</a> 
+        <i>&gt;</i> <a href="http://www.dghoyato.com/wholesale/pci-e-edge-card-micro-bit-connectors/">PCI-E &amp; Edge Card &amp; Micro bit connectors</a><i class='zuihou'>&gt;</i><a href="http://www.dghoyato.com/wholesale/pci-e-edge-card-micro-bit-connectors/pci-express-connector/">PCI-Express connector</a><i class='zuihou'>&gt;</i>    </div>
+</div>
+
+<style>
+/* 页面内搜索框样式 */
+.local-search-box {
+    margin: 25px 0;
+    width: 100%;
+    text-align: center;
+}
+#page-search-input {
+    padding: 11px 20px;
+    width: 380px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+    vertical-align: middle;
+}
+#page-search-btn {
+    padding: 11px 26px;
+    background: #165DFF;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    margin-left: -6px;
+    cursor: pointer;
+    font-size:15px;
+    vertical-align: middle;
+}
+.search-tips {
+    margin-top: 12px;
+    color: #666;
+    font-size: 14px;
+    text-align: center;
+}
+.highlight-keyword {
+    background: #fff39c;
+    padding: 0 4px;
+}
+
+</style>
+
+<div class="local-search-box">
+    <input type="text" id="page-search-input" placeholder="Search part number, parameters inside this page">
+    <button id="page-search-btn">Search</button>
+    <div class="search-tips" id="tips-text"></div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+    const input = document.getElementById('page-search-input');
+    const btn = document.getElementById('page-search-btn');
+    const tips = document.getElementById('tips-text');
+    const pageContent = document.querySelector('.sc_mid') || document.body;
+    // 备份原始完整HTML
+    let originalContent = pageContent.innerHTML;
+
+    // 页面可见文本，避开图片属性
+    function searchText(){
+        let keyword = input.value.trim();
+        pageContent.innerHTML = originalContent;
+        tips.textContent = '';
+
+        if(keyword === ''){
+            tips.textContent = 'Please enter keywords to search';
+            return;
+        }
+
+        // 递归遍历所有文本节点，仅修改文字内容，不改动标签属性(alt/title)
+        const reg = new RegExp(`(${keyword})`,'gi');
+        let count = 0;
+        function traverseNodes(node) {
+            // 跳过图片、脚本、样式等节点
+            const skipTags = ['IMG','SCRIPT','STYLE','INPUT','BUTTON'];
+            if (skipTags.includes(node.nodeName)) return;
+
+            // 文本节点执行替换
+            if(node.nodeType === 3){
+                const text = node.textContent;
+                if(reg.test(text)){
+                    count++;
+                    const span = document.createElement('span');
+                    span.className = 'highlight-keyword';
+                    span.innerHTML = text.replace(reg, '<span class="highlight-keyword">$1</span>');
+                    node.parentNode.replaceChild(span, node);
+                }
+                return;
+            }
+            // 递归子节点
+            for(let i = 0; i < node.childNodes.length; i++){
+                traverseNodes(node.childNodes[i]);
+            }
+        }
+        traverseNodes(pageContent);
+
+        if(count > 0){
+            tips.textContent = `Found ${count} matching results on this page`;
+            document.querySelector('.highlight-keyword').scrollIntoView({behavior:'smooth', block:'center'});
+        }else{
+            tips.textContent = 'No matching content found';
+        }
+    }
+    // 点击按钮搜索
+    btn.onclick = searchText;
+    // 回车搜索
+    input.addEventListener('keydown', e=>{
+        if(e.key === 'Enter') searchText();
+    })
+})
+
+</script>
+
+<!--mid-->
+<div class="sc_mid">
+    <div class="sc_mid_c">
+        <!--view-->
+        <div class="sc_mid_proveiw_1">
+            <div class="sc_mid_proview_1_left">
+
+                <div class='sc_mid_proview_1_left_1'>
+                                        <img src="https://www.dghoyato.com/wp-content/uploads/2023/11/PCIE-4.0-1.webp" title="PCIE 4.0" alt="card edge connector "/>
+                                    </div>
+
+                <div class="sc_mid_proview_1_left_2">
+                                            <img src="https://www.dghoyato.com/wp-content/uploads/2023/11/PCIE-4.0-1.webp" title="PCIE 4.0" alt="card edge connector "/>
+                                    </div>
+            </div>
+            <div class="sc_mid_proview_1_right">
+                <ul>
+                    <li><h1>PCI Express Connector 164 Pin PCIE 4.0 Slots Card Edge Connector</h1></li>
+                    <li style="color:#333;text-decoration: underline;">Part No :  PCIE 4.0</li>
+                    <li>
+                        <p><span style="font-family: 'times new roman', times, serif;"><strong>Electric Specifications</strong><br />
+Current Rating:1.1Amps <br />
+Rating Voltage: 250V AC<br />
+Insulation Resistance:100M Ohm Min At DC 500V<br />
+Contact Resistance:30m Ohm Max At DC 100m Amps<br />
+Withstanding Voltage:1 Minute At 750V r.m.s Min<br />
+Temperature Range:-40°C~85°C</span></p>
+<p><span style="font-family: 'times new roman', times, serif;"><br />
+<strong>Materials:</strong><br />
+Insulator:High Temp. Plastic (LCP UL94V-0)<br />
+Insulator Color:Balck<br />
+Terminal :Copper Alloy<br />
+Plating:Selective Gold  Plated</span></p>
+&nbsp;<br></li>
+                    <!-- <li><span class='binq'><a href="javascript:;" onclick="_XHL.a.openChat()">Inquiry now</a></span></li> -->
+                    <li><span class='binq'><a href="#xunpan">Inquiry now</a></span></li>
+                    <li class="pro_pdf">
+                                            </li>
+                </ul>
+
+            </div>
+
+        </div>
+        <!--view end-->
+        <div class="cb"></div>
+        <div class="sc_mid_proveiw_2">
+            <h3>Detailed description</h3> <br>
+            <div class="m-table"><h2><span class="magic-7" data-spm-anchor-id="a2700.details.0.i16.777376c6Te7KVY"> PCIe Power connector is designed to deliver robust and stable power to your components, ensuring optimal performance and reliability.</span></h2>
+<ul>
+<li>Support next-generation processors for better system application scaling and higher bandwidth</li>
+<li>Available in a wide variety of configurations, including x1, x4, x8, x16 (36/64/98/164 positions) standard links as per PCI-SIG CEM specification</li>
+<li>1.00 mm pitch enables all generations of PCI Express signaling designs and support 16 Gbps (Gen 4), 8.0 Gbps (Gen 3), 5.0 Gbps (Gen 2), and 2.5 Gbps (Gen 1)</li>
+<li>Footprint and mating interface backward-compatible with each generation</li>
+</ul>
+<p><strong>Melissa Lee</strong></p>
+<p><strong>Email:</strong><a href="mailto:sales05@dghoyato.com" target="_blank" rel="noopener" data-ke-src="mailto:sales05@dghoyato.com">sales05@dghoyato.com</a><br />
+<strong>Skype:</strong><a href="callto:limiao425" target="_blank" rel="noopener" data-ke-src="callto:limiao425">limiao425</a><br />
+<strong>Phone/Whatsapp:</strong>86-<a href="https://api.whatsapp.com/send?phone=8613337908889&amp;text=Hello" target="_blank" rel="noopener" data-ke-src="https://api.whatsapp.com/send?phone=8613337908889&amp;text=Hello">13337908889</a></p>
+</div>
+         </div>
+        <div class="cb"></div>
+        <div class="sc_mid_proveiw_2">
+           <script>(function(x,h,l,j,s){x[j]=x[j]||function(){(x[j].a=x[j].a||[]).push(arguments)};s=h.createElement(l);z=h.getElementsByTagName(l)[0];s.async=true;s.charset="UTF-8";s.src="https://libtx.leadscloud.com/Front-Form/buryForm/crawlWebSubmit_entry.js";z.parentNode.insertBefore(s,z)})(window,document,"script","_XHLCF");_XHLCF("200834","0967822754c04a379e722248c78d7796");</script> <div class="inquiry_table"
+ <tr>
+<td height="40"><h4 id="xunpan">Send us your question about this product</h4></td>
+</tr>
+</div>
+ <div role="form" class="wpcf7" id="wpcf7-f2046-o1" lang="en-US" dir="ltr">
+<div class="screen-reader-response"></div>
+<form action="/pci-e-edge-card-micro-bit-connectors/pci-express-connector/pci-express-connector-164-pin-pcie-4-0-slots-card-edge-connector/#wpcf7-f2046-o1" method="post" class="wpcf7-form" novalidate="novalidate">
+<div style="display: none;">
+<input type="hidden" name="_wpcf7" value="2046" />
+<input type="hidden" name="_wpcf7_version" value="5.0.2" />
+<input type="hidden" name="_wpcf7_locale" value="en_US" />
+<input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f2046-o1" />
+<input type="hidden" name="_wpcf7_container_post" value="0" />
+</div>
+<p><label> Your Name (*)<br />
+    <span class="wpcf7-form-control-wrap your-name"><input type="text" name="your-name" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" id="your-name" aria-required="true" aria-invalid="false" /></span> </label></p>
+<p><label> Your Email (*)<br />
+    <span class="wpcf7-form-control-wrap your-email"><input type="email" name="your-email" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-email wpcf7-validates-as-required wpcf7-validates-as-email" id="your-email" aria-required="true" aria-invalid="false" /></span> </label></p>
+<p><label> Tel<br />
+    <span class="wpcf7-form-control-wrap your-subject"><input type="text" name="your-subject" value="" size="40" class="wpcf7-form-control wpcf7-text" id="your-subject" aria-invalid="false" /></span> </label></p>
+<p><label> Content<br />
+    <span class="wpcf7-form-control-wrap your-message"><textarea name="your-message" cols="40" rows="10" class="wpcf7-form-control wpcf7-textarea" id="your-message" aria-invalid="false"></textarea></span> </label></p>
+<p><input type="submit" value="Inquiry now" class="wpcf7-form-control wpcf7-submit" /></p>
+<div class="wpcf7-response-output wpcf7-display-none"></div></form></div>
+        </div>
+        <div class="cb"></div>
+
+    </div>
+
+
+</div>
+<!--mid end-->
+<div class="cb"></div>
+
+<script nitro-exclude>
+    document.cookie = 'nitroCachedPage=' + (!window.NITROPACK_STATE ? '0' : '1') + '; path=/; SameSite=Lax';
+</script>
+<script nitro-exclude>
+    if (!window.NITROPACK_STATE || window.NITROPACK_STATE != 'FRESH') {
+        var proxyPurgeOnly = 0;
+        if (typeof navigator.sendBeacon !== 'undefined') {
+            var nitroData = new FormData(); nitroData.append('nitroBeaconUrl', 'aHR0cHM6Ly93d3cuZGdob3lhdG8uY29tL3BjaS1lLWVkZ2UtY2FyZC1taWNyby1iaXQtY29ubmVjdG9ycy9wY2ktZXhwcmVzcy1jb25uZWN0b3IvcGNpLWV4cHJlc3MtY29ubmVjdG9yLTE2NC1waW4tcGNpZS00LTAtc2xvdHMtY2FyZC1lZGdlLWNvbm5lY3Rvci8='); nitroData.append('nitroBeaconCookies', 'W10='); nitroData.append('nitroBeaconHash', 'b2baa7f868e6fed8b0d9613573ba2dec9f480eb258931073a4fdd378163a3ef2997159c9af1762da3e7566f58d8f9205f5499f278844a49834f85a0b152da15a'); nitroData.append('proxyPurgeOnly', ''); nitroData.append('layout', 'post'); navigator.sendBeacon(location.href, nitroData);
+        } else {
+            var xhr = new XMLHttpRequest(); xhr.open('POST', location.href, true); xhr.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded'); xhr.send('nitroBeaconUrl=aHR0cHM6Ly93d3cuZGdob3lhdG8uY29tL3BjaS1lLWVkZ2UtY2FyZC1taWNyby1iaXQtY29ubmVjdG9ycy9wY2ktZXhwcmVzcy1jb25uZWN0b3IvcGNpLWV4cHJlc3MtY29ubmVjdG9yLTE2NC1waW4tcGNpZS00LTAtc2xvdHMtY2FyZC1lZGdlLWNvbm5lY3Rvci8=&nitroBeaconCookies=W10=&nitroBeaconHash=b2baa7f868e6fed8b0d9613573ba2dec9f480eb258931073a4fdd378163a3ef2997159c9af1762da3e7566f58d8f9205f5499f278844a49834f85a0b152da15a&proxyPurgeOnly=&layout=post');
+        }
+    }
+</script><div class="footer">
+    <div class="footer_box">
+        <div class="footer_nav">
+            <ul class="webnav">
+                <li><a href="/">Home</a></li>
+                <li><a href="http://www.dghoyato.com/products/">Product</a></li>
+                <li><a href="http://www.dghoyato.com/application/">Applications</a></li>
+                <li><a href="http://www.dghoyato.com/about-us/">About Us</a></li>
+                <li><a href="http://www.dghoyato.com/blog/">Blog</a></li>
+                <li><a href="http://www.dghoyato.com/contact/">Contact us</a></li>
+                <li><a href="http://www.dghoyato.com/e-catelog/">E-Catelog</a></li>
+            </ul>
+            <ul class="weblink">
+                <li><a rel="nofollow" href="https://www.facebook.com/107394518888669"><img src="https://www.dghoyato.com/wp-content/themes/lanbo/image/link-facebook.png"></a></li>
+                <li><a rel="nofollow" href=""><img src="https://www.dghoyato.com/wp-content/themes/lanbo/image/link-twitter.png"></a></li>
+                <li><a rel="nofollow" href=""><img src="https://www.dghoyato.com/wp-content/themes/lanbo/image/link-ins.png"></a></li>
+                <li><a rel="nofollow" href="https://www.linkedin.com/in/%E6%B1%89%E5%BF%A0-%E5%88%98-b316a8124/"><img src="https://www.dghoyato.com/wp-content/themes/lanbo/image/link-in.png"></a></li>
+                <li><a rel="nofollow" href=""><img src="https://www.dghoyato.com/wp-content/themes/lanbo/image/link-youtube.png"></a></li>
+                <!--<li><a href="https://join.skype.com/invite/yuQO6KS7Y1Yn"><img src="https://www.dghoyato.com/wp-content/themes/lanbo/images/link-sky.png"></a></li>-->
+            </ul>
+        </div>
+        <div class="copyright">CopyRight ©2019 Dongguan Lanbo Electronics Technology Co., Ltd. &nbsp;&nbsp;<a href="/sitemap.xml" target="_blank" style=" color:#fff;">Sitemap</a></div>
+    </div>
+</div>
+<div class="cb"></div>
+<div class="right-fixed">
+    <a href="javascript:;" class="qr-code">
+        <div class="qr-code-img">
+            <img src="https://www.dghoyato.com/wp-content/uploads/2023/11/ce43671e0809c93deb6057891f38288.jpg" alt="ce43671e0809c93deb6057891f38288">
+        </div>
+    </a>
+    <a href="tel:+8613694976205" class="qr-code ">
+    </a>
+    <a href="https://join.skype.com/invite/yuQO6KS7Y1Yn"></a>
+    <a href="javascript:;" id="toTop">
+    </a>
+    
+</div>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-147545923-1"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    // 统计
+    gtag('config', 'UA-147545923-1', { 'optimize_id': 'GTM-TV4PP6F'});
+    // 转化率
+    gtag('config', 'AW-709776298');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6G2E0BK53T"></script>
+<script>
+     window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-6G2E0BK53T');
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WXDM9VG8');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXDM9VG8"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<script>
+    window.addEventListener('load', function (event) {
+        document.querySelectorAll('a[href*="mailto:"]').forEach(function (e) {
+        e.addEventListener('click', function () {
+            gtag('event', 'conversion', { 'send_to': 'AW-709776298/ypz7CMjF97UBEKqnudIC' });
+        });
+        });
+    });
+</script>
+<!-- 询盘云表单代码 -->
+<script>(function(x,h,l,j,s){x[j]=x[j]||function(){(x[j].a=x[j].a||[]).push(arguments)};s=h.createElement(l);z=h.getElementsByTagName(l)[0];s.async=true;s.charset="UTF-8";s.src="https://libtx.leadscloud.com/Front-Form/buryForm/crawlWebSubmit_entry.js";z.parentNode.insertBefore(s,z)})(window,document,"script","_XHLCF");_XHLCF("200834","0967822754c04a379e722248c78d7796");</script>
+<style>
+	    @media screen and (max-width: 1000px){
+	        .cookie-box{
+	            width: 50% !important;
+	                background: rgba(255, 255, 255,.95) !important;
+	                border-top-right-radius: 20px !important;
+	                padding: 10px !important;
+	        }
+	         .cookie-box > div{
+	             flex-direction: column;
+	         }
+	        .cookie-left{
+	            margin-bottom: 20px;
+	            padding-top: 5px !important;
+	        }
+	        .cookie-left h1{
+	            font-size: 15px !important;
+                line-height: 24px !important;
+                color: #333 !important;
+                font-weight: bold !important;
+                margin-bottom: 10px !important;
+	        }
+	         .cookie-left p{
+	             font-size: 12px !important;
+                color: #212121 !important;
+	         }
+	         .cookie-btn-box a:first-child{
+	             color: #333 !important;
+	         }
+	         .cookie-btn-box{
+	             width: auto !important;
+	         }
+	         .cookie-btn-box a{
+	   
+                    border-radius: 20px !important;
+                    padding: 5px !important;
+
+                    font-size: 12px !important;
+                    line-height: 20px !important;
+	         }
+	    }
+	</style>
+    <div class="cookie-box" style="display: none;box-sizing: border-box; position: fixed;width: 80%;padding: 20px;left: 0;bottom: 0;border-radius: 0px;background: #fff;-moz-box-shadow: 0 -1px 10px 0 #acabab4d;-webkit-box-shadow: 0 -1px 10px 0 #acabab4d;box-shadow: 0 -1px 10px 0 #acabab4d;z-index: 99;overflow: hidden;">
+        <div style="display: flex;justify-content: space-between;">
+            <div class="cookie-left">
+                <h1 style="font-size: 18px;line-height: 30px;color:#333;font-weight:bold;">We Value Your Privacy</h1>
+                <p style="font-size: 14px;color: #212121;">We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking "Accept", you consent to our use of cookies.</p>
+            </div>
+     
+            <div class="cookie-btn-box" style="display: flex;justify-content: space-between;width: 300px;align-items: center;">
+                <a style="background: #e8e8e8;width: 40%;color: #74787b !important;display: inline-block;border-radius: 10px;padding: 10px;text-align: center;text-decoration: none;font-size: 16px;line-height: 26px;" href="javascript:void(0);" href="javascript:void(0);" onclick="closeBox()" class="cookie-btn cookie-over">Reject</a>
+                <a style="background: #252740; width: 40%;color: #fff !important;display: inline-block;border-radius: 10px;padding: 10px;text-align: center;text-decoration: none;font-size: 16px;line-height: 26px;" href="javascript:void(0);" title="" onclick="setCookies(1)" class="cookie-btn cookie-ok">Accept</a>
+            </div>
+        </div>
+    </div>
+    <script>
+        //获取cookie
+        function getCookie(name) {  
+            var value = `; ${document.cookie}`;  
+            var parts = value.split(`; ${name}=`);  
+            if (parts.length === 2) return parts.pop().split(';').shift();  
+            return null;  
+        }  
+        // 查询是否存入了 
+        var consentStatusCookie = getCookie('consentstatus');  
+        var firstCookieBox = document.querySelector('.cookie-box'); 
+        if (consentStatusCookie == null) {  
+            
+            firstCookieBox.style.display = 'block'; 
+
+        } else{
+            console.log('Cookie存入成功，值为：', consentStatusCookie);  
+        }
+        //关闭
+        function closeBox(){
+            firstCookieBox.style.display = 'none'; 
+        }
+        //点击存入 cookie
+        function setCookies(json_consent_status) {
+            var currentDate = new Date();
+            var expirationDate = new Date(currentDate);
+            expirationDate.setFullYear(currentDate.getFullYear() + 1);
+            var expires = expirationDate.toUTCString();
+            document.cookie = "consentstatus=" + json_consent_status + ";expires=" + expires + ";path=/";
+            //关闭
+            closeBox()
+        }
+    </script>
+</body>
+</html>

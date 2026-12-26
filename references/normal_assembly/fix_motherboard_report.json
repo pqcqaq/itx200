@@ -1,0 +1,1213 @@
+{
+  "all_passed": true,
+  "revision": "JEDEC_MO-309 group X + P035 key relocation follow-up",
+  "fcstd_file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\Mainboard_X570.FCStd",
+  "world_translation_t": [
+    20.5,
+    23.9,
+    43.4
+  ],
+  "task_5_pcb_fillet": {
+    "feature": "Mainboard_X570_P000",
+    "label": "170 × 170 × 1.6  ·  四孔 PCB",
+    "fillet_radius_mm": 3.0,
+    "volume_before_mm3": 46088.702908,
+    "volume_after_mm3": 46076.341843,
+    "volume_delta_mm3": -12.361066,
+    "expected_volume_delta_mm3": -12.361066,
+    "local_bbox_before": [
+      0.0,
+      0.0,
+      0.0,
+      170.0,
+      170.0,
+      1.6
+    ],
+    "world_bbox_before": [
+      20.5,
+      23.9,
+      43.4,
+      190.5,
+      193.9,
+      45.0
+    ],
+    "reopen_checks": {
+      "isValid": true,
+      "solids": 1,
+      "faces": 18,
+      "volume_mm3": 46076.341843,
+      "local_bbox": [
+        -0.0,
+        -0.0,
+        -0.0,
+        170.0,
+        170.0,
+        1.6
+      ],
+      "local_bbox_matches_expected": true,
+      "world_bbox": [
+        20.5,
+        23.9,
+        43.4,
+        190.5,
+        193.9,
+        45.0
+      ],
+      "world_bbox_expected": [
+        20.5,
+        23.9,
+        43.4,
+        190.5,
+        193.9,
+        45.0
+      ],
+      "world_bbox_matches_expected": true,
+      "r3_cylindrical_faces": 4,
+      "visibility": true,
+      "has_base_color": true,
+      "pass": true
+    }
+  },
+  "task_1_ddr4_contacts": {
+    "total_contacts": 576,
+    "slot_count": 2,
+    "contacts_per_slot": 288,
+    "rows_per_slot": 2,
+    "positions_per_row": 144,
+    "mo309_grouping": "left 77 (i=0..76) + right 67 (i=83..149), skip i=77..82",
+    "pitch_mm": 0.85,
+    "x_center_formula_world_mm": "31.675 + 0.85 * i",
+    "x_first_center_world_mm": 31.675,
+    "x_last_center_world_mm": 158.325,
+    "contact_size_mm": {
+      "x_width": 0.45,
+      "y_thickness": 0.22,
+      "z_height": 4.3
+    },
+    "contact_z_range_world_mm": [
+      33.5,
+      37.8
+    ],
+    "row_y_intervals_world_mm": {
+      "slot1_left": [
+        43.08,
+        43.3
+      ],
+      "slot1_right": [
+        45.3,
+        45.52
+      ],
+      "slot2_left": [
+        51.68,
+        51.9
+      ],
+      "slot2_right": [
+        53.9,
+        54.12
+      ]
+    },
+    "base_color": [
+      0.88,
+      0.68,
+      0.24
+    ],
+    "features": [
+      {
+        "name": "DIMM_Contacts_Slot1",
+        "label": "DDR4 内存槽1 标准触点 288 pin（0.85 mm 节距）",
+        "solids": 288,
+        "unmatched_expected_boxes": 0,
+        "world_bbox": [
+          31.45,
+          43.08,
+          33.5,
+          158.55,
+          45.52,
+          37.8
+        ],
+        "world_bbox_expected": [
+          31.45,
+          43.08,
+          33.5,
+          158.55,
+          45.52,
+          37.8
+        ],
+        "world_bbox_ok": true,
+        "base_color": [
+          0.878431,
+          0.678431,
+          0.239216
+        ],
+        "pass": true
+      },
+      {
+        "name": "DIMM_Contacts_Slot2",
+        "label": "DDR4 内存槽2 标准触点 288 pin（0.85 mm 节距）",
+        "solids": 288,
+        "unmatched_expected_boxes": 0,
+        "world_bbox": [
+          31.45,
+          51.68,
+          33.5,
+          158.55,
+          54.12,
+          37.8
+        ],
+        "world_bbox_expected": [
+          31.45,
+          51.68,
+          33.5,
+          158.55,
+          54.12,
+          37.8
+        ],
+        "world_bbox_ok": true,
+        "base_color": [
+          0.878431,
+          0.678431,
+          0.239216
+        ],
+        "pass": true
+      }
+    ],
+    "p038_pcie_contacts": {
+      "solids_before": 440,
+      "solids_after": 164,
+      "removed_old_memory_contacts": 276,
+      "isValid": true,
+      "volume_before_mm3": 170.03088,
+      "volume_after_mm3": 99.1872,
+      "expected_kept_pcie_volume_mm3": 99.1872,
+      "overall_world_bbox_before_mm": [
+        28.5,
+        43.04,
+        32.6,
+        183.9,
+        148.65,
+        35.4
+      ],
+      "overall_world_bbox_after_mm": [
+        181.1,
+        65.59,
+        33.4,
+        183.9,
+        148.65,
+        35.4
+      ],
+      "pcie_only_world_bbox_before_mm": [
+        181.1,
+        65.59,
+        33.4,
+        183.9,
+        148.65,
+        35.4
+      ],
+      "pcie_only_world_bbox_preserved": true,
+      "bbox_note": "P038 overall bbox XMin/YMin/ZMin shrink because the 276 removed DIMM contacts occupied X~28.5/Y~43.04/Z~32.6; all 164 retained PCIe solids are unchanged in world position and their union bbox matches exactly.",
+      "pass": true
+    }
+  },
+  "reopen_verification": {
+    "fresh_freecadcmd_process": true,
+    "root_group_count": 72,
+    "root_group_matches_expected_72": true,
+    "part_features_outside_root_group": [],
+    "hidden_features_in_root_group": [],
+    "feature_check_failures": [],
+    "all_features_valid_nonempty_visible_with_basecolor": true,
+    "component_key_info": {
+      "root_ComponentKey_before": "Mainboard_X570",
+      "root_ComponentKey_after": "Mainboard_X570",
+      "unchanged": true
+    },
+    "p035_reopen": {
+      "solids": 4,
+      "world_bbox": [
+        21.6,
+        41.7,
+        27.9,
+        101.175,
+        55.5,
+        40.8
+      ],
+      "solid_world_bboxes": [
+        [
+          21.6,
+          50.3,
+          27.9,
+          25.5,
+          55.5,
+          36.4
+        ],
+        [
+          21.6,
+          41.7,
+          27.9,
+          25.5,
+          46.9,
+          36.4
+        ],
+        [
+          99.975,
+          43.0,
+          34.65,
+          101.175,
+          45.6,
+          40.8
+        ],
+        [
+          99.975,
+          51.6,
+          34.65,
+          101.175,
+          54.2,
+          40.8
+        ]
+      ],
+      "kept_end_latches_unchanged": true,
+      "new_keys_match_expected": true,
+      "base_color_unchanged": true,
+      "base_color": [
+        0.137255,
+        0.14902,
+        0.168627
+      ]
+    },
+    "p000_reopen_ok": true
+  },
+  "internal_motherboard_overlap": {
+    "overlaps_mm3": {
+      "slot1_vs_slot2_contacts": 0.0,
+      "slot1_contacts_vs_P033": 0.0,
+      "slot1_contacts_vs_P034": 0.0,
+      "slot1_contacts_vs_P035": 0.0,
+      "slot2_contacts_vs_P033": 0.0,
+      "slot2_contacts_vs_P034": 0.0,
+      "slot2_contacts_vs_P035": 0.0,
+      "P035_vs_P033": 0.0
+    },
+    "contacts_vs_other_motherboard_nonzero_mm3": {},
+    "all_zero": true
+  },
+  "world_obstacles_check": {
+    "ignore_keys": [
+      "Mainboard_X570",
+      "Memory_DDR4_Kit"
+    ],
+    "checked_components_shapes": [
+      "Mainboard_X570_P000",
+      "Mainboard_X570_P038",
+      "Mainboard_X570_P035",
+      "DIMM_Contacts_Slot1",
+      "DIMM_Contacts_Slot2"
+    ],
+    "total_solids_tested": 745,
+    "total_vol": 0.0,
+    "n_hit_pairs": 0,
+    "by_key": {},
+    "hits": [],
+    "pass": true
+  },
+  "mo309_revision": {
+    "all_passed": true,
+    "x_center_rule": {
+      "idx_list_formula": "list(range(0, 77)) + list(range(83, 150))",
+      "idx_count": 144,
+      "left_group": {
+        "i_range": [
+          0,
+          76
+        ],
+        "count": 77,
+        "first_x": 31.675,
+        "last_x": 96.275
+      },
+      "right_group": {
+        "i_range": [
+          83,
+          149
+        ],
+        "count": 67,
+        "first_x": 102.225,
+        "last_x": 158.325
+      },
+      "skipped_grid_indices": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "x_center_formula": "31.675 + 0.85 * i",
+      "pitch_mm": 0.85
+    },
+    "contact_cross_section_and_yz": {
+      "x_width_mm": 0.45,
+      "y_thickness_mm": 0.22,
+      "z_range_world_mm": [
+        33.5,
+        37.8
+      ],
+      "row_y_intervals_world_mm": {
+        "slot1_left": [
+          43.08,
+          43.3
+        ],
+        "slot1_right": [
+          45.3,
+          45.52
+        ],
+        "slot2_left": [
+          51.68,
+          51.9
+        ],
+        "slot2_right": [
+          53.9,
+          54.12
+        ]
+      },
+      "contacts_per_feature": 288,
+      "total_contacts": 576,
+      "base_color_setting": [
+        0.88,
+        0.68,
+        0.24
+      ]
+    },
+    "p035_key_revision": {
+      "old_key_world_bboxes_replaced": [
+        [
+          93.5,
+          51.64,
+          31.4,
+          95.5,
+          54.16,
+          42.4
+        ],
+        [
+          93.5,
+          43.04,
+          31.4,
+          95.5,
+          45.56,
+          42.4
+        ]
+      ],
+      "kept_end_latch_world_bboxes_unchanged": [
+        [
+          21.6,
+          50.3,
+          27.9,
+          25.5,
+          55.5,
+          36.4
+        ],
+        [
+          21.6,
+          41.7,
+          27.9,
+          25.5,
+          46.9,
+          36.4
+        ]
+      ],
+      "key_x_interval_world_mm": [
+        99.975,
+        101.175
+      ],
+      "key_x_center_world_mm": 100.575,
+      "key_x_width_mm": 1.2,
+      "key_z_interval_world_mm": [
+        34.65,
+        40.8
+      ],
+      "key_y_intervals_world_mm": [
+        [
+          43.0,
+          45.6
+        ],
+        [
+          51.6,
+          54.2
+        ]
+      ],
+      "key_y_shrink_applied_mm": 0.0,
+      "solids_count_after": 4,
+      "base_color_preserved": true
+    },
+    "fresh_freecadcmd_reopen_verification": {
+      "ok": true,
+      "reopened_fresh_process": true,
+      "root_group_count": 72,
+      "root_group_matches_expected_72": true,
+      "part_features_outside_root_group": [],
+      "hidden_features_in_root_group": [],
+      "feature_check_failures": [],
+      "all_72_features_valid_visible_basecolor": true,
+      "component_key_info": {
+        "root_ComponentKey_before": "Mainboard_X570",
+        "root_ComponentKey_after": "Mainboard_X570",
+        "unchanged": true
+      },
+      "contact_features": [
+        {
+          "name": "DIMM_Contacts_Slot1",
+          "label": "DDR4 内存槽1 标准触点 288 pin（0.85 mm 节距）",
+          "solids": 288,
+          "unmatched_expected_boxes": 0,
+          "world_bbox": [
+            31.45,
+            43.08,
+            33.5,
+            158.55,
+            45.52,
+            37.8
+          ],
+          "world_bbox_expected": [
+            31.45,
+            43.08,
+            33.5,
+            158.55,
+            45.52,
+            37.8
+          ],
+          "world_bbox_ok": true,
+          "base_color": [
+            0.878431,
+            0.678431,
+            0.239216
+          ],
+          "pass": true
+        },
+        {
+          "name": "DIMM_Contacts_Slot2",
+          "label": "DDR4 内存槽2 标准触点 288 pin（0.85 mm 节距）",
+          "solids": 288,
+          "unmatched_expected_boxes": 0,
+          "world_bbox": [
+            31.45,
+            51.68,
+            33.5,
+            158.55,
+            54.12,
+            37.8
+          ],
+          "world_bbox_expected": [
+            31.45,
+            51.68,
+            33.5,
+            158.55,
+            54.12,
+            37.8
+          ],
+          "world_bbox_ok": true,
+          "base_color": [
+            0.878431,
+            0.678431,
+            0.239216
+          ],
+          "pass": true
+        }
+      ],
+      "p035_reopen": {
+        "solids": 4,
+        "world_bbox": [
+          21.6,
+          41.7,
+          27.9,
+          101.175,
+          55.5,
+          40.8
+        ],
+        "solid_world_bboxes": [
+          [
+            21.6,
+            50.3,
+            27.9,
+            25.5,
+            55.5,
+            36.4
+          ],
+          [
+            21.6,
+            41.7,
+            27.9,
+            25.5,
+            46.9,
+            36.4
+          ],
+          [
+            99.975,
+            43.0,
+            34.65,
+            101.175,
+            45.6,
+            40.8
+          ],
+          [
+            99.975,
+            51.6,
+            34.65,
+            101.175,
+            54.2,
+            40.8
+          ]
+        ],
+        "kept_end_latches_unchanged": true,
+        "new_keys_match_expected": true,
+        "base_color_unchanged": true,
+        "base_color": [
+          0.137255,
+          0.14902,
+          0.168627
+        ]
+      },
+      "p000_reopen_ok": true,
+      "internal_overlap_reopen_mm3": {
+        "slot1_vs_slot2_contacts": 0.0,
+        "slot1_contacts_vs_P033": 0.0,
+        "slot1_contacts_vs_P034": 0.0,
+        "slot1_contacts_vs_P035": 0.0,
+        "slot2_contacts_vs_P033": 0.0,
+        "slot2_contacts_vs_P034": 0.0,
+        "slot2_contacts_vs_P035": 0.0,
+        "P035_vs_P033": 0.0
+      },
+      "contacts_vs_other_motherboard_nonzero_mm3": {},
+      "internal_all_zero": true,
+      "virtual_memory_spec": {
+        "pcb_thickness_mm": 1.35,
+        "gold_fingers_per_stick": 288,
+        "gold_finger_size_mm": {
+          "x": 0.6,
+          "y": 0.035,
+          "z": 4.0
+        },
+        "gold_finger_z_world": [
+          34.5,
+          38.5
+        ],
+        "sticks": [
+          {
+            "pcb_center_y": 44.3,
+            "pcb_y_interval_world": [
+              43.625,
+              44.975
+            ],
+            "pcb_x_interval_world": [
+              28.325,
+              161.675
+            ],
+            "pcb_z_interval_world": [
+              7.25,
+              38.5
+            ],
+            "notch_x_interval_world": [
+              99.825,
+              101.325
+            ],
+            "notch_z_cut_interval_world": [
+              34.5,
+              39.5
+            ],
+            "pcb_solids_after_notch": 1,
+            "gold_finger_solids": 288
+          },
+          {
+            "pcb_center_y": 52.9,
+            "pcb_y_interval_world": [
+              52.225,
+              53.575
+            ],
+            "pcb_x_interval_world": [
+              28.325,
+              161.675
+            ],
+            "pcb_z_interval_world": [
+              7.25,
+              38.5
+            ],
+            "notch_x_interval_world": [
+              99.825,
+              101.325
+            ],
+            "notch_z_cut_interval_world": [
+              34.5,
+              39.5
+            ],
+            "pcb_solids_after_notch": 1,
+            "gold_finger_solids": 288
+          }
+        ]
+      },
+      "virtual_memory_insertion_nonzero_by_feature_mm3": {},
+      "virtual_memory_all_zero": true
+    },
+    "internal_self_check": {
+      "performed_in_fresh_reopen_process": true,
+      "overlaps_mm3": {
+        "slot1_vs_slot2_contacts": 0.0,
+        "slot1_contacts_vs_P033": 0.0,
+        "slot1_contacts_vs_P034": 0.0,
+        "slot1_contacts_vs_P035": 0.0,
+        "slot2_contacts_vs_P033": 0.0,
+        "slot2_contacts_vs_P034": 0.0,
+        "slot2_contacts_vs_P035": 0.0,
+        "P035_vs_P033": 0.0
+      },
+      "contacts_vs_other_motherboard_nonzero_mm3": {},
+      "all_zero": true
+    },
+    "virtual_memory_insertion_dry_run": {
+      "performed_in_fresh_reopen_process": true,
+      "spec": {
+        "pcb_thickness_mm": 1.35,
+        "gold_fingers_per_stick": 288,
+        "gold_finger_size_mm": {
+          "x": 0.6,
+          "y": 0.035,
+          "z": 4.0
+        },
+        "gold_finger_z_world": [
+          34.5,
+          38.5
+        ],
+        "sticks": [
+          {
+            "pcb_center_y": 44.3,
+            "pcb_y_interval_world": [
+              43.625,
+              44.975
+            ],
+            "pcb_x_interval_world": [
+              28.325,
+              161.675
+            ],
+            "pcb_z_interval_world": [
+              7.25,
+              38.5
+            ],
+            "notch_x_interval_world": [
+              99.825,
+              101.325
+            ],
+            "notch_z_cut_interval_world": [
+              34.5,
+              39.5
+            ],
+            "pcb_solids_after_notch": 1,
+            "gold_finger_solids": 288
+          },
+          {
+            "pcb_center_y": 52.9,
+            "pcb_y_interval_world": [
+              52.225,
+              53.575
+            ],
+            "pcb_x_interval_world": [
+              28.325,
+              161.675
+            ],
+            "pcb_z_interval_world": [
+              7.25,
+              38.5
+            ],
+            "notch_x_interval_world": [
+              99.825,
+              101.325
+            ],
+            "notch_z_cut_interval_world": [
+              34.5,
+              39.5
+            ],
+            "pcb_solids_after_notch": 1,
+            "gold_finger_solids": 288
+          }
+        ]
+      },
+      "nonzero_overlaps_by_motherboard_feature_mm3": {},
+      "all_zero_against_all_72_motherboard_features": true
+    },
+    "world_obstacles_check": {
+      "ignore_keys": [
+        "Mainboard_X570",
+        "Memory_DDR4_Kit"
+      ],
+      "checked_components_shapes": [
+        "Mainboard_X570_P000",
+        "Mainboard_X570_P038",
+        "Mainboard_X570_P035",
+        "DIMM_Contacts_Slot1",
+        "DIMM_Contacts_Slot2"
+      ],
+      "total_solids_tested": 745,
+      "total_vol": 0.0,
+      "n_hit_pairs": 0,
+      "by_key": {},
+      "hits": [],
+      "pass": true
+    }
+  },
+  "previous_revision_report_snapshot": {
+    "all_passed": true,
+    "fcstd_file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\Mainboard_X570.FCStd",
+    "world_translation_t": [
+      20.5,
+      23.9,
+      43.4
+    ],
+    "task_5_pcb_fillet": {
+      "feature": "Mainboard_X570_P000",
+      "label": "170 × 170 × 1.6  ·  四孔 PCB",
+      "fillet_radius_mm": 3.0,
+      "volume_before_mm3": 46088.702908,
+      "volume_after_mm3": 46076.341843,
+      "volume_delta_mm3": -12.361066,
+      "expected_volume_delta_mm3": -12.361066,
+      "local_bbox_before": [
+        0.0,
+        0.0,
+        0.0,
+        170.0,
+        170.0,
+        1.6
+      ],
+      "world_bbox_before": [
+        20.5,
+        23.9,
+        43.4,
+        190.5,
+        193.9,
+        45.0
+      ],
+      "reopen_checks": {
+        "isValid": true,
+        "solids": 1,
+        "faces": 18,
+        "volume_mm3": 46076.341843,
+        "local_bbox": [
+          -0.0,
+          -0.0,
+          -0.0,
+          170.0,
+          170.0,
+          1.6
+        ],
+        "local_bbox_matches_expected": true,
+        "world_bbox": [
+          20.5,
+          23.9,
+          43.4,
+          190.5,
+          193.9,
+          45.0
+        ],
+        "world_bbox_expected": [
+          20.5,
+          23.9,
+          43.4,
+          190.5,
+          193.9,
+          45.0
+        ],
+        "world_bbox_matches_expected": true,
+        "r3_cylindrical_faces": 4,
+        "visibility": true,
+        "has_base_color": true,
+        "pass": true
+      }
+    },
+    "task_1_ddr4_contacts": {
+      "total_contacts": 576,
+      "slot_count": 2,
+      "contacts_per_slot": 288,
+      "rows_per_slot": 2,
+      "positions_per_row": 144,
+      "pitch_mm": 0.85,
+      "x_first_center_world_mm": 34.225,
+      "x_last_center_world_mm": 155.775,
+      "contact_size_mm": {
+        "x_width": 0.45,
+        "y_thickness": 0.22,
+        "z_height": 4.3
+      },
+      "contact_z_range_world_mm": [
+        33.5,
+        37.8
+      ],
+      "row_y_intervals_world_mm": {
+        "slot1_left": [
+          43.08,
+          43.3
+        ],
+        "slot1_right": [
+          45.3,
+          45.52
+        ],
+        "slot2_left": [
+          51.68,
+          51.9
+        ],
+        "slot2_right": [
+          53.9,
+          54.12
+        ]
+      },
+      "base_color": [
+        0.88,
+        0.68,
+        0.24
+      ],
+      "clearances": {
+        "min_clearance_to_memory_pcb_surface_at_t1_28_mm": 0.36,
+        "min_clearance_to_slot_inner_wall_mm": 0.08,
+        "neighbor_contact_gap_x_mm": 0.4
+      },
+      "features": [
+        {
+          "name": "DIMM_Contacts_Slot1",
+          "label": "DDR4 内存槽1 标准触点 288 pin（0.85 mm 节距）",
+          "in_root_group": true,
+          "visibility": true,
+          "base_color": [
+            0.878431,
+            0.678431,
+            0.239216
+          ],
+          "solids": 288,
+          "isValid": true,
+          "world_bbox": [
+            34.0,
+            43.08,
+            33.5,
+            156.0,
+            45.52,
+            37.8
+          ],
+          "world_bbox_expected": [
+            34.0,
+            43.08,
+            33.5,
+            156.0,
+            45.52,
+            37.8
+          ],
+          "world_bbox_ok": true
+        },
+        {
+          "name": "DIMM_Contacts_Slot2",
+          "label": "DDR4 内存槽2 标准触点 288 pin（0.85 mm 节距）",
+          "in_root_group": true,
+          "visibility": true,
+          "base_color": [
+            0.878431,
+            0.678431,
+            0.239216
+          ],
+          "solids": 288,
+          "isValid": true,
+          "world_bbox": [
+            34.0,
+            51.68,
+            33.5,
+            156.0,
+            54.12,
+            37.8
+          ],
+          "world_bbox_expected": [
+            34.0,
+            51.68,
+            33.5,
+            156.0,
+            54.12,
+            37.8
+          ],
+          "world_bbox_ok": true
+        }
+      ],
+      "p038_pcie_contacts": {
+        "solids_before": 440,
+        "solids_after": 164,
+        "removed_old_memory_contacts": 276,
+        "isValid": true,
+        "volume_before_mm3": 170.03088,
+        "volume_after_mm3": 99.1872,
+        "expected_kept_pcie_volume_mm3": 99.1872,
+        "overall_world_bbox_before_mm": [
+          28.5,
+          43.04,
+          32.6,
+          183.9,
+          148.65,
+          35.4
+        ],
+        "overall_world_bbox_after_mm": [
+          181.1,
+          65.59,
+          33.4,
+          183.9,
+          148.65,
+          35.4
+        ],
+        "pcie_only_world_bbox_before_mm": [
+          181.1,
+          65.59,
+          33.4,
+          183.9,
+          148.65,
+          35.4
+        ],
+        "pcie_only_world_bbox_preserved": true,
+        "bbox_note": "P038 overall bbox XMin/YMin/ZMin shrink because the 276 removed DIMM contacts occupied X~28.5/Y~43.04/Z~32.6; all 164 retained PCIe solids are unchanged in world position and their union bbox matches exactly.",
+        "pass": true
+      }
+    },
+    "reopen_verification": {
+      "root_group_count_before": 70,
+      "root_group_count_after": 72,
+      "all_original_features_present": true,
+      "new_features_present_in_root_group": true,
+      "checked_top_level_part_features": 72,
+      "part_features_outside_root_group": [],
+      "hidden_features_in_root_group": [],
+      "feature_check_failures": [],
+      "all_features_valid_nonempty_visible_with_basecolor": true
+    },
+    "internal_motherboard_overlap": {
+      "contacts_vs_P033_slot_plastic_mm3": 0.0,
+      "contacts_vs_P034_metal_shield_mm3": 0.0,
+      "nonzero_contacts_vs_other_motherboard_features_mm3": {
+        "Mainboard_X570_P035": 4.5408
+      },
+      "other_motherboard_overlap_details": {
+        "Mainboard_X570_P035": [
+          {
+            "xc_world": 93.725,
+            "contact_y": [
+              43.08,
+              43.3
+            ],
+            "obstacle_solid_idx": 3,
+            "vol_mm3": 0.4257,
+            "intersection_bbox": [
+              93.5,
+              43.08,
+              33.5,
+              93.95,
+              43.3,
+              37.8
+            ]
+          },
+          {
+            "xc_world": 93.725,
+            "contact_y": [
+              45.3,
+              45.52
+            ],
+            "obstacle_solid_idx": 3,
+            "vol_mm3": 0.4257,
+            "intersection_bbox": [
+              93.5,
+              45.3,
+              33.5,
+              93.95,
+              45.52,
+              37.8
+            ]
+          },
+          {
+            "xc_world": 94.575,
+            "contact_y": [
+              43.08,
+              43.3
+            ],
+            "obstacle_solid_idx": 3,
+            "vol_mm3": 0.4257,
+            "intersection_bbox": [
+              94.35,
+              43.08,
+              33.5,
+              94.8,
+              43.3,
+              37.8
+            ]
+          },
+          {
+            "xc_world": 94.575,
+            "contact_y": [
+              45.3,
+              45.52
+            ],
+            "obstacle_solid_idx": 3,
+            "vol_mm3": 0.4257,
+            "intersection_bbox": [
+              94.35,
+              45.3,
+              33.5,
+              94.8,
+              45.52,
+              37.8
+            ]
+          },
+          {
+            "xc_world": 95.425,
+            "contact_y": [
+              43.08,
+              43.3
+            ],
+            "obstacle_solid_idx": 3,
+            "vol_mm3": 0.2838,
+            "intersection_bbox": [
+              95.2,
+              43.08,
+              33.5,
+              95.5,
+              43.3,
+              37.8
+            ]
+          },
+          {
+            "xc_world": 95.425,
+            "contact_y": [
+              45.3,
+              45.52
+            ],
+            "obstacle_solid_idx": 3,
+            "vol_mm3": 0.2838,
+            "intersection_bbox": [
+              95.2,
+              45.3,
+              33.5,
+              95.5,
+              45.52,
+              37.8
+            ]
+          },
+          {
+            "xc_world": 93.725,
+            "contact_y": [
+              51.68,
+              51.9
+            ],
+            "obstacle_solid_idx": 1,
+            "vol_mm3": 0.4257,
+            "intersection_bbox": [
+              93.5,
+              51.68,
+              33.5,
+              93.95,
+              51.9,
+              37.8
+            ]
+          },
+          {
+            "xc_world": 93.725,
+            "contact_y": [
+              53.9,
+              54.12
+            ],
+            "obstacle_solid_idx": 1,
+            "vol_mm3": 0.4257,
+            "intersection_bbox": [
+              93.5,
+              53.9,
+              33.5,
+              93.95,
+              54.12,
+              37.8
+            ]
+          },
+          {
+            "xc_world": 94.575,
+            "contact_y": [
+              51.68,
+              51.9
+            ],
+            "obstacle_solid_idx": 1,
+            "vol_mm3": 0.4257,
+            "intersection_bbox": [
+              94.35,
+              51.68,
+              33.5,
+              94.8,
+              51.9,
+              37.8
+            ]
+          },
+          {
+            "xc_world": 94.575,
+            "contact_y": [
+              53.9,
+              54.12
+            ],
+            "obstacle_solid_idx": 1,
+            "vol_mm3": 0.4257,
+            "intersection_bbox": [
+              94.35,
+              53.9,
+              33.5,
+              94.8,
+              54.12,
+              37.8
+            ]
+          },
+          {
+            "xc_world": 95.425,
+            "contact_y": [
+              51.68,
+              51.9
+            ],
+            "obstacle_solid_idx": 1,
+            "vol_mm3": 0.2838,
+            "intersection_bbox": [
+              95.2,
+              51.68,
+              33.5,
+              95.5,
+              51.9,
+              37.8
+            ]
+          },
+          {
+            "xc_world": 95.425,
+            "contact_y": [
+              53.9,
+              54.12
+            ],
+            "obstacle_solid_idx": 1,
+            "vol_mm3": 0.2838,
+            "intersection_bbox": [
+              95.2,
+              53.9,
+              33.5,
+              95.5,
+              54.12,
+              37.8
+            ]
+          }
+        ]
+      },
+      "other_mb_note": "P035 (卡扣与防呆键) anti-insertion key sits inside the uniform-pitch contract grid; contract Xc[i]/Y/Z were kept strictly unchanged as required and P035 was left untouched. Prompt-required P033 and P034 overlaps are both 0.0, and WorldObstacles total_vol is 0.0.",
+      "p33_p34_pass": true
+    },
+    "world_obstacles_check": {
+      "ignore_keys": [
+        "Mainboard_X570",
+        "Memory_DDR4_Kit"
+      ],
+      "checked_components_shapes": [
+        "Mainboard_X570_P000",
+        "Mainboard_X570_P038",
+        "DIMM_Contacts_Slot1",
+        "DIMM_Contacts_Slot2"
+      ],
+      "total_solids_tested": 741,
+      "total_vol": 0.0,
+      "n_hit_pairs": 0,
+      "by_key": {},
+      "hits": []
+    }
+  }
+}

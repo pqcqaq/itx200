@@ -1,0 +1,100 @@
+{
+  "adopted_dimensions": {
+    "standard": "IS/IEC 60320-1:2001 (identical with IEC 60320-1:2001) STANDARD SHEET C14 (book page 58, PDF page 64); cross-checked with Fig. 9G (PDF page 94), Standard Sheet C13 (PDF page 63), and Fig. 9H GO gauge for appliance inlets to C14 (PDF page 95)",
+    "pin_width_along_v_mm": {"value": 4.0, "tolerance": "4 +/- 0.1 mm (Sheet C14 & Fig 9G)", "direction": "perpendicular to L-N line, toward earth pin direction (v); world X after -90 deg Y rotation"},
+    "pin_thickness_along_u_mm": {"value": 2.0, "tolerance": "2 +/- 0.05 mm (Sheet C14), 2 (0/-0.05) mm (Fig 9G)", "direction": "along L-N line (u); world Z after -90 deg Y rotation"},
+    "pin_parallelism": "all three blades are parallel flat blades, 4.0 mm long edge along v, 2.0 mm thickness along u; earth blade is parallel to L/N blades (not rotated 90 deg)",
+    "pin_tip": {"chamfer_axial_mm": 0.5, "tip_flat_u_x_v_mm": [1.0, 3.0], "note": "45 deg tip chamfer loft, tip flat thickness 1.0 mm satisfies Sheet C14 '1 max.' end-of-pin allowance"},
+    "ln_center_pitch_u_mm": {"value": 14.0, "tolerance": "14 +/- 0.2 mm", "positions_u": [-7.0, 7.0]},
+    "earth_offset_from_ln_line_v_mm": {"value": 4.0, "tolerance": "4 (+0.2/0) mm on Sheet C14 right view, C13 4 +/- 0.2 mm", "earth_u_mm": 0.0},
+    "shroud_inner_cavity_width_u_mm": {"value": 24.0, "tolerance": "24 (+0.5/0) mm (outline 3)"},
+    "shroud_inner_cavity_height_v_mm": {"value": 16.0, "tolerance": "16 (+0.5/0) mm (outline 3)"},
+    "inner_cavity_profile": {
+      "bottom_flat_v_off_from_ln_mm": -6.0,
+      "top_flat_v_off_from_ln_mm": 10.0,
+      "top_45deg_chamfers_on_earth_side": true,
+      "top_chamfer_angle_deg": {"value": 45.0, "tolerance": "45 deg (0/-3)"},
+      "top_chamfer_leg_mm": 5.0,
+      "top_flat_width_u_mm": 14.0,
+      "bottom_corner_radius_mm": {"value": 2.0, "limit": "R = 3 max."},
+      "chamfer_transition_fillet_r_mm": {"value": 1.0, "limit": "R = 2 max."}
+    },
+    "shroud_wall_thickness_mm": {"value": 2.0, "spec": "2 min. mm (rim land >= 1.5 mm at funnel)"},
+    "shroud_outer_cross_section_mm": {"along_u": 28.0, "along_v": 20.0, "note": "exact parallel offset of inner cavity profile by 2.0 mm wall thickness, concentric fillets"},
+    "cavity_depth_engagement_to_floor_mm": {"value": 17.0, "tolerance": "17 (0/-1) mm"},
+    "pin_lengths_from_cavity_floor_mm": {
+      "L": {"value": 12.0, "tolerance": "12 (+1/-0.5) mm", "tip_recess_below_front_rim_mm": 5.0},
+      "N": {"value": 12.0, "tolerance": "12 (+1/-0.5) mm", "tip_recess_below_front_rim_mm": 5.0},
+      "E": {"value": 15.0, "tolerance": "15 (+0.5/0) mm", "tip_recess_below_front_rim_mm": 2.0}
+    },
+    "mouth_entry_funnel": {"radial_mm": 0.5, "axial_mm": 0.7, "rim_wall_remaining_mm": 1.5}
+  },
+  "source_urls": [
+    "https://law.resource.org/pub/in/bis/S05/is.iec.60320.1.2001.pdf",
+    "https://webstore.iec.ch/en/publication/1451",
+    "https://www.interpower.com/drawings/83030100.pdf",
+    "https://www.interpower.com/drawings/83030800.pdf",
+    "https://www.interpower.com/docs/2100_eem_2004.pdf",
+    "https://www.kitguru.net/components/power-supplies/aris-bitziopoulos/corsair-rm850x-2018-psu-review/",
+    "https://www.techpowerup.com/review/seasonic-focus-gx-atx-3-0-850-w/",
+    "https://image.shanhu3d.com/images/101115501001/20260425/10428318_02_front.png"
+  ],
+  "local_reference_files": [
+    "references/iec_c14/is_iec_60320_1_2001_standard.pdf",
+    "references/iec_c14/iec60320_1_page64.png",
+    "references/iec_c14/c14_front_view_400dpi.png",
+    "references/iec_c14/c14_section_view_400dpi.png",
+    "references/iec_c14/c14_pin_details_400dpi.png",
+    "references/iec_c14/iec60320_1_page63.png",
+    "references/iec_c14/iec60320_1_page94.png",
+    "references/iec_c14/iec60320_1_page95.png",
+    "references/iec_c14/interpower_83030100_drawing.png",
+    "references/iec_c14/interpower_83030800_drawing.png",
+    "references/iec_c14/_c14_psu_kg_rot90ccw.png",
+    "references/iec_c14/_c14_psu_tpu_crop3.png",
+    "references/iec_c14/SOURCES.md"
+  ],
+  "sources_md_consistency_notes": {
+    "agreements": [
+      "L-N center pitch 14.0 mm; earth pin on perpendicular bisector of L-N at 4.0 mm perpendicular offset.",
+      "All three blades are parallel (earth blade long axis along v, NOT rotated 90 deg), matching Interpower face view and PSU photos.",
+      "Inner cavity 24 (u) x 16 (v) mm; wall thickness 2.0 mm -> outer shroud 28 (u) x 20 (v) mm; cavity depth 17 mm from engagement face to floor; pin tips recessed inside shroud mouth.",
+      "90 deg rotation about Y to fit case window 24.5 (X) x 31.5 (Z) mm: our outer shroud world span X [170.0, 190.0], Z [59.95, 87.95] and inner cavity world span X [172.0, 188.0], Z [61.95, 85.95] are IDENTICAL to SOURCES.md section 3 lines 51-53.",
+      "Blade world cross-section long side 4.0 mm along X and thickness along Z, matching SOURCES.md world axis assignment."
+    ],
+    "differences_and_rulings": [
+      {
+        "topic": "pin thickness (u direction)",
+        "sources_md_value": "1.8 mm (measured inner rectangle of Interpower pin icon: 1.79 mm)",
+        "adopted_value": "2.0 mm",
+        "ruling": "Per task rule '以 IEC 60320-1 C14/C13 图纸数值优先', official Standard Sheet C14 explicitly labels pin thickness '2 +/- 0,05' (two extension lines straddling L pin symmetrically, verified at native resolution on iec60320_1_page64.png) and Fig. 9G labels '2 (0/-0.05)'. Interpower inner icon line corresponds to front flat inside slightly rounded/chamfered blade edges; nominal blade thickness is 2.0 mm. Source: https://law.resource.org/pub/in/bis/S05/is.iec.60320.1.2001.pdf (page 58, PDF p.64) and Fig 9G (PDF p.94)."
+      },
+      {
+        "topic": "L/N pin length vs earth pin length",
+        "sources_md_value": "all 3 pins 15.0 mm from floor (2 mm recess), treating '12 (+1/-0.5)' as unrelated internal datum",
+        "adopted_value": "L/N = 12.0 mm from cavity floor (tips 5.0 mm recessed inside Y_front); E = 15.0 mm from floor (tip 2.0 mm recessed inside Y_front)",
+        "ruling": "Standard Sheet C14 section view explicitly shows three pins of TWO heights: middle earth pin tip reaches the y_px=392 horizontal line extension for '15 (+0.5/0)', outer L and N pins are visibly shorter with tips at the y_px=434.5 extension line for '12 (+1/-0.5)', floor at y_px=614 for '17 (0/-1)'. Verified by pixel wall-run scan and native-resolution visual crop of c14_section_view_400dpi.png. Physically required for IEC protective-earth first-mate/last-break (3 mm longer earth pin), and visible in real PSU photos (earth blade longer). Source: https://law.resource.org/pub/in/bis/S05/is.iec.60320.1.2001.pdf (Sheet C14 section view, PDF p.64)."
+      },
+      {
+        "topic": "earth pin side (X sign) / rotation angle",
+        "sources_md_value": "suggested final E at X=182.0, N/L at X=178.0 (u->+Z, v->+X), explicitly allowing E on -X side via overall rotation in line 60",
+        "adopted_value": "pure rotation -90 deg about world Y (no mirror): u->+Z, earth direction v->-X, w->+Y; L/N line at X=182.0 (Z=66.95, 80.95), E at X=178.0, Z=73.95",
+        "ruling": "Chosen so that standing behind the case looking at inlet (-Y view direction, screen up +Z, screen right -X) the socket is exactly the standard upright 品 (earth up, chamfers on earth side) rotated 90 deg clockwise: earth pin on screen-right (-X=178) and L/N stacked on screen-left (X=182), chamfered side of cavity on earth side (-X). Equivalent standard 品 layout allowed by SOURCES.md line 60."
+      },
+      {
+        "topic": "engagement face Y and outer bezel",
+        "sources_md_value": "suggested Y_lip = 199.6 recessed in case window, minimal/no outer flange",
+        "adopted_value": "Y_front = 200.5 mm (+0.5 mm proud of case outer face Y=200.0, within task 199.5~200.5 spec); thin flush bezel ring at Y in [200.10, 200.50] with X [167.4, 192.6], Z [58.70, 89.20], R2.0 corners fused into shroud body",
+        "ruling": "Matches task explicit allowance '护框口与机框外表面 Y=200.0 齐平或微凸出约 0.5~1 mm' and keeps bezel at Y>=200.10 (0.10 mm clear of Case_Frame outer surface 200.0, nothing protrudes past plane A-A 200.5). Bezel Z_max=89.20 stays 0.79 mm clear of P015 screw #2 bbox Z_min=89.991. Measured w.check and direct OCCT common both give 0.0 mm^3 overlap with Case_Frame and P015/P000."
+      }
+    ]
+  },
+  "rotation_description": "C14 标准品（地脚在上、L/N 平行竖扁脚在下、地脚侧两上角 45° 倒角）整体绕世界 Y 轴右手法则旋转 -90°（=270°，从机箱后方向 -Y 正看相当于顺时针旋转 90°）。旋转后插脚伸出方向 w -> +Y（朝机箱后方插 C13 线），L–N 连线方向 u -> +Z（两 L/N 脚沿世界 Z 上下排列，Z=66.95 与 80.95），地脚偏距方向 v -> -X（地脚位于 X=178.0，L/N 连线位于 X=182.0，偏距 4.0 mm）。从机箱后方向内看，地脚在画面右侧、两 L/N 扁脚在画面左侧上下排列，是标准品字顺时针旋转 90° 的形态；45° 导向倒角位于地脚所在的护框一侧。选择 90° 级旋转的原因：C14 护框外截面沿 u 为 28.0 mm、沿 v 为 20.0 mm，而机框窗仅 X 向宽 24.5 mm（0°/180° 摆放时 28.0 mm 宽必撞机框），旋转 ±90° 后 X 向占 20.0 mm、Z 向占 28.0 mm，可完全落入 24.5×31.5 mm 窗洞并留出 ≥1.75 mm 间隙；其中 -90° 与正放品字顺时针转 90° 的真品视觉方向一致。",
+  "pin_centers_world_mm": {
+    "L": {"axis_x_mm": 182.0, "axis_z_mm": 66.95, "y_from_floor_mm": 183.5, "tip_y_mm": 195.5, "cross_section_x_by_z_mm": [4.0, 2.0]},
+    "N": {"axis_x_mm": 182.0, "axis_z_mm": 80.95, "y_from_floor_mm": 183.5, "tip_y_mm": 195.5, "cross_section_x_by_z_mm": [4.0, 2.0]},
+    "E": {"axis_x_mm": 178.0, "axis_z_mm": 73.95, "y_from_floor_mm": 183.5, "tip_y_mm": 198.5, "cross_section_x_by_z_mm": [4.0, 2.0]}
+  },
+  "pin_labels_world": "X=182.0、Z=66.95 的扁脚记为 L，X=182.0、Z=80.95 的扁脚记为 N（L/N 两扁脚截面与长度完全全等，中心距 14.0 mm，电学 L/N 命名互换不改变模型几何）；X=178.0、Z=73.95 的脚为接地脚 E。",
+  "p000_cutout_note": "C14 腔底在 Y=183.5 mm（距护框口 Y=200.5 恰 17.0 mm），插脚从腔底伸出并穿过电源钢壳后壁（Y≈193.8..195.2），因此按任务许可在 P000 后壁切出与 C14 护框外轮廓平行外扩 0.25 mm 的安装通孔（Y 切削范围 193.0..196.0，仅切穿后壁）。开孔后 P000 保持 1 个 solid 且 isValid()==True，孔外其余 P000 钢壳尺寸、BaseColor、Placement 完全不变；P000 与全部新 C14 形状的 OCCT common 体积为 0。切孔外轮廓 bbox 约 X [169.75, 190.25]、Z [59.70, 88.20]，距 P000 风扇窗（X≤153.1）>16 mm、距右上 P015 螺钉过孔（Z≥91.4）>3.2 mm，钢壁桥接完整。"
+}

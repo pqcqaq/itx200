@@ -1,0 +1,261 @@
+{
+  "p000_orig_info": {
+    "orig_p000_shape_placement_base": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "orig_p000_shape_placement_angle": 0.0,
+    "orig_p000_placement_base": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "candidates": [
+    {
+      "x_c": 180.0,
+      "body_valid": true,
+      "body_solids": 1,
+      "body_bbox": [
+        166.0,
+        174.0,
+        63.95,
+        194.0,
+        195.1,
+        83.95
+      ],
+      "body_vol": 4765.916326386686,
+      "blades_bbox": {
+        "N": [
+          172.0,
+          178.1,
+          69.95,
+          174.0,
+          190.1,
+          73.95
+        ],
+        "L": [
+          186.0,
+          178.1,
+          69.95,
+          188.0,
+          190.1,
+          73.95
+        ],
+        "E": [
+          179.0,
+          178.1,
+          73.95,
+          181.0,
+          193.1,
+          77.95
+        ]
+      },
+      "blades_vol": {
+        "N": 94.66666666666664,
+        "L": 94.66666666666664,
+        "E": 118.66666666666664
+      },
+      "p000_new_valid": true,
+      "p000_new_solids": 1,
+      "p000_new_bbox": [
+        112.0,
+        45.2,
+        56.5,
+        193.5,
+        195.2,
+        97.0
+      ],
+      "p000_new_vol": 50223.62657947031,
+      "p000_removed_vol": 1118.8316190371843,
+      "mount_cut_placement_base": [
+        180.0,
+        0.0,
+        71.95
+      ],
+      "p000_new_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_ymax": 195.1,
+      "internal_overlap_vol": 0.0,
+      "blade_body_dist": {
+        "N": 0.0,
+        "L": 0.0,
+        "E": 0.0
+      },
+      "direct_case_frame_vol": 0.0,
+      "case_frame_hits_detail": [],
+      "direct_p000_vol": 0.0,
+      "w_check_total_vol": 0.0,
+      "w_check_by_key": {},
+      "w_check_hits_top": [],
+      "pass": true
+    },
+    {
+      "x_c": 179.7,
+      "body_valid": true,
+      "body_solids": 1,
+      "body_bbox": [
+        165.7,
+        174.0,
+        63.95,
+        193.7,
+        195.1,
+        83.95
+      ],
+      "body_vol": 4765.916326386682,
+      "blades_bbox": {
+        "N": [
+          171.7,
+          178.1,
+          69.95,
+          173.7,
+          190.1,
+          73.95
+        ],
+        "L": [
+          185.7,
+          178.1,
+          69.95,
+          187.7,
+          190.1,
+          73.95
+        ],
+        "E": [
+          178.7,
+          178.1,
+          73.95,
+          180.7,
+          193.1,
+          77.95
+        ]
+      },
+      "blades_vol": {
+        "N": 94.66666666666666,
+        "L": 94.66666666666666,
+        "E": 118.66666666666667
+      },
+      "p000_new_valid": true,
+      "p000_new_solids": 1,
+      "p000_new_bbox": [
+        112.0,
+        45.2,
+        56.5,
+        193.5,
+        195.2,
+        97.0
+      ],
+      "p000_new_vol": 50235.00695805087,
+      "p000_removed_vol": 1107.4512404566194,
+      "mount_cut_placement_base": [
+        179.7,
+        0.0,
+        71.95
+      ],
+      "p000_new_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_ymax": 195.1,
+      "internal_overlap_vol": 0.0,
+      "blade_body_dist": {
+        "N": 0.0,
+        "L": 0.0,
+        "E": 0.0
+      },
+      "direct_case_frame_vol": 0.0,
+      "case_frame_hits_detail": [],
+      "direct_p000_vol": 0.0,
+      "w_check_total_vol": 0.0,
+      "w_check_by_key": {},
+      "w_check_hits_top": [],
+      "pass": true
+    },
+    {
+      "x_c": 179.5,
+      "body_valid": true,
+      "body_solids": 1,
+      "body_bbox": [
+        165.5,
+        174.0,
+        63.95,
+        193.5,
+        195.1,
+        83.95
+      ],
+      "body_vol": 4765.916326386686,
+      "blades_bbox": {
+        "N": [
+          171.5,
+          178.1,
+          69.95,
+          173.5,
+          190.1,
+          73.95
+        ],
+        "L": [
+          185.5,
+          178.1,
+          69.95,
+          187.5,
+          190.1,
+          73.95
+        ],
+        "E": [
+          178.5,
+          178.1,
+          73.95,
+          180.5,
+          193.1,
+          77.95
+        ]
+      },
+      "blades_vol": {
+        "N": 94.66666666666664,
+        "L": 94.66666666666664,
+        "E": 118.66666666666664
+      },
+      "p000_new_valid": true,
+      "p000_new_solids": 1,
+      "p000_new_bbox": [
+        112.0,
+        45.2,
+        56.5,
+        193.5,
+        195.2,
+        97.0
+      ],
+      "p000_new_vol": 50244.76837155665,
+      "p000_removed_vol": 1097.6898269508383,
+      "mount_cut_placement_base": [
+        179.5,
+        0.0,
+        71.95
+      ],
+      "p000_new_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_ymax": 195.1,
+      "internal_overlap_vol": 0.0,
+      "blade_body_dist": {
+        "N": 0.0,
+        "L": 0.0,
+        "E": 0.0
+      },
+      "direct_case_frame_vol": 0.0,
+      "case_frame_hits_detail": [],
+      "direct_p000_vol": 0.0,
+      "w_check_total_vol": 0.0,
+      "w_check_by_key": {},
+      "w_check_hits_top": [],
+      "pass": true
+    }
+  ],
+  "chosen_x_c": 180.0
+}

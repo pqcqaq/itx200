@@ -1,0 +1,378 @@
+{
+  "link_count": 18,
+  "broken_links": [],
+  "empty_shapes": [],
+  "links": [
+    {
+      "key": "Case_Frame",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 1,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        -0.0,
+        -0.0,
+        0.0,
+        200.0,
+        205.5,
+        100.0
+      ]
+    },
+    {
+      "key": "Mainboard_X570",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 2574,
+      "placement_base": [
+        20.5,
+        23.9,
+        43.4
+      ],
+      "bbox": [
+        20.5,
+        23.5,
+        13.6,
+        190.5,
+        193.9,
+        50.0
+      ]
+    },
+    {
+      "key": "Board_Backplate_Armor",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 39,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        21.3,
+        24.7,
+        45.0,
+        189.9,
+        193.1,
+        48.72
+      ]
+    },
+    {
+      "key": "CPU_Ryzen5800X",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 1449,
+      "placement_base": [
+        79.7,
+        107.7,
+        36.9
+      ],
+      "bbox": [
+        59.7,
+        87.7,
+        34.6,
+        99.7,
+        127.7,
+        39.05
+      ]
+    },
+    {
+      "key": "CPU_Cooler_IS53XT",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 119,
+      "placement_base": [
+        79.7,
+        107.7,
+        34.6
+      ],
+      "bbox": [
+        32.7,
+        60.7,
+        -18.4,
+        126.7,
+        154.7,
+        34.6
+      ]
+    },
+    {
+      "key": "Memory_DDR4_Kit",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 1126,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        28.33,
+        40.7,
+        4.5,
+        161.68,
+        56.5,
+        38.54
+      ]
+    },
+    {
+      "key": "RearIO_Shield_Ports",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 207,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        19.0,
+        178.9,
+        6.3,
+        175.5,
+        207.3,
+        48.5
+      ]
+    },
+    {
+      "key": "VRM_Heatsink_Armor",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 13,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        28.5,
+        155.8,
+        6.52,
+        170.0,
+        198.0,
+        38.0
+      ]
+    },
+    {
+      "key": "Chipset_PCH_Cooling",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 77,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        137.7,
+        62.3,
+        21.45,
+        175.7,
+        153.9,
+        41.3
+      ]
+    },
+    {
+      "key": "Case_Fans_Noctua_8015",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 12,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        -1.8,
+        17.92,
+        13.42,
+        20.37,
+        182.08,
+        96.58
+      ]
+    },
+    {
+      "key": "Front_USB_Ports",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 44,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        168.75,
+        0.4,
+        6.7,
+        192.25,
+        31.6,
+        35.3
+      ]
+    },
+    {
+      "key": "Front_USB_Fasteners",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 8,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        171.5,
+        4.9,
+        7.5,
+        189.5,
+        18.0,
+        34.5
+      ]
+    },
+    {
+      "key": "Power_Button_Switch",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 8,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        149.0,
+        -1.0,
+        12.92,
+        163.0,
+        19.6,
+        29.08
+      ]
+    },
+    {
+      "key": "Front_Panel_Leads",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 13,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        91.09,
+        17.01,
+        0.51,
+        189.5,
+        48.72,
+        41.05
+      ]
+    },
+    {
+      "key": "GPU_Gigabyte_4060LP",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 436,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        42.0,
+        13.0,
+        56.66,
+        111.0,
+        199.62,
+        97.34
+      ]
+    },
+    {
+      "key": "PCIe_Riser_Assembly",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 113,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        23.5,
+        57.65,
+        22.84,
+        195.16,
+        177.5,
+        63.85
+      ]
+    },
+    {
+      "key": "PSU_FLEX_500W",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 178,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        112.0,
+        45.0,
+        56.5,
+        194.0,
+        202.09,
+        97.28
+      ]
+    },
+    {
+      "key": "PSU_Power_Cables",
+      "visible": false,
+      "has_shape": true,
+      "nsolids": 135,
+      "placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        21.2,
+        4.99,
+        4.73,
+        166.62,
+        188.8,
+        81.6
+      ]
+    }
+  ],
+  "open_docs_after_reopen": [
+    "Board_Backplate_Armor",
+    "CPU_Cooler_IS53XT",
+    "CPU_Ryzen5800X",
+    "Case_Fans_Noctua_8015",
+    "Case_Frame",
+    "Chipset_PCH_Cooling",
+    "Front_Panel_Leads",
+    "Front_USB_Fasteners",
+    "Front_USB_Ports",
+    "GPU_Gigabyte_4060LP",
+    "ITX200_MASTER_ASSEMBLY",
+    "Mainboard_X570",
+    "Memory_DDR4_Kit",
+    "PCIe_Riser_Assembly",
+    "PSU_FLEX_500W",
+    "PSU_Power_Cables",
+    "Power_Button_Switch",
+    "RearIO_Shield_Ports",
+    "VRM_Heatsink_Armor"
+  ],
+  "overall_bbox": [
+    -1.8,
+    -1.0,
+    -18.4,
+    200.0,
+    207.3,
+    100.0
+  ]
+}

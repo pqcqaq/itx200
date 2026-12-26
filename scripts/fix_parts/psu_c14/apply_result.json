@@ -1,0 +1,115 @@
+{
+  "saved": true,
+  "fcstd": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\PSU_FLEX_500W.FCStd",
+  "removed": [
+    "PSU_FLEX_500W_P003",
+    "PSU_FLEX_500W_P004"
+  ],
+  "new_features": [
+    "IEC_C14_Shroud_Body",
+    "IEC_C14_Blades_3"
+  ],
+  "pre": {
+    "body_valid": true,
+    "body_solids": 1,
+    "blades_solids": 3,
+    "blades_valid": true,
+    "p000_new_valid": true,
+    "p000_new_solids": 1,
+    "p000_old_vol": 51342.45819850749,
+    "p000_new_vol": 50592.518586217455,
+    "w_check_total_vol": 0.0,
+    "w_check_by_key": {},
+    "internal_overlap_vol": 0.0
+  },
+  "post_checks": {
+    "removed_absent_in_doc": true,
+    "removed_absent_in_group": true,
+    "new_in_group": true,
+    "group_feature_count": 17,
+    "p000_valid_1solid": true,
+    "post_w_total_vol": 0.0
+  },
+  "post_w_check": {
+    "total_vol": 0.0,
+    "n_hit_pairs": 0,
+    "by_key": {},
+    "hits": []
+  },
+  "model_info": {
+    "pin_centers_world": {
+      "L": [
+        182.0,
+        189.5,
+        66.95
+      ],
+      "N": [
+        182.0,
+        189.5,
+        80.95
+      ],
+      "E": [
+        178.0,
+        191.0,
+        73.95
+      ]
+    },
+    "pin_tips_y": {
+      "L": 195.5,
+      "N": 195.5,
+      "E": 198.5
+    },
+    "y_floor": 183.5,
+    "y_front": 200.5,
+    "params": {
+      "source_sheet": "IS/IEC 60320-1:2001 STANDARD SHEET C14 (page 58, PDF page 64), Fig. 9H GO gauge (page 89, PDF page 95)",
+      "pin_width_v": 4.0,
+      "pin_thickness_u": 2.0,
+      "pin_thickness_tol": "+/-0.05",
+      "pin_width_tol": "+/-0.1",
+      "ln_pitch_u": 14.0,
+      "ln_pitch_tol": "+/-0.2",
+      "earth_offset_v": 4.0,
+      "earth_offset_tol": "+0.2/0",
+      "cavity_width_u": 24.0,
+      "cavity_width_tol": "+0.5/0",
+      "cavity_height_v": 16.0,
+      "cavity_height_tol": "+0.5/0",
+      "cavity_depth_from_front": 17.0,
+      "cavity_depth_tol": "-1/0",
+      "ln_pin_length_from_floor": 12.0,
+      "ln_pin_length_tol": "+1/-0.5",
+      "earth_pin_length_from_floor": 15.0,
+      "earth_pin_length_tol": "+0.5/0",
+      "top_chamfer_angle_deg": 45.0,
+      "top_chamfer_leg": 5.0,
+      "cavity_bottom_fillet_r": 2.0,
+      "cavity_chamfer_fillet_r": 1.0,
+      "shroud_wall_thickness": 2.0,
+      "tip_chamfer_axial": 0.5,
+      "tip_chamfer_flat_thickness": 1.0,
+      "funnel_radial": 0.5,
+      "funnel_axial": 0.7,
+      "y_front": 200.5,
+      "body_back_y": 178.5,
+      "mount_hole_clearance": 0.25,
+      "bezel_outer_x": [
+        167.4,
+        192.6
+      ],
+      "bezel_outer_z": [
+        58.7,
+        89.2
+      ],
+      "bezel_y": [
+        200.1,
+        200.5
+      ],
+      "bezel_fillet_r": 2.0,
+      "bezel_inner_wall_offset_t": 1.4,
+      "rotation_y_deg": -90.0,
+      "ln_midpoint_world_x": 182.0,
+      "cavity_u_mid_world_z": 73.95
+    }
+  }
+}

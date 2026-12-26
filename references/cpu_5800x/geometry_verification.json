@@ -1,0 +1,156 @@
+{
+  "tool": "freecadcmd headless",
+  "checks": {
+    "shapes_valid": {
+      "pass": true,
+      "detail": {
+        "substrate_vol_mm3": 1919.96,
+        "ihs_vol_mm3": 4144.22
+      }
+    },
+    "all_4_substrate_corners_square_90deg_no_big_chamfer": {
+      "pass": true,
+      "detail": {
+        "TR(+19.85,+19.85)": true,
+        "TL(-19.85,+19.85)": true,
+        "BL(-19.85,-19.85)": true,
+        "BR(+19.85,-19.85)": true
+      }
+    },
+    "bare_package_height_in_4p0_to_4p3_range": {
+      "pass": true,
+      "detail": {
+        "substrate_thickness": 1.2,
+        "ihs_height_above_substrate_top": 2.93,
+        "bare_package_height_substrate_bottom_to_ihs_top": 4.13,
+        "pin_protrusion_below_substrate_bottom": 1.95,
+        "total_height_including_pins": 6.08,
+        "ihs_footprint_mm": 37.8,
+        "green_margin_per_side_marginal_min": 1.1
+      }
+    },
+    "total_height_with_pins_in_5p9_to_6p3_range": {
+      "pass": true,
+      "detail": {
+        "substrate_thickness": 1.2,
+        "ihs_height_above_substrate_top": 2.93,
+        "bare_package_height_substrate_bottom_to_ihs_top": 4.13,
+        "pin_protrusion_below_substrate_bottom": 1.95,
+        "total_height_including_pins": 6.08,
+        "ihs_footprint_mm": 37.8,
+        "green_margin_per_side_marginal_min": 1.1
+      }
+    },
+    "ihs_inside_substrate_with_margin": {
+      "pass": true,
+      "detail": {
+        "margin_mm": 1.1000000000000014,
+        "overlap_vol": 0.0,
+        "contact_dist": 2.220446049250313e-16
+      }
+    },
+    "pin_pitch_1mm_and_38mm_span_and_1mm_edge_margin": {
+      "pass": true,
+      "detail": {
+        "grid_positions_per_axis": 39,
+        "pitch_mm": 1.0,
+        "pin_field_span_mm": 38.0,
+        "outer_pin_center_margin_to_substrate_edge_mm": 1.0,
+        "nominal_pin_count_total": 1331
+      }
+    },
+    "gold_triangle_right_iso_2mm_inside_substrate_with_0p5mm_margins": {
+      "pass": true,
+      "detail": {
+        "legs_mm": 2.0,
+        "hypotenuse_mm": 2.8284,
+        "area_mm2": 2.0,
+        "right_angle_vertex_xy_mm": [
+          19.5,
+          -19.5
+        ],
+        "margin_to_right_edge_mm": 0.5,
+        "margin_to_bottom_edge_mm": 0.5,
+        "volume_outside_substrate_mm3": 0.0
+      }
+    },
+    "pins_stay_above_motherboard_pcb_in_socket": {
+      "pass": true,
+      "detail": {
+        "foxconn_socket_seating_plane_above_mb_pcb_mm": [
+          2.6999999999999997,
+          3.1
+        ],
+        "pin_tip_z_mm": -1.95,
+        "pin_tip_height_above_motherboard_pcb_mm": 0.95,
+        "ihs_top_height_above_motherboard_pcb_nominal_mm": 7.03,
+        "ihs_top_height_above_motherboard_pcb_estimated_range_mm": [
+          6.8,
+          7.3
+        ]
+      }
+    }
+  },
+  "numbers": {
+    "substrate_near_corner_points_inside": {
+      "TR(+19.85,+19.85)": true,
+      "TL(-19.85,+19.85)": true,
+      "BL(-19.85,-19.85)": true,
+      "BR(+19.85,-19.85)": true
+    },
+    "height_stack_mm": {
+      "substrate_thickness": 1.2,
+      "ihs_height_above_substrate_top": 2.93,
+      "bare_package_height_substrate_bottom_to_ihs_top": 4.13,
+      "pin_protrusion_below_substrate_bottom": 1.95,
+      "total_height_including_pins": 6.08,
+      "ihs_footprint_mm": 37.8,
+      "green_margin_per_side_marginal_min": 1.1
+    },
+    "pin_grid_mm": {
+      "grid_positions_per_axis": 39,
+      "pitch_mm": 1.0,
+      "pin_field_span_mm": 38.0,
+      "outer_pin_center_margin_to_substrate_edge_mm": 1.0,
+      "nominal_pin_count_total": 1331
+    },
+    "back_pin1_gold_triangle": {
+      "legs_mm": 2.0,
+      "hypotenuse_mm": 2.8284,
+      "area_mm2": 2.0,
+      "right_angle_vertex_xy_mm": [
+        19.5,
+        -19.5
+      ],
+      "margin_to_right_edge_mm": 0.5,
+      "margin_to_bottom_edge_mm": 0.5,
+      "volume_outside_substrate_mm3": 0.0
+    },
+    "socket_seating_cross_check_mm": {
+      "foxconn_socket_seating_plane_above_mb_pcb_mm": [
+        2.6999999999999997,
+        3.1
+      ],
+      "pin_tip_z_mm": -1.95,
+      "pin_tip_height_above_motherboard_pcb_mm": 0.95,
+      "ihs_top_height_above_motherboard_pcb_nominal_mm": 7.03,
+      "ihs_top_height_above_motherboard_pcb_estimated_range_mm": [
+        6.8,
+        7.3
+      ]
+    },
+    "exposed_smd_caps": {
+      "front_outside_ihs_count": 0,
+      "back_count": 0,
+      "note": "SMD capacitors are under IHS around CCD/IOD dies (delidded view only), not exposed on exterior substrate or back",
+      "under_ihs_cap_footprint_incl_solder_ends_mm": [
+        1.9,
+        1.0
+      ],
+      "under_ihs_cap_estimated_package": "mainly 0603 (1.6x0.8 mm body) with some smaller 0402 (1.0x0.5 mm), pitch ~2.7 mm"
+    }
+  },
+  "ok": true,
+  "summary_pass": 8,
+  "summary_total": 8
+}

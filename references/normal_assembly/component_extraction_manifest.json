@@ -1,0 +1,949 @@
+{
+  "components": [
+    {
+      "key": "Case_Frame",
+      "label": "机箱一体框架 200×200×100",
+      "file": "Case_Frame.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Case_Frame.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 1,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "Mainboard_X570",
+      "label": "主板 X570 I AORUS PRO WIFI（含 AM4/内存槽/PCIe 槽）",
+      "file": "Mainboard_X570.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Mainboard_X570.FCStd",
+      "datum_translation": [
+        20.5,
+        23.9,
+        43.4
+      ],
+      "translation": [
+        20.5,
+        23.9,
+        43.4
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 70,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "Board_Backplate_Armor",
+      "label": "主板背板与背面护板装甲",
+      "file": "Board_Backplate_Armor.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Board_Backplate_Armor.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 5,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "CPU_Ryzen5800X",
+      "label": "AMD Ryzen 7 5800X 处理器",
+      "file": "CPU_Ryzen5800X.FCStd",
+      "relative_file_from_master": "../components/verified_parts/CPU_Ryzen5800X.FCStd",
+      "datum_translation": [
+        79.7,
+        107.7,
+        36.9
+      ],
+      "translation": [
+        79.7,
+        107.7,
+        36.9
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 2,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "CPU_Cooler_IS53XT",
+      "label": "ID-COOLING IS-53-XT BLACK CPU 散热器（冷头贴 IHS）",
+      "file": "CPU_Cooler_IS53XT.FCStd",
+      "relative_file_from_master": "../components/verified_parts/CPU_Cooler_IS53XT.FCStd",
+      "datum_translation": [
+        79.7,
+        107.7,
+        34.6
+      ],
+      "translation": [
+        79.7,
+        107.7,
+        34.6
+      ],
+      "rotation_q": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_features": 109,
+      "internal_pair_overlaps_gt1mm3": [
+        [
+          "FanMainFrame",
+          "FanFlangeBottom",
+          1092.0
+        ],
+        [
+          "FanMainFrame",
+          "FanFlangeTop",
+          1092.0
+        ],
+        [
+          "FanMainFrame",
+          "CornerPad1",
+          92.93
+        ],
+        [
+          "FanMainFrame",
+          "FanScrew1",
+          11.85
+        ],
+        [
+          "FanMainFrame",
+          "CornerPad2",
+          92.93
+        ],
+        [
+          "FanMainFrame",
+          "FanScrew2",
+          11.85
+        ],
+        [
+          "FanMainFrame",
+          "CornerPad3",
+          92.93
+        ],
+        [
+          "FanMainFrame",
+          "FanScrew3",
+          11.85
+        ],
+        [
+          "FanMainFrame",
+          "CornerPad4",
+          92.93
+        ],
+        [
+          "FanMainFrame",
+          "FanScrew4",
+          11.85
+        ],
+        [
+          "FanFlangeTop",
+          "FanScrew1",
+          3.23
+        ],
+        [
+          "FanFlangeTop",
+          "FanScrew2",
+          3.23
+        ],
+        [
+          "FanFlangeTop",
+          "FanScrew3",
+          3.23
+        ],
+        [
+          "FanFlangeTop",
+          "FanScrew4",
+          3.23
+        ],
+        [
+          "StatorArm1",
+          "FanMotor",
+          6.0
+        ],
+        [
+          "StatorArm2",
+          "FanMotor",
+          6.0
+        ],
+        [
+          "StatorArm3",
+          "FanMotor",
+          6.0
+        ],
+        [
+          "StatorArm4",
+          "FanMotor",
+          6.0
+        ],
+        [
+          "FanMotor",
+          "RotorHub",
+          2748.89
+        ],
+        [
+          "RotorHub",
+          "SweptBlade1",
+          4.47
+        ],
+        [
+          "RotorHub",
+          "SweptBlade2",
+          4.47
+        ],
+        [
+          "RotorHub",
+          "SweptBlade3",
+          4.47
+        ],
+        [
+          "RotorHub",
+          "SweptBlade4",
+          4.47
+        ],
+        [
+          "RotorHub",
+          "SweptBlade5",
+          4.47
+        ],
+        [
+          "RotorHub",
+          "SweptBlade6",
+          4.47
+        ],
+        [
+          "RotorHub",
+          "SweptBlade7",
+          4.47
+        ],
+        [
+          "HubCap",
+          "HubRim",
+          1.81
+        ],
+        [
+          "Fin01",
+          "WrapLeft",
+          1.48
+        ],
+        [
+          "Fin02",
+          "Heatpipe02",
+          3.83
+        ],
+        [
+          "Fin02",
+          "Heatpipe04",
+          3.83
+        ],
+        [
+          "Fin03",
+          "Heatpipe02",
+          15.93
+        ],
+        [
+          "Fin03",
+          "Heatpipe04",
+          15.93
+        ],
+        [
+          "Fin04",
+          "WrapLeft",
+          1.48
+        ],
+        [
+          "Fin04",
+          "Heatpipe02",
+          19.31
+        ],
+        [
+          "Fin04",
+          "Heatpipe04",
+          19.31
+        ],
+        [
+          "Fin05",
+          "WrapLeft",
+          1.48
+        ],
+        [
+          "Fin05",
+          "Heatpipe02",
+          16.55
+        ],
+        [
+          "Fin05",
+          "Heatpipe04",
+          16.55
+        ],
+        [
+          "Fin06",
+          "Heatpipe02",
+          5.7
+        ],
+        [
+          "Fin06",
+          "Heatpipe04",
+          5.7
+        ],
+        [
+          "Fin07",
+          "Heatpipe02",
+          2.18
+        ],
+        [
+          "Fin07",
+          "Heatpipe04",
+          2.18
+        ],
+        [
+          "Fin18",
+          "UpperBaseSaddle",
+          4.63
+        ],
+        [
+          "Fin19",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin20",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin21",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin22",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin23",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin24",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin25",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin25",
+          "PressureBracketLeft",
+          4.68
+        ],
+        [
+          "Fin25",
+          "PressureBracketRight",
+          4.68
+        ],
+        [
+          "Fin26",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin26",
+          "PressureBracketLeft",
+          4.68
+        ],
+        [
+          "Fin26",
+          "PressureBracketRight",
+          4.68
+        ],
+        [
+          "Fin27",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin27",
+          "PressureBracketLeft",
+          4.68
+        ],
+        [
+          "Fin27",
+          "PressureBracketRight",
+          4.68
+        ],
+        [
+          "Fin28",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin28",
+          "PressureBracketLeft",
+          4.68
+        ],
+        [
+          "Fin28",
+          "PressureBracketRight",
+          4.68
+        ],
+        [
+          "Fin29",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin29",
+          "PressureBracketLeft",
+          4.68
+        ],
+        [
+          "Fin29",
+          "PressureBracketRight",
+          4.68
+        ],
+        [
+          "Fin30",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin30",
+          "PressureBracketLeft",
+          4.68
+        ],
+        [
+          "Fin30",
+          "PressureBracketRight",
+          4.68
+        ],
+        [
+          "Fin31",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin31",
+          "PressureBracketLeft",
+          4.68
+        ],
+        [
+          "Fin31",
+          "PressureBracketRight",
+          4.68
+        ],
+        [
+          "Fin32",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin33",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin34",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin35",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin36",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin37",
+          "UpperBaseSaddle",
+          4.64
+        ],
+        [
+          "Fin38",
+          "UpperBaseSaddle",
+          4.63
+        ],
+        [
+          "Fin49",
+          "Heatpipe01",
+          2.18
+        ],
+        [
+          "Fin49",
+          "Heatpipe03",
+          2.18
+        ],
+        [
+          "Fin50",
+          "Heatpipe01",
+          5.7
+        ],
+        [
+          "Fin50",
+          "Heatpipe03",
+          5.7
+        ],
+        [
+          "Fin51",
+          "WrapRight",
+          1.48
+        ],
+        [
+          "Fin51",
+          "Heatpipe01",
+          16.55
+        ],
+        [
+          "Fin51",
+          "Heatpipe03",
+          16.55
+        ],
+        [
+          "Fin52",
+          "WrapRight",
+          1.38
+        ],
+        [
+          "Fin52",
+          "Heatpipe01",
+          19.31
+        ],
+        [
+          "Fin52",
+          "Heatpipe03",
+          19.31
+        ],
+        [
+          "Fin53",
+          "Heatpipe01",
+          15.93
+        ],
+        [
+          "Fin53",
+          "Heatpipe03",
+          15.93
+        ],
+        [
+          "Fin54",
+          "Heatpipe01",
+          3.83
+        ],
+        [
+          "Fin54",
+          "Heatpipe03",
+          3.83
+        ],
+        [
+          "Fin55",
+          "WrapRight",
+          1.48
+        ],
+        [
+          "Heatpipe01",
+          "HeatpipeSeals01",
+          104.29
+        ],
+        [
+          "Heatpipe01",
+          "CopperColdPlate",
+          19.03
+        ],
+        [
+          "Heatpipe02",
+          "HeatpipeSeals02",
+          104.29
+        ],
+        [
+          "Heatpipe02",
+          "CopperColdPlate",
+          19.03
+        ],
+        [
+          "Heatpipe03",
+          "HeatpipeSeals03",
+          104.29
+        ],
+        [
+          "Heatpipe03",
+          "CopperColdPlate",
+          19.03
+        ],
+        [
+          "Heatpipe04",
+          "HeatpipeSeals04",
+          104.29
+        ],
+        [
+          "Heatpipe04",
+          "CopperColdPlate",
+          19.03
+        ],
+        [
+          "CopperColdPlate",
+          "ContactFinish",
+          339.24
+        ],
+        [
+          "CopperColdPlate",
+          "BaseScrew1",
+          7.27
+        ],
+        [
+          "CopperColdPlate",
+          "BaseScrew2",
+          7.27
+        ],
+        [
+          "CopperColdPlate",
+          "BaseScrew3",
+          7.27
+        ],
+        [
+          "CopperColdPlate",
+          "BaseScrew4",
+          7.27
+        ],
+        [
+          "CompressionSpringLeft",
+          "SpringWasherLeft",
+          2.02
+        ],
+        [
+          "CompressionSpringRight",
+          "SpringWasherRight",
+          2.02
+        ]
+      ]
+    },
+    {
+      "key": "Memory_DDR4_Kit",
+      "label": "DDR4 双通道内存（插接于原生内存槽）",
+      "file": "Memory_DDR4_Kit.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Memory_DDR4_Kit.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 4,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "RearIO_Shield_Ports",
+      "label": "后置 I/O 接口组与一体挡板",
+      "file": "RearIO_Shield_Ports.FCStd",
+      "relative_file_from_master": "../components/verified_parts/RearIO_Shield_Ports.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 17,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "VRM_Heatsink_Armor",
+      "label": "主板供电散热装甲",
+      "file": "VRM_Heatsink_Armor.FCStd",
+      "relative_file_from_master": "../components/verified_parts/VRM_Heatsink_Armor.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 6,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "Chipset_PCH_Cooling",
+      "label": "X570 芯片组散热底座/装甲/风扇",
+      "file": "Chipset_PCH_Cooling.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Chipset_PCH_Cooling.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 13,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "Case_Fans_Noctua_8015",
+      "label": "机箱双 80×15 猫扇风扇（NF-A8 派生 15mm 薄扇）",
+      "file": "Case_Fans_Noctua_8015.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Case_Fans_Noctua_8015.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 8,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "Front_USB_Ports",
+      "label": "前置双 USB-A 接口（法兰避让安装柱）",
+      "file": "Front_USB_Ports.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Front_USB_Ports.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 12,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "Front_USB_Fasteners",
+      "label": "前置 USB 耳板热熔螺母与紧固螺钉",
+      "file": "Front_USB_Fasteners.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Front_USB_Fasteners.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 2,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "Power_Button_Switch",
+      "label": "前置 Ø12 电源按键开关（穿前板圆孔）",
+      "file": "Power_Button_Switch.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Power_Button_Switch.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 7,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "Front_Panel_Leads",
+      "label": "前置 USB / F_PANEL 插头与面板连接线",
+      "file": "Front_Panel_Leads.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Front_Panel_Leads.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 12,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "GPU_Gigabyte_4060LP",
+      "label": "技嘉 RTX 4060 LP 半高三风扇显卡（含金手指）",
+      "file": "GPU_Gigabyte_4060LP.FCStd",
+      "relative_file_from_master": "../components/verified_parts/GPU_Gigabyte_4060LP.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 21,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "PCIe_Riser_Assembly",
+      "label": "PCIe 4.0 转接组件（主板公头+软排线+显卡母座）",
+      "file": "PCIe_Riser_Assembly.FCStd",
+      "relative_file_from_master": "../components/verified_parts/PCIe_Riser_Assembly.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 3,
+      "internal_pair_overlaps_gt1mm3": []
+    },
+    {
+      "key": "PSU_FLEX_500W",
+      "label": "FLEX-ATX 500W 电源本体（后窗风扇/IEC 对位）",
+      "file": "PSU_FLEX_500W.FCStd",
+      "relative_file_from_master": "../components/verified_parts/PSU_FLEX_500W.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 17,
+      "internal_pair_overlaps_gt1mm3": []
+    }
+  ],
+  "notes": []
+}

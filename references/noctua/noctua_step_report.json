@@ -1,0 +1,1997 @@
+{
+  "source_step_file": "Noctua_NF-A8_PWM_official.step",
+  "source_step_size_bytes": 3006013,
+  "freecad_version": [
+    "26",
+    "3",
+    "0",
+    "20261203 (Git shallow)",
+    "Unknown",
+    "2026/12/03 15:07:02",
+    "(HEAD detached at bdfd04f95)",
+    "bdfd04f951df2520c80ef7229a83e37b1d89d4a2"
+  ],
+  "objects_summary": {
+    "total_part_feature_objects": 12,
+    "app_part_containers": [
+      {
+        "Name": "NF_A8_impeller_public",
+        "Label": "NF-A8_impeller-public002",
+        "TypeId": "App::Part"
+      },
+      {
+        "Name": "NF_A8_Public_CAD",
+        "Label": "NF-A8_Public-CAD",
+        "TypeId": "App::Part"
+      }
+    ],
+    "datum_helper_objects_excluded_count": 16,
+    "total_solids_across_all_part_features": 11,
+    "total_shells_top_level_objects": 12
+  },
+  "axial_axis": "Z",
+  "axial_direction_explanation": "Fan thickness/rotation axis is Z; fan face plane is X-Y.",
+  "frame_dimensions": {
+    "nominal_outer_mm": "80.0 x 80.0 x 25.0",
+    "x_length_mm": 80.0,
+    "y_length_mm": 80.0,
+    "z_thickness_mm": 25.0,
+    "x_side_wall_planes_mm": [
+      -40.0,
+      40.0
+    ],
+    "y_side_wall_planes_mm": [
+      -40.0,
+      40.0
+    ],
+    "z_bottom_main_face_mm": -19.0,
+    "z_top_main_face_mm": 6.0,
+    "tessellated_frame_bounds_mm": {
+      "XMin": -40.000378,
+      "XMax": 40.1,
+      "XLength": 80.100378,
+      "YMin": -40.000106,
+      "YMax": 40.0,
+      "YLength": 80.000106,
+      "ZMin": -19.0,
+      "ZMax": 6.0,
+      "ZLength": 25.0,
+      "tolerance_mm": 0.02
+    },
+    "small_feature_note": "Main frame side planes are at X=-40 and +40, Y=-40 and +40, Z=-19 and +6 (80x80x25 mm). A tiny local detail on +X side reaches X=40.1 mm (present identically before and after scaling)."
+  },
+  "naive_bbox_caveat": "OCCT default Shape.BoundBox is loose on this STEP's BSpline surfaces (reports ~88.26 mm X/Y span on original frame). Tessellated point bounds (tolerance 0.02 mm) and planar face positions confirm exact 80x80x25 mm fan body. Including the 8 NA-AVP silicone mounts, raw assembly spans Z=-20..+7 = 27 mm.",
+  "overall_original_assembly_tessellated_bounds_all_solids": {
+    "XMin": -40.5,
+    "XMax": 40.5,
+    "XLength": 81.0,
+    "YMin": -40.5,
+    "YMax": 40.5,
+    "YLength": 81.0,
+    "ZMin": -20.0,
+    "ZMax": 7.0,
+    "ZLength": 27.0,
+    "tolerance_mm": 0.05
+  },
+  "impeller": {
+    "separate_from_frame_object": true,
+    "is_single_solid": false,
+    "structure": "One small hub-disc solid object (NF-A8_impeller-public, ShapeType=Solid, 1 Solid, Z=-15.1..-14.0 mm) and one open impeller blade Shell object (NF-A8_impeller-public001, ShapeType=Shell, 0 Solids, 1 Shell, tessellated Z about -16.0..+1.4 mm).",
+    "object_labels": [
+      "NF-A8_impeller-public",
+      "NF-A8_impeller-public001"
+    ]
+  },
+  "frame_and_impeller_relationship": "Frame and impeller are separate imported objects; impeller parts are not fused into frame solid.",
+  "mounting_holes_original": {
+    "count": 4,
+    "hole_centers_xy_mm": [
+      [
+        -35.75,
+        -35.75
+      ],
+      [
+        -35.75,
+        35.75
+      ],
+      [
+        35.75,
+        -35.75
+      ],
+      [
+        35.75,
+        35.75
+      ]
+    ],
+    "hole_diameter_mm": 4.3,
+    "hole_radius_mm": 2.15,
+    "hole_spacing_x_mm": 71.5,
+    "hole_spacing_y_mm": 71.5,
+    "bore_geometry_note": "r=2.15 mm cylindrical bore segments sit in end mounting flanges (bottom flange bores Z=-19..-14 mm; top flange bores near top up to Z=+6 mm), with wider relief around NA-AVP silicone mounts in the middle. Sectioning at mid-fan Z=-6.5 therefore does not intersect the Ø4.3 bores.",
+    "verified_by_slice_at_z_minus17_75": {
+      "slice_z_mm": -17.75,
+      "hole_count_found_at_slice": 4,
+      "holes": [
+        {
+          "center_x_mm": -35.75085,
+          "center_y_mm": -35.75,
+          "diam_x_mm": 4.2983,
+          "diam_y_mm": 4.29915
+        },
+        {
+          "center_x_mm": 35.74915,
+          "center_y_mm": -35.75,
+          "diam_x_mm": 4.2983,
+          "diam_y_mm": 4.29915
+        },
+        {
+          "center_x_mm": -35.75085,
+          "center_y_mm": 35.75,
+          "diam_x_mm": 4.2983,
+          "diam_y_mm": 4.29915
+        },
+        {
+          "center_x_mm": 35.74915,
+          "center_y_mm": 35.75,
+          "diam_x_mm": 4.2983,
+          "diam_y_mm": 4.29915
+        }
+      ],
+      "spacing_x_mm": 71.5,
+      "spacing_y_mm": 71.5
+    },
+    "verified_by_slice_at_z_plus4_75": {
+      "slice_z_mm": 4.75,
+      "hole_count_found_at_slice": 4,
+      "holes": [
+        {
+          "center_x_mm": -35.74915,
+          "center_y_mm": -35.75,
+          "diam_x_mm": 4.2983,
+          "diam_y_mm": 4.29915
+        },
+        {
+          "center_x_mm": 35.75085,
+          "center_y_mm": -35.75,
+          "diam_x_mm": 4.2983,
+          "diam_y_mm": 4.29915
+        },
+        {
+          "center_x_mm": -35.74915,
+          "center_y_mm": 35.75,
+          "diam_x_mm": 4.2983,
+          "diam_y_mm": 4.29915
+        },
+        {
+          "center_x_mm": 35.75085,
+          "center_y_mm": 35.75,
+          "diam_x_mm": 4.2983,
+          "diam_y_mm": 4.29915
+        }
+      ],
+      "spacing_x_mm": 71.5,
+      "spacing_y_mm": 71.5
+    }
+  },
+  "extra_objects_and_accessories": {
+    "anti_vibration_silicone_mounts": {
+      "count": 8,
+      "labels": [
+        "NA-AVP5",
+        "NA-AVP001",
+        "NA-AVP002",
+        "NA-AVP003",
+        "NA-AVP004",
+        "NA-AVP005",
+        "NA-AVP006",
+        "NA-AVP007"
+      ],
+      "effect": "Four NA-AVP solids span Z=-20..-7 mm and four span Z=-6..+7 mm, extending beyond the 25 mm fan body and enlarging assembly Z envelope to 27 mm."
+    },
+    "hub_label_sticker": {
+      "count": 1,
+      "labels": [
+        "Fan-Label-D29mm-Regular"
+      ],
+      "effect": "D29 mm disc of 0.5 mm thickness at Z=5.9..6.4 mm, protruding 0.4 mm above main Z=6.0 top face."
+    },
+    "screws": "No screw hardware objects present."
+  },
+  "all_objects": [
+    {
+      "Name": "Part__Feature",
+      "Label": "NF-A8_impeller-public",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 31,
+      "isValid": true,
+      "Volume_mm3": 73.4113,
+      "world_bound_box_loose": {
+        "XMin": -16.181763,
+        "XMax": 16.181763,
+        "XLength": 32.363527,
+        "YMin": -16.168726,
+        "YMax": 16.181763,
+        "YLength": 32.350489,
+        "ZMin": -15.1,
+        "ZMax": -14.000001,
+        "ZLength": 1.099999
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -14.95,
+        "XMax": 14.95,
+        "XLength": 29.9,
+        "YMin": -14.95,
+        "YMax": 14.95,
+        "YLength": 29.9,
+        "ZMin": -15.1,
+        "ZMax": -14.000001,
+        "ZLength": 1.099999
+      },
+      "world_tessellated_bounds": {
+        "XMin": -14.95,
+        "XMax": 14.95,
+        "XLength": 29.9,
+        "YMin": -14.948662,
+        "YMax": 14.945681,
+        "YLength": 29.894342,
+        "ZMin": -15.1,
+        "ZMax": -14.000001,
+        "ZLength": 1.099999,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -14.95,
+        "XMax": 14.696942,
+        "XLength": 29.646942,
+        "YMin": -14.937955,
+        "YMax": 13.718963,
+        "YLength": 28.656918,
+        "ZMin": -15.1,
+        "ZMax": -14.000001,
+        "ZLength": 1.099999
+      },
+      "role": "impeller_part"
+    },
+    {
+      "Name": "Part__Feature001",
+      "Label": "NF-A8_impeller-public001",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Shell",
+      "isSolid": false,
+      "Solids": 0,
+      "Shells": 1,
+      "Faces": 150,
+      "isValid": true,
+      "Volume_mm3": 18917.771,
+      "world_bound_box_loose": {
+        "XMin": -37.09985,
+        "XMax": 36.707549,
+        "XLength": 73.807399,
+        "YMin": -37.276516,
+        "YMax": 36.828167,
+        "YLength": 74.104683,
+        "ZMin": -16.0,
+        "ZMax": 2.651092,
+        "ZLength": 18.651092
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -36.962568,
+        "XMax": 36.531906,
+        "XLength": 73.494474,
+        "YMin": -36.292142,
+        "YMax": 36.664255,
+        "YLength": 72.956396,
+        "ZMin": -16.0,
+        "ZMax": 1.489251,
+        "ZLength": 17.489252
+      },
+      "world_tessellated_bounds": {
+        "XMin": -36.962501,
+        "XMax": 36.52821,
+        "XLength": 73.490711,
+        "YMin": -36.292133,
+        "YMax": 36.662939,
+        "YLength": 72.955072,
+        "ZMin": -16.0,
+        "ZMax": 1.402201,
+        "ZLength": 17.402201,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -36.961693,
+        "XMax": 36.50263,
+        "XLength": 73.464324,
+        "YMin": -36.195564,
+        "YMax": 35.874408,
+        "YLength": 72.069973,
+        "ZMin": -16.0,
+        "ZMax": 1.40079,
+        "ZLength": 17.40079
+      },
+      "role": "impeller_part"
+    },
+    {
+      "Name": "Part__Feature002",
+      "Label": "NA-AVP5",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": -40.829569,
+        "XMax": -27.0,
+        "XLength": 13.829569,
+        "YMin": -40.829569,
+        "YMax": -27.0,
+        "YLength": 13.829569,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature003",
+      "Label": "NA-AVP001",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": -40.829569,
+        "XMax": -27.0,
+        "XLength": 13.829569,
+        "YMin": 27.0,
+        "YMax": 40.829569,
+        "YLength": 13.829569,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature004",
+      "Label": "NA-AVP002",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": 27.0,
+        "XMax": 40.829569,
+        "XLength": 13.829569,
+        "YMin": 27.0,
+        "YMax": 40.829569,
+        "YLength": 13.829569,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature005",
+      "Label": "NA-AVP003",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": 27.0,
+        "XMax": 40.829569,
+        "XLength": 13.829569,
+        "YMin": -40.829569,
+        "YMax": -27.0,
+        "YLength": 13.829569,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature006",
+      "Label": "NA-AVP004",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": -40.829569,
+        "XMax": -27.0,
+        "XLength": 13.829569,
+        "YMin": -40.829569,
+        "YMax": -27.0,
+        "YLength": 13.829569,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature007",
+      "Label": "NF-A8_frame-public-2",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 806,
+      "isValid": true,
+      "Volume_mm3": 26817.3178,
+      "world_bound_box_loose": {
+        "XMin": -44.128297,
+        "XMax": 44.128297,
+        "XLength": 88.256595,
+        "YMin": -44.128297,
+        "YMax": 44.128297,
+        "YLength": 88.256595,
+        "ZMin": -19.0,
+        "ZMax": 6.506629,
+        "ZLength": 25.506629
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -40.000506,
+        "XMax": 40.1,
+        "XLength": 80.100506,
+        "YMin": -40.00007,
+        "YMax": 40.0,
+        "YLength": 80.00007,
+        "ZMin": -19.0,
+        "ZMax": 6.500045,
+        "ZLength": 25.500045
+      },
+      "world_tessellated_bounds": {
+        "XMin": -40.000378,
+        "XMax": 40.1,
+        "XLength": 80.100378,
+        "YMin": -40.000106,
+        "YMax": 40.0,
+        "YLength": 80.000106,
+        "ZMin": -19.0,
+        "ZMax": 6.0,
+        "ZLength": 25.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -40.00026,
+        "XMax": 40.1,
+        "XLength": 80.10026,
+        "YMin": -40.00004,
+        "YMax": 40.0,
+        "YLength": 80.00004,
+        "ZMin": -19.0,
+        "ZMax": 6.0,
+        "ZLength": 25.0
+      },
+      "role": "fan_frame"
+    },
+    {
+      "Name": "Part__Feature008",
+      "Label": "NA-AVP005",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": -40.829569,
+        "XMax": -27.0,
+        "XLength": 13.829569,
+        "YMin": 27.0,
+        "YMax": 40.829569,
+        "YLength": 13.829569,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature009",
+      "Label": "NA-AVP006",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": 27.0,
+        "XMax": 40.829569,
+        "XLength": 13.829569,
+        "YMin": 27.0,
+        "YMax": 40.829569,
+        "YLength": 13.829569,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature010",
+      "Label": "NA-AVP007",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": 27.0,
+        "XMax": 40.829569,
+        "XLength": 13.829569,
+        "YMin": -40.829569,
+        "YMax": -27.0,
+        "YLength": 13.829569,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature011",
+      "Label": "Fan-Label-D29mm-Regular",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 157,
+      "isValid": true,
+      "Volume_mm3": 328.0789,
+      "world_bound_box_loose": {
+        "XMin": -14.5,
+        "XMax": 14.5,
+        "XLength": 29.0,
+        "YMin": -14.5,
+        "YMax": 14.5,
+        "YLength": 29.0,
+        "ZMin": 5.9,
+        "ZMax": 6.4,
+        "ZLength": 0.5
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -14.5,
+        "XMax": 14.5,
+        "XLength": 29.0,
+        "YMin": -14.5,
+        "YMax": 14.5,
+        "YLength": 29.0,
+        "ZMin": 5.9,
+        "ZMax": 6.4,
+        "ZLength": 0.5
+      },
+      "world_tessellated_bounds": {
+        "XMin": -14.495493,
+        "XMax": 14.495493,
+        "XLength": 28.990986,
+        "YMin": -14.5,
+        "YMax": 14.5,
+        "YLength": 29.0,
+        "ZMin": 5.9,
+        "ZMax": 6.4,
+        "ZLength": 0.5,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -9.447438,
+        "XMax": 1.25,
+        "XLength": 10.697438,
+        "YMin": -12.455822,
+        "YMax": 14.5,
+        "YLength": 26.955822,
+        "ZMin": 5.9,
+        "ZMax": 6.4,
+        "ZLength": 0.5
+      },
+      "role": "hub_sticker_label"
+    }
+  ],
+  "scaled_15mm": {
+    "output_step_file": "Noctua_NF-A8_scaled_15mm.step",
+    "output_step_size_bytes": 3290334,
+    "method": "Part.Shape.transformGeometry(matrix) (non-uniform affine transform converts surfaces to BSpline while keeping topology). Scale matrix has Sx=1.0, Sy=1.0, Sz=0.6 and Z translation +11.4 mm.",
+    "scale_factor_x": 1.0,
+    "scale_factor_y": 1.0,
+    "scale_factor_z": 0.6,
+    "z_mapping_formula": "z_new = 0.6 * z_old + 11.4 (original body Z=[-19, +6] maps to Z=[0, 15])",
+    "retained_objects_scaled": [
+      "NF-A8_impeller-public",
+      "NF-A8_impeller-public001",
+      "NF-A8_frame-public-2"
+    ],
+    "excluded_objects_and_why": {
+      "labels": [
+        "NA-AVP5",
+        "NA-AVP001",
+        "NA-AVP002",
+        "NA-AVP003",
+        "NA-AVP004",
+        "NA-AVP005",
+        "NA-AVP006",
+        "NA-AVP007",
+        "Fan-Label-D29mm-Regular"
+      ],
+      "reason": "8 NA-AVP silicone anti-vibration mount accessories (extend to Z=-20 and +7 beyond the 25 mm body) and the D29 sticker disc (protrudes to Z=6.4). Excluding these mounting accessories yields the clean 80x80x15 mm fan body. Scaling all retained body/impeller parts with the same matrix preserves their relative axial positions."
+    },
+    "per_object_verification_in_memory": [
+      {
+        "Label": "NF-A8_impeller-public",
+        "ShapeType_before": "Solid",
+        "ShapeType_after": "Solid",
+        "isValid_before": true,
+        "isValid_after_in_memory": true,
+        "Solids_before": 1,
+        "Solids_after_in_memory": 1,
+        "Shells_before": 1,
+        "Shells_after_in_memory": 1,
+        "solids_count_preserved": true,
+        "z_bounds_tessellated_before": null,
+        "z_range_tessellated_before_mm": [
+          -15.1,
+          -14.000001
+        ],
+        "z_range_tessellated_after_mm": [
+          2.34,
+          3.0
+        ],
+        "x_range_tessellated_before_mm": [
+          -14.95,
+          14.95
+        ],
+        "x_range_tessellated_after_mm": [
+          -14.95,
+          14.949992
+        ],
+        "y_range_tessellated_before_mm": [
+          -14.948662,
+          14.945681
+        ],
+        "y_range_tessellated_after_mm": [
+          -14.949851,
+          14.949726
+        ]
+      },
+      {
+        "Label": "NF-A8_impeller-public001",
+        "ShapeType_before": "Shell",
+        "ShapeType_after": "Shell",
+        "isValid_before": true,
+        "isValid_after_in_memory": true,
+        "Solids_before": 0,
+        "Solids_after_in_memory": 0,
+        "Shells_before": 1,
+        "Shells_after_in_memory": 1,
+        "solids_count_preserved": true,
+        "z_bounds_tessellated_before": null,
+        "z_range_tessellated_before_mm": [
+          -16.0,
+          1.402201
+        ],
+        "z_range_tessellated_after_mm": [
+          1.8,
+          12.241378
+        ],
+        "x_range_tessellated_before_mm": [
+          -36.962501,
+          36.52821
+        ],
+        "x_range_tessellated_after_mm": [
+          -36.962565,
+          36.53014
+        ],
+        "y_range_tessellated_before_mm": [
+          -36.292133,
+          36.662939
+        ],
+        "y_range_tessellated_after_mm": [
+          -36.291693,
+          36.659174
+        ]
+      },
+      {
+        "Label": "NF-A8_frame-public-2",
+        "ShapeType_before": "Solid",
+        "ShapeType_after": "Solid",
+        "isValid_before": true,
+        "isValid_after_in_memory": true,
+        "Solids_before": 1,
+        "Solids_after_in_memory": 1,
+        "Shells_before": 1,
+        "Shells_after_in_memory": 1,
+        "solids_count_preserved": true,
+        "z_bounds_tessellated_before": null,
+        "z_range_tessellated_before_mm": [
+          -19.0,
+          6.0
+        ],
+        "z_range_tessellated_after_mm": [
+          -0.0,
+          15.0
+        ],
+        "x_range_tessellated_before_mm": [
+          -40.000378,
+          40.1
+        ],
+        "x_range_tessellated_after_mm": [
+          -40.00026,
+          40.1
+        ],
+        "y_range_tessellated_before_mm": [
+          -40.000106,
+          40.0
+        ],
+        "y_range_tessellated_after_mm": [
+          -40.00004,
+          40.0
+        ]
+      }
+    ],
+    "reimported_from_exported_step": {
+      "objects": [
+        {
+          "Label": "NF-A8_impeller-public",
+          "ShapeType": "Solid",
+          "isValid": true,
+          "Solids": 1,
+          "Shells": 1,
+          "tessellated_bounds_mm": {
+            "XMin": -14.95,
+            "XMax": 14.949992,
+            "XLength": 29.899992,
+            "YMin": -14.949851,
+            "YMax": 14.949726,
+            "YLength": 29.899577,
+            "ZMin": 2.34,
+            "ZMax": 3.0,
+            "ZLength": 0.66,
+            "tolerance_mm": 0.02
+          }
+        },
+        {
+          "Label": "NF-A8_impeller-public001",
+          "ShapeType": "Shell",
+          "isValid": true,
+          "Solids": 0,
+          "Shells": 1,
+          "tessellated_bounds_mm": {
+            "XMin": -36.962565,
+            "XMax": 36.53014,
+            "XLength": 73.492705,
+            "YMin": -36.291707,
+            "YMax": 36.659174,
+            "YLength": 72.950882,
+            "ZMin": 1.8,
+            "ZMax": 12.241378,
+            "ZLength": 10.441378,
+            "tolerance_mm": 0.02
+          }
+        },
+        {
+          "Label": "NF-A8_frame-public-2",
+          "ShapeType": "Solid",
+          "isValid": true,
+          "Solids": 1,
+          "Shells": 1,
+          "tessellated_bounds_mm": {
+            "XMin": -40.00026,
+            "XMax": 40.1,
+            "XLength": 80.10026,
+            "YMin": -40.00004,
+            "YMax": 40.0,
+            "YLength": 80.00004,
+            "ZMin": -0.0,
+            "ZMax": 15.0,
+            "ZLength": 15.0,
+            "tolerance_mm": 0.02
+          }
+        }
+      ],
+      "all_shapes_isValid": true,
+      "combined_tessellated_bounds_mm": {
+        "XMin": -40.00026,
+        "XMax": 40.1,
+        "XLength": 80.10026,
+        "YMin": -40.00004,
+        "YMax": 40.0,
+        "YLength": 80.00004,
+        "ZMin": -0.0,
+        "ZMax": 15.0,
+        "ZLength": 15.0,
+        "tolerance_mm": 0.02
+      },
+      "combined_vertex_bounds_mm": {
+        "XMin": -40.00026,
+        "XMax": 40.1,
+        "XLength": 80.10026,
+        "YMin": -40.00004,
+        "YMax": 40.0,
+        "YLength": 80.00004,
+        "ZMin": -0.0,
+        "ZMax": 15.0,
+        "ZLength": 15.0
+      }
+    },
+    "verification": {
+      "every_shape_isValid": true,
+      "solids_counts_match_per_object": true,
+      "solids_total_before": 2,
+      "solids_total_after_reimported": 2,
+      "shells_total_before_on_retained_objects": 3,
+      "shells_total_after_reimported": 3,
+      "thickness_z_mm_tessellated": 15.0,
+      "thickness_z_mm_vertex_bounds": 15.0,
+      "thickness_exactly_15mm": true,
+      "frame_x_y_size_unchanged": true,
+      "mounting_holes_slice_bottom_flange": {
+        "slice_z_mm": 0.75,
+        "hole_count_found_at_slice": 4,
+        "holes": [
+          {
+            "center_x_mm": -35.75085,
+            "center_y_mm": -35.75,
+            "diam_x_mm": 4.2983,
+            "diam_y_mm": 4.29915
+          },
+          {
+            "center_x_mm": 35.74915,
+            "center_y_mm": -35.75,
+            "diam_x_mm": 4.2983,
+            "diam_y_mm": 4.29915
+          },
+          {
+            "center_x_mm": -35.75085,
+            "center_y_mm": 35.75,
+            "diam_x_mm": 4.2983,
+            "diam_y_mm": 4.29915
+          },
+          {
+            "center_x_mm": 35.74915,
+            "center_y_mm": 35.75,
+            "diam_x_mm": 4.2983,
+            "diam_y_mm": 4.29915
+          }
+        ],
+        "spacing_x_mm": 71.5,
+        "spacing_y_mm": 71.5
+      },
+      "mounting_holes_slice_top_flange": {
+        "slice_z_mm": 14.25,
+        "hole_count_found_at_slice": 4,
+        "holes": [
+          {
+            "center_x_mm": -35.75085,
+            "center_y_mm": -35.75,
+            "diam_x_mm": 4.2983,
+            "diam_y_mm": 4.29915
+          },
+          {
+            "center_x_mm": 35.74915,
+            "center_y_mm": -35.75,
+            "diam_x_mm": 4.2983,
+            "diam_y_mm": 4.29915
+          },
+          {
+            "center_x_mm": -35.75085,
+            "center_y_mm": 35.75,
+            "diam_x_mm": 4.2983,
+            "diam_y_mm": 4.29915
+          },
+          {
+            "center_x_mm": 35.74915,
+            "center_y_mm": 35.75,
+            "diam_x_mm": 4.2983,
+            "diam_y_mm": 4.29915
+          }
+        ],
+        "spacing_x_mm": 71.5,
+        "spacing_y_mm": 71.5
+      },
+      "mounting_hole_spacing_x_mm": 71.5,
+      "mounting_hole_spacing_y_mm": 71.5,
+      "mounting_hole_spacing_still_71_5": true,
+      "hole_diameter_unchanged_mm": 4.2983,
+      "pairwise_solid_interference_before": [
+        {
+          "a": "NF-A8_impeller-public",
+          "b": "NF-A8_frame-public-2",
+          "common_volume_mm3": 0.0
+        }
+      ],
+      "pairwise_solid_interference_after_reimported": [
+        {
+          "a": "NF-A8_impeller-public",
+          "b": "NF-A8_frame-public-2",
+          "common_volume_mm3": 0.0
+        }
+      ]
+    }
+  },
+  "imported_objects": [
+    {
+      "Name": "Part__Feature",
+      "Label": "NF-A8_impeller-public",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 31,
+      "isValid": true,
+      "Volume_mm3": 73.4113,
+      "world_bound_box_loose": {
+        "XMin": -16.181763,
+        "XMax": 16.181763,
+        "XLength": 32.363527,
+        "YMin": -16.168726,
+        "YMax": 16.181763,
+        "YLength": 32.350489,
+        "ZMin": -15.1,
+        "ZMax": -14.000001,
+        "ZLength": 1.099999
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -14.95,
+        "XMax": 14.95,
+        "XLength": 29.9,
+        "YMin": -14.95,
+        "YMax": 14.95,
+        "YLength": 29.9,
+        "ZMin": -15.1,
+        "ZMax": -14.000001,
+        "ZLength": 1.099999
+      },
+      "world_tessellated_bounds": {
+        "XMin": -14.95,
+        "XMax": 14.95,
+        "XLength": 29.9,
+        "YMin": -14.948662,
+        "YMax": 14.945681,
+        "YLength": 29.894342,
+        "ZMin": -15.1,
+        "ZMax": -14.000001,
+        "ZLength": 1.099999,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -14.95,
+        "XMax": 14.696942,
+        "XLength": 29.646942,
+        "YMin": -14.937955,
+        "YMax": 13.718963,
+        "YLength": 28.656918,
+        "ZMin": -15.1,
+        "ZMax": -14.000001,
+        "ZLength": 1.099999
+      },
+      "role": "impeller_part"
+    },
+    {
+      "Name": "Part__Feature001",
+      "Label": "NF-A8_impeller-public001",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Shell",
+      "isSolid": false,
+      "Solids": 0,
+      "Shells": 1,
+      "Faces": 150,
+      "isValid": true,
+      "Volume_mm3": 18917.771,
+      "world_bound_box_loose": {
+        "XMin": -37.09985,
+        "XMax": 36.707549,
+        "XLength": 73.807399,
+        "YMin": -37.276516,
+        "YMax": 36.828167,
+        "YLength": 74.104683,
+        "ZMin": -16.0,
+        "ZMax": 2.651092,
+        "ZLength": 18.651092
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -36.962568,
+        "XMax": 36.531906,
+        "XLength": 73.494474,
+        "YMin": -36.292142,
+        "YMax": 36.664255,
+        "YLength": 72.956396,
+        "ZMin": -16.0,
+        "ZMax": 1.489251,
+        "ZLength": 17.489252
+      },
+      "world_tessellated_bounds": {
+        "XMin": -36.962501,
+        "XMax": 36.52821,
+        "XLength": 73.490711,
+        "YMin": -36.292133,
+        "YMax": 36.662939,
+        "YLength": 72.955072,
+        "ZMin": -16.0,
+        "ZMax": 1.402201,
+        "ZLength": 17.402201,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -36.961693,
+        "XMax": 36.50263,
+        "XLength": 73.464324,
+        "YMin": -36.195564,
+        "YMax": 35.874408,
+        "YLength": 72.069973,
+        "ZMin": -16.0,
+        "ZMax": 1.40079,
+        "ZLength": 17.40079
+      },
+      "role": "impeller_part"
+    },
+    {
+      "Name": "Part__Feature002",
+      "Label": "NA-AVP5",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": -40.829569,
+        "XMax": -27.0,
+        "XLength": 13.829569,
+        "YMin": -40.829569,
+        "YMax": -27.0,
+        "YLength": 13.829569,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature003",
+      "Label": "NA-AVP001",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": -40.829569,
+        "XMax": -27.0,
+        "XLength": 13.829569,
+        "YMin": 27.0,
+        "YMax": 40.829569,
+        "YLength": 13.829569,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature004",
+      "Label": "NA-AVP002",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": 27.0,
+        "XMax": 40.829569,
+        "XLength": 13.829569,
+        "YMin": 27.0,
+        "YMax": 40.829569,
+        "YLength": 13.829569,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature005",
+      "Label": "NA-AVP003",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": 27.0,
+        "XMax": 40.829569,
+        "XLength": 13.829569,
+        "YMin": -40.829569,
+        "YMax": -27.0,
+        "YLength": 13.829569,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -20.0,
+        "ZMax": -7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature006",
+      "Label": "NA-AVP004",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": -40.829569,
+        "XMax": -27.0,
+        "XLength": 13.829569,
+        "YMin": -40.829569,
+        "YMax": -27.0,
+        "YLength": 13.829569,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature007",
+      "Label": "NF-A8_frame-public-2",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 806,
+      "isValid": true,
+      "Volume_mm3": 26817.3178,
+      "world_bound_box_loose": {
+        "XMin": -44.128297,
+        "XMax": 44.128297,
+        "XLength": 88.256595,
+        "YMin": -44.128297,
+        "YMax": 44.128297,
+        "YLength": 88.256595,
+        "ZMin": -19.0,
+        "ZMax": 6.506629,
+        "ZLength": 25.506629
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -40.000506,
+        "XMax": 40.1,
+        "XLength": 80.100506,
+        "YMin": -40.00007,
+        "YMax": 40.0,
+        "YLength": 80.00007,
+        "ZMin": -19.0,
+        "ZMax": 6.500045,
+        "ZLength": 25.500045
+      },
+      "world_tessellated_bounds": {
+        "XMin": -40.000378,
+        "XMax": 40.1,
+        "XLength": 80.100378,
+        "YMin": -40.000106,
+        "YMax": 40.0,
+        "YLength": 80.000106,
+        "ZMin": -19.0,
+        "ZMax": 6.0,
+        "ZLength": 25.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -40.00026,
+        "XMax": 40.1,
+        "XLength": 80.10026,
+        "YMin": -40.00004,
+        "YMax": 40.0,
+        "YLength": 80.00004,
+        "ZMin": -19.0,
+        "ZMax": 6.0,
+        "ZLength": 25.0
+      },
+      "role": "fan_frame"
+    },
+    {
+      "Name": "Part__Feature008",
+      "Label": "NA-AVP005",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": -40.829569,
+        "XMax": -27.0,
+        "XLength": 13.829569,
+        "YMin": 27.0,
+        "YMax": 40.829569,
+        "YLength": 13.829569,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -40.5,
+        "XMax": -27.0,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature009",
+      "Label": "NA-AVP006",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": 27.0,
+        "XMax": 40.829569,
+        "XLength": 13.829569,
+        "YMin": 27.0,
+        "YMax": 40.829569,
+        "YLength": 13.829569,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": 27.0,
+        "YMax": 40.5,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature010",
+      "Label": "NA-AVP007",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 73,
+      "isValid": true,
+      "Volume_mm3": 554.7349,
+      "world_bound_box_loose": {
+        "XMin": 27.0,
+        "XMax": 40.829569,
+        "XLength": 13.829569,
+        "YMin": -40.829569,
+        "YMax": -27.0,
+        "YLength": 13.829569,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "world_tessellated_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": 27.0,
+        "XMax": 40.5,
+        "XLength": 13.5,
+        "YMin": -40.5,
+        "YMax": -27.0,
+        "YLength": 13.5,
+        "ZMin": -6.0,
+        "ZMax": 7.0,
+        "ZLength": 13.0
+      },
+      "role": "anti_vibration_mount_accessory"
+    },
+    {
+      "Name": "Part__Feature011",
+      "Label": "Fan-Label-D29mm-Regular",
+      "TypeId": "Part::Feature",
+      "ShapeType": "Solid",
+      "isSolid": true,
+      "Solids": 1,
+      "Shells": 1,
+      "Faces": 157,
+      "isValid": true,
+      "Volume_mm3": 328.0789,
+      "world_bound_box_loose": {
+        "XMin": -14.5,
+        "XMax": 14.5,
+        "XLength": 29.0,
+        "YMin": -14.5,
+        "YMax": 14.5,
+        "YLength": 29.0,
+        "ZMin": 5.9,
+        "ZMax": 6.4,
+        "ZLength": 0.5
+      },
+      "world_optimal_bound_box_occt": {
+        "XMin": -14.5,
+        "XMax": 14.5,
+        "XLength": 29.0,
+        "YMin": -14.5,
+        "YMax": 14.5,
+        "YLength": 29.0,
+        "ZMin": 5.9,
+        "ZMax": 6.4,
+        "ZLength": 0.5
+      },
+      "world_tessellated_bounds": {
+        "XMin": -14.495493,
+        "XMax": 14.495493,
+        "XLength": 28.990986,
+        "YMin": -14.5,
+        "YMax": 14.5,
+        "YLength": 29.0,
+        "ZMin": 5.9,
+        "ZMax": 6.4,
+        "ZLength": 0.5,
+        "tolerance_mm": 0.02
+      },
+      "world_vertex_bounds": {
+        "XMin": -9.447438,
+        "XMax": 1.25,
+        "XLength": 10.697438,
+        "YMin": -12.455822,
+        "YMax": 14.5,
+        "YLength": 26.955822,
+        "ZMin": 5.9,
+        "ZMax": 6.4,
+        "ZLength": 0.5
+      },
+      "role": "hub_sticker_label"
+    },
+    {
+      "Name": "NF_A8_impeller_public",
+      "Label": "NF-A8_impeller-public002",
+      "TypeId": "App::Part",
+      "ShapeType": "App::Part(container)",
+      "isSolid": false,
+      "Solids": null,
+      "Shells": null,
+      "isValid": null,
+      "world_BoundBox": null,
+      "note": "Assembly container; geometry bounds are in its child Part::Feature objects listed in all_objects."
+    },
+    {
+      "Name": "NF_A8_Public_CAD",
+      "Label": "NF-A8_Public-CAD",
+      "TypeId": "App::Part",
+      "ShapeType": "App::Part(container)",
+      "isSolid": false,
+      "Solids": null,
+      "Shells": null,
+      "isValid": null,
+      "world_BoundBox": null,
+      "note": "Assembly container; geometry bounds are in its child Part::Feature objects listed in all_objects."
+    }
+  ],
+  "summary": {
+    "total_288pin_note_not_applicable_fan": true,
+    "frame_outer_size_mm": "80.0 x 80.0 (X,Y walls at +-40) x 25.0 (Z from -19 to +6)",
+    "axial_direction": "Z",
+    "mounting_hole_spacing_mm": [
+      71.5,
+      71.5
+    ],
+    "mounting_hole_centers_xy_mm": [
+      [
+        -35.75,
+        -35.75
+      ],
+      [
+        -35.75,
+        35.75
+      ],
+      [
+        35.75,
+        -35.75
+      ],
+      [
+        35.75,
+        35.75
+      ]
+    ],
+    "mounting_hole_diameter_mm": 4.3,
+    "impeller_separate": true,
+    "impeller_is_closed_solid": false,
+    "extra_accessories": "8 NA-AVP silicone anti-vibration mount solids (Z -20..-7 and -6..+7, causing 27 mm raw assembly height) + D29 hub label sticker (Z 5.9..6.4). No screws.",
+    "scaled_15mm_step": "Noctua_NF-A8_scaled_15mm.step",
+    "scaled_15mm_thickness_exact": true,
+    "scaled_15mm_hole_spacing_71_5": true
+  },
+  "part_read_final_integrity": {
+    "Noctua_NF-A8_PWM_official.step": {
+      "isValid": true,
+      "Solids": 11,
+      "Shells": 12,
+      "all_solids_isValid": true,
+      "all_shells_isValid": true,
+      "verified_by": "freecadcmd Part.read on saved file"
+    },
+    "Noctua_NF-A8_scaled_15mm.step": {
+      "isValid": true,
+      "Solids": 2,
+      "Shells": 3,
+      "all_solids_isValid": true,
+      "all_shells_isValid": true,
+      "verified_by": "freecadcmd Part.read on saved file"
+    },
+    "hashes_sha256": {
+      "NF-A8_Public-CAD.zip": "dfc61a9109ce511946b40db3d37d1196499c17ed6246d39aa5072166da5984e6",
+      "Noctua_NF-A8_PWM_official.step": "b6dbbc33922844d38642564fdabcf52d54a8769e69123471472242e18bb0e0ef",
+      "Noctua_NF-A8_scaled_15mm.step": "296e19b71df3cc66db72e94c6751febf965b463b0f22aa14595223eeedfa94a6"
+    }
+  }
+}

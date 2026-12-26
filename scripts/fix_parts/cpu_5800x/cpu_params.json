@@ -1,0 +1,53 @@
+{
+  "placement_t": [79.7, 107.7, 36.9],
+  "substrate": {
+    "size_xy": 40.0,
+    "z_min_local": 0.0,
+    "z_max_local": 1.25,
+    "chamfer_corners": [
+      {"corner_xy": [-20.0, 20.0], "leg_mm": 2.0, "note": "Pin-1 corner local (-20,+20), world (59.7,127.7), adjacent to AM4 PIN 1 marker P006"}
+    ],
+    "color": [0.1, 0.3, 0.17]
+  },
+  "ihs": {
+    "half_xy": 18.75,
+    "corner_radius_mm": 3.2,
+    "arc_segments": 6,
+    "z_bottom_local": -2.3,
+    "z_shoulder_start_local": -0.9,
+    "z_top_local": 0.0,
+    "shoulder_inset_mm": 0.8,
+    "pocket_half_xy": 0.0,
+    "pocket_depth_mm": 0.0,
+    "color": [0.78, 0.79, 0.82]
+  },
+  "pin1_gold_triangle": {
+    "right_angle_local": [-18.7, 18.7],
+    "front_leg_mm": 1.5,
+    "back_leg_mm": 1.8,
+    "front_z_local": [-0.03, 0.0],
+    "back_z_local": [1.25, 1.28],
+    "color": [0.92, 0.74, 0.24]
+  },
+  "smd_caps": {
+    "body_length_mm": 0.66,
+    "body_width_mm": 0.45,
+    "body_z_local": [-0.28, 0.0],
+    "terminal_length_mm": 0.15,
+    "body_color": [0.68, 0.56, 0.38],
+    "terminal_color": [0.82, 0.82, 0.84],
+    "positions": [
+      [19.38, -11.0, "y"], [19.38, -6.6, "y"], [19.38, -2.2, "y"], [19.38, 2.2, "y"], [19.38, 6.6, "y"], [19.38, 11.0, "y"],
+      [-19.38, -11.0, "y"], [-19.38, -6.6, "y"], [-19.38, -2.2, "y"], [-19.38, 2.2, "y"], [-19.38, 6.6, "y"], [-19.38, 11.0, "y"],
+      [-9.9, 19.38, "x"], [-3.3, 19.38, "x"], [3.3, 19.38, "x"], [9.9, 19.38, "x"],
+      [-9.9, -19.38, "x"], [-3.3, -19.38, "x"], [3.3, -19.38, "x"], [9.9, -19.38, "x"]
+    ]
+  },
+  "laser": {
+    "cut_z_local": [-2.31, -2.22],
+    "inlay_z_local": [-2.285, -2.222],
+    "engrave_depth_mm": 0.08,
+    "batch_size": 12,
+    "inlay_color": [0.18, 0.18, 0.2]
+  }
+}

@@ -1,0 +1,4159 @@
+{
+  "linked_component_count": 18,
+  "expected_18": true,
+  "components": {
+    "Board_Backplate_Armor": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\Board_Backplate_Armor.FCStd",
+      "exists_root": true,
+      "expected_key": "Board_Backplate_Armor",
+      "root_component_key": "Board_Backplate_Armor",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 5,
+      "features": [
+        {
+          "name": "Board_Backplate_Armor_P000",
+          "label": "AM4  ·  双压筋钢背板",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 74
+        },
+        {
+          "name": "Board_Backplate_Armor_P001",
+          "label": "扣具螺纹套",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 16
+        },
+        {
+          "name": "Board_Backplate_Armor_P002",
+          "label": "主板背面金属护板  ·  CPU 与 M.2 避让",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 33
+        },
+        {
+          "name": "Board_Backplate_Armor_P003",
+          "label": "背板紧固件",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 80
+        },
+        {
+          "name": "Board_Backplate_Armor_P004",
+          "label": "背板丝印",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 29,
+          "n_faces": 258
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 39,
+      "total_faces": 461,
+      "world_bbox": [
+        21.3,
+        24.7,
+        45.0,
+        189.9,
+        193.1,
+        48.72
+      ]
+    },
+    "Case_Fans_Noctua_8015": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\Case_Fans_Noctua_8015.FCStd",
+      "exists_root": true,
+      "expected_key": "Case_Fans_Noctua_8015",
+      "root_component_key": "Case_Fans_Noctua_8015",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 5,
+      "features": [
+        {
+          "name": "NF_A8_Official_Frame_A",
+          "label": "Noctua NF-A8 官方外框 A（轴向缩放 15mm，71.5 孔距）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 796
+        },
+        {
+          "name": "NF_A8_Official_Frame_B",
+          "label": "Noctua NF-A8 官方外框 B（轴向缩放 15mm，71.5 孔距）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 796
+        },
+        {
+          "name": "NF_A8_Official_Impeller_A",
+          "label": "Noctua NF-A8 官方叶轮 A（缩放封口实体，棕色）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 150
+        },
+        {
+          "name": "NF_A8_Official_Impeller_B",
+          "label": "Noctua NF-A8 官方叶轮 B（缩放封口实体，棕色）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 150
+        },
+        {
+          "name": "NF_A8_Mount_Screws",
+          "label": "猫扇安装自攻钢螺丝 8 颗（银色，无减振支架）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 8,
+          "n_faces": 144
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 12,
+      "total_faces": 2036,
+      "world_bbox": [
+        -1.8,
+        17.919,
+        13.419,
+        20.365,
+        182.081,
+        96.581
+      ]
+    },
+    "Case_Frame": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\Case_Frame.FCStd",
+      "exists_root": true,
+      "expected_key": "Case_Frame",
+      "root_component_key": "Case_Frame",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 1,
+      "features": [
+        {
+          "name": "Case_Frame_P000",
+          "label": "02   一体机框   ·   200 × 200 × 100   /   双 USB-A",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 780
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 1,
+      "total_faces": 780,
+      "world_bbox": [
+        -0.0,
+        -0.0,
+        0.0,
+        200.0,
+        205.5,
+        100.0
+      ]
+    },
+    "Chipset_PCH_Cooling": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\Chipset_PCH_Cooling.FCStd",
+      "exists_root": true,
+      "expected_key": "Chipset_PCH_Cooling",
+      "root_component_key": "Chipset_PCH_Cooling",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 13,
+      "features": [
+        {
+          "name": "Chipset_PCH_Cooling_P000",
+          "label": "X570 固定散热底座  ·  M.2 下方",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 84
+        },
+        {
+          "name": "Chipset_PCH_Cooling_P001",
+          "label": "M.2 导热盖板",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 10
+        },
+        {
+          "name": "Chipset_PCH_Cooling_P002",
+          "label": "横向散热鳍片",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 20,
+          "n_faces": 120
+        },
+        {
+          "name": "Chipset_PCH_Cooling_P003",
+          "label": "X570 / M.2 装甲",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 11
+        },
+        {
+          "name": "Chipset_PCH_Cooling_P004",
+          "label": "银色斜切顶板",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 10
+        },
+        {
+          "name": "Chipset_PCH_Cooling_P005",
+          "label": "下沿立体切角",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "Chipset_PCH_Cooling_P006",
+          "label": "AORUS 银色鹰徽",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 22
+        },
+        {
+          "name": "Chipset_PCH_Cooling_P007",
+          "label": "斜纹面板",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 40,
+          "n_faces": 242
+        },
+        {
+          "name": "Chipset_PCH_Cooling_P008",
+          "label": "散热器固定螺钉",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 16
+        },
+        {
+          "name": "Chipset_PCH_Cooling_P009",
+          "label": "芯片组风扇",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 48
+        },
+        {
+          "name": "Chipset_PCH_Cooling_P010",
+          "label": "轮毂",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        },
+        {
+          "name": "Chipset_PCH_Cooling_P011",
+          "label": "轮毂边圈",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 4
+        },
+        {
+          "name": "Chipset_PCH_Cooling_P012",
+          "label": "SYS_FAN2  ·  四芯线与微型插头",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 5,
+          "n_faces": 38
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 77,
+      "total_faces": 614,
+      "world_bbox": [
+        137.7,
+        62.3,
+        21.45,
+        175.7,
+        153.9,
+        41.3
+      ]
+    },
+    "CPU_Cooler_IS53XT": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\CPU_Cooler_IS53XT.FCStd",
+      "exists_root": true,
+      "expected_key": "CPU_Cooler_IS53XT",
+      "root_component_key": "CPU_Cooler_IS53XT",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 109,
+      "features": [
+        {
+          "name": "CPU_Cooler_IS53XT_P000",
+          "label": "Fan moulded frame | 92 x 92 x 17 mm",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 15
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P001",
+          "label": "Fan frame stepped flange | bottom",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 15
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P002",
+          "label": "Fan frame stepped flange | top",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 15
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P003",
+          "label": "Shaped anti-vibration corner pad 1",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 9
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P004",
+          "label": "Recessed fan Phillips screw 1",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 18
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P005",
+          "label": "Shaped anti-vibration corner pad 2",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 9
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P006",
+          "label": "Recessed fan Phillips screw 2",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 18
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P007",
+          "label": "Shaped anti-vibration corner pad 3",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 9
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P008",
+          "label": "Recessed fan Phillips screw 3",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 18
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P009",
+          "label": "Shaped anti-vibration corner pad 4",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 9
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P010",
+          "label": "Recessed fan Phillips screw 4",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 18
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P011",
+          "label": "Fan stator support arm 1",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P012",
+          "label": "Fan stator support arm 2",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P013",
+          "label": "Fan stator support arm 3",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P014",
+          "label": "Fan stator support arm 4",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P015",
+          "label": "Fan motor can",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P016",
+          "label": "Rotor hub | diameter 30 mm",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P017",
+          "label": "Swept pitched fan blade 1 / 7",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P018",
+          "label": "Swept pitched fan blade 2 / 7",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P019",
+          "label": "Swept pitched fan blade 3 / 7",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P020",
+          "label": "Swept pitched fan blade 4 / 7",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P021",
+          "label": "Swept pitched fan blade 5 / 7",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P022",
+          "label": "Swept pitched fan blade 6 / 7",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P023",
+          "label": "Swept pitched fan blade 7 / 7",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P024",
+          "label": "Dark fan hub cap",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P025",
+          "label": "Thin silver hub perimeter",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 4
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P026",
+          "label": "Five-sided hub emblem outline",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 12
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P027",
+          "label": "Stamped aluminium fin 01 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P028",
+          "label": "Stamped aluminium fin 02 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P029",
+          "label": "Stamped aluminium fin 03 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P030",
+          "label": "Stamped aluminium fin 04 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P031",
+          "label": "Stamped aluminium fin 05 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P032",
+          "label": "Stamped aluminium fin 06 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P033",
+          "label": "Stamped aluminium fin 07 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P034",
+          "label": "Stamped aluminium fin 08 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P035",
+          "label": "Stamped aluminium fin 09 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P036",
+          "label": "Stamped aluminium fin 10 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P037",
+          "label": "Stamped aluminium fin 11 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P038",
+          "label": "Stamped aluminium fin 12 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P039",
+          "label": "Stamped aluminium fin 13 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P040",
+          "label": "Stamped aluminium fin 14 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P041",
+          "label": "Stamped aluminium fin 15 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P042",
+          "label": "Stamped aluminium fin 16 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P043",
+          "label": "Stamped aluminium fin 17 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P044",
+          "label": "Stamped aluminium fin 18 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P045",
+          "label": "Stamped aluminium fin 19 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P046",
+          "label": "Stamped aluminium fin 20 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P047",
+          "label": "Stamped aluminium fin 21 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P048",
+          "label": "Stamped aluminium fin 22 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P049",
+          "label": "Stamped aluminium fin 23 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P050",
+          "label": "Stamped aluminium fin 24 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P051",
+          "label": "Stamped aluminium fin 25 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 22
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P052",
+          "label": "Stamped aluminium fin 26 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 22
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P053",
+          "label": "Stamped aluminium fin 27 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 22
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P054",
+          "label": "Stamped aluminium fin 28 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 22
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P055",
+          "label": "Stamped aluminium fin 29 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 22
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P056",
+          "label": "Stamped aluminium fin 30 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 22
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P057",
+          "label": "Stamped aluminium fin 31 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 22
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P058",
+          "label": "Stamped aluminium fin 32 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P059",
+          "label": "Stamped aluminium fin 33 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P060",
+          "label": "Stamped aluminium fin 34 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P061",
+          "label": "Stamped aluminium fin 35 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P062",
+          "label": "Stamped aluminium fin 36 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P063",
+          "label": "Stamped aluminium fin 37 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P064",
+          "label": "Stamped aluminium fin 38 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P065",
+          "label": "Stamped aluminium fin 39 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P066",
+          "label": "Stamped aluminium fin 40 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P067",
+          "label": "Stamped aluminium fin 41 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P068",
+          "label": "Stamped aluminium fin 42 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P069",
+          "label": "Stamped aluminium fin 43 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P070",
+          "label": "Stamped aluminium fin 44 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P071",
+          "label": "Stamped aluminium fin 45 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P072",
+          "label": "Stamped aluminium fin 46 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P073",
+          "label": "Stamped aluminium fin 47 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P074",
+          "label": "Stamped aluminium fin 48 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P075",
+          "label": "Stamped aluminium fin 49 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P076",
+          "label": "Stamped aluminium fin 50 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P077",
+          "label": "Stamped aluminium fin 51 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P078",
+          "label": "Stamped aluminium fin 52 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P079",
+          "label": "Stamped aluminium fin 53 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P080",
+          "label": "Stamped aluminium fin 54 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P081",
+          "label": "Stamped aluminium fin 55 / 55",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 20
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P082",
+          "label": "Black folded sheet wrap | left",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 28
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P083",
+          "label": "Black folded sheet wrap | right",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 28
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P084",
+          "label": "Stamped fin alignment strip",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 204
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P085",
+          "label": "Stamped fin alignment strip001",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 204
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P086",
+          "label": "Continuous U heatpipe 1 | diameter 6 mm",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 5
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P087",
+          "label": "Heatpipe 1 | sealed tips",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 2
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P088",
+          "label": "Continuous U heatpipe 2 | diameter 6 mm",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 5
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P089",
+          "label": "Heatpipe 2 | sealed tips",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 2
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P090",
+          "label": "Continuous U heatpipe 3 | diameter 6 mm",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 5
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P091",
+          "label": "Heatpipe 3 | sealed tips",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 2
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P092",
+          "label": "Continuous U heatpipe 4 | diameter 6 mm",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 5
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P093",
+          "label": "Heatpipe 4 | sealed tips",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 2
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P094",
+          "label": "Machined copper base | 50 x 36 x 2.9 mm",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 18
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P095",
+          "label": "Silver contact face | Z = 0 datum",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 14
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P096",
+          "label": "Contact plate Phillips screw 1",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 18
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P097",
+          "label": "Contact plate Phillips screw 2",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 18
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P098",
+          "label": "Contact plate Phillips screw 3",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 18
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P099",
+          "label": "Contact plate Phillips screw 4",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 18
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P100",
+          "label": "Pipe capture saddle | four machined grooves",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 5,
+          "n_faces": 34
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P101",
+          "label": "Dog-leg spring bracket | left",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 11
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P102",
+          "label": "Captive side Phillips screw | left",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 18
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P103",
+          "label": "Helical compression spring | left",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P104",
+          "label": "Spring seat washer",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 4
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P105",
+          "label": "Dog-leg spring bracket | right",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 11
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P106",
+          "label": "Captive side Phillips screw | right",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 18
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P107",
+          "label": "Helical compression spring | right",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        },
+        {
+          "name": "CPU_Cooler_IS53XT_P108",
+          "label": "Spring seat washer001",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 4
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 119,
+      "total_faces": 2060,
+      "world_bbox": [
+        32.7,
+        60.7,
+        -18.4,
+        126.7,
+        154.7,
+        34.6
+      ]
+    },
+    "CPU_Ryzen5800X": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\CPU_Ryzen5800X.FCStd",
+      "exists_root": true,
+      "expected_key": "CPU_Ryzen5800X",
+      "root_component_key": "CPU_Ryzen5800X",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 7,
+      "features": [
+        {
+          "name": "Substrate",
+          "label": "AM4 有机封装基板",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 7
+        },
+        {
+          "name": "Pin1_Gold_Triangle",
+          "label": "Pin-1 金三角标记",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 10
+        },
+        {
+          "name": "SMD_Caps",
+          "label": "基板贴片电容陶瓷体",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 20,
+          "n_faces": 120
+        },
+        {
+          "name": "SMD_Cap_Terminals",
+          "label": "基板贴片电容银端头",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 40,
+          "n_faces": 240
+        },
+        {
+          "name": "IHS",
+          "label": "AM4 IHS 镍金属顶盖",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3227
+        },
+        {
+          "name": "Laser_Marks_Inlay",
+          "label": "IHS 激光丝印深色填充",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 114,
+          "n_faces": 2819
+        },
+        {
+          "name": "Laser_DataMatrix_Inlay",
+          "label": "IHS DataMatrix 激光标记填充",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 112,
+          "n_faces": 672
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 290,
+      "total_faces": 7095,
+      "world_bbox": [
+        59.7,
+        87.7,
+        34.6,
+        99.7,
+        127.7,
+        38.18
+      ]
+    },
+    "Front_Panel_Leads": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\Front_Panel_Leads.FCStd",
+      "exists_root": true,
+      "expected_key": "Front_Panel_Leads",
+      "root_component_key": "Front_Panel_Leads",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 12,
+      "features": [
+        {
+          "name": "Front_Panel_Leads_P000",
+          "label": "F_USB30 · 19 孔防呆插头",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 110
+        },
+        {
+          "name": "Front_Panel_Leads_P001",
+          "label": "19 针插头注塑护套 · 外形推定",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 27
+        },
+        {
+          "name": "Front_Panel_Leads_P002",
+          "label": "上 · Ø5 排线弯曲包络",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        },
+        {
+          "name": "Front_Panel_Leads_P003",
+          "label": "下 · Ø5 排线弯曲包络",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        },
+        {
+          "name": "Front_Panel_Leads_P004",
+          "label": "F_PANEL · PW− / PW+",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 30
+        },
+        {
+          "name": "Front_Panel_Leads_P005",
+          "label": "前置开关压接端子",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 12
+        },
+        {
+          "name": "Front_Panel_Leads_P006",
+          "label": "PW 开关线",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        },
+        {
+          "name": "Front_Panel_Leads_P007",
+          "label": "焊端热缩套",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        },
+        {
+          "name": "Front_Panel_Leads_P008",
+          "label": "焊线穿孔",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        },
+        {
+          "name": "Front_Panel_Leads_P009",
+          "label": "PW 开关线001",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        },
+        {
+          "name": "Front_Panel_Leads_P010",
+          "label": "焊端热缩套001",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        },
+        {
+          "name": "Front_Panel_Leads_P011",
+          "label": "焊线穿孔001",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 3
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 13,
+      "total_faces": 203,
+      "world_bbox": [
+        91.094,
+        17.008,
+        0.515,
+        189.502,
+        48.721,
+        41.05
+      ]
+    },
+    "Front_USB_Fasteners": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\Front_USB_Fasteners.FCStd",
+      "exists_root": true,
+      "expected_key": "Front_USB_Fasteners",
+      "root_component_key": "Front_USB_Fasteners",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 2,
+      "features": [
+        {
+          "name": "Front_USB_Fasteners_P000",
+          "label": "M3 × 5.7 · 双滚花 · 热熔后外形示意",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 528
+        },
+        {
+          "name": "Front_USB_Fasteners_P001",
+          "label": "M3 × 10 · 头径 Ø5",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 88
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 8,
+      "total_faces": 616,
+      "world_bbox": [
+        171.5,
+        4.9,
+        7.5,
+        189.5,
+        18.0,
+        34.5
+      ]
+    },
+    "Front_USB_Ports": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\Front_USB_Ports.FCStd",
+      "exists_root": true,
+      "expected_key": "Front_USB_Ports",
+      "root_component_key": "Front_USB_Ports",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 12,
+      "features": [
+        {
+          "name": "Front_USB_Ports_P000",
+          "label": "上 · 包胶法兰 28.6 × 10.5 · 孔距 22",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 61
+        },
+        {
+          "name": "Front_USB_Ports_P001",
+          "label": "上 · 注塑字样",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 6,
+          "n_faces": 147
+        },
+        {
+          "name": "Front_USB_Ports_P002",
+          "label": "上 · 13.2 × 5.7 金属屏蔽壳",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 67
+        },
+        {
+          "name": "Front_USB_Ports_P003",
+          "label": "上 · 弹性卡片",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 40
+        },
+        {
+          "name": "Front_USB_Ports_P004",
+          "label": "上 · 蓝色舌片",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 10
+        },
+        {
+          "name": "Front_USB_Ports_P005",
+          "label": "上 · 九触点",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 9,
+          "n_faces": 54
+        },
+        {
+          "name": "Front_USB_Ports_P006",
+          "label": "下 · 包胶法兰 28.6 × 10.5 · 孔距 22",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 61
+        },
+        {
+          "name": "Front_USB_Ports_P007",
+          "label": "下 · 注塑字样",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 6,
+          "n_faces": 147
+        },
+        {
+          "name": "Front_USB_Ports_P008",
+          "label": "下 · 13.2 × 5.7 金属屏蔽壳",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 67
+        },
+        {
+          "name": "Front_USB_Ports_P009",
+          "label": "下 · 弹性卡片",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 40
+        },
+        {
+          "name": "Front_USB_Ports_P010",
+          "label": "下 · 蓝色舌片",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 10
+        },
+        {
+          "name": "Front_USB_Ports_P011",
+          "label": "下 · 九触点",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 9,
+          "n_faces": 54
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 44,
+      "total_faces": 758,
+      "world_bbox": [
+        168.75,
+        0.4,
+        6.7,
+        192.25,
+        31.6,
+        35.3
+      ]
+    },
+    "GPU_Gigabyte_4060LP": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\GPU_Gigabyte_4060LP.FCStd",
+      "exists_root": true,
+      "expected_key": "GPU_Gigabyte_4060LP",
+      "root_component_key": "GPU_Gigabyte_4060LP",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 21,
+      "features": [
+        {
+          "name": "GPU_Gigabyte_4060LP_P000",
+          "label": "半高卡 PCB",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 14
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P001",
+          "label": "双槽挡片",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 284
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P002",
+          "label": "导热底座",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P003",
+          "label": "铝散热鳍片",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 100,
+          "n_faces": 600
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P004",
+          "label": "三孔风扇罩",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 13
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P005",
+          "label": "风圈",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 3,
+          "n_faces": 12
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P006",
+          "label": "三组七叶扇",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 3,
+          "n_faces": 114
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P007",
+          "label": "银色风扇铭牌",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 3,
+          "n_faces": 9
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P008",
+          "label": "侧边装饰条",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 12
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P009",
+          "label": "显卡辅助供电",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P010",
+          "label": "三枚轮毂丝印",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 24,
+          "n_faces": 423
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P011",
+          "label": "轮毂金属亮边",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 3,
+          "n_faces": 12
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P012",
+          "label": "导风罩螺钉",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 6,
+          "n_faces": 126
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P013",
+          "label": "斜切饰线",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 9,
+          "n_faces": 54
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P014",
+          "label": "风罩斜面装饰",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 74
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P015",
+          "label": "防滑饰纹",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 82,
+          "n_faces": 492
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P016",
+          "label": "PCB 丝印",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 8,
+          "n_faces": 141
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P017",
+          "label": "DP × 2   /   HDMI × 2   ·   位置估算",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 56
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P018",
+          "label": "显卡视频口绝缘芯",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 24
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P019",
+          "label": "挡片标记",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 12,
+          "n_faces": 212
+        },
+        {
+          "name": "GPU_Gigabyte_4060LP_P020",
+          "label": "PCIe 4.0 x16 双面金手指（KiCad 82×2 触点节距 1.0 mm）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 164,
+          "n_faces": 984
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 436,
+      "total_faces": 3668,
+      "world_bbox": [
+        42.0,
+        13.0,
+        56.665,
+        111.0,
+        199.62,
+        97.345
+      ]
+    },
+    "Mainboard_X570": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\Mainboard_X570.FCStd",
+      "exists_root": true,
+      "expected_key": "Mainboard_X570",
+      "root_component_key": "Mainboard_X570",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 72,
+      "features": [
+        {
+          "name": "Mainboard_X570_P000",
+          "label": "170 × 170 × 1.6  ·  四孔 PCB",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 18
+        },
+        {
+          "name": "Mainboard_X570_P001",
+          "label": "六角铜柱与焊盘",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 8,
+          "n_faces": 52
+        },
+        {
+          "name": "Mainboard_X570_P002",
+          "label": "主板螺钉",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 92
+        },
+        {
+          "name": "Mainboard_X570_P003",
+          "label": "Socket AM4  ·  86.2 / 59.2",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 15
+        },
+        {
+          "name": "Mainboard_X570_P004",
+          "label": "AM4  ·  1,331 个触孔，1.00 mm 间距",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 1341
+        },
+        {
+          "name": "Mainboard_X570_P005",
+          "label": "AM4 中央电容阵列",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 21,
+          "n_faces": 126
+        },
+        {
+          "name": "Mainboard_X570_P006",
+          "label": "AM4 PIN 1",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 5
+        },
+        {
+          "name": "Mainboard_X570_P007",
+          "label": "AM4 侧推座",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 21
+        },
+        {
+          "name": "Mainboard_X570_P008",
+          "label": "插座标志",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 9,
+          "n_faces": 154
+        },
+        {
+          "name": "Mainboard_X570_P009",
+          "label": "压杆及锁扣",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "Mainboard_X570_P010",
+          "label": "AM4 扣具  ·  54 × 90",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 6,
+          "n_faces": 58
+        },
+        {
+          "name": "Mainboard_X570_P011",
+          "label": "扣具螺钉",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 92
+        },
+        {
+          "name": "Mainboard_X570_P012",
+          "label": "AM4 背面贴片电容",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 39,
+          "n_faces": 234
+        },
+        {
+          "name": "Mainboard_X570_P013",
+          "label": "八相功率级 / ITE Super I/O / BIOS / ALC1220",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 14,
+          "n_faces": 84
+        },
+        {
+          "name": "Mainboard_X570_P014",
+          "label": "AMD X570  ·  BGA 基板及裸片",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 12
+        },
+        {
+          "name": "Mainboard_X570_P015",
+          "label": "X570 芯片顶面",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "Mainboard_X570_P016",
+          "label": "八相电感",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 8,
+          "n_faces": 80
+        },
+        {
+          "name": "Mainboard_X570_P017",
+          "label": "330 μF 供电贴片电容",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 5,
+          "n_faces": 50
+        },
+        {
+          "name": "Mainboard_X570_P018",
+          "label": "极性标记",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 5,
+          "n_faces": 30
+        },
+        {
+          "name": "Mainboard_X570_P019",
+          "label": "固态电容",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 6
+        },
+        {
+          "name": "Mainboard_X570_P020",
+          "label": "电容顶盖",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 6
+        },
+        {
+          "name": "Mainboard_X570_P021",
+          "label": "音频电容",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 3,
+          "n_faces": 9
+        },
+        {
+          "name": "Mainboard_X570_P022",
+          "label": "音频电容顶盖",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 3,
+          "n_faces": 9
+        },
+        {
+          "name": "Mainboard_X570_P023",
+          "label": "辅助供电电感",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 24
+        },
+        {
+          "name": "Mainboard_X570_P024",
+          "label": "分区阻容阵列示意",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 373,
+          "n_faces": 2238
+        },
+        {
+          "name": "Mainboard_X570_P025",
+          "label": "贴片焊端",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 746,
+          "n_faces": 4476
+        },
+        {
+          "name": "Mainboard_X570_P026",
+          "label": "M2A_SOCKET / M2B_SOCKET  ·  2260 / 2280",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 22
+        },
+        {
+          "name": "Mainboard_X570_P027",
+          "label": "60 / 80 mm 固定孔",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 16
+        },
+        {
+          "name": "Mainboard_X570_P028",
+          "label": "双面 M.2 镀金触点",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 70,
+          "n_faces": 420
+        },
+        {
+          "name": "Mainboard_X570_P029",
+          "label": "M2_WIFI  ·  立式无线模块",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 12
+        },
+        {
+          "name": "Mainboard_X570_P030",
+          "label": "无线模块屏蔽罩",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "Mainboard_X570_P031",
+          "label": "BAT  ·  电池与插座",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 9
+        },
+        {
+          "name": "Mainboard_X570_P032",
+          "label": "背面供电器件",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 10,
+          "n_faces": 60
+        },
+        {
+          "name": "Mainboard_X570_P033",
+          "label": "双通道 DDR4 插槽",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 22
+        },
+        {
+          "name": "Mainboard_X570_P034",
+          "label": "内存槽金属护边",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 24
+        },
+        {
+          "name": "Mainboard_X570_P035",
+          "label": "卡扣与防呆键",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 24
+        },
+        {
+          "name": "Mainboard_X570_P036",
+          "label": "PCIe 4.0 ×16",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 3,
+          "n_faces": 23
+        },
+        {
+          "name": "Mainboard_X570_P037",
+          "label": "PCIe 钢制护套",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 12
+        },
+        {
+          "name": "Mainboard_X570_P038",
+          "label": "插槽触点示意",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 164,
+          "n_faces": 984
+        },
+        {
+          "name": "Mainboard_X570_P039",
+          "label": "ATX_12V  ·  CPU 8 针",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 60
+        },
+        {
+          "name": "Mainboard_X570_P040",
+          "label": "ATX  ·  主电源 24 针",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 168
+        },
+        {
+          "name": "Mainboard_X570_P041",
+          "label": "ATX  ·  4.20 mm 间距电源插针",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 32,
+          "n_faces": 192
+        },
+        {
+          "name": "Mainboard_X570_P042",
+          "label": "SATA3_0  ·  6 Gb/s",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 22
+        },
+        {
+          "name": "Mainboard_X570_P043",
+          "label": "SATA3_1  ·  6 Gb/s",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 22
+        },
+        {
+          "name": "Mainboard_X570_P044",
+          "label": "SATA3_2  ·  6 Gb/s",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 22
+        },
+        {
+          "name": "Mainboard_X570_P045",
+          "label": "SATA3_3  ·  6 Gb/s",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 22
+        },
+        {
+          "name": "Mainboard_X570_P046",
+          "label": "SATA  ·  七触点 × 四",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 28,
+          "n_faces": 168
+        },
+        {
+          "name": "Mainboard_X570_P047",
+          "label": "F_USB30  ·  19 针 USB 3.2 Gen 1",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 14
+        },
+        {
+          "name": "Mainboard_X570_P048",
+          "label": "F_USB30  ·  2 mm 间距，缺 20 脚",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 19,
+          "n_faces": 114
+        },
+        {
+          "name": "Mainboard_X570_P049",
+          "label": "F_PANEL  ·  PW− / PW+  电源开关",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 20
+        },
+        {
+          "name": "Mainboard_X570_P050",
+          "label": "F_PANEL  ·  PLED− / PLED+",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 20
+        },
+        {
+          "name": "Mainboard_X570_P051",
+          "label": "F_PANEL  ·  RES+ / RES−",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 20
+        },
+        {
+          "name": "Mainboard_X570_P052",
+          "label": "F_PANEL  ·  HD− / HD+",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 20
+        },
+        {
+          "name": "Mainboard_X570_P053",
+          "label": "F_PANEL  ·  NC，缺 10 脚",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 20
+        },
+        {
+          "name": "Mainboard_X570_P054",
+          "label": "SPEAKER  ·  扬声器",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 40
+        },
+        {
+          "name": "Mainboard_X570_P055",
+          "label": "F_USB1  ·  USB 2.0，缺 9 脚",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 10,
+          "n_faces": 100
+        },
+        {
+          "name": "Mainboard_X570_P056",
+          "label": "F_AUDIO  ·  HD Audio，缺 8 脚",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 10,
+          "n_faces": 100
+        },
+        {
+          "name": "Mainboard_X570_P057",
+          "label": "TPM  ·  12 位，缺 4 脚",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 12,
+          "n_faces": 120
+        },
+        {
+          "name": "Mainboard_X570_P058",
+          "label": "D_LED  ·  5 V，缺 3 脚",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 40
+        },
+        {
+          "name": "Mainboard_X570_P059",
+          "label": "LED_C  ·  12 V RGB",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 40
+        },
+        {
+          "name": "Mainboard_X570_P060",
+          "label": "CLR_CMOS  ·  清除 CMOS",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 20
+        },
+        {
+          "name": "Mainboard_X570_P061",
+          "label": "CPU_FAN  ·  PWM 4 针",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 12
+        },
+        {
+          "name": "Mainboard_X570_P062",
+          "label": "SYS_FAN1  ·  PWM 4 针",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 12
+        },
+        {
+          "name": "Mainboard_X570_P063",
+          "label": "SYS_FAN2  ·  PCH 风扇插座",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 11
+        },
+        {
+          "name": "Mainboard_X570_P064",
+          "label": "I/O 与风扇排针",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 63,
+          "n_faces": 378
+        },
+        {
+          "name": "Mainboard_X570_P065",
+          "label": "主板丝印与插座编号",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 124,
+          "n_faces": 2178
+        },
+        {
+          "name": "Mainboard_X570_P066",
+          "label": "标识贴纸",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "Mainboard_X570_P067",
+          "label": "标识条纹",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 32,
+          "n_faces": 192
+        },
+        {
+          "name": "Mainboard_X570_P068",
+          "label": "供电电感印字",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 64,
+          "n_faces": 1296
+        },
+        {
+          "name": "Mainboard_X570_P069",
+          "label": "元件标值",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 24,
+          "n_faces": 604
+        },
+        {
+          "name": "DIMM_Contacts_Slot1",
+          "label": "DDR4 内存槽1 标准触点 288 pin（0.85 mm 节距）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 288,
+          "n_faces": 1728
+        },
+        {
+          "name": "DIMM_Contacts_Slot2",
+          "label": "DDR4 内存槽2 标准触点 288 pin（0.85 mm 节距）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 288,
+          "n_faces": 1728
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 2574,
+      "total_faces": 20387,
+      "world_bbox": [
+        20.5,
+        23.5,
+        13.6,
+        190.5,
+        193.9,
+        50.0
+      ]
+    },
+    "Memory_DDR4_Kit": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\Memory_DDR4_Kit.FCStd",
+      "exists_root": true,
+      "expected_key": "Memory_DDR4_Kit",
+      "root_component_key": "Memory_DDR4_Kit",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 24,
+      "features": [
+        {
+          "name": "DIMM1_PCB",
+          "label": "DIMM1（槽1 DIMM_A）| DDR4 裸 PCB（133.35×31.25×1.35 mm，MO-309 卡口/倒角/标准防呆缺口/圆孔）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 40
+        },
+        {
+          "name": "DIMM1_GoldFingers_288",
+          "label": "DIMM1（槽1 DIMM_A）| DDR4 288 金手指（正面 144 + 背面 144，pitch 0.85 mm，宽 0.60 mm）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 288,
+          "n_faces": 1728
+        },
+        {
+          "name": "DIMM1_DRAM_Chips_16",
+          "label": "DIMM1（槽1 DIMM_A）| DDR4 DRAM 颗粒芯片组（双面各 8 颗）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 16,
+          "n_faces": 96
+        },
+        {
+          "name": "DIMM1_SMD_Components",
+          "label": "DIMM1（槽1 DIMM_A）| SPD EEPROM 与贴片电容电阻组",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 52,
+          "n_faces": 312
+        },
+        {
+          "name": "DIMM1_Heatsink_Front",
+          "label": "DIMM1（槽1 DIMM_A）| 前铝合金黑色散热马甲（斜齿鳍槽/斜凹槽/对角棱纹）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 168
+        },
+        {
+          "name": "DIMM1_Heatsink_Back",
+          "label": "DIMM1（槽1 DIMM_A）| 后铝合金黑色散热马甲（斜齿鳍槽/斜凹槽/对角棱纹）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 164
+        },
+        {
+          "name": "DIMM1_Raised_Boss_DDR4",
+          "label": "DIMM1（槽1 DIMM_A）| 右上 DDR4 斜角倒边凸框块（前后双面）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 18
+        },
+        {
+          "name": "DIMM1_Accent_Bevel_Strips",
+          "label": "DIMM1（槽1 DIMM_A）| 中部人字形对角凸起棱线条",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 24
+        },
+        {
+          "name": "DIMM1_Text_Kingston",
+          "label": "DIMM1（槽1 DIMM_A）| KINGSTON 银灰浮雕字标",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 16,
+          "n_faces": 264
+        },
+        {
+          "name": "DIMM1_Text_FURY",
+          "label": "DIMM1（槽1 DIMM_A）| FURY 斜纹斜体主标志 + ™ + 顶部斜面小 FURY 字标",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 171,
+          "n_faces": 1198
+        },
+        {
+          "name": "DIMM1_Text_BEAST",
+          "label": "DIMM1（槽1 DIMM_A）| BEAST 大号斜体银灰字标",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 10,
+          "n_faces": 200
+        },
+        {
+          "name": "DIMM1_Text_DDR4",
+          "label": "DIMM1（槽1 DIMM_A）| DDR4 凸框内银灰浮雕字标",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 8,
+          "n_faces": 186
+        },
+        {
+          "name": "DIMM2_PCB",
+          "label": "DIMM2（槽2 DIMM_B）| DDR4 裸 PCB（133.35×31.25×1.35 mm，MO-309 卡口/倒角/标准防呆缺口/圆孔）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 40
+        },
+        {
+          "name": "DIMM2_GoldFingers_288",
+          "label": "DIMM2（槽2 DIMM_B）| DDR4 288 金手指（正面 144 + 背面 144，pitch 0.85 mm，宽 0.60 mm）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 288,
+          "n_faces": 1728
+        },
+        {
+          "name": "DIMM2_DRAM_Chips_16",
+          "label": "DIMM2（槽2 DIMM_B）| DDR4 DRAM 颗粒芯片组（双面各 8 颗）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 16,
+          "n_faces": 96
+        },
+        {
+          "name": "DIMM2_SMD_Components",
+          "label": "DIMM2（槽2 DIMM_B）| SPD EEPROM 与贴片电容电阻组",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 52,
+          "n_faces": 312
+        },
+        {
+          "name": "DIMM2_Heatsink_Front",
+          "label": "DIMM2（槽2 DIMM_B）| 前铝合金黑色散热马甲（斜齿鳍槽/斜凹槽/对角棱纹）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 168
+        },
+        {
+          "name": "DIMM2_Heatsink_Back",
+          "label": "DIMM2（槽2 DIMM_B）| 后铝合金黑色散热马甲（斜齿鳍槽/斜凹槽/对角棱纹）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 164
+        },
+        {
+          "name": "DIMM2_Raised_Boss_DDR4",
+          "label": "DIMM2（槽2 DIMM_B）| 右上 DDR4 斜角倒边凸框块（前后双面）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 18
+        },
+        {
+          "name": "DIMM2_Accent_Bevel_Strips",
+          "label": "DIMM2（槽2 DIMM_B）| 中部人字形对角凸起棱线条",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 24
+        },
+        {
+          "name": "DIMM2_Text_Kingston",
+          "label": "DIMM2（槽2 DIMM_B）| KINGSTON 银灰浮雕字标",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 16,
+          "n_faces": 264
+        },
+        {
+          "name": "DIMM2_Text_FURY",
+          "label": "DIMM2（槽2 DIMM_B）| FURY 斜纹斜体主标志 + ™ + 顶部斜面小 FURY 字标",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 171,
+          "n_faces": 1198
+        },
+        {
+          "name": "DIMM2_Text_BEAST",
+          "label": "DIMM2（槽2 DIMM_B）| BEAST 大号斜体银灰字标",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 10,
+          "n_faces": 200
+        },
+        {
+          "name": "DIMM2_Text_DDR4",
+          "label": "DIMM2（槽2 DIMM_B）| DDR4 凸框内银灰浮雕字标",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 8,
+          "n_faces": 186
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 1140,
+      "total_faces": 8796,
+      "world_bbox": [
+        28.325,
+        40.68,
+        4.5,
+        161.675,
+        56.52,
+        38.5
+      ]
+    },
+    "PCIe_Riser_Assembly": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\PCIe_Riser_Assembly.FCStd",
+      "exists_root": true,
+      "expected_key": "PCIe_Riser_Assembly",
+      "root_component_key": "PCIe_Riser_Assembly",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 17,
+      "features": [
+        {
+          "name": "Riser_MalePlug_Body",
+          "label": "主板端 PCIe x16 公头黑色护框本体（插入主板槽）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 368
+        },
+        {
+          "name": "Riser_MalePlug_GoldFingers",
+          "label": "公头双面 PCIe x16 金手指触点（带防呆缺口）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 1336
+        },
+        {
+          "name": "Riser_MalePlug_Boot",
+          "label": "公头底部三股排线注塑护套",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "Riser_MalePlug_PullTab",
+          "label": "公头黑色标签拉片",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "Riser_MalePlug_PullTab_Text",
+          "label": "公头拉片白色 PCIe 4.0 字样",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 7,
+          "n_faces": 114
+        },
+        {
+          "name": "Lotes_Slot_Body",
+          "label": "LOTES PCIe x16 显卡母槽本体（含卡扣、侧齿纹与内腔）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 545
+        },
+        {
+          "name": "Lotes_Slot_Logo",
+          "label": "LOTES 母槽银色品牌字标",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 5,
+          "n_faces": 84
+        },
+        {
+          "name": "Lotes_Slot_ShieldBar",
+          "label": "母槽侧面银色金属卡簧亮条（带细齿纹）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 461
+        },
+        {
+          "name": "Riser_Daughterboard_PCB",
+          "label": "显卡母座底部黑色转接 PCB 底座（凸台避让开孔）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 14
+        },
+        {
+          "name": "Riser_Mounting_Ears",
+          "label": "两端钢银金属固定安装耳（孔距 108.0 mm，Ø4.2 通孔）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 14
+        },
+        {
+          "name": "Riser_Ear_CopperRings",
+          "label": "固定耳铜黄圆环衬垫（Ø6.8 外径 / Ø4.2 内孔）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 8
+        },
+        {
+          "name": "Riser_Base_Screws",
+          "label": "底座与固定耳十字圆头螺钉组",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 12,
+          "n_faces": 248
+        },
+        {
+          "name": "Riser_Female_BootHood",
+          "label": "母座端排线注塑护线罩壳",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "RiserRibbon_Strand1",
+          "label": "RiserRibbon_Strand1（左侧喷码股，22 芯平行圆导线扁平排线）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 15,
+          "n_faces": 1410
+        },
+        {
+          "name": "RiserRibbon_Strand2",
+          "label": "RiserRibbon_Strand2（中间股，25 芯平行圆导线扁平排线）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 15,
+          "n_faces": 1590
+        },
+        {
+          "name": "RiserRibbon_Strand3",
+          "label": "RiserRibbon_Strand3（右侧股，25 芯平行圆导线扁平排线）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 15,
+          "n_faces": 1590
+        },
+        {
+          "name": "Ribbon_Silkscreen_White",
+          "label": "排线白色油墨认证喷码（E32532 / AWM2678 / 105C 150V / VER:1.4）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 29,
+          "n_faces": 553
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 113,
+      "total_faces": 8353,
+      "world_bbox": [
+        23.5,
+        57.65,
+        22.844,
+        195.156,
+        177.5,
+        63.85
+      ]
+    },
+    "Power_Button_Switch": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\Power_Button_Switch.FCStd",
+      "exists_root": true,
+      "expected_key": "Power_Button_Switch",
+      "root_component_key": "Power_Button_Switch",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 7,
+      "features": [
+        {
+          "name": "Power_Button_Switch_P000",
+          "label": "Ø13.8 车削面圈",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 8
+        },
+        {
+          "name": "Power_Button_Switch_P001",
+          "label": "按帽防尘环",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 4
+        },
+        {
+          "name": "Power_Button_Switch_P002",
+          "label": "Ø9.1 按帽 · 总长 20.6",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 4
+        },
+        {
+          "name": "Power_Button_Switch_P003",
+          "label": "开关螺纹段 10.3 · 牙形示意",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 46
+        },
+        {
+          "name": "Power_Button_Switch_P004",
+          "label": "六角薄螺母 · 对边估计 14",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 21
+        },
+        {
+          "name": "Power_Button_Switch_P005",
+          "label": "绝缘底座",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 9
+        },
+        {
+          "name": "Power_Button_Switch_P006",
+          "label": "4 mm 焊片 · 穿线孔",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 18
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 8,
+      "total_faces": 110,
+      "world_bbox": [
+        149.0,
+        -1.0,
+        12.917,
+        163.0,
+        19.6,
+        29.083
+      ]
+    },
+    "PSU_FLEX_500W": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\PSU_FLEX_500W.FCStd",
+      "exists_root": true,
+      "expected_key": "PSU_FLEX_500W",
+      "root_component_key": "PSU_FLEX_500W",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 17,
+      "features": [
+        {
+          "name": "PSU_FLEX_500W_P000",
+          "label": "电源钢壳及三排长圆孔",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 417
+        },
+        {
+          "name": "PSU_FLEX_500W_P001",
+          "label": "电源内衬",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "PSU_FLEX_500W_P002",
+          "label": "电感与内部构件",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 7,
+          "n_faces": 42
+        },
+        {
+          "name": "PSU_FLEX_500W_P005",
+          "label": "排风格栅",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 6,
+          "n_faces": 28
+        },
+        {
+          "name": "PSU_FLEX_500W_P006",
+          "label": "电源标签",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "PSU_FLEX_500W_P007",
+          "label": "标签色条",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 6
+        },
+        {
+          "name": "PSU_FLEX_500W_P008",
+          "label": "规格铭牌边线",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 13,
+          "n_faces": 78
+        },
+        {
+          "name": "PSU_FLEX_500W_P009",
+          "label": "电源型号",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 9,
+          "n_faces": 136
+        },
+        {
+          "name": "PSU_FLEX_500W_P010",
+          "label": "电源标签001",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 53
+        },
+        {
+          "name": "PSU_FLEX_500W_P011",
+          "label": "电源丝印   ·   示意",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 94,
+          "n_faces": 1653
+        },
+        {
+          "name": "PSU_FLEX_500W_P012",
+          "label": "警示条",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 18,
+          "n_faces": 263
+        },
+        {
+          "name": "PSU_FLEX_500W_P013",
+          "label": "规格标签",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 6,
+          "n_faces": 75
+        },
+        {
+          "name": "PSU_FLEX_500W_P014",
+          "label": "后置风扇叶轮",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 8,
+          "n_faces": 45
+        },
+        {
+          "name": "PSU_FLEX_500W_P015",
+          "label": "Flex 三点安装螺钉",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 3,
+          "n_faces": 69
+        },
+        {
+          "name": "PSU_FLEX_500W_P016",
+          "label": "线束护套",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 20
+        },
+        {
+          "name": "IEC_C14_Shroud_Body",
+          "label": "IEC 60320 C14 标准品字插座护框",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 39
+        },
+        {
+          "name": "IEC_C14_Blades_3",
+          "label": "IEC C14 标准三插脚（L/N/E）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 3,
+          "n_faces": 30
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 178,
+      "total_faces": 2966,
+      "world_bbox": [
+        112.0,
+        45.0,
+        56.5,
+        194.0,
+        202.085,
+        97.28
+      ]
+    },
+    "PSU_Power_Cables": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\PSU_Power_Cables.FCStd",
+      "exists_root": true,
+      "expected_key": "PSU_Power_Cables",
+      "root_component_key": "PSU_Power_Cables",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 3,
+      "features": [
+        {
+          "name": "Cable_ATX24",
+          "label": "ATX 24-pin 供电线束（插头+连续四芯线）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 45,
+          "n_faces": 98
+        },
+        {
+          "name": "Cable_EPS8",
+          "label": "CPU EPS 8-pin 供电线束（插头+连续四芯线）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 53,
+          "n_faces": 114
+        },
+        {
+          "name": "Cable_GPU_PCIe",
+          "label": "显卡 8-pin 供电线束（插头+连续四芯线）",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 37,
+          "n_faces": 82
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 135,
+      "total_faces": 294,
+      "world_bbox": [
+        21.2,
+        4.99,
+        4.729,
+        166.624,
+        188.8,
+        81.604
+      ]
+    },
+    "RearIO_Shield_Ports": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\RearIO_Shield_Ports.FCStd",
+      "exists_root": true,
+      "expected_key": "RearIO_Shield_Ports",
+      "root_component_key": "RearIO_Shield_Ports",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 17,
+      "features": [
+        {
+          "name": "RearIO_Shield_Ports_P000",
+          "label": "USB-A  ·  Blue",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 10
+        },
+        {
+          "name": "RearIO_Shield_Ports_P001",
+          "label": "USB-A  ·  Blue001",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 10
+        },
+        {
+          "name": "RearIO_Shield_Ports_P002",
+          "label": "USB-A  ·  BIOS",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 10
+        },
+        {
+          "name": "RearIO_Shield_Ports_P003",
+          "label": "USB-A  ·  Blue002",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 10
+        },
+        {
+          "name": "RearIO_Shield_Ports_P004",
+          "label": "USB-A  ·  Gen2",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 10
+        },
+        {
+          "name": "RearIO_Shield_Ports_P005",
+          "label": "HDMI · 接口舌片",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 10
+        },
+        {
+          "name": "RearIO_Shield_Ports_P006",
+          "label": "HDMI · 接口舌片001",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 10
+        },
+        {
+          "name": "RearIO_Shield_Ports_P007",
+          "label": "DP · 接口舌片",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 10
+        },
+        {
+          "name": "RearIO_Shield_Ports_P008",
+          "label": "USB-C · 接口舌片",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 10
+        },
+        {
+          "name": "RearIO_Shield_Ports_P009",
+          "label": "天线绝缘体",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 4
+        },
+        {
+          "name": "RearIO_Shield_Ports_P010",
+          "label": "天线绝缘体001",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 4
+        },
+        {
+          "name": "RearIO_Shield_Ports_P011",
+          "label": "AORUS  ·  一体 I/O 挡板",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 90
+        },
+        {
+          "name": "RearIO_Shield_Ports_P012",
+          "label": "斜纹",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 13,
+          "n_faces": 89
+        },
+        {
+          "name": "RearIO_Shield_Ports_P013",
+          "label": "后面板丝印",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 95,
+          "n_faces": 1684
+        },
+        {
+          "name": "RearIO_Shield_Ports_P014",
+          "label": "不锈钢端口外壳",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 13,
+          "n_faces": 204
+        },
+        {
+          "name": "RearIO_Shield_Ports_P015",
+          "label": "音频座 / Q-Flash Plus / 插芯",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 15,
+          "n_faces": 112
+        },
+        {
+          "name": "RearIO_Shield_Ports_P016",
+          "label": "双天线接口及连接器触点",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 59,
+          "n_faces": 352
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 207,
+      "total_faces": 2629,
+      "world_bbox": [
+        19.0,
+        178.9,
+        6.3,
+        175.5,
+        207.3,
+        48.5
+      ]
+    },
+    "VRM_Heatsink_Armor": {
+      "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\verified_parts\\VRM_Heatsink_Armor.FCStd",
+      "exists_root": true,
+      "expected_key": "VRM_Heatsink_Armor",
+      "root_component_key": "VRM_Heatsink_Armor",
+      "root_placement_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_root_group": 6,
+      "features": [
+        {
+          "name": "VRM_Heatsink_Armor_P000",
+          "label": "MOSFET 散热块",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 46
+        },
+        {
+          "name": "VRM_Heatsink_Armor_P001",
+          "label": "I/O 黑色上框及侧壁",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 2,
+          "n_faces": 12
+        },
+        {
+          "name": "VRM_Heatsink_Armor_P002",
+          "label": "左侧斜纹供电装甲",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 30
+        },
+        {
+          "name": "VRM_Heatsink_Armor_P003",
+          "label": "装甲斜槽内衬",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 4,
+          "n_faces": 24
+        },
+        {
+          "name": "VRM_Heatsink_Armor_P004",
+          "label": "黑色斜切端盖",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 1,
+          "n_faces": 8
+        },
+        {
+          "name": "VRM_Heatsink_Armor_P005",
+          "label": "装甲字标",
+          "visibility": true,
+          "has_basecolor": true,
+          "is_null": false,
+          "is_valid": true,
+          "n_solids": 5,
+          "n_faces": 114
+        }
+      ],
+      "invalid_features": [],
+      "hidden_features": [],
+      "no_basecolor_features": [],
+      "non_part_feature_children": [],
+      "total_solids": 14,
+      "total_faces": 234,
+      "world_bbox": [
+        27.5,
+        155.4,
+        5.15,
+        172.5,
+        198.6,
+        41.8
+      ]
+    }
+  },
+  "ram_standalone": {
+    "file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\Kingston_FURY_Beast_DDR4.FCStd",
+    "exists_root": true,
+    "expected_key": "Kingston_FURY_Beast_DDR4",
+    "root_component_key": "Kingston_FURY_Beast_DDR4",
+    "root_placement_base": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "n_root_group": 12,
+    "features": [
+      {
+        "name": "Fury_PCB",
+        "label": "DDR4 裸 PCB（133.35×31.25×1.35 mm，MO-309 卡口/倒角/标准防呆缺口/圆孔）",
+        "visibility": true,
+        "has_basecolor": true,
+        "is_null": false,
+        "is_valid": true,
+        "n_solids": 1,
+        "n_faces": 40
+      },
+      {
+        "name": "Fury_GoldFingers_288",
+        "label": "DDR4 288 金手指（正面 144 + 背面 144，pitch 0.85 mm，宽 0.60 mm）",
+        "visibility": true,
+        "has_basecolor": true,
+        "is_null": false,
+        "is_valid": true,
+        "n_solids": 288,
+        "n_faces": 1728
+      },
+      {
+        "name": "Fury_DRAM_Chips_16",
+        "label": "DDR4 DRAM 颗粒芯片组（双面各 8 颗）",
+        "visibility": true,
+        "has_basecolor": true,
+        "is_null": false,
+        "is_valid": true,
+        "n_solids": 16,
+        "n_faces": 96
+      },
+      {
+        "name": "Fury_SMD_Components",
+        "label": "SPD EEPROM 与贴片电容电阻组",
+        "visibility": true,
+        "has_basecolor": true,
+        "is_null": false,
+        "is_valid": true,
+        "n_solids": 52,
+        "n_faces": 312
+      },
+      {
+        "name": "Fury_Heatsink_Front",
+        "label": "前铝合金黑色散热马甲（斜齿鳍槽/斜凹槽/对角棱纹）",
+        "visibility": true,
+        "has_basecolor": true,
+        "is_null": false,
+        "is_valid": true,
+        "n_solids": 1,
+        "n_faces": 168
+      },
+      {
+        "name": "Fury_Heatsink_Back",
+        "label": "后铝合金黑色散热马甲（斜齿鳍槽/斜凹槽/对角棱纹）",
+        "visibility": true,
+        "has_basecolor": true,
+        "is_null": false,
+        "is_valid": true,
+        "n_solids": 1,
+        "n_faces": 164
+      },
+      {
+        "name": "Fury_Raised_Boss_DDR4",
+        "label": "右上 DDR4 斜角倒边凸框块（前后双面）",
+        "visibility": true,
+        "has_basecolor": true,
+        "is_null": false,
+        "is_valid": true,
+        "n_solids": 2,
+        "n_faces": 18
+      },
+      {
+        "name": "Fury_Accent_Bevel_Strips",
+        "label": "中部人字形对角凸起棱线条",
+        "visibility": true,
+        "has_basecolor": true,
+        "is_null": false,
+        "is_valid": true,
+        "n_solids": 4,
+        "n_faces": 24
+      },
+      {
+        "name": "Fury_Text_Kingston",
+        "label": "KINGSTON 银灰浮雕字标",
+        "visibility": true,
+        "has_basecolor": true,
+        "is_null": false,
+        "is_valid": true,
+        "n_solids": 16,
+        "n_faces": 264
+      },
+      {
+        "name": "Fury_Text_FURY",
+        "label": "FURY 斜纹斜体主标志 + ™ + 顶部斜面小 FURY 字标",
+        "visibility": true,
+        "has_basecolor": true,
+        "is_null": false,
+        "is_valid": true,
+        "n_solids": 171,
+        "n_faces": 1198
+      },
+      {
+        "name": "Fury_Text_BEAST",
+        "label": "BEAST 大号斜体银灰字标",
+        "visibility": true,
+        "has_basecolor": true,
+        "is_null": false,
+        "is_valid": true,
+        "n_solids": 10,
+        "n_faces": 200
+      },
+      {
+        "name": "Fury_Text_DDR4",
+        "label": "DDR4 凸框内银灰浮雕字标",
+        "visibility": true,
+        "has_basecolor": true,
+        "is_null": false,
+        "is_valid": true,
+        "n_solids": 8,
+        "n_faces": 186
+      }
+    ],
+    "invalid_features": [],
+    "hidden_features": [],
+    "no_basecolor_features": [],
+    "non_part_feature_children": [],
+    "total_solids": 570,
+    "total_faces": 4398,
+    "world_bbox": [
+      -66.675,
+      -3.62,
+      -34.0,
+      66.675,
+      3.62,
+      0.0
+    ]
+  },
+  "problems": {}
+}

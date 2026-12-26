@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "seconds": 76.4,
+  "verification": {
+    "standalone": {
+      "n_features": 12,
+      "invalid": [],
+      "goldfinger_solids": 288,
+      "hs_solid_count": 1,
+      "hs_height_from_gold_datum": 34.0,
+      "hs_near_bottom_z": -3.05,
+      "bridge_between_slots_solid_at_y0": true,
+      "plate_below_fin_slots_solid": true,
+      "arc_sagitta_measured": 0.4899,
+      "pcb_arc_edge_checks": [
+        {
+          "x": -55.0,
+          "z_arc": -0.3402,
+          "inside_fill_ratio": 1.0,
+          "outside_overlap_vol": 0.0,
+          "above_inside": true,
+          "below_outside": true
+        },
+        {
+          "x": -30.0,
+          "z_arc": -0.1012,
+          "inside_fill_ratio": 1.0,
+          "outside_overlap_vol": 0.0,
+          "above_inside": true,
+          "below_outside": true
+        },
+        {
+          "x": -10.0,
+          "z_arc": -0.0112,
+          "inside_fill_ratio": 1.0,
+          "outside_overlap_vol": 0.0,
+          "above_inside": true,
+          "below_outside": true
+        },
+        {
+          "x": 25.0,
+          "z_arc": -0.0703,
+          "inside_fill_ratio": 1.0,
+          "outside_overlap_vol": 0.0,
+          "above_inside": true,
+          "below_outside": true
+        },
+        {
+          "x": 45.0,
+          "z_arc": -0.2277,
+          "inside_fill_ratio": 1.0,
+          "outside_overlap_vol": 0.0,
+          "above_inside": true,
+          "below_outside": true
+        },
+        {
+          "x": 60.0,
+          "z_arc": -0.4049,
+          "inside_fill_ratio": 1.0,
+          "outside_overlap_vol": 0.0,
+          "above_inside": true,
+          "below_outside": true
+        }
+      ],
+      "internal_feature_overlap_hits": [],
+      "feature_summary": {
+        "PCB": 1,
+        "GoldFingers_288": 288,
+        "DRAM_Chips_16": 16,
+        "SMD_External_Strip": 66,
+        "Heatsink_Closed_U": 1,
+        "Raised_DDR4_Boss": 2,
+        "Chevron_Accent_Strip": 2,
+        "Slot_Dark_Floors": 18,
+        "Text_KINGSTON": 16,
+        "Text_FURY_Pinstripe": 135,
+        "Text_BEAST": 10,
+        "Text_DDR4": 8
+      }
+    },
+    "installed_kit": {
+      "n_features": 24,
+      "invalid": [],
+      "goldfinger_counts": [
+        288,
+        288
+      ],
+      "max_world_z_thick_parts": 30.7,
+      "thick_parts_below_guard_ok": true,
+      "pcb_and_gold_vs_key_overlap": [],
+      "kit_vs_dimm_slots_guards_contacts_overlap": [],
+      "n_mb_neighbor_solids_tested": 10
+    },
+    "standalone_pass": true,
+    "kit_pass": true
+  }
+}

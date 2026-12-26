@@ -1,0 +1,200 @@
+{
+  "passed": true,
+  "seconds": 15.9,
+  "features": [
+    {
+      "name": "VRM_Top_Sloped_Plate",
+      "solids": 1,
+      "bbox": [
+        28.5,
+        163.98,
+        8.651,
+        170.0,
+        191.22,
+        24.217
+      ],
+      "vol": 19673.7,
+      "valid": true
+    },
+    {
+      "name": "VRM_Inner_Shoulder_Body",
+      "solids": 1,
+      "bbox": [
+        28.5,
+        155.8,
+        14.51,
+        151.5,
+        175.794,
+        38.0
+      ],
+      "vol": 12970.5,
+      "valid": true
+    },
+    {
+      "name": "VRM_Outer_Frame_Rim",
+      "solids": 1,
+      "bbox": [
+        28.5,
+        187.06,
+        8.662,
+        170.0,
+        198.0,
+        18.521
+      ],
+      "vol": 6945.3,
+      "valid": true
+    },
+    {
+      "name": "VRM_Lower_Core_Block",
+      "solids": 1,
+      "bbox": [
+        28.5,
+        163.98,
+        12.194,
+        170.0,
+        191.22,
+        33.503
+      ],
+      "vol": 17890.6,
+      "valid": true
+    },
+    {
+      "name": "VRM_Slot_Black_Floor_Inserts",
+      "solids": 4,
+      "bbox": [
+        51.105,
+        164.435,
+        9.543,
+        98.934,
+        190.195,
+        19.636
+      ],
+      "vol": 251.7,
+      "valid": true
+    },
+    {
+      "name": "VRM_AORUS_Emblem",
+      "solids": 5,
+      "bbox": [
+        32.433,
+        165.746,
+        14.148,
+        55.552,
+        173.236,
+        16.853
+      ],
+      "vol": 22.9,
+      "valid": true
+    }
+  ],
+  "neighbor_trims_applied": [
+    {
+      "feat": "VRM_Top_Sloped_Plate",
+      "obs_key": "Mainboard_X570",
+      "vol_before_cut": 30.9127
+    },
+    {
+      "feat": "VRM_Top_Sloped_Plate",
+      "obs_key": "Mainboard_X570",
+      "vol_before_cut": 0.0099
+    },
+    {
+      "feat": "VRM_Top_Sloped_Plate",
+      "obs_key": "Mainboard_X570",
+      "vol_before_cut": 76.5201
+    },
+    {
+      "feat": "VRM_Top_Sloped_Plate",
+      "obs_key": "RearIO_Shield_Ports",
+      "vol_before_cut": 10.9592
+    },
+    {
+      "feat": "VRM_Top_Sloped_Plate",
+      "obs_key": "RearIO_Shield_Ports",
+      "vol_before_cut": 0.153
+    },
+    {
+      "feat": "VRM_Inner_Shoulder_Body",
+      "obs_key": "Mainboard_X570",
+      "vol_before_cut": 75.2653
+    },
+    {
+      "feat": "VRM_Inner_Shoulder_Body",
+      "obs_key": "Mainboard_X570",
+      "vol_before_cut": 63.3241
+    },
+    {
+      "feat": "VRM_Outer_Frame_Rim",
+      "obs_key": "RearIO_Shield_Ports",
+      "vol_before_cut": 0.7233
+    },
+    {
+      "feat": "VRM_Outer_Frame_Rim",
+      "obs_key": "RearIO_Shield_Ports",
+      "vol_before_cut": 11.0989
+    },
+    {
+      "feat": "VRM_Outer_Frame_Rim",
+      "obs_key": "RearIO_Shield_Ports",
+      "vol_before_cut": 31.432
+    },
+    {
+      "feat": "VRM_Outer_Frame_Rim",
+      "obs_key": "RearIO_Shield_Ports",
+      "vol_before_cut": 52.9962
+    },
+    {
+      "feat": "VRM_Outer_Frame_Rim",
+      "obs_key": "RearIO_Shield_Ports",
+      "vol_before_cut": 15.3961
+    },
+    {
+      "feat": "VRM_Lower_Core_Block",
+      "obs_key": "Mainboard_X570",
+      "vol_before_cut": 69.2834
+    },
+    {
+      "feat": "VRM_Lower_Core_Block",
+      "obs_key": "Mainboard_X570",
+      "vol_before_cut": 44.7233
+    },
+    {
+      "feat": "VRM_Lower_Core_Block",
+      "obs_key": "Mainboard_X570",
+      "vol_before_cut": 424.756
+    },
+    {
+      "feat": "VRM_Lower_Core_Block",
+      "obs_key": "RearIO_Shield_Ports",
+      "vol_before_cut": 18.6445
+    },
+    {
+      "feat": "VRM_Lower_Core_Block",
+      "obs_key": "RearIO_Shield_Ports",
+      "vol_before_cut": 269.1971
+    },
+    {
+      "feat": "VRM_Lower_Core_Block",
+      "obs_key": "RearIO_Shield_Ports",
+      "vol_before_cut": 689.8226
+    },
+    {
+      "feat": "VRM_Lower_Core_Block",
+      "obs_key": "RearIO_Shield_Ports",
+      "vol_before_cut": 5.9347
+    },
+    {
+      "feat": "VRM_Lower_Core_Block",
+      "obs_key": "RearIO_Shield_Ports",
+      "vol_before_cut": 4.2161
+    },
+    {
+      "feat": "VRM_Lower_Core_Block",
+      "obs_key": "RearIO_Shield_Ports",
+      "vol_before_cut": 52.2436
+    }
+  ],
+  "cross_component_overlap_hits_after": [],
+  "internal_overlap_hits": [],
+  "n_fine_groove_cutters": 21
+}

@@ -1,0 +1,1217 @@
+{
+  "pass": true,
+  "task": "Fix AMD Ryzen 7 5800X CPU modeling (#7): chamfered substrate, pin-1 gold triangle(s), SMD capacitors, realistic AM4 IHS with recessed laser markings + dark inlays",
+  "component_fcstd": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/cad/components/verified_parts/CPU_Ryzen5800X.FCStd",
+  "component_root": {
+    "Name": "ComponentRoot",
+    "TypeId": "App::Part",
+    "ComponentKey": "CPU_Ryzen5800X",
+    "Placement_identity": true,
+    "LinkPlacement_t_world": [
+      79.7,
+      107.7,
+      36.9
+    ],
+    "rotation": "identity (link)"
+  },
+  "verification_time_s": 70.606,
+  "reopen_checks": {
+    "opened_in_fresh_freecadcmd_process": true,
+    "root_exists_AppPart": true,
+    "ComponentKey_unchanged": true,
+    "root_Placement_identity": true,
+    "old_box_P000_removed": true,
+    "old_box_P001_removed": true,
+    "expected_features_present": true,
+    "expected_feature_names": [
+      "Substrate",
+      "IHS",
+      "Pin1_Gold_Triangle",
+      "SMD_Caps",
+      "Laser_Marks_Inlay"
+    ],
+    "all_child_PartFeatures_valid_visible_colored_nonempty": true,
+    "child_PartFeature_count": 7,
+    "non_PartFeature_children_in_Group": [],
+    "IHS_world_ZMin_mm": 34.6,
+    "IHS_local_ZMin_mm": -2.3,
+    "IHS_world_ZMax_mm": 36.9,
+    "IHS_ZMin_34_6_ok": true,
+    "IHS_solid_count": 1,
+    "Substrate_world_XLength_mm": 40.0,
+    "Substrate_world_YLength_mm": 40.0,
+    "Substrate_40x40_ok": true,
+    "Substrate_face_count": 7,
+    "Substrate_face_count_gt_simple_box_6": true,
+    "Substrate_diagonal_chamfer_faces": [
+      {
+        "normal_local": [
+          -0.70711,
+          0.70711,
+          -0.0
+        ],
+        "area_mm2": 3.53553,
+        "center_local": [
+          -19.0,
+          19.0,
+          0.625
+        ]
+      }
+    ],
+    "IHS_groove_floor_faces_at_world_Z_34_68": 161,
+    "IHS_groove_floor_total_area_mm2": 114.0941,
+    "IHS_flat_faces_at_world_Z_34_6_count": 80,
+    "IHS_contact_plane_area_at_world_Z_34_6_mm2": 1282.9996,
+    "min_world_ZMin_across_all_features_mm": 34.6,
+    "all_features_world_ZMin_ge_34_599": true
+  },
+  "substrate": {
+    "dimensions_mm": {
+      "x": 40.0,
+      "y": 40.0,
+      "thickness": 1.25
+    },
+    "local_z_range_mm": [
+      0.0,
+      1.25
+    ],
+    "world_z_range_mm": [
+      36.9,
+      38.15
+    ],
+    "BaseColor": [
+      0.1,
+      0.3,
+      0.17
+    ],
+    "chamfer_corners": [
+      {
+        "corner_local_xy": [
+          -20.0,
+          20.0
+        ],
+        "corner_world_xy": [
+          59.7,
+          127.7
+        ],
+        "leg_mm": 2.0,
+        "chamfer_endpoints_local_xy": [
+          [
+            -18.0,
+            20.0
+          ],
+          [
+            -20.0,
+            18.0
+          ]
+        ],
+        "count": 1
+      }
+    ],
+    "photo_vs_spec_note": "Direct macro photos show near-90-degree substrate corners (SOURCES.md allows 1-pin-1 or 4-corner heuristic chamfers to ensure non-box outline); modeled single Pin-1 chamfer leg=2.0 mm per task 2.0-3.0 mm spec and >6-face check, preserving 40x40 outer bbox and seating the 1.5 mm front gold triangle cleanly on substrate."
+  },
+  "pin1_gold_triangle": {
+    "feature_name": "Pin1_Gold_Triangle",
+    "count_triangles": 2,
+    "corner": "Pin-1 local (-X,+Y) = (-20,+20), world (59.7,127.7); independently confirmed by Mainboard AM4 PIN 1 P006 (world X 58.0..59.6, Y 127.0..128.6) and both front/back photos",
+    "right_angle_vertex_local_xy": [
+      -18.7,
+      18.7
+    ],
+    "right_angle_vertex_world_xy": [
+      61.0,
+      126.4
+    ],
+    "distance_from_each_square_edge_mm": 1.3,
+    "front_IHS_side": {
+      "leg_mm": 1.5,
+      "thickness_mm": 0.03,
+      "local_z_range": [
+        -0.03,
+        0.0
+      ],
+      "world_z_range": [
+        36.87,
+        36.9
+      ],
+      "vertices": [
+        [
+          -18.7,
+          18.7
+        ],
+        [
+          -17.2,
+          18.7
+        ],
+        [
+          -18.7,
+          17.2
+        ]
+      ],
+      "vertices_world_xy": [
+        [
+          61.0,
+          126.4
+        ],
+        [
+          62.5,
+          126.4
+        ],
+        [
+          61.0,
+          124.9
+        ]
+      ],
+      "position_note": "Placed on substrate IHS-side surface (visible side), inboard of 2.0 mm chamfer and outside IHS rounded-corner footprint (verified pairwise common = 0 and w.check = 0)"
+    },
+    "back_pin_side": {
+      "leg_mm": 1.8,
+      "thickness_mm": 0.03,
+      "local_z_range": [
+        1.25,
+        1.28
+      ],
+      "world_z_range": [
+        38.15,
+        38.18
+      ],
+      "vertices": [
+        [
+          -18.7,
+          18.7
+        ],
+        [
+          -16.9,
+          18.7
+        ],
+        [
+          -18.7,
+          16.9
+        ]
+      ],
+      "vertices_world_xy": [
+        [
+          61.0,
+          126.4
+        ],
+        [
+          62.8,
+          126.4
+        ],
+        [
+          61.0,
+          124.6
+        ]
+      ],
+      "position_note": "Protrudes 0.03 mm from pin-side substrate (world 38.15 -> 38.18), staying 0.02 mm below socket contact-hole plate P004 at Z=38.2; w.check overlap = 0"
+    },
+    "BaseColor": [
+      0.92,
+      0.74,
+      0.24
+    ]
+  },
+  "smd_caps": {
+    "cap_count": 20,
+    "ceramic_body_feature": "SMD_Caps",
+    "silver_terminal_feature": "SMD_Cap_Terminals",
+    "body_dimensions_mm": {
+      "length": 0.66,
+      "width": 0.45,
+      "height": 0.28
+    },
+    "terminal_dimensions_mm": {
+      "length_each": 0.15,
+      "width": 0.45,
+      "height": 0.28,
+      "overall_length": 0.96
+    },
+    "overall_cap_envelope_mm": [
+      0.96,
+      0.45,
+      0.28
+    ],
+    "local_z_range_mm": [
+      -0.28,
+      0.0
+    ],
+    "world_z_range_mm": [
+      36.62,
+      36.9
+    ],
+    "placement": "Exposed narrow green substrate rim around IHS (per SOURCES.md sec.3 recommendation), center offset 19.38 mm from package center: spans 19.155..19.605 mm between IHS straight edge 18.75 mm and substrate outer edge 20.0 mm",
+    "positions_local_xy_and_long_axis": [
+      [
+        19.38,
+        -11.0,
+        "y"
+      ],
+      [
+        19.38,
+        -6.6,
+        "y"
+      ],
+      [
+        19.38,
+        -2.2,
+        "y"
+      ],
+      [
+        19.38,
+        2.2,
+        "y"
+      ],
+      [
+        19.38,
+        6.6,
+        "y"
+      ],
+      [
+        19.38,
+        11.0,
+        "y"
+      ],
+      [
+        -19.38,
+        -11.0,
+        "y"
+      ],
+      [
+        -19.38,
+        -6.6,
+        "y"
+      ],
+      [
+        -19.38,
+        -2.2,
+        "y"
+      ],
+      [
+        -19.38,
+        2.2,
+        "y"
+      ],
+      [
+        -19.38,
+        6.6,
+        "y"
+      ],
+      [
+        -19.38,
+        11.0,
+        "y"
+      ],
+      [
+        -9.9,
+        19.38,
+        "x"
+      ],
+      [
+        -3.3,
+        19.38,
+        "x"
+      ],
+      [
+        3.3,
+        19.38,
+        "x"
+      ],
+      [
+        9.9,
+        19.38,
+        "x"
+      ],
+      [
+        -9.9,
+        -19.38,
+        "x"
+      ],
+      [
+        -3.3,
+        -19.38,
+        "x"
+      ],
+      [
+        3.3,
+        -19.38,
+        "x"
+      ],
+      [
+        9.9,
+        -19.38,
+        "x"
+      ]
+    ],
+    "centers_local_xy_mm": [
+      [
+        19.38,
+        -11.0
+      ],
+      [
+        19.38,
+        -6.6
+      ],
+      [
+        19.38,
+        -2.2
+      ],
+      [
+        19.38,
+        2.2
+      ],
+      [
+        19.38,
+        6.6
+      ],
+      [
+        19.38,
+        11.0
+      ],
+      [
+        -19.38,
+        -11.0
+      ],
+      [
+        -19.38,
+        -6.6
+      ],
+      [
+        -19.38,
+        -2.2
+      ],
+      [
+        -19.38,
+        2.2
+      ],
+      [
+        -19.38,
+        6.6
+      ],
+      [
+        -19.38,
+        11.0
+      ],
+      [
+        -9.9,
+        19.38
+      ],
+      [
+        -3.3,
+        19.38
+      ],
+      [
+        3.3,
+        19.38
+      ],
+      [
+        9.9,
+        19.38
+      ],
+      [
+        -9.9,
+        -19.38
+      ],
+      [
+        -3.3,
+        -19.38
+      ],
+      [
+        3.3,
+        -19.38
+      ],
+      [
+        9.9,
+        -19.38
+      ]
+    ],
+    "centers_world_xy_mm": [
+      [
+        99.08,
+        96.7
+      ],
+      [
+        99.08,
+        101.1
+      ],
+      [
+        99.08,
+        105.5
+      ],
+      [
+        99.08,
+        109.9
+      ],
+      [
+        99.08,
+        114.3
+      ],
+      [
+        99.08,
+        118.7
+      ],
+      [
+        60.32,
+        96.7
+      ],
+      [
+        60.32,
+        101.1
+      ],
+      [
+        60.32,
+        105.5
+      ],
+      [
+        60.32,
+        109.9
+      ],
+      [
+        60.32,
+        114.3
+      ],
+      [
+        60.32,
+        118.7
+      ],
+      [
+        69.8,
+        127.08
+      ],
+      [
+        76.4,
+        127.08
+      ],
+      [
+        83.0,
+        127.08
+      ],
+      [
+        89.6,
+        127.08
+      ],
+      [
+        69.8,
+        88.32
+      ],
+      [
+        76.4,
+        88.32
+      ],
+      [
+        83.0,
+        88.32
+      ],
+      [
+        89.6,
+        88.32
+      ]
+    ],
+    "ihs_underside_clearance_pocket": {
+      "enabled": false,
+      "note": "Disabled (pocket_half_xy=0): rim SMDs lie entirely outside IHS XY footprint with >0.40 mm clearance to IHS sides, so IHS Z=0 face sits flat on substrate Z=0 face."
+    },
+    "overlap_with_IHS_or_Substrate_or_board": "0 (analytic clearance + pairwise solid common check pre-save + WorldObstacles w.check = 0.0)",
+    "colors": {
+      "body": [
+        0.68,
+        0.56,
+        0.38
+      ],
+      "terminals": [
+        0.82,
+        0.82,
+        0.84
+      ]
+    }
+  },
+  "ihs": {
+    "feature_name": "IHS",
+    "BaseColor": [
+      0.78,
+      0.79,
+      0.82
+    ],
+    "outline_shape": "AM4 rounded-square lid with straight sides and 4 large rounded corners (R=3.2 mm); no AM5-style mid-side notches",
+    "bottom_flat_face_size_mm": [
+      37.5,
+      37.5
+    ],
+    "local_bbox_mm": [
+      -18.75,
+      -18.75,
+      -2.3,
+      18.75,
+      18.75,
+      0.0
+    ],
+    "world_bbox_mm": [
+      61.0,
+      88.95,
+      34.6,
+      98.45,
+      126.45,
+      36.9
+    ],
+    "side_profile": "Vertical side extrusion local Z -2.3..-0.9, then ruled-loft chamfered shoulder from half=18.75 (R=3.2) at local Z=-0.9 to half=17.95 (R=2.4) at local Z=0.0 (0.8 mm radial inset)",
+    "cold_head_contact_plane_world_Z_mm": 34.6,
+    "flat_contact_area_at_Z_34_6_mm2": 1282.9996
+  },
+  "laser_marks": {
+    "process": "Recessed laser grooves cut into IHS toward +Z from surface world Z=34.6 (local -2.3), plus dark laser-ablation inlay solids placed strictly inside groove voids below the contact plane",
+    "engrave_depth_mm": 0.08,
+    "groove_depth_verified_by_faces": "Groove floor planar faces found at world Z=34.68 (= 34.6 + 0.08 mm)",
+    "cutter_z_local_range": [
+      -2.31,
+      -2.22
+    ],
+    "cutter_z_world_range": [
+      34.59,
+      34.68
+    ],
+    "inlay_z_local_range": [
+      -2.285,
+      -2.222
+    ],
+    "inlay_z_world_range": [
+      34.615,
+      34.678
+    ],
+    "inlay_bottom_recess_below_34_6_mm": 0.015,
+    "inlay_BaseColor": [
+      0.18,
+      0.18,
+      0.2
+    ],
+    "orientation": "Readable from world Z < 34.6 looking toward +Z; text advance = local +X (screen right), letter tops toward local -Y (screen up), equivalent to standard XY text rotated 180 deg about X",
+    "opn_lines": [
+      {
+        "line": 1,
+        "text": "100-000000063",
+        "char_count_nonspace": 13,
+        "font": "C:/Windows/Fonts/consola.ttf",
+        "font_size_mm": 1.0,
+        "cap_height_mm": 0.8167,
+        "char_center_x_local_min_max_mm": [
+          -3.2066,
+          7.6212
+        ],
+        "char_center_x_world_min_max_mm": [
+          76.4934,
+          87.3212
+        ],
+        "baseline_y_local_mm": 7.0843,
+        "baseline_z_local_mm": -2.3,
+        "baseline_z_world_mm": 34.6
+      },
+      {
+        "line": 2,
+        "text": "BG 2036SUS",
+        "char_count_nonspace": 9,
+        "font": "C:/Windows/Fonts/consola.ttf",
+        "font_size_mm": 1.0,
+        "cap_height_mm": 0.8167,
+        "char_center_x_local_min_max_mm": [
+          -3.0872,
+          4.8471
+        ],
+        "char_center_x_world_min_max_mm": [
+          76.6128,
+          84.5471
+        ],
+        "baseline_y_local_mm": 8.516,
+        "baseline_z_local_mm": -2.3,
+        "baseline_z_world_mm": 34.6
+      },
+      {
+        "line": 3,
+        "text": "9JD8602U00148",
+        "char_count_nonspace": 13,
+        "font": "C:/Windows/Fonts/consola.ttf",
+        "font_size_mm": 1.0,
+        "cap_height_mm": 0.8167,
+        "char_center_x_local_min_max_mm": [
+          -3.0872,
+          7.2036
+        ],
+        "char_center_x_world_min_max_mm": [
+          76.6128,
+          86.9036
+        ],
+        "baseline_y_local_mm": 9.8881,
+        "baseline_z_local_mm": -2.3,
+        "baseline_z_world_mm": 34.6
+      },
+      {
+        "line": 4,
+        "text": "DIFFUSED IN USA",
+        "char_count_nonspace": 13,
+        "font": "C:/Windows/Fonts/consola.ttf",
+        "font_size_mm": 1.0,
+        "cap_height_mm": 0.8167,
+        "char_center_x_local_min_max_mm": [
+          -3.0872,
+          8.874
+        ],
+        "char_center_x_world_min_max_mm": [
+          76.6128,
+          88.574
+        ],
+        "baseline_y_local_mm": 11.3199,
+        "baseline_z_local_mm": -2.3,
+        "baseline_z_world_mm": 34.6
+      },
+      {
+        "line": 5,
+        "text": "DIFFUSED IN TAIWAN",
+        "char_count_nonspace": 16,
+        "font": "C:/Windows/Fonts/consola.ttf",
+        "font_size_mm": 1.0,
+        "cap_height_mm": 0.8167,
+        "char_center_x_local_min_max_mm": [
+          -3.0872,
+          11.7077
+        ],
+        "char_center_x_world_min_max_mm": [
+          76.6128,
+          91.4077
+        ],
+        "baseline_y_local_mm": 12.692,
+        "baseline_z_local_mm": -2.3,
+        "baseline_z_world_mm": 34.6
+      },
+      {
+        "line": 6,
+        "text": "MADE IN CHINA",
+        "char_count_nonspace": 11,
+        "font": "C:/Windows/Fonts/consola.ttf",
+        "font_size_mm": 1.0,
+        "cap_height_mm": 0.8167,
+        "char_center_x_local_min_max_mm": [
+          -3.0574,
+          7.4422
+        ],
+        "char_center_x_world_min_max_mm": [
+          76.6426,
+          87.1422
+        ],
+        "baseline_y_local_mm": 14.0641,
+        "baseline_z_local_mm": -2.3,
+        "baseline_z_world_mm": 34.6
+      },
+      {
+        "line": 7,
+        "text": "© 2020 AMD",
+        "char_count_nonspace": 8,
+        "font": "C:/Windows/Fonts/consola.ttf",
+        "font_size_mm": 1.0,
+        "cap_height_mm": 0.8167,
+        "char_center_x_local_min_max_mm": [
+          -2.9083,
+          4.1312
+        ],
+        "char_center_x_world_min_max_mm": [
+          76.7917,
+          83.8312
+        ],
+        "baseline_y_local_mm": 15.4959,
+        "baseline_z_local_mm": -2.3,
+        "baseline_z_world_mm": 34.6
+      }
+    ],
+    "top_model_line": {
+      "text": "AMD Ryzen 7 5800X",
+      "font": "C:/Windows/Fonts/arialbi.ttf",
+      "size_mm": 1.56344,
+      "cap_height_mm": 1.4616,
+      "left_x_local_mm": -14.6905,
+      "right_x_local_mm": 6.0104,
+      "left_x_world_mm": 65.0095,
+      "right_x_world_mm": 85.7104,
+      "baseline_y_local_mm": -14.3326
+    },
+    "logos_and_marks": {
+      "AMD_small_logo": "Vector contours traced from tpu_5800x_cpu-front.jpg (AMD letters + AMD arrow symbol with counter hole)",
+      "RYZEN_wordmark": "Custom stencil polygon contours traced from tpu_5800x_cpu-front.jpg (preserving detached top bars of Z and E and R stencil geometry, 8 polygon parts)",
+      "circle_certification_mark_and_D": "Circle certification emblem contours from front photo + letter D (arial.ttf size 0.89 mm)",
+      "positioning_source": "Exact pixel-to-mm mapping from tpu_5800x_cpu-front.jpg using substrate 40x40 mm reference scale 0.059657 mm/px and center px (479.25, 356.75)"
+    },
+    "DataMatrix_2D_code": {
+      "type": "DataMatrix ECC200 (solid L finder on left/bottom, alternating clock tracks on top/right verified at score 1.0)",
+      "modules": "20x20",
+      "dark_modules": 189,
+      "module_pitch_mm": 0.3013,
+      "overall_size_mm": 6.0254,
+      "rectangular_row_run_prisms": 112,
+      "pattern_source": "Sampled directly from the real 20x20 code in tpu_5800x_cpu-front.jpg"
+    },
+    "build_stats": {
+      "opn_lines": [
+        "100-000000063",
+        "BG 2036SUS",
+        "9JD8602U00148",
+        "DIFFUSED IN USA",
+        "DIFFUSED IN TAIWAN",
+        "MADE IN CHINA",
+        "© 2020 AMD"
+      ],
+      "opn_font": "C:/Windows/Fonts/consola.ttf",
+      "opn_size_mm": 1.0,
+      "model_line_text": "AMD Ryzen 7 5800X",
+      "model_line_font": "C:/Windows/Fonts/arialbi.ttf",
+      "model_line_size_mm": 1.56344,
+      "model_line_target_cap_height_mm": 1.4616,
+      "d_letter_size_mm": 0.89,
+      "engrave_depth_mm": 0.08,
+      "cut_z_local_range": [
+        -2.31,
+        -2.22
+      ],
+      "cut_z_world_range": [
+        34.59,
+        34.68
+      ],
+      "inlay_z_local_range": [
+        -2.285,
+        -2.222
+      ],
+      "inlay_z_world_range": [
+        34.615,
+        34.678
+      ],
+      "inlay_local_zmin_measured": -2.285,
+      "inlay_local_zmax_measured": -2.222,
+      "text_logo_inlay_solid_count": 114,
+      "datamatrix_inlay_solid_count": 112,
+      "datamatrix_modules": "20x20",
+      "datamatrix_dark_modules": 189,
+      "datamatrix_row_run_rectangles": 112,
+      "cutters_total_valid": 225,
+      "invalid_cutters_dropped_before_boolean": 0,
+      "skipped_cutters_in_boolean": 0,
+      "skipped_geometry_items": [],
+      "batch_stats_summary": {
+        "n_batches": 19,
+        "batch_mode_counts": {
+          "batch": 19
+        },
+        "max_batch_s": 2.087
+      },
+      "used_brep_cache": false,
+      "brep_cache_path": "C:/Users/pqcmm/AppData/Local/Temp/cpu_5800x_work\\ihs_cut_4caf0c5e4a39.brep",
+      "inlay_sample_overlap_check": {
+        "sampled": 7,
+        "overlap_vol_mm3": 0.0
+      }
+    }
+  },
+  "orientation_self_check": {
+    "viewer_position": "world Z < 34.6 (below IHS), looking toward +Z",
+    "screen_right_local": [
+      1,
+      0,
+      0
+    ],
+    "screen_up_local": [
+      0,
+      -1,
+      0
+    ],
+    "screen_right_cross_up": [
+      0,
+      0,
+      -1
+    ],
+    "line1_first_char": "1",
+    "line1_last_char": "3",
+    "first_char_local_x": -3.2066,
+    "last_char_local_x": 7.6212,
+    "first_is_left_of_last": true,
+    "gold_triangle_pin1_local_xy": [
+      -18.7,
+      18.7
+    ],
+    "gold_triangle_screen_position": "bottom-left when viewed from -Z with screen up = -Y (matches front photo)"
+  },
+  "SOURCES_md_reconciliation_summary": {
+    "DataMatrix": "SOURCES.md sec.2 gives rough visual guess (~10-11 mm, 16x16). Exact measurement on tpu_5800x_cpu-front.jpg gives 20x20 modules at 6.025 mm side (101 px out of 670.5 px substrate = 15.06% of 40 mm). L-finder/clock-track alignment score = 1.0 for 20x20 (vs ~0.55-0.7 for other sizes), 189 dark modules match photo. Used exact measured 20x20 / 6.025 mm.",
+    "small_7_lines_metrics": "SOURCES.md rough note says char height 1.4-1.7 mm and line spacing 2.1-2.4 mm. Measured 7 baselines at px y = 475.5, 499.5, 522.5, 546.5, 569.5, 592.5, 616.5 -> mean baseline pitch = 23.5 px = 1.40 mm; total block height y 462..616 = 154 px = 9.19 mm (if line spacing were 2.2 mm and cap 1.4 mm total would be ~14.6 mm = 245 px, impossible). Cap height measured ~13.5 px = 0.805 mm; consola.ttf size 1.0 mm gives exact cap height 0.8167 mm and glyph width ~0.59 mm matching measured 9-10 px run widths.",
+    "IHS_flat_size": "37.5 x 37.5 mm flat face (37.5 spec from _pokde_am5.html and SOURCES 37-38 mm range; photo flat+bevel ~38 mm).",
+    "substrate_chamfer": "Single pin-1 chamfer leg 2.0 mm (task 2.0-3.0 mm range, SOURCES allows 1-pin-1 larger chamfer); photo corners near-square noted explicitly."
+  },
+  "world_overlap_verification": {
+    "helper": "C:/Users/pqcmm/AppData/Local/Temp/itx200_fix_kit/world_overlap_helper.py WorldObstacles (read-only flat_world.FCStd snapshot)",
+    "ignore_keys": [
+      "CPU_Ryzen5800X",
+      "Memory_DDR4_Kit"
+    ],
+    "included_obstacles": "Mainboard AM4 socket body P003, contact-hole layer P004, central caps P005, PIN1 marker P006, side push seat P007, lever P009, backplate/armor, IS-53XT cooler cold head & screws, case frame, PCIe riser, etc.",
+    "min_vol_mm3": 0.001,
+    "pre_save_w_check": {
+      "total_vol": 0.0,
+      "n_hit_pairs": 0,
+      "by_key": {},
+      "hits": []
+    },
+    "reopen_w_check": {
+      "total_vol": 0.0,
+      "n_hit_pairs": 0,
+      "by_key": {},
+      "hits": []
+    }
+  },
+  "reopen_feature_details": {
+    "Substrate": {
+      "Label": "AM4 有机封装基板",
+      "TypeId": "Part::Feature",
+      "PartRole": "Substrate",
+      "in_ComponentRoot_Group": true,
+      "Shape_nonempty": true,
+      "isValid": true,
+      "n_solids": 1,
+      "n_faces": 7,
+      "volume_mm3": 1997.5,
+      "Visibility": true,
+      "has_BaseColor": true,
+      "BaseColor": [
+        0.102,
+        0.302,
+        0.1686
+      ],
+      "ok": true,
+      "local_bbox": [
+        -20.0,
+        -20.0,
+        0.0,
+        20.0,
+        20.0,
+        1.25
+      ],
+      "world_bbox": [
+        59.7,
+        87.7,
+        36.9,
+        99.7,
+        127.7,
+        38.15
+      ],
+      "world_ZMin": 36.9
+    },
+    "Pin1_Gold_Triangle": {
+      "Label": "Pin-1 金三角标记",
+      "TypeId": "Part::Feature",
+      "PartRole": "Pin1_Gold_Triangle",
+      "in_ComponentRoot_Group": true,
+      "Shape_nonempty": true,
+      "isValid": true,
+      "n_solids": 2,
+      "n_faces": 10,
+      "volume_mm3": 0.08235,
+      "Visibility": true,
+      "has_BaseColor": true,
+      "BaseColor": [
+        0.9216,
+        0.7412,
+        0.2392
+      ],
+      "ok": true,
+      "local_bbox": [
+        -18.7,
+        16.9,
+        -0.03,
+        -16.9,
+        18.7,
+        1.28
+      ],
+      "world_bbox": [
+        61.0,
+        124.6,
+        36.87,
+        62.8,
+        126.4,
+        38.18
+      ],
+      "world_ZMin": 36.87
+    },
+    "SMD_Caps": {
+      "Label": "基板贴片电容陶瓷体",
+      "TypeId": "Part::Feature",
+      "PartRole": "SMD_Caps",
+      "in_ComponentRoot_Group": true,
+      "Shape_nonempty": true,
+      "isValid": true,
+      "n_solids": 20,
+      "n_faces": 120,
+      "volume_mm3": 1.6632,
+      "Visibility": true,
+      "has_BaseColor": true,
+      "BaseColor": [
+        0.6784,
+        0.5608,
+        0.3804
+      ],
+      "ok": true,
+      "local_bbox": [
+        -19.605,
+        -19.605,
+        -0.28,
+        19.605,
+        19.605,
+        0.0
+      ],
+      "world_bbox": [
+        60.095,
+        88.095,
+        36.62,
+        99.305,
+        127.305,
+        36.9
+      ],
+      "world_ZMin": 36.62
+    },
+    "SMD_Cap_Terminals": {
+      "Label": "基板贴片电容银端头",
+      "TypeId": "Part::Feature",
+      "PartRole": "SMD_Cap_Terminals",
+      "in_ComponentRoot_Group": true,
+      "Shape_nonempty": true,
+      "isValid": true,
+      "n_solids": 40,
+      "n_faces": 240,
+      "volume_mm3": 0.756,
+      "Visibility": true,
+      "has_BaseColor": true,
+      "BaseColor": [
+        0.8196,
+        0.8196,
+        0.8392
+      ],
+      "ok": true,
+      "local_bbox": [
+        -19.605,
+        -19.605,
+        -0.28,
+        19.605,
+        19.605,
+        0.0
+      ],
+      "world_bbox": [
+        60.095,
+        88.095,
+        36.62,
+        99.305,
+        127.305,
+        36.9
+      ],
+      "world_ZMin": 36.62
+    },
+    "IHS": {
+      "Label": "AM4 IHS 镍金属顶盖",
+      "TypeId": "Part::Feature",
+      "PartRole": "IHS",
+      "in_ComponentRoot_Group": true,
+      "Shape_nonempty": true,
+      "isValid": true,
+      "n_solids": 1,
+      "n_faces": 3227,
+      "volume_mm3": 3152.84443,
+      "Visibility": true,
+      "has_BaseColor": true,
+      "BaseColor": [
+        0.7804,
+        0.7882,
+        0.8196
+      ],
+      "ok": true,
+      "local_bbox": [
+        -18.75,
+        -18.75,
+        -2.3,
+        18.75,
+        18.75,
+        0.0
+      ],
+      "world_bbox": [
+        60.95,
+        88.95,
+        34.6,
+        98.45,
+        126.45,
+        36.9
+      ],
+      "world_ZMin": 34.6
+    },
+    "Laser_Marks_Inlay": {
+      "Label": "IHS 激光丝印深色填充",
+      "TypeId": "Part::Feature",
+      "PartRole": "Laser_Marks_Inlay",
+      "in_ComponentRoot_Group": true,
+      "Shape_nonempty": true,
+      "isValid": true,
+      "n_solids": 114,
+      "n_faces": 2819,
+      "volume_mm3": 6.10722,
+      "Visibility": true,
+      "has_BaseColor": true,
+      "BaseColor": [
+        0.1804,
+        0.1804,
+        0.2
+      ],
+      "ok": true,
+      "local_bbox": [
+        -15.16033,
+        -15.79844,
+        -2.285,
+        12.37136,
+        15.6525,
+        -2.222
+      ],
+      "world_bbox": [
+        64.53967,
+        91.90156,
+        34.615,
+        92.07136,
+        123.3525,
+        34.678
+      ],
+      "world_ZMin": 34.615
+    },
+    "Laser_DataMatrix_Inlay": {
+      "Label": "IHS DataMatrix 激光标记填充",
+      "TypeId": "Part::Feature",
+      "PartRole": "Laser_DataMatrix_Inlay",
+      "in_ComponentRoot_Group": true,
+      "Shape_nonempty": true,
+      "isValid": true,
+      "n_solids": 112,
+      "n_faces": 672,
+      "volume_mm3": 1.08071,
+      "Visibility": true,
+      "has_BaseColor": true,
+      "BaseColor": [
+        0.1804,
+        0.1804,
+        0.2
+      ],
+      "ok": true,
+      "local_bbox": [
+        -12.66219,
+        6.33855,
+        -2.285,
+        -6.63684,
+        12.36391,
+        -2.222
+      ],
+      "world_bbox": [
+        67.03781,
+        114.03855,
+        34.615,
+        73.06316,
+        120.06391,
+        34.678
+      ],
+      "world_ZMin": 34.615
+    }
+  },
+  "pre_save_build_timings": {
+    "substrate_s": 0.9,
+    "ihs_base_s": 0.06,
+    "laser_geom_prep_s": 1.783,
+    "laser_cut_s": 27.248,
+    "remove_splitter_s": 2.708
+  },
+  "removed_old_feature_names": [
+    "Substrate",
+    "Pin1_Gold_Triangle",
+    "SMD_Caps",
+    "SMD_Cap_Terminals",
+    "IHS",
+    "Laser_Marks_Inlay",
+    "Laser_DataMatrix_Inlay"
+  ],
+  "sources_and_references": {
+    "SOURCES_md_present": true,
+    "SOURCES_md_path": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/references/cpu_5800x/SOURCES.md",
+    "SOURCES_md_sha256": "bf0a538e6440800c3d8858729ed3ff11fb85e5b9c3d2d91933062c7f6e12a291",
+    "SOURCES_md_content": "# AMD Ryzen 7 5800X（AM4）CPU 外观、基板剪角、金三角与激光丝印参考资料\n\n> 主代理先整理本目录已下载的清晰实物照片与可直接读出的信息，供 CPU 建模立即使用；同目录后续调研代理补充的照片/更多测量一并保留参考。\n\n## 1. 重点参考照片（已保存在 `references/cpu_5800x/`）\n\n- **`tpu_5800x_cpu-front.jpg`（首选基准，5800X 真品正面超清微距，文字逐字可读！）**\n  - 来源：TechPowerUp AMD Ryzen 7 5800X 评测图集（`https://www.techpowerup.com/review/amd-ryzen-7-5800x/` 配套图片 `cpu-front.jpg`）。\n  - 直接看清了 **IHS 全部激光丝印原文、排版、二维 DataMatrix 码位置、基板外圈宽度、左下角金色小三角 Pin-1 标记**。\n- **`tpu_5800x_cpu-back.jpg`**：5800X 背面针脚与基板背面（可看 Pin 1 角缺针三角与基板背面贴片电容阵列分布）。\n- **`tpu_5800x_cpu-installed.jpg`**：5800X 安装在 AM4 插座里的状态（看封装在插座内井深度与压杆方向）。\n- `tpu_5800x_package1.jpg` / `package2.jpg` / `package3.jpg`：5800X 零售盒与实物包装照片。\n- `kg_650px-2-1.jpg`、`kg_650px-3-1.jpg`、`kg_P1080107.jpg`、`kg_P1080120.jpg`、`kg_P1080195.jpg`（注：`kg_P108*` 系列部分为 KitGuru 评测盒装场景照，请自行用 `ReadMediaFile` 快速浏览挑选其中 CPU 近照；CPU 封装微距以 `tpu_5800x_*` 三张为准）。\n- `amd_official_5800x_product.jpg`：AMD 官方 5800X 产品渲染图（可用于对照 IHS 斜肩与 AM4 外形）。\n- 切片放大 `_crop_front_TL.png`、`_crop_front_R_notch.png`、`_crop_back_*.png`：前面调研代理裁出的正面左上/右侧缺口/背面局部放大图，也可直接看。\n- 一般 AM4 封装公开尺寸参考（AMD AM4 封装机械规范与主板插座规格）：\n  - AM4 封装基板（substrate）正方形尺寸：**`40.0 × 40.0 mm`**。\n  - AM4 封装总高度（含针脚 pin tip 到 IHS 顶面）典型 **约 `4.1 ~ 4.5 mm`**（针脚伸出基板约 `~1.6–2.0 mm`；裸基板厚约 `1.0–1.25 mm`；IHS 金属盖高约 `2.2–2.5 mm`）。本机模型已验证的插槽高度层请保持：基板局部高度对应世界 `Z 36.9..38.15`（厚 `1.25 mm`）、IHS 世界 `Z 34.6..36.9`（IHS 顶/外接触面在世界 `Z = 34.6` 贴冷头）。\n\n## 2. IHS 激光丝印精确内容（逐行抄自 `tpu_5800x_cpu-front.jpg` 实拍，非编造）\n\n以**正看 IHS 刻字面**（即在机箱下方朝 `+Z` 往上看 IHS 底面 `Z=34.6` 时的视角；建模时注意镜像方向，保证从该方向看文字从左往右读、上下不颠倒）为参照：\n\n1. **左上角一行斜体粗字（靠近 IHS 顶边，从左端略缩进处开始）**：\n   - **`AMD Ryzen 7 5800X`**（连写一行，`AMD Ryzen` 斜体风格，行高约占 IHS 高度 ~5%，横向长度约占 IHS 宽 ~50%）。\n2. **中部偏左的大标区**（位于左上斜体字下方、中线偏左，整体占中上部横向约 65%）：\n   - 小字行：**`AMD`** + 紧跟右侧 **AMD 箭头 logo（小方块斜切箭头标）**（`AMD ▲/◩` 箭头标志）；\n   - 其下方超大粗字一行：**`RYZEN`**（大字高约 5~6 mm、宽约 20 mm，粗体几何无衬线，深灰黑色激光印）。\n3. **左下角二维码区与下方小标**：\n   - 中下部偏左（约在 IHS 宽 `22%` 到 `43%`、高方向下部 `58%~85%` 区域）：一块正方形 **DataMatrix / QR 二维点阵码**（边长约 **`10~11 mm`**，约 `16×16` 或 `18×18` 模块方格阵列——模型用 ~`14~16×14~16` 黑色小方块矩阵模拟逼真即可）。\n   - 二维码左下方靠近左下角：一个圆形小印章/认证圆标（直径约 `2.5 mm` 小圆圈带内纹）和右侧小字母 **`D`**。\n4. **右下角 7 行等宽小字块（位于二维码右侧、IHS 右下部，每行左对齐）**（照片逐字内容）：\n   ```\n   100-000000063\n   BG 2036SUS\n   9JD8602U00148\n   DIFFUSED IN USA\n   DIFFUSED IN TAIWAN\n   MADE IN CHINA\n   © 2020 AMD\n   ```\n   - 每行字高约 **`1.4~1.7 mm`**、行距约 **`2.1~2.4 mm`**，字体粗等宽风格（可用 `C:/Windows/Fonts/consola.ttf` 或 `arialbd.ttf` 做激光刻槽）。第一行 `100-000000063` 是 5800X 官方 OPN 码（与 AMD 官方 OPN `100-000000063` 一致）。\n5. **IHS 右侧边缘中部附近**：照片右侧边缘有一点很小的激光细字母/标记（极浅，可选做）；IHS 四角为**大圆角/倒圆角金属顶盖外形**（看 `tpu_5800x_cpu-front.jpg`：顶左、顶右为圆角，底部两角也是大圆角，整体 IHS 外轮廓为四角圆润的正方形，边长约 `37~38 mm`；IHS 侧壁有 AM4 典型斜肩/金属盖折边层次）。**丝印颜色**为深灰黑激光烧灼色（`(0.18, 0.18, 0.2)` 刻槽内填深色或凹槽本身阴影，推荐刻槽 + 凹进表面的深色填充片做法）。\n\n## 3. 基板剪角、金三角与贴片细节（结合 `tpu_5800x_cpu-front.jpg` 与本机箱 AM4 插座方位）\n\n- **基板外圈**：深绿色有机封装基板（`BaseColor` 深绿 `(0.08, 0.30, 0.16)`），基板为 `40.0 × 40.0 mm`，IHS 外宽约 `37.4 mm`（四边露出约 `1.3 mm` 宽的绿色基板边，与 `tpu_5800x_cpu-front.jpg` 绿边一致）。\n- **基板剪角（用户要求“基板应当是剪角”）**：\n  - AM4 封装基板四角不是尖锐直角，而是带斜切角（pin-1 对角大斜切 + 其余角斜切/缺口特征；典型 AM4 基板四角均有斜切倒角或特定 1 个 pin-1 角斜切更大——在 `tpu_5800x_cpu-front.jpg` 底部两角与 `_crop_back_*` 背面图可看到基板角部斜切/倒角处理）。建模建议：**基板四角都做斜切剪角，其中 Pin-1 角剪角边长较大（约 `3.0~4.0 mm` 直角边）以作防呆方向，其余三个角做标准小剪角（直角边约 `1.5~2.0 mm`）**（若调研代理后续 SOURCES 终版给出 AMD 官方精确单角/对角数据，按官方修正；总之基板外轮廓为多边形带斜切剪角，绝不只是直角方盒，且 X/Y 外包络不超过 `40×40`）。\n- **Pin-1 金三角（金色小三角标）**：\n  - 在 `tpu_5800x_cpu-front.jpg` **左下角绿色基板边上清晰可见一枚小小的亮金色直角/等边三角点**（左下靠近角边处）；AM4 基板背面 Pin 1 侧也有金三角标记。\n  - 位置映射到本机箱世界坐标：主板 AM4 插座模型的 **`AM4 PIN 1` 标记 `P006` 在世界 `X 58.0..59.6, Y 127.0..128.6`**，即本机 CPU 的 **Pin 1 角在基板 `(X 最小, Y 最大)` 角（世界约 `(X≈59.7, Y≈127.7)`、根局部坐标约 `(-20, +20)`）**！把金三角放在该 Pin-1 角内侧绿色基板边上（距两边各约 `1.2~1.8 mm`），金色 `(0.90, 0.72, 0.22)`，三角形边长约 **`1.5~2.0 mm`**，做成嵌在基板表面内的薄金片（厚度 `0.05 mm`，凸出基板表面不超过 `0.03 mm` 且通过 `w.check` 验证与 AM4 插座 0 重叠；若贴在基板下表面会碰插座触孔层就放在基板上表面边缘可见处，保证 `w.check` 为 0）。\n- **SMD 贴片电容细节**：AM4 封装贴片电容主要集中在**基板背面（针脚面）中心区**（`P005` AM4 中央电容阵列是插座侧模型，CPU 背面中心电容区在世界 `Z` 高于基板底面 `36.9` 朝向插座底部——在背面加电容容易与插座 `P004/P005` 干涉）。因此：**优先在基板顶面（朝向 IHS 外侧 `+Z` 局部 0~0.05 或嵌在基板内）IHS 四边露出的窄绿边上放少量小贴片电容/电阻（尺寸约 `1.0 × 0.5 × 0.35 mm`，棕银两色）**，但**每一颗都必须用 `w.check` 实测对 AM4 插座重叠为 0 才保留**（若会碰插座就不放或改放嵌平在基板表面内的浅贴片）；基板边缘金色焊盘细环（基板四周边缘一圈极细金线装饰条 `0.15 mm` 宽贴在基板顶面）也很像实物且薄不凸出。\n\n## 4. 硬几何约束（再强调）\n\n- CPU 所有生成几何在**世界坐标下的 `ZMin` 必须 `≥ 34.6`**（冷头接触平面在 `Z=34.6`，散热器 `IS-53` 冷头在 `Z ≤ 34.6`）。IHS 激光刻槽往 IHS 内部（`+Z`）刻，深色填充片底部也不得低于世界 `Z = 34.61`（凹在槽内）。\n- 基板位于世界 `Z 36.9..38.15` 层，X 包络在 `59.7..99.7`、Y 包络在 `87.7..127.7`（根局部 `X∈[-20,20], Y∈[-20,20]`），IHS 在 `Z 34.6..36.9`。\n",
+    "modeling_notes_and_basis": {
+      "laser_opn_and_layout": "Measured directly on references/cpu_5800x/tpu_5800x_cpu-front.jpg (959x720) and cross-checked on tpu_5800x_cpu-installed.jpg, _cand/b_76.jpg, _kg_ihs_rot90.png.",
+      "opn_code": "100-000000063 confirmed on AMD official page HTML (references/cpu_5800x/_amd_page.html) and front photo.",
+      "ihs_outline": "AM4 5800X lid is a rounded square with straight sides and 4 large rounded corners (no mid-side notches). Two-notch lids belong to AM5 (see _cand/b_42.jpg Ryzen 7 7800X3D). Lid flat size ~37.5x37.5 mm per Pokde AM5/AM4 cooler compatibility article (_pokde_am5.html: 37.5 x 37.5 mm shared with AM4) and photo pixel measurement.",
+      "substrate_chamfer_note": "SOURCES.md sec.3 allows specific 1-pin-1 larger chamfer (or 4-corner heuristic pending official data) and explicitly requires non-box chamfered outline; direct macro photos show near-square 90-deg corners. Modeled single Pin-1 corner chamfer leg=2.0 mm at local (-20,+20) per task 2.0-3.0 mm range and >6-face check, keeping 40x40 outer bbox and clean seat for 1.5 mm front gold triangle.",
+      "gold_triangle": "Pin-1 local (-X,+Y) confirmed by SOURCES.md, Mainboard AM4 PIN 1 P006 world bbox (X 58.0..59.6, Y 127.0..128.6) and front/back photos. Legs 1.5 mm (front IHS-side visible surface, SOURCES/prompt 1.5-2.0 mm) and 1.8 mm (pin side, measured ~1.75-1.86 mm on back photo), thickness 0.03 mm each, right-angle vertex 1.30 mm in from both square edges (SOURCES 1.2-1.8 mm).",
+      "smd_caps": "Placed 20 rim MLCCs (overall 0.96 x 0.45 x 0.28 mm body+terminals, SOURCES suggested ~1.0 x 0.5 x 0.35 mm) on the exposed narrow green substrate rim around IHS (center offset 19.38 mm, rim spans 19.155..19.605 mm between IHS half-size 18.75 and substrate edge 20.0), local Z -0.28..0 (world 36.62..36.90), verified zero overlap with IHS, substrate and motherboard/socket/cooler via w.check. Delidded photos (_cand/cpu_43.jpg, cpu_40.jpg) show internal MLCCs under IHS too; SOURCES sec.3 explicitly recommends exposed-rim placement to avoid socket P004/P005 interference.",
+      "sources_md_reconciliation": "SOURCES.md initial notes give rough eyeball estimates for DataMatrix (~10-11 mm, 16x16) and small text (char height 1.4-1.7 mm, spacing 2.1-2.4 mm). Exact pixel measurement on tpu_5800x_cpu-front.jpg (substrate 670.5 px = 40 mm) proves DataMatrix is 20x20 modules at 6.025 mm overall (101 px, L-finder/clock-track match 1.0) and 7-line block spans y 462..616 = 154 px = 9.19 mm total -> baseline pitch ~1.41 mm and cap height ~0.81 mm (consola size 1.0 gives cap height 0.8167 mm). Exact measured values used and documented."
+    },
+    "reference_files_used": [
+      "references/cpu_5800x/_cand/b_42.jpg",
+      "references/cpu_5800x/_cand/b_53.jpg",
+      "references/cpu_5800x/_cand/b_55.jpg",
+      "references/cpu_5800x/_cand/b_76.jpg",
+      "references/cpu_5800x/_cand/cpu_35.jpg",
+      "references/cpu_5800x/_cand/cpu_40.jpg",
+      "references/cpu_5800x/_cand/cpu_43.jpg",
+      "references/cpu_5800x/tpu_5800x_cpu-back.jpg",
+      "references/cpu_5800x/tpu_5800x_cpu-front.jpg",
+      "references/cpu_5800x/tpu_5800x_cpu-installed.jpg",
+      "references/cpu_5800x/_cand/d_43.jpg",
+      "references/cpu_5800x/_cand/d_75.jpg",
+      "references/cpu_5800x/_pokde_am5.html",
+      "references/cpu_5800x/_amd_page.html"
+    ],
+    "key_dimension_evidence": {
+      "substrate_40x40_thickness_1_25": "Task-fixed local envelope (existing P000 local Z 0..1.25) and photos (AM4 40 mm package).",
+      "ihs_flat_37_5": "_pokde_am5.html states AM5 lid contact area 37.5 x 37.5 mm 'which is shared with the current AMD AM4 lineup'; front photo bright flat region ~638/670.5*40 = 38.0 mm incl edge highlight, consistent with 37.5 mm flat + bevel.",
+      "OPN_100_000000063": "AMD official 5800X spec HTML references/cpu_5800x/_amd_page.html line ~7597 contains 100-000000063; also line 1 of IHS laser block in photos.",
+      "pin1_corner_local_-X_+Y": "Task-specified AM4 PIN 1 P006 at world X 58.0..59.6, Y 127.0..128.6 (adjacent to local (-20,+20)); matches front photo small gold triangle at bottom-left of upright markings and back photo large gold triangle at bottom-right."
+    }
+  },
+  "mesh_npz_for_render": "C:/Users/pqcmm/AppData/Local/Temp/cpu_5800x_work\\reopen_meshes.npz",
+  "feature_mesh_ranges": {
+    "Substrate": {
+      "tri_start": 0,
+      "tri_end": 16
+    },
+    "Pin1_Gold_Triangle": {
+      "tri_start": 16,
+      "tri_end": 32
+    },
+    "SMD_Caps": {
+      "tri_start": 32,
+      "tri_end": 272
+    },
+    "SMD_Cap_Terminals": {
+      "tri_start": 272,
+      "tri_end": 752
+    },
+    "IHS": {
+      "tri_start": 752,
+      "tri_end": 76032
+    },
+    "Laser_Marks_Inlay": {
+      "tri_start": 76032,
+      "tri_end": 147266
+    },
+    "Laser_DataMatrix_Inlay": {
+      "tri_start": 147266,
+      "tri_end": 148610
+    }
+  },
+  "visual_verification_renders": {
+    "note": "Rendered from reopened FCStd tessellated world shapes with z-buffer in Python; visually inspected via image viewer. Confirms non-mirrored left-to-right text from world Z<34.6 looking toward +Z, crisp dark inlays inside grooves, gold triangles at pin-1, SMD caps on exposed rim, IHS chamfered shoulder and 34.6 flat contact plane.",
+    "front_orthographic_from_minusZ": "C:/Users/pqcmm/AppData/Local/Temp/cpu_5800x_work\\render_full_front_minusZ.png",
+    "oblique_left": "C:/Users/pqcmm/AppData/Local/Temp/cpu_5800x_work\\render_oblique_ihs.png",
+    "oblique_right": "C:/Users/pqcmm/AppData/Local/Temp/cpu_5800x_work\\render_oblique_ihs_right.png",
+    "substrate_smd_gold_without_ihs": "C:/Users/pqcmm/AppData/Local/Temp/cpu_5800x_work\\render_substrate_smd_gold.png",
+    "back_pin_side_from_plusZ": "C:/Users/pqcmm/AppData/Local/Temp/cpu_5800x_work\\render_back_side_plusZ.png",
+    "all_files_exist": true
+  },
+  "reproducible_scripts": [
+    "scripts/fix_parts/cpu_5800x/prepare_marking_layout.py",
+    "scripts/fix_parts/cpu_5800x/ihs_marking_layout.json",
+    "scripts/fix_parts/cpu_5800x/cpu_params.json",
+    "scripts/fix_parts/cpu_5800x/build_cpu.py",
+    "scripts/fix_parts/cpu_5800x/verify_cpu.py",
+    "scripts/fix_parts/cpu_5800x/render_meshes.py"
+  ]
+}

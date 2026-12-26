@@ -1,0 +1,1538 @@
+[
+  {
+    "name": "4UCON_10156_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/4UCON_10156_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "3d7fb93379acee896569788e47dae5548ee2de5a",
+    "size": 10874,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/4UCON_10156_2x40_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/4UCON_10156_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/3d7fb93379acee896569788e47dae5548ee2de5a",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/4UCON_10156_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/4UCON_10156_2x40_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/3d7fb93379acee896569788e47dae5548ee2de5a",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/4UCON_10156_2x40_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "BUS_AT.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/BUS_AT.kicad_mod",
+    "sha": "44e682ffae2d7399913c10956b50bf31bd6fb302",
+    "size": 9370,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_AT.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_AT.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/44e682ffae2d7399913c10956b50bf31bd6fb302",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/BUS_AT.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_AT.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/44e682ffae2d7399913c10956b50bf31bd6fb302",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_AT.kicad_mod"
+    }
+  },
+  {
+    "name": "BUS_PCI.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/BUS_PCI.kicad_mod",
+    "sha": "738d70dfb804123402c1b24dee8926aa29800bdc",
+    "size": 20932,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCI.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCI.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/738d70dfb804123402c1b24dee8926aa29800bdc",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/BUS_PCI.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCI.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/738d70dfb804123402c1b24dee8926aa29800bdc",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCI.kicad_mod"
+    }
+  },
+  {
+    "name": "BUS_PCI_Express_Mini.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/BUS_PCI_Express_Mini.kicad_mod",
+    "sha": "c83feea2086e53c16cdf2f9f4ac2b190f9d2e6cf",
+    "size": 6186,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/c83feea2086e53c16cdf2f9f4ac2b190f9d2e6cf",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/c83feea2086e53c16cdf2f9f4ac2b190f9d2e6cf",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini.kicad_mod"
+    }
+  },
+  {
+    "name": "BUS_PCI_Express_Mini_Dual.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Dual.kicad_mod",
+    "sha": "982f86245b6b0aca8f5d46a82d253b42a3c2cd6f",
+    "size": 8379,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Dual.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Dual.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/982f86245b6b0aca8f5d46a82d253b42a3c2cd6f",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Dual.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Dual.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/982f86245b6b0aca8f5d46a82d253b42a3c2cd6f",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Dual.kicad_mod"
+    }
+  },
+  {
+    "name": "BUS_PCI_Express_Mini_Full.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Full.kicad_mod",
+    "sha": "b454fa02e606b916d98f29846802c8dff74b8092",
+    "size": 7328,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Full.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Full.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/b454fa02e606b916d98f29846802c8dff74b8092",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Full.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Full.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/b454fa02e606b916d98f29846802c8dff74b8092",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Full.kicad_mod"
+    }
+  },
+  {
+    "name": "BUS_PCI_Express_Mini_Half.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Half.kicad_mod",
+    "sha": "b3a7f871ee533778f1f23b3cb799116ca7f9bdb1",
+    "size": 7272,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Half.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Half.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/b3a7f871ee533778f1f23b3cb799116ca7f9bdb1",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Half.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Half.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/b3a7f871ee533778f1f23b3cb799116ca7f9bdb1",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCI_Express_Mini_Half.kicad_mod"
+    }
+  },
+  {
+    "name": "BUS_PCIexpress_x1.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/BUS_PCIexpress_x1.kicad_mod",
+    "sha": "bb709da626b56cf1727c322b9657056a5084eb4f",
+    "size": 4366,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCIexpress_x1.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCIexpress_x1.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/bb709da626b56cf1727c322b9657056a5084eb4f",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/BUS_PCIexpress_x1.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCIexpress_x1.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/bb709da626b56cf1727c322b9657056a5084eb4f",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCIexpress_x1.kicad_mod"
+    }
+  },
+  {
+    "name": "BUS_PCIexpress_x16.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/BUS_PCIexpress_x16.kicad_mod",
+    "sha": "7be962cf57a24a4cbfcd7775cac12df471c50060",
+    "size": 13456,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCIexpress_x16.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCIexpress_x16.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/7be962cf57a24a4cbfcd7775cac12df471c50060",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/BUS_PCIexpress_x16.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCIexpress_x16.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/7be962cf57a24a4cbfcd7775cac12df471c50060",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCIexpress_x16.kicad_mod"
+    }
+  },
+  {
+    "name": "BUS_PCIexpress_x4.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/BUS_PCIexpress_x4.kicad_mod",
+    "sha": "df32c27b57d085adb8e16a5e62bfb3fc65517476",
+    "size": 6354,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCIexpress_x4.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCIexpress_x4.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/df32c27b57d085adb8e16a5e62bfb3fc65517476",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/BUS_PCIexpress_x4.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCIexpress_x4.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/df32c27b57d085adb8e16a5e62bfb3fc65517476",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCIexpress_x4.kicad_mod"
+    }
+  },
+  {
+    "name": "BUS_PCIexpress_x8.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/BUS_PCIexpress_x8.kicad_mod",
+    "sha": "ad92a42bf867b2214e6ad25584befa7aaedc3b9b",
+    "size": 8768,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCIexpress_x8.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCIexpress_x8.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/ad92a42bf867b2214e6ad25584befa7aaedc3b9b",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/BUS_PCIexpress_x8.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/BUS_PCIexpress_x8.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/ad92a42bf867b2214e6ad25584befa7aaedc3b9b",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/BUS_PCIexpress_x8.kicad_mod"
+    }
+  },
+  {
+    "name": "README.md",
+    "path": "Connector_PCBEdge.pretty/README.md",
+    "sha": "641ac709f70ae34b2afd56202cea60a06ac285ba",
+    "size": 474,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/README.md?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/README.md",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/641ac709f70ae34b2afd56202cea60a06ac285ba",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/README.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/README.md?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/641ac709f70ae34b2afd56202cea60a06ac285ba",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/README.md"
+    }
+  },
+  {
+    "name": "Samtec_MECF-05-01-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-05-01-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "318a96a1e1cbf63549c450ad27265b089ee29a78",
+    "size": 2894,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-01-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-01-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/318a96a1e1cbf63549c450ad27265b089ee29a78",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-05-01-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-01-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/318a96a1e1cbf63549c450ad27265b089ee29a78",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-01-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-05-01-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-05-01-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "d18614decc587dbba042de803f739eaec846fbbf",
+    "size": 2700,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-01-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-01-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/d18614decc587dbba042de803f739eaec846fbbf",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-05-01-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-01-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/d18614decc587dbba042de803f739eaec846fbbf",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-01-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-05-01-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-05-01-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "82f0074a1f5ebb9d8e495c8117107e72887dc4d3",
+    "size": 3042,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-01-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-01-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/82f0074a1f5ebb9d8e495c8117107e72887dc4d3",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-05-01-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-01-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/82f0074a1f5ebb9d8e495c8117107e72887dc4d3",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-01-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-05-01-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-05-01-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "e5b368badd4f9c5577448e46f578380f0d3e844d",
+    "size": 2848,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-01-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-01-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/e5b368badd4f9c5577448e46f578380f0d3e844d",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-05-01-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-01-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/e5b368badd4f9c5577448e46f578380f0d3e844d",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-01-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-05-02-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-05-02-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "f19cb751a5e4ae055626362fd55df51ad995b0c7",
+    "size": 2864,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-02-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-02-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/f19cb751a5e4ae055626362fd55df51ad995b0c7",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-05-02-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-02-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/f19cb751a5e4ae055626362fd55df51ad995b0c7",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-02-L-DV-WT_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-05-02-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-05-02-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "3ad28eb2eb7bd5cadf39be3917cc8d86f062f5bb",
+    "size": 2670,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-02-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-02-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/3ad28eb2eb7bd5cadf39be3917cc8d86f062f5bb",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-05-02-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-02-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/3ad28eb2eb7bd5cadf39be3917cc8d86f062f5bb",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-02-L-DV_2x05_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-05-02-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-05-02-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "6fc6eec4fb6dd3bb1defcb6a0741477b36360fa8",
+    "size": 3008,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-02-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-02-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/6fc6eec4fb6dd3bb1defcb6a0741477b36360fa8",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-05-02-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-02-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/6fc6eec4fb6dd3bb1defcb6a0741477b36360fa8",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-02-NP-L-DV-WT_2x05_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-05-02-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-05-02-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "8965a57ff9ac72928c0af5a0227ff89bbafd2c3e",
+    "size": 2814,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-02-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-02-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/8965a57ff9ac72928c0af5a0227ff89bbafd2c3e",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-05-02-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-02-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/8965a57ff9ac72928c0af5a0227ff89bbafd2c3e",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-02-NP-L-DV_2x05_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-05-0_-L-DV_2x05_P1.27mm_Polarized_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-05-0_-L-DV_2x05_P1.27mm_Polarized_Edge.kicad_mod",
+    "sha": "0b67d08cc353d2d64ed99c8322ce286191c97016",
+    "size": 3688,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-0_-L-DV_2x05_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-0_-L-DV_2x05_P1.27mm_Polarized_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/0b67d08cc353d2d64ed99c8322ce286191c97016",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-05-0_-L-DV_2x05_P1.27mm_Polarized_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-0_-L-DV_2x05_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/0b67d08cc353d2d64ed99c8322ce286191c97016",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-0_-L-DV_2x05_P1.27mm_Polarized_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-05-0_-NP-L-DV_2x05_P1.27mm_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-05-0_-NP-L-DV_2x05_P1.27mm_Edge.kicad_mod",
+    "sha": "7c9ee5a4e90572abe88adca884bf9eb2f92a31e9",
+    "size": 3528,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-0_-NP-L-DV_2x05_P1.27mm_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-0_-NP-L-DV_2x05_P1.27mm_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/7c9ee5a4e90572abe88adca884bf9eb2f92a31e9",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-05-0_-NP-L-DV_2x05_P1.27mm_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-05-0_-NP-L-DV_2x05_P1.27mm_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/7c9ee5a4e90572abe88adca884bf9eb2f92a31e9",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-05-0_-NP-L-DV_2x05_P1.27mm_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-08-01-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-08-01-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "5400b53b183c0c2d62eab9843838cbbc84f615b5",
+    "size": 3403,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-01-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-01-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/5400b53b183c0c2d62eab9843838cbbc84f615b5",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-08-01-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-01-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/5400b53b183c0c2d62eab9843838cbbc84f615b5",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-01-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-08-01-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-08-01-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "89f416c7f4609bdf2ec82fa33862c539d062f8ec",
+    "size": 3231,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-01-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-01-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/89f416c7f4609bdf2ec82fa33862c539d062f8ec",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-08-01-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-01-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/89f416c7f4609bdf2ec82fa33862c539d062f8ec",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-01-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-08-01-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-08-01-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "c309f520616216d1e74fecf5928ce087eca1baf3",
+    "size": 3553,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-01-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-01-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/c309f520616216d1e74fecf5928ce087eca1baf3",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-08-01-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-01-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/c309f520616216d1e74fecf5928ce087eca1baf3",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-01-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-08-01-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-08-01-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "5ede8116c8070abe9c8c42b50f1f279a0e839bbf",
+    "size": 3381,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-01-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-01-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/5ede8116c8070abe9c8c42b50f1f279a0e839bbf",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-08-01-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-01-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/5ede8116c8070abe9c8c42b50f1f279a0e839bbf",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-01-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-08-02-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-08-02-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "bef7321d8487feff9c8360ae929ec1e330b37127",
+    "size": 3361,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-02-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-02-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/bef7321d8487feff9c8360ae929ec1e330b37127",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-08-02-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-02-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/bef7321d8487feff9c8360ae929ec1e330b37127",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-02-L-DV-WT_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-08-02-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-08-02-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "d29f9b79386d14ad631a8baa6f023d57bb9cf331",
+    "size": 3189,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-02-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-02-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/d29f9b79386d14ad631a8baa6f023d57bb9cf331",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-08-02-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-02-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/d29f9b79386d14ad631a8baa6f023d57bb9cf331",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-02-L-DV_2x08_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-08-02-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-08-02-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "fd6824ef954ad172ad13e6487640658c2c8a071e",
+    "size": 3507,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-02-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-02-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/fd6824ef954ad172ad13e6487640658c2c8a071e",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-08-02-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-02-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/fd6824ef954ad172ad13e6487640658c2c8a071e",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-02-NP-L-DV-WT_2x08_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-08-02-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-08-02-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "c755cd1fb8f2d3ca912ddea18e2cc1a886d597f8",
+    "size": 3335,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-02-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-02-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/c755cd1fb8f2d3ca912ddea18e2cc1a886d597f8",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-08-02-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-02-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/c755cd1fb8f2d3ca912ddea18e2cc1a886d597f8",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-02-NP-L-DV_2x08_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-08-0_-L-DV_2x08_P1.27mm_Polarized_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-08-0_-L-DV_2x08_P1.27mm_Polarized_Edge.kicad_mod",
+    "sha": "6e746d48311c1e7178e9c49a8570eeb2956cbf19",
+    "size": 4178,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-0_-L-DV_2x08_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-0_-L-DV_2x08_P1.27mm_Polarized_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/6e746d48311c1e7178e9c49a8570eeb2956cbf19",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-08-0_-L-DV_2x08_P1.27mm_Polarized_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-0_-L-DV_2x08_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/6e746d48311c1e7178e9c49a8570eeb2956cbf19",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-0_-L-DV_2x08_P1.27mm_Polarized_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-08-0_-NP-L-DV_2x08_P1.27mm_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-08-0_-NP-L-DV_2x08_P1.27mm_Edge.kicad_mod",
+    "sha": "85396c560e647244d66e1392705cd6c60c5331f8",
+    "size": 4012,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-0_-NP-L-DV_2x08_P1.27mm_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-0_-NP-L-DV_2x08_P1.27mm_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/85396c560e647244d66e1392705cd6c60c5331f8",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-08-0_-NP-L-DV_2x08_P1.27mm_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-08-0_-NP-L-DV_2x08_P1.27mm_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/85396c560e647244d66e1392705cd6c60c5331f8",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-08-0_-NP-L-DV_2x08_P1.27mm_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-20-01-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-20-01-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "999bfc908569e09eadc15d7ba4709ce9d95c32c7",
+    "size": 5455,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-01-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-01-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/999bfc908569e09eadc15d7ba4709ce9d95c32c7",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-20-01-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-01-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/999bfc908569e09eadc15d7ba4709ce9d95c32c7",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-01-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-20-01-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-20-01-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "0b07cbe9fd11f70cbbe19407ae53265f682f5842",
+    "size": 5281,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-01-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-01-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/0b07cbe9fd11f70cbbe19407ae53265f682f5842",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-20-01-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-01-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/0b07cbe9fd11f70cbbe19407ae53265f682f5842",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-01-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-20-01-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-20-01-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "e8e7bcdfe716eca07b716f0e373672a77c42799a",
+    "size": 5607,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-01-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-01-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/e8e7bcdfe716eca07b716f0e373672a77c42799a",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-20-01-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-01-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/e8e7bcdfe716eca07b716f0e373672a77c42799a",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-01-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-20-01-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-20-01-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "344f55e7e0ac7f0f11b114c635aa986a4be6ee1c",
+    "size": 5433,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-01-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-01-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/344f55e7e0ac7f0f11b114c635aa986a4be6ee1c",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-20-01-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-01-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/344f55e7e0ac7f0f11b114c635aa986a4be6ee1c",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-01-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-20-02-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-20-02-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "cf4651aa470ade6e77492b8c744212fc98a918af",
+    "size": 5365,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-02-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-02-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/cf4651aa470ade6e77492b8c744212fc98a918af",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-20-02-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-02-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/cf4651aa470ade6e77492b8c744212fc98a918af",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-02-L-DV-WT_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-20-02-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-20-02-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "76a65fc593ff7c603a105d4be06e4c7203ff89f9",
+    "size": 5191,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-02-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-02-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/76a65fc593ff7c603a105d4be06e4c7203ff89f9",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-20-02-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-02-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/76a65fc593ff7c603a105d4be06e4c7203ff89f9",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-02-L-DV_2x20_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-20-02-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-20-02-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "79134a363b5e15afc36d5770656a54a37ca1d920",
+    "size": 5513,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-02-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-02-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/79134a363b5e15afc36d5770656a54a37ca1d920",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-20-02-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-02-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/79134a363b5e15afc36d5770656a54a37ca1d920",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-02-NP-L-DV-WT_2x20_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-20-02-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-20-02-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "293686d742ab4aa32a9e3d294fe683542570c54e",
+    "size": 5339,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-02-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-02-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/293686d742ab4aa32a9e3d294fe683542570c54e",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-20-02-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-02-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/293686d742ab4aa32a9e3d294fe683542570c54e",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-02-NP-L-DV_2x20_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-20-0_-L-DV_2x20_P1.27mm_Polarized_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-20-0_-L-DV_2x20_P1.27mm_Polarized_Edge.kicad_mod",
+    "sha": "d595b224e8b77fa06c55b0bfe8b772da405499e5",
+    "size": 6046,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-0_-L-DV_2x20_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-0_-L-DV_2x20_P1.27mm_Polarized_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/d595b224e8b77fa06c55b0bfe8b772da405499e5",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-20-0_-L-DV_2x20_P1.27mm_Polarized_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-0_-L-DV_2x20_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/d595b224e8b77fa06c55b0bfe8b772da405499e5",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-0_-L-DV_2x20_P1.27mm_Polarized_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-20-0_-NP-L-DV_2x20_P1.27mm_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-20-0_-NP-L-DV_2x20_P1.27mm_Edge.kicad_mod",
+    "sha": "d4c893ced4de25274d1075a1c36169a5a5e3b1cd",
+    "size": 5882,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-0_-NP-L-DV_2x20_P1.27mm_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-0_-NP-L-DV_2x20_P1.27mm_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/d4c893ced4de25274d1075a1c36169a5a5e3b1cd",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-20-0_-NP-L-DV_2x20_P1.27mm_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-20-0_-NP-L-DV_2x20_P1.27mm_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/d4c893ced4de25274d1075a1c36169a5a5e3b1cd",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-20-0_-NP-L-DV_2x20_P1.27mm_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-30-01-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-30-01-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "86b4978b9c5d8216c8c272d4b685a79eefd929ec",
+    "size": 7155,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-01-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-01-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/86b4978b9c5d8216c8c272d4b685a79eefd929ec",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-30-01-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-01-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/86b4978b9c5d8216c8c272d4b685a79eefd929ec",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-01-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-30-01-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-30-01-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "a203f527f239efece6b58a48a45cd3366bfc2d62",
+    "size": 6975,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-01-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-01-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/a203f527f239efece6b58a48a45cd3366bfc2d62",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-30-01-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-01-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/a203f527f239efece6b58a48a45cd3366bfc2d62",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-01-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-30-01-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-30-01-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "8bba601c9f5255b25c49258e38c800720baa12e9",
+    "size": 7307,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-01-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-01-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/8bba601c9f5255b25c49258e38c800720baa12e9",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-30-01-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-01-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/8bba601c9f5255b25c49258e38c800720baa12e9",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-01-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-30-01-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-30-01-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "b8d88aaae5cc5a14129adcc45ac2e206fcf58230",
+    "size": 7127,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-01-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-01-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/b8d88aaae5cc5a14129adcc45ac2e206fcf58230",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-30-01-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-01-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/b8d88aaae5cc5a14129adcc45ac2e206fcf58230",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-01-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-30-02-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-30-02-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "c44ae108f5fb7803d8abe20cf5cc7b8491abc719",
+    "size": 7025,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-02-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-02-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/c44ae108f5fb7803d8abe20cf5cc7b8491abc719",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-30-02-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-02-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/c44ae108f5fb7803d8abe20cf5cc7b8491abc719",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-02-L-DV-WT_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-30-02-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-30-02-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "54d22ff346905940df2d0ab72da187ca988fabea",
+    "size": 6845,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-02-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-02-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/54d22ff346905940df2d0ab72da187ca988fabea",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-30-02-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-02-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/54d22ff346905940df2d0ab72da187ca988fabea",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-02-L-DV_2x30_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-30-02-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-30-02-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "5d0fe52ddaf91104763b982c709bb9854d67e9ee",
+    "size": 7173,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-02-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-02-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/5d0fe52ddaf91104763b982c709bb9854d67e9ee",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-30-02-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-02-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/5d0fe52ddaf91104763b982c709bb9854d67e9ee",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-02-NP-L-DV-WT_2x30_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-30-02-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-30-02-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "caa34b9e7ae1b60fd2adacc2c7770d3473651111",
+    "size": 6993,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-02-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-02-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/caa34b9e7ae1b60fd2adacc2c7770d3473651111",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-30-02-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-02-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/caa34b9e7ae1b60fd2adacc2c7770d3473651111",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-02-NP-L-DV_2x30_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-30-0_-L-DV_2x30_P1.27mm_Polarized_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-30-0_-L-DV_2x30_P1.27mm_Polarized_Edge.kicad_mod",
+    "sha": "0112e5959bd7ff019d61c242b183501e0e285a57",
+    "size": 7562,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-0_-L-DV_2x30_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-0_-L-DV_2x30_P1.27mm_Polarized_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/0112e5959bd7ff019d61c242b183501e0e285a57",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-30-0_-L-DV_2x30_P1.27mm_Polarized_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-0_-L-DV_2x30_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/0112e5959bd7ff019d61c242b183501e0e285a57",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-0_-L-DV_2x30_P1.27mm_Polarized_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-30-0_-NP-L-DV_2x30_P1.27mm_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-30-0_-NP-L-DV_2x30_P1.27mm_Edge.kicad_mod",
+    "sha": "2e50c58dfd215a83da2b8032ee1d85516eb6074e",
+    "size": 7398,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-0_-NP-L-DV_2x30_P1.27mm_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-0_-NP-L-DV_2x30_P1.27mm_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/2e50c58dfd215a83da2b8032ee1d85516eb6074e",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-30-0_-NP-L-DV_2x30_P1.27mm_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-30-0_-NP-L-DV_2x30_P1.27mm_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/2e50c58dfd215a83da2b8032ee1d85516eb6074e",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-30-0_-NP-L-DV_2x30_P1.27mm_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-40-01-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-40-01-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "0cad761618132e19e569a6bb9eb0bc4ddb683968",
+    "size": 8855,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-01-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-01-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/0cad761618132e19e569a6bb9eb0bc4ddb683968",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-40-01-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-01-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/0cad761618132e19e569a6bb9eb0bc4ddb683968",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-01-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-40-01-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-40-01-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "19bc91c5b9849b53514fa9d9d5eb292d1c34e85a",
+    "size": 8681,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-01-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-01-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/19bc91c5b9849b53514fa9d9d5eb292d1c34e85a",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-40-01-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-01-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/19bc91c5b9849b53514fa9d9d5eb292d1c34e85a",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-01-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-40-01-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-40-01-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "f7c187fcf93e4b38ddb35da6d3d78d42685e3470",
+    "size": 9007,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-01-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-01-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/f7c187fcf93e4b38ddb35da6d3d78d42685e3470",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-40-01-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-01-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/f7c187fcf93e4b38ddb35da6d3d78d42685e3470",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-01-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-40-01-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-40-01-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "422f185aa19fce4d2486e82d5ddf5604b30d6c37",
+    "size": 8833,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-01-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-01-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/422f185aa19fce4d2486e82d5ddf5604b30d6c37",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-40-01-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-01-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/422f185aa19fce4d2486e82d5ddf5604b30d6c37",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-01-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-40-02-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-40-02-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "48cece37c1e9edecae498f821b825d4594cf7c15",
+    "size": 8685,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-02-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-02-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/48cece37c1e9edecae498f821b825d4594cf7c15",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-40-02-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-02-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/48cece37c1e9edecae498f821b825d4594cf7c15",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-02-L-DV-WT_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-40-02-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-40-02-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "f5d2ff16facd71e99da17dcdc1026cf3a13e4796",
+    "size": 8511,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-02-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-02-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/f5d2ff16facd71e99da17dcdc1026cf3a13e4796",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-40-02-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-02-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/f5d2ff16facd71e99da17dcdc1026cf3a13e4796",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-02-L-DV_2x40_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-40-02-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-40-02-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "c8287e3efd24cc4d327469d058704b6bd3531a57",
+    "size": 8833,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-02-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-02-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/c8287e3efd24cc4d327469d058704b6bd3531a57",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-40-02-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-02-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/c8287e3efd24cc4d327469d058704b6bd3531a57",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-02-NP-L-DV-WT_2x40_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-40-02-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-40-02-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "75ad6dfe1f0eb2dc3ffe0b2fb452aadbe82c7980",
+    "size": 8659,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-02-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-02-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/75ad6dfe1f0eb2dc3ffe0b2fb452aadbe82c7980",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-40-02-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-02-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/75ad6dfe1f0eb2dc3ffe0b2fb452aadbe82c7980",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-02-NP-L-DV_2x40_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-40-0_-L-DV_2x40_P1.27mm_Polarized_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-40-0_-L-DV_2x40_P1.27mm_Polarized_Edge.kicad_mod",
+    "sha": "3841df223995b9e02ac0611e66cf9f24fe34444d",
+    "size": 9072,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-0_-L-DV_2x40_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-0_-L-DV_2x40_P1.27mm_Polarized_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/3841df223995b9e02ac0611e66cf9f24fe34444d",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-40-0_-L-DV_2x40_P1.27mm_Polarized_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-0_-L-DV_2x40_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/3841df223995b9e02ac0611e66cf9f24fe34444d",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-0_-L-DV_2x40_P1.27mm_Polarized_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-40-0_-NP-L-DV_2x40_P1.27mm_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-40-0_-NP-L-DV_2x40_P1.27mm_Edge.kicad_mod",
+    "sha": "e7c7ca38d9e46a63de5cdcb0c4dc69dd9903f972",
+    "size": 8908,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-0_-NP-L-DV_2x40_P1.27mm_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-0_-NP-L-DV_2x40_P1.27mm_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/e7c7ca38d9e46a63de5cdcb0c4dc69dd9903f972",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-40-0_-NP-L-DV_2x40_P1.27mm_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-40-0_-NP-L-DV_2x40_P1.27mm_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/e7c7ca38d9e46a63de5cdcb0c4dc69dd9903f972",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-40-0_-NP-L-DV_2x40_P1.27mm_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-50-01-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-50-01-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "834d064d828e7ef2063f0cd449407057ee049f2c",
+    "size": 10556,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-01-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-01-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/834d064d828e7ef2063f0cd449407057ee049f2c",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-50-01-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-01-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/834d064d828e7ef2063f0cd449407057ee049f2c",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-01-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-50-01-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-50-01-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "ad1ee3922c236bad30fb35795e358f6a2ccbae9a",
+    "size": 10376,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-01-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-01-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/ad1ee3922c236bad30fb35795e358f6a2ccbae9a",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-50-01-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-01-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/ad1ee3922c236bad30fb35795e358f6a2ccbae9a",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-01-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-50-01-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-50-01-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "903830713e64d76915f62df1941702ad9177326b",
+    "size": 10708,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-01-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-01-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/903830713e64d76915f62df1941702ad9177326b",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-50-01-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-01-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/903830713e64d76915f62df1941702ad9177326b",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-01-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-50-01-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-50-01-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "117fb4a84d34591e0f50dbada046efa456824d38",
+    "size": 10528,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-01-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-01-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/117fb4a84d34591e0f50dbada046efa456824d38",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-50-01-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-01-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/117fb4a84d34591e0f50dbada046efa456824d38",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-01-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-50-02-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-50-02-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "2dcbe70f6d039584dc32973d3aa8a5cf0745975f",
+    "size": 10346,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-02-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-02-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/2dcbe70f6d039584dc32973d3aa8a5cf0745975f",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-50-02-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-02-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/2dcbe70f6d039584dc32973d3aa8a5cf0745975f",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-02-L-DV-WT_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-50-02-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-50-02-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "28e94de4b2c1466cd4da283daa3e95ba00299330",
+    "size": 10166,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-02-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-02-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/28e94de4b2c1466cd4da283daa3e95ba00299330",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-50-02-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-02-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/28e94de4b2c1466cd4da283daa3e95ba00299330",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-02-L-DV_2x50_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-50-02-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-50-02-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "169c96dec3aa6becc93446b459bee3733b98e795",
+    "size": 10494,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-02-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-02-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/169c96dec3aa6becc93446b459bee3733b98e795",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-50-02-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-02-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/169c96dec3aa6becc93446b459bee3733b98e795",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-02-NP-L-DV-WT_2x50_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-50-02-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-50-02-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "1f1cd44abdb74bcc6cb4e2fe39bcf01fade212e9",
+    "size": 10314,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-02-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-02-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/1f1cd44abdb74bcc6cb4e2fe39bcf01fade212e9",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-50-02-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-02-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/1f1cd44abdb74bcc6cb4e2fe39bcf01fade212e9",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-02-NP-L-DV_2x50_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-50-0_-L-DV_2x50_P1.27mm_Polarized_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-50-0_-L-DV_2x50_P1.27mm_Polarized_Edge.kicad_mod",
+    "sha": "044aea2389a3b573a688a8f0af25bdf18b3aa0c1",
+    "size": 10577,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-0_-L-DV_2x50_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-0_-L-DV_2x50_P1.27mm_Polarized_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/044aea2389a3b573a688a8f0af25bdf18b3aa0c1",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-50-0_-L-DV_2x50_P1.27mm_Polarized_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-0_-L-DV_2x50_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/044aea2389a3b573a688a8f0af25bdf18b3aa0c1",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-0_-L-DV_2x50_P1.27mm_Polarized_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-50-0_-NP-L-DV_2x50_P1.27mm_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-50-0_-NP-L-DV_2x50_P1.27mm_Edge.kicad_mod",
+    "sha": "79b64d0baaf7250402fade9c6f35a04d7187f14a",
+    "size": 10413,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-0_-NP-L-DV_2x50_P1.27mm_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-0_-NP-L-DV_2x50_P1.27mm_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/79b64d0baaf7250402fade9c6f35a04d7187f14a",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-50-0_-NP-L-DV_2x50_P1.27mm_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-50-0_-NP-L-DV_2x50_P1.27mm_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/79b64d0baaf7250402fade9c6f35a04d7187f14a",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-50-0_-NP-L-DV_2x50_P1.27mm_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-60-01-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-60-01-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "95d8c9a8ee49b8d391bb77d8b5ed598b7e700266",
+    "size": 12107,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-01-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-01-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/95d8c9a8ee49b8d391bb77d8b5ed598b7e700266",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-60-01-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-01-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/95d8c9a8ee49b8d391bb77d8b5ed598b7e700266",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-01-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-60-01-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-60-01-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "dd58b632f538041f4b5655a105d20848714135e2",
+    "size": 11935,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-01-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-01-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/dd58b632f538041f4b5655a105d20848714135e2",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-60-01-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-01-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/dd58b632f538041f4b5655a105d20848714135e2",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-01-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-60-01-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-60-01-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "ed083a429234a12a904a3a1c7111b9954eda2354",
+    "size": 12428,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-01-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-01-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/ed083a429234a12a904a3a1c7111b9954eda2354",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-60-01-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-01-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/ed083a429234a12a904a3a1c7111b9954eda2354",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-01-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-60-01-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-60-01-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "4c7048ba757422529ebddd9ca7cb1dce0e0a5ae7",
+    "size": 12256,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-01-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-01-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/4c7048ba757422529ebddd9ca7cb1dce0e0a5ae7",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-60-01-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-01-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/4c7048ba757422529ebddd9ca7cb1dce0e0a5ae7",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-01-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-60-02-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-60-02-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "1a71754688e8c7706eed8aebefc1be0529720f86",
+    "size": 11861,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-02-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-02-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/1a71754688e8c7706eed8aebefc1be0529720f86",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-60-02-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-02-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/1a71754688e8c7706eed8aebefc1be0529720f86",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-02-L-DV-WT_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-60-02-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-60-02-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "5e1db6161c55884c8ace647d848cc514a13db80b",
+    "size": 11689,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-02-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-02-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/5e1db6161c55884c8ace647d848cc514a13db80b",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-60-02-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-02-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/5e1db6161c55884c8ace647d848cc514a13db80b",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-02-L-DV_2x60_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-60-02-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-60-02-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "6c170e6f2cbc7d8878bdf1acda17d2cb3fa3ee39",
+    "size": 12174,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-02-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-02-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/6c170e6f2cbc7d8878bdf1acda17d2cb3fa3ee39",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-60-02-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-02-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/6c170e6f2cbc7d8878bdf1acda17d2cb3fa3ee39",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-02-NP-L-DV-WT_2x60_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-60-02-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-60-02-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "c50d55cf268c459e1012e3300291c5218af4de48",
+    "size": 12002,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-02-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-02-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/c50d55cf268c459e1012e3300291c5218af4de48",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-60-02-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-02-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/c50d55cf268c459e1012e3300291c5218af4de48",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-02-NP-L-DV_2x60_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-60-0_-L-DV_2x60_P1.27mm_Polarized_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-60-0_-L-DV_2x60_P1.27mm_Polarized_Edge.kicad_mod",
+    "sha": "09afbd9e0f104146a1e5a20f13a431550419cafe",
+    "size": 12267,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-0_-L-DV_2x60_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-0_-L-DV_2x60_P1.27mm_Polarized_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/09afbd9e0f104146a1e5a20f13a431550419cafe",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-60-0_-L-DV_2x60_P1.27mm_Polarized_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-0_-L-DV_2x60_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/09afbd9e0f104146a1e5a20f13a431550419cafe",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-0_-L-DV_2x60_P1.27mm_Polarized_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-60-0_-NP-L-DV_2x60_P1.27mm_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-60-0_-NP-L-DV_2x60_P1.27mm_Edge.kicad_mod",
+    "sha": "ad8d0c8e2828fd42015e86510b43d20b4c0d14e4",
+    "size": 11949,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-0_-NP-L-DV_2x60_P1.27mm_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-0_-NP-L-DV_2x60_P1.27mm_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/ad8d0c8e2828fd42015e86510b43d20b4c0d14e4",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-60-0_-NP-L-DV_2x60_P1.27mm_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-60-0_-NP-L-DV_2x60_P1.27mm_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/ad8d0c8e2828fd42015e86510b43d20b4c0d14e4",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-60-0_-NP-L-DV_2x60_P1.27mm_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-70-01-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-70-01-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "78cfaeec262a4cd5f6f7321ba67737c59cb920af",
+    "size": 13823,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-01-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-01-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/78cfaeec262a4cd5f6f7321ba67737c59cb920af",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-70-01-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-01-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/78cfaeec262a4cd5f6f7321ba67737c59cb920af",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-01-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-70-01-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-70-01-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "74c2b7a2a0fb72c04dd229b6ae6d4b4f7993cdbb",
+    "size": 13627,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-01-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-01-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/74c2b7a2a0fb72c04dd229b6ae6d4b4f7993cdbb",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-70-01-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-01-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/74c2b7a2a0fb72c04dd229b6ae6d4b4f7993cdbb",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-01-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-70-01-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-70-01-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "f879760afc778a4e3c6e569813e98e943ffd2291",
+    "size": 14148,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-01-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-01-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/f879760afc778a4e3c6e569813e98e943ffd2291",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-70-01-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-01-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/f879760afc778a4e3c6e569813e98e943ffd2291",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-01-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-70-01-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-70-01-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "1e218e92213b2df2e05ef3e7f24617355bd3670c",
+    "size": 13952,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-01-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-01-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/1e218e92213b2df2e05ef3e7f24617355bd3670c",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-70-01-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-01-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/1e218e92213b2df2e05ef3e7f24617355bd3670c",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-01-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-70-02-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-70-02-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "71ee4f1ccef4a5b849b3a1409756aab409ad8d6f",
+    "size": 13537,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-02-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-02-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/71ee4f1ccef4a5b849b3a1409756aab409ad8d6f",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-70-02-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-02-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/71ee4f1ccef4a5b849b3a1409756aab409ad8d6f",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-02-L-DV-WT_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-70-02-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-70-02-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "sha": "90e8418a7935a9139322b8f81b1e46286eee89bd",
+    "size": 13341,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-02-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-02-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/90e8418a7935a9139322b8f81b1e46286eee89bd",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-70-02-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-02-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/90e8418a7935a9139322b8f81b1e46286eee89bd",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-02-L-DV_2x70_P1.27mm_Polarized_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-70-02-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-70-02-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "2bb8f29fd5779bbb940015af792b567312d37ad8",
+    "size": 13854,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-02-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-02-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/2bb8f29fd5779bbb940015af792b567312d37ad8",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-70-02-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-02-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/2bb8f29fd5779bbb940015af792b567312d37ad8",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-02-NP-L-DV-WT_2x70_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-70-02-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-70-02-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "sha": "9a597bae3b61e7578ef1d452ea8286c0dd4595d4",
+    "size": 13658,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-02-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-02-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/9a597bae3b61e7578ef1d452ea8286c0dd4595d4",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-70-02-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-02-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/9a597bae3b61e7578ef1d452ea8286c0dd4595d4",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-02-NP-L-DV_2x70_P1.27mm_Socket_Horizontal.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-70-0_-L-DV_2x70_P1.27mm_Polarized_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-70-0_-L-DV_2x70_P1.27mm_Polarized_Edge.kicad_mod",
+    "sha": "d12bdd13898f8d1d2609f9ef9d49119ed770b2ea",
+    "size": 13801,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-0_-L-DV_2x70_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-0_-L-DV_2x70_P1.27mm_Polarized_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/d12bdd13898f8d1d2609f9ef9d49119ed770b2ea",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-70-0_-L-DV_2x70_P1.27mm_Polarized_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-0_-L-DV_2x70_P1.27mm_Polarized_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/d12bdd13898f8d1d2609f9ef9d49119ed770b2ea",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-0_-L-DV_2x70_P1.27mm_Polarized_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "Samtec_MECF-70-0_-NP-L-DV_2x70_P1.27mm_Edge.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/Samtec_MECF-70-0_-NP-L-DV_2x70_P1.27mm_Edge.kicad_mod",
+    "sha": "62a44095e3b112730123894f0df8cc641c1008ae",
+    "size": 13479,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-0_-NP-L-DV_2x70_P1.27mm_Edge.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-0_-NP-L-DV_2x70_P1.27mm_Edge.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/62a44095e3b112730123894f0df8cc641c1008ae",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/Samtec_MECF-70-0_-NP-L-DV_2x70_P1.27mm_Edge.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/Samtec_MECF-70-0_-NP-L-DV_2x70_P1.27mm_Edge.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/62a44095e3b112730123894f0df8cc641c1008ae",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/Samtec_MECF-70-0_-NP-L-DV_2x70_P1.27mm_Edge.kicad_mod"
+    }
+  },
+  {
+    "name": "molex_EDGELOCK_2-CKT.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/molex_EDGELOCK_2-CKT.kicad_mod",
+    "sha": "ac60ffae6837b976cab1bee70cc95892206681de",
+    "size": 4578,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/molex_EDGELOCK_2-CKT.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/molex_EDGELOCK_2-CKT.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/ac60ffae6837b976cab1bee70cc95892206681de",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/molex_EDGELOCK_2-CKT.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/molex_EDGELOCK_2-CKT.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/ac60ffae6837b976cab1bee70cc95892206681de",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/molex_EDGELOCK_2-CKT.kicad_mod"
+    }
+  },
+  {
+    "name": "molex_EDGELOCK_4-CKT.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/molex_EDGELOCK_4-CKT.kicad_mod",
+    "sha": "7f3c1959d41a3ac683dd7e07cf3d29e10e710443",
+    "size": 4788,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/molex_EDGELOCK_4-CKT.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/molex_EDGELOCK_4-CKT.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/7f3c1959d41a3ac683dd7e07cf3d29e10e710443",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/molex_EDGELOCK_4-CKT.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/molex_EDGELOCK_4-CKT.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/7f3c1959d41a3ac683dd7e07cf3d29e10e710443",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/molex_EDGELOCK_4-CKT.kicad_mod"
+    }
+  },
+  {
+    "name": "molex_EDGELOCK_6-CKT.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/molex_EDGELOCK_6-CKT.kicad_mod",
+    "sha": "0fde5289b14365fbe7942a1ac4a1c619e1802317",
+    "size": 5025,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/molex_EDGELOCK_6-CKT.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/molex_EDGELOCK_6-CKT.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/0fde5289b14365fbe7942a1ac4a1c619e1802317",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/molex_EDGELOCK_6-CKT.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/molex_EDGELOCK_6-CKT.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/0fde5289b14365fbe7942a1ac4a1c619e1802317",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/molex_EDGELOCK_6-CKT.kicad_mod"
+    }
+  },
+  {
+    "name": "molex_EDGELOCK_8-CKT.kicad_mod",
+    "path": "Connector_PCBEdge.pretty/molex_EDGELOCK_8-CKT.kicad_mod",
+    "sha": "caebc85a67830b0477ec6b095c12e2b6e2491b1e",
+    "size": 5239,
+    "url": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/molex_EDGELOCK_8-CKT.kicad_mod?ref=master",
+    "html_url": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/molex_EDGELOCK_8-CKT.kicad_mod",
+    "git_url": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/caebc85a67830b0477ec6b095c12e2b6e2491b1e",
+    "download_url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PCBEdge.pretty/molex_EDGELOCK_8-CKT.kicad_mod",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KiCad/kicad-footprints/contents/Connector_PCBEdge.pretty/molex_EDGELOCK_8-CKT.kicad_mod?ref=master",
+      "git": "https://api.github.com/repos/KiCad/kicad-footprints/git/blobs/caebc85a67830b0477ec6b095c12e2b6e2491b1e",
+      "html": "https://github.com/KiCad/kicad-footprints/blob/master/Connector_PCBEdge.pretty/molex_EDGELOCK_8-CKT.kicad_mod"
+    }
+  }
+]

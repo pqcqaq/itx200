@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "seconds": 7.5,
+  "verification": {
+    "standalone": {
+      "n_features": 11,
+      "invalid": [],
+      "goldfinger_solids": 288,
+      "hs_solids_count": 1,
+      "hs_z_minmax": [
+        -34.0,
+        -3.2
+      ],
+      "module_height_to_far_cap_mm": 34.0,
+      "near_bridge_solid_at_center_y": true,
+      "far_cap_floor_below_blind_grooves_solid_all_stations": true,
+      "root_key": "Kingston_FURY_Beast_DDR4"
+    },
+    "installed_kit": {
+      "n_features": 22,
+      "invalid": [],
+      "goldfinger_counts": [
+        288,
+        288
+      ],
+      "max_z_thick_parts": 30.7,
+      "gf_world_z_range": [
+        35.609,
+        38.5
+      ],
+      "root_key": "Memory_DDR4_Kit"
+    },
+    "pcb_vs_key_overlap": []
+  }
+}
