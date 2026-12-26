@@ -41,7 +41,8 @@ def main():
         cdoc = App.openDocument(str(cpath))
         croot = cdoc.getObject("ComponentRoot")
         t, q = S.placement_tuple_for_key(key)
-        pl = App.Placement(App.Vector(*t), App.Rotation(*q))
+        G = App.Placement(App.Vector(*S.MASTER_ORIENTATION_T), App.Rotation(*S.MASTER_ORIENTATION_Q))
+        pl = G.multiply(App.Placement(App.Vector(*t), App.Rotation(*q)))
         grp = doc.addObject("App::DocumentObjectGroup", f"G_{key}")
         grp.addProperty("App::PropertyString", "ComponentKey", "Meta")
         grp.ComponentKey = key

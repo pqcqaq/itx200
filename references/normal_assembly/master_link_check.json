@@ -1,46 +1,8 @@
 {
-  "link_count": 18,
+  "link_count": 29,
   "broken_links": [],
   "empty_shapes": [],
   "links": [
-    {
-      "key": "Case_Frame",
-      "visible": true,
-      "has_shape": true,
-      "nsolids": 1,
-      "placement_base": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "bbox": [
-        -0.0,
-        -0.0,
-        0.0,
-        200.0,
-        205.5,
-        100.0
-      ]
-    },
-    {
-      "key": "Mainboard_X570",
-      "visible": true,
-      "has_shape": true,
-      "nsolids": 2574,
-      "placement_base": [
-        20.5,
-        23.9,
-        43.4
-      ],
-      "bbox": [
-        20.5,
-        23.5,
-        13.6,
-        190.5,
-        193.9,
-        50.0
-      ]
-    },
     {
       "key": "Board_Backplate_Armor",
       "visible": true,
@@ -49,34 +11,15 @@
       "placement_base": [
         0.0,
         0.0,
-        0.0
+        200.0
       ],
       "bbox": [
-        21.3,
-        24.7,
         45.0,
-        189.9,
+        24.7,
+        10.1,
+        48.72,
         193.1,
-        48.72
-      ]
-    },
-    {
-      "key": "CPU_Ryzen5800X",
-      "visible": true,
-      "has_shape": true,
-      "nsolids": 1449,
-      "placement_base": [
-        79.7,
-        107.7,
-        36.9
-      ],
-      "bbox": [
-        59.7,
-        87.7,
-        34.6,
-        99.7,
-        127.7,
-        39.05
+        178.7
       ]
     },
     {
@@ -85,93 +28,36 @@
       "has_shape": true,
       "nsolids": 119,
       "placement_base": [
-        79.7,
+        34.6,
         107.7,
-        34.6
+        120.3
       ],
       "bbox": [
-        32.7,
-        60.7,
         -18.4,
-        126.7,
+        60.7,
+        73.3,
+        34.6,
         154.7,
-        34.6
+        167.3
       ]
     },
     {
-      "key": "Memory_DDR4_Kit",
+      "key": "CPU_Ryzen5800X",
       "visible": true,
       "has_shape": true,
-      "nsolids": 1126,
+      "nsolids": 1449,
       "placement_base": [
-        0.0,
-        0.0,
-        0.0
+        36.9,
+        107.7,
+        120.3
       ],
       "bbox": [
-        28.33,
-        40.7,
-        4.5,
-        161.68,
-        56.5,
-        38.54
-      ]
-    },
-    {
-      "key": "RearIO_Shield_Ports",
-      "visible": true,
-      "has_shape": true,
-      "nsolids": 207,
-      "placement_base": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "bbox": [
-        19.0,
-        178.9,
-        6.3,
-        175.5,
-        207.3,
-        48.5
-      ]
-    },
-    {
-      "key": "VRM_Heatsink_Armor",
-      "visible": true,
-      "has_shape": true,
-      "nsolids": 13,
-      "placement_base": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "bbox": [
-        28.5,
-        155.8,
-        6.52,
-        170.0,
-        198.0,
-        38.0
-      ]
-    },
-    {
-      "key": "Chipset_PCH_Cooling",
-      "visible": true,
-      "has_shape": true,
-      "nsolids": 77,
-      "placement_base": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "bbox": [
-        137.7,
-        62.3,
-        21.45,
-        175.7,
-        153.9,
-        41.3
+        34.6,
+        87.7,
+        100.3,
+        39.05,
+        127.7,
+        140.3
       ]
     },
     {
@@ -182,72 +68,262 @@
       "placement_base": [
         0.0,
         0.0,
-        0.0
+        200.0
       ],
       "bbox": [
-        -1.8,
-        17.92,
-        13.42,
-        20.37,
-        182.08,
-        96.58
+        15.0,
+        19.5,
+        182.0,
+        95.0,
+        180.5,
+        201.8
       ]
     },
     {
-      "key": "Front_USB_Ports",
+      "key": "Case_Fasteners_Inserts",
       "visible": true,
       "has_shape": true,
-      "nsolids": 44,
+      "nsolids": 27,
       "placement_base": [
         0.0,
         0.0,
-        0.0
+        200.0
       ],
       "bbox": [
-        168.75,
-        0.4,
-        6.7,
-        192.25,
-        31.6,
-        35.3
+        3.25,
+        4.71,
+        5.7,
+        97.25,
+        193.49,
+        194.3
       ]
     },
     {
-      "key": "Front_USB_Fasteners",
+      "key": "Case_Fasteners_Screws",
       "visible": true,
       "has_shape": true,
-      "nsolids": 8,
+      "nsolids": 27,
       "placement_base": [
         0.0,
         0.0,
-        0.0
+        200.0
       ],
       "bbox": [
-        171.5,
-        4.9,
-        7.5,
-        189.5,
-        18.0,
-        34.5
+        0.1,
+        3.45,
+        4.43,
+        99.9,
+        194.75,
+        195.57
       ]
     },
     {
-      "key": "Power_Button_Switch",
+      "key": "Case_Midplate_Front",
       "visible": true,
       "has_shape": true,
-      "nsolids": 8,
+      "nsolids": 1,
+      "placement_base": [
+        55.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        50.0,
+        3.25,
+        3.25,
+        55.0,
+        72.5,
+        196.75
+      ]
+    },
+    {
+      "key": "Case_Midplate_Rear",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 1,
+      "placement_base": [
+        55.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        50.0,
+        156.0,
+        3.25,
+        55.0,
+        195.05,
+        196.75
+      ]
+    },
+    {
+      "key": "Case_Panel_Bottom",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 1,
       "placement_base": [
         0.0,
         0.0,
-        0.0
+        -0.0
       ],
       "bbox": [
-        149.0,
-        -1.0,
-        12.92,
-        163.0,
-        19.6,
-        29.08
+        3.15,
+        3.0,
+        -0.0,
+        97.35,
+        197.0,
+        19.5
+      ]
+    },
+    {
+      "key": "Case_Panel_Front",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 1,
+      "placement_base": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        3.15,
+        -0.0,
+        3.0,
+        97.35,
+        16.5,
+        197.0
+      ]
+    },
+    {
+      "key": "Case_Panel_Left",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 1,
+      "placement_base": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        -0.0,
+        0.0,
+        -0.0,
+        3.0,
+        200.0,
+        200.0
+      ]
+    },
+    {
+      "key": "Case_Panel_Left_AllHex",
+      "visible": false,
+      "has_shape": true,
+      "nsolids": 1,
+      "placement_base": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        -0.0,
+        0.0,
+        -0.0,
+        3.0,
+        200.0,
+        200.0
+      ]
+    },
+    {
+      "key": "Case_Panel_Rear",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 1,
+      "placement_base": [
+        0.0,
+        200.0,
+        200.0
+      ],
+      "bbox": [
+        3.15,
+        181.0,
+        3.0,
+        97.35,
+        200.0,
+        197.0
+      ]
+    },
+    {
+      "key": "Case_Panel_Right",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 1,
+      "placement_base": [
+        100.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        97.5,
+        -0.0,
+        -0.0,
+        100.0,
+        200.0,
+        200.0
+      ]
+    },
+    {
+      "key": "Case_Panel_Right_AllHex",
+      "visible": false,
+      "has_shape": true,
+      "nsolids": 1,
+      "placement_base": [
+        100.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        97.5,
+        -0.0,
+        -0.0,
+        100.0,
+        200.0,
+        200.0
+      ]
+    },
+    {
+      "key": "Case_Panel_Top",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 1,
+      "placement_base": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        3.15,
+        3.0,
+        183.5,
+        97.35,
+        197.0,
+        200.0
+      ]
+    },
+    {
+      "key": "Chipset_PCH_Cooling",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 77,
+      "placement_base": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        21.45,
+        62.3,
+        24.3,
+        41.3,
+        153.9,
+        62.3
       ]
     },
     {
@@ -258,15 +334,53 @@
       "placement_base": [
         0.0,
         0.0,
-        0.0
+        200.0
       ],
       "bbox": [
-        91.09,
-        17.01,
-        0.51,
-        189.5,
-        48.72,
-        41.05
+        3.79,
+        17.28,
+        10.5,
+        41.05,
+        46.36,
+        108.66
+      ]
+    },
+    {
+      "key": "Front_USB_Fasteners",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 8,
+      "placement_base": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        7.52,
+        4.9,
+        15.0,
+        34.48,
+        18.0,
+        32.0
+      ]
+    },
+    {
+      "key": "Front_USB_Ports",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 44,
+      "placement_base": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        6.7,
+        0.4,
+        12.25,
+        35.3,
+        31.6,
+        34.75
       ]
     },
     {
@@ -277,15 +391,53 @@
       "placement_base": [
         0.0,
         0.0,
-        0.0
+        200.0
       ],
       "bbox": [
-        42.0,
-        13.0,
         56.66,
-        111.0,
+        13.0,
+        89.0,
+        97.35,
         199.62,
-        97.34
+        158.0
+      ]
+    },
+    {
+      "key": "Mainboard_X570",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 2730,
+      "placement_base": [
+        43.4,
+        23.9,
+        179.5
+      ],
+      "bbox": [
+        13.6,
+        23.5,
+        9.5,
+        50.0,
+        207.3,
+        179.5
+      ]
+    },
+    {
+      "key": "Memory_DDR4_Kit",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 1126,
+      "placement_base": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        4.5,
+        40.7,
+        38.32,
+        38.54,
+        56.5,
+        171.67
       ]
     },
     {
@@ -296,15 +448,15 @@
       "placement_base": [
         0.0,
         0.0,
-        0.0
+        200.0
       ],
       "bbox": [
-        23.5,
-        57.65,
-        22.84,
-        195.16,
+        23.16,
+        57.67,
+        5.16,
+        63.85,
         177.5,
-        63.85
+        176.5
       ]
     },
     {
@@ -315,15 +467,15 @@
       "placement_base": [
         0.0,
         0.0,
-        0.0
+        200.0
       ],
       "bbox": [
-        112.0,
-        45.0,
         56.5,
-        194.0,
+        45.0,
+        6.0,
+        97.28,
         202.09,
-        97.28
+        88.0
       ]
     },
     {
@@ -334,15 +486,72 @@
       "placement_base": [
         0.0,
         0.0,
-        0.0
+        200.0
       ],
       "bbox": [
-        21.2,
-        4.99,
         4.73,
-        166.62,
+        4.99,
+        33.38,
+        81.6,
         188.8,
-        81.6
+        178.8
+      ]
+    },
+    {
+      "key": "Power_Button_Switch",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 8,
+      "placement_base": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        12.92,
+        -1.0,
+        37.0,
+        29.08,
+        19.6,
+        51.0
+      ]
+    },
+    {
+      "key": "RearIO_Shield_Ports",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 110,
+      "placement_base": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        6.3,
+        194.4,
+        24.5,
+        53.6,
+        200.05,
+        181.0
+      ]
+    },
+    {
+      "key": "VRM_Heatsink_Armor",
+      "visible": true,
+      "has_shape": true,
+      "nsolids": 13,
+      "placement_base": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "bbox": [
+        8.65,
+        155.8,
+        30.0,
+        38.0,
+        198.0,
+        171.5
       ]
     }
   ],
@@ -351,7 +560,18 @@
     "CPU_Cooler_IS53XT",
     "CPU_Ryzen5800X",
     "Case_Fans_Noctua_8015",
-    "Case_Frame",
+    "Case_Fasteners_Inserts",
+    "Case_Fasteners_Screws",
+    "Case_Midplate_Front",
+    "Case_Midplate_Rear",
+    "Case_Panel_Bottom",
+    "Case_Panel_Front",
+    "Case_Panel_Left",
+    "Case_Panel_Left_AllHex",
+    "Case_Panel_Rear",
+    "Case_Panel_Right",
+    "Case_Panel_Right_AllHex",
+    "Case_Panel_Top",
     "Chipset_PCH_Cooling",
     "Front_Panel_Leads",
     "Front_USB_Fasteners",
@@ -368,11 +588,12 @@
     "VRM_Heatsink_Armor"
   ],
   "overall_bbox": [
-    -1.8,
-    -1.0,
     -18.4,
-    200.0,
+    -1.0,
+    -0.0,
+    100.0,
     207.3,
-    100.0
-  ]
+    201.8
+  ],
+  "relative_paths_count": 29
 }

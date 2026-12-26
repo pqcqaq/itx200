@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "construction": "single 200x200x3 mm R10 plate + one boolean cut; no fused patches",
+  "panel_key": "Case_Panel_Left",
+  "current_panel_label": "机箱左侧板（121×121 风扇方孔 / 扩大蜂窝进风孔）",
+  "fan_nominal_size_mm": 120.0,
+  "opening_size_mm": 121.0,
+  "opening_world_bbox_yz_mm": [
+    33.7,
+    46.3,
+    154.7,
+    167.3
+  ],
+  "opening_is_sharp_square": true,
+  "hex_count": 84,
+  "hex_radius_mm": 4.9,
+  "min_hex_web_mm": 1.6,
+  "countersunk_hole_count": 6,
+  "horizontal_face_z_levels_local_mm": [
+    0.0,
+    0.5,
+    3.0
+  ],
+  "panel_volume_mm3": 59467.106,
+  "panel_valid": true,
+  "cross_link_overlaps_gt_1e-4_mm3": [],
+  "front_panel_cable_routes_clear_of_panel": true,
+  "panel_file": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/cad/components/verified_parts/Case_Panel_Left.FCStd",
+  "master_file": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/cad/final/ITX200_MASTER_ASSEMBLY.FCStd"
+}

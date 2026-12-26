@@ -11,8 +11,13 @@
 
 - Product page: https://www.gigabyte.com/Motherboard/X570-I-AORUS-PRO-WIFI-rev-10
 - Support page: https://www.gigabyte.com/Motherboard/X570-I-AORUS-PRO-WIFI-rev-10/support
+- [X570 I AORUS PRO WIFI User's Manual, Rev. 1002](https://download.gigabyte.com/FileList/Manual/mb_manual_x570-i-aorus-pro-wifi_1002_e.pdf). Page 4 locates M2_WIFI and the rear I/O block on the motherboard layout. Page 10 documents the outward-facing rear-panel connector arrangement. The note beside Intel GbE LAN identifies that controller location on the board back.
 - AMD processor page: https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-7-5800x.html
 - AMD AM4 socket documentation landing page: https://www.amd.com/en/support/tech-docs
+
+## Product teardown photographs
+
+- The [X570 I AORUS PRO WIFI teardown review](https://post.smzdm.com/p/akm75eer/) includes front and back photographs of the REV 1.0 board and photographs of the removed I/O/VRM cooling assembly. These confirm the compact covered arrangement around the rear I/O and power stages. The article does not provide a close-up or measured outline of the M.2 WLAN card, so the CAD retains its M.2 2230 envelope and marks the added RF details as generic.
 
 The Gigabyte product page and support endpoint returned HTTP 403 in the configured retrieval environment. The URL is retained for verification. The layout drawing and board photographs supplied by the user are therefore the decisive evidence for connector placement in this archive.
 

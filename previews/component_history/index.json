@@ -1,0 +1,771 @@
+{
+  "components": {
+    "Case_Panel_Right_AllHex": {
+      "label": "机箱右侧板（全蜂窝对比版 / 密蜂窝）",
+      "file": "cad/components/verified_parts/Case_Panel_Right_AllHex.FCStd",
+      "in_master_by_default_visible": false,
+      "in_master_link": true,
+      "volume_mm3": 55843.59,
+      "solids": 1,
+      "bbox_local": [
+        -0.0,
+        -200.0,
+        -0.0,
+        200.0,
+        0.0,
+        2.5
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Case_Fasteners_Screws": {
+      "label": "机箱 M3 ISO 10642 90° 沉头螺丝组（装配位置参考）",
+      "file": "cad/components/verified_parts/Case_Fasteners_Screws.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 2142.05,
+      "solids": 27,
+      "bbox_local": [
+        4.43,
+        3.45,
+        0.1,
+        195.57,
+        194.75,
+        99.9
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Case_Panel_Front": {
+      "label": "机箱前面板（大圆角蜂窝窗 / 前置 USB / 电源按键）",
+      "file": "cad/components/verified_parts/Case_Panel_Front.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 48916.27,
+      "solids": 1,
+      "bbox_local": [
+        3.0,
+        -97.35,
+        -0.0,
+        197.0,
+        -3.15,
+        16.5
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Case_Panel_Left": {
+      "label": "机箱左侧板（121×121 风扇方孔 / 扩大蜂窝进风孔）",
+      "file": "cad/components/verified_parts/Case_Panel_Left.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 59467.11,
+      "solids": 1,
+      "bbox_local": [
+        0.0,
+        0.0,
+        0.0,
+        200.0,
+        200.0,
+        3.0
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Case_Panel_Right": {
+      "label": "机箱右侧板（斜边蜂窝散热阵 / 平行斜纹槽 / 内缩凹槽圈）",
+      "file": "cad/components/verified_parts/Case_Panel_Right.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 72117.86,
+      "solids": 1,
+      "bbox_local": [
+        -0.0,
+        -200.0,
+        -0.0,
+        200.0,
+        0.0,
+        2.5
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Case_Panel_Top": {
+      "label": "机箱顶板（双 8015 风扇位 / 双圆环装饰槽）",
+      "file": "cad/components/verified_parts/Case_Panel_Top.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 34477.38,
+      "solids": 1,
+      "bbox_local": [
+        3.0,
+        3.15,
+        -0.0,
+        197.0,
+        97.35,
+        16.5
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Case_Panel_Bottom": {
+      "label": "机箱底板（蜂窝散热格栅 / 斜向装饰槽）",
+      "file": "cad/components/verified_parts/Case_Panel_Bottom.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 40895.6,
+      "solids": 1,
+      "bbox_local": [
+        -197.0,
+        3.15,
+        0.0,
+        -3.0,
+        97.35,
+        19.5
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Case_Panel_Rear": {
+      "label": "机箱后面板（主板 I/O / 显卡挡板 / PSU 排风与 IEC 窗 / R10 斜接角）",
+      "file": "cad/components/verified_parts/Case_Panel_Rear.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 40116.11,
+      "solids": 1,
+      "bbox_local": [
+        -197.0,
+        -97.35,
+        -0.0,
+        -3.0,
+        -3.15,
+        19.0
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Case_Midplate_Front": {
+      "label": "机箱前部中间隔板",
+      "file": "cad/components/verified_parts/Case_Midplate_Front.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 30343.83,
+      "solids": 1,
+      "bbox_local": [
+        3.25,
+        -72.5,
+        0.0,
+        196.75,
+        -3.25,
+        5.0
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Case_Midplate_Rear": {
+      "label": "机箱后部中间隔板",
+      "file": "cad/components/verified_parts/Case_Midplate_Rear.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 17034.96,
+      "solids": 1,
+      "bbox_local": [
+        3.25,
+        -195.05,
+        -0.0,
+        196.75,
+        -156.0,
+        5.0
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Case_Fasteners_Inserts": {
+      "label": "机箱 M3×5.7 黄铜热熔螺母组（装配位置参考）",
+      "file": "cad/components/verified_parts/Case_Fasteners_Inserts.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 715.57,
+      "solids": 27,
+      "bbox_local": [
+        5.7,
+        4.71,
+        3.25,
+        194.3,
+        193.49,
+        97.25
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Case_Frame": {
+      "label": "机箱一体框架 200×200×100",
+      "file": "cad/components/verified_parts/Case_Frame.FCStd",
+      "in_master_by_default_visible": false,
+      "in_master_link": false,
+      "volume_mm3": 218117.93,
+      "solids": 1,
+      "bbox_local": [
+        0.0,
+        -0.0,
+        0.0,
+        200.0,
+        205.5,
+        100.0
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Case_Panel_Left_AllHex": {
+      "label": "机箱左侧板（全蜂窝对比版 / 无120方孔）",
+      "file": "cad/components/verified_parts/Case_Panel_Left_AllHex.FCStd",
+      "in_master_by_default_visible": false,
+      "in_master_link": true,
+      "volume_mm3": 67488.02,
+      "solids": 1,
+      "bbox_local": [
+        0.0,
+        0.0,
+        0.0,
+        200.0,
+        200.0,
+        3.0
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Front_Panel_Leads": {
+      "label": "前置 USB / F_PANEL 插头与面板连接线",
+      "file": "cad/components/verified_parts/Front_Panel_Leads.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 5495.18,
+      "solids": 13,
+      "bbox_local": [
+        138.95,
+        17.28,
+        3.79,
+        189.5,
+        46.36,
+        41.05
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Front_USB_Fasteners": {
+      "label": "前置 USB 耳板热熔螺母与紧固螺钉",
+      "file": "cad/components/verified_parts/Front_USB_Fasteners.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 483.44,
+      "solids": 8,
+      "bbox_local": [
+        168.51,
+        4.9,
+        7.52,
+        185.0,
+        18.0,
+        34.48
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Front_USB_Ports": {
+      "label": "前置双 USB-A 接口（法兰避让安装柱）",
+      "file": "cad/components/verified_parts/Front_USB_Ports.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 7666.61,
+      "solids": 44,
+      "bbox_local": [
+        165.25,
+        0.4,
+        6.7,
+        187.75,
+        31.6,
+        35.3
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Power_Button_Switch": {
+      "label": "前置 Ø12 电源按键开关（穿前板圆孔）",
+      "file": "cad/components/verified_parts/Power_Button_Switch.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 1879.49,
+      "solids": 8,
+      "bbox_local": [
+        149.1,
+        -1.0,
+        12.92,
+        163.0,
+        19.6,
+        29.08
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "RearIO_Shield_Ports": {
+      "label": "GIGABYTE X570 I AORUS PRO WIFI integrated rear I/O cover",
+      "file": "cad/components/verified_parts/RearIO_Shield_Ports.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 5815.89,
+      "solids": 110,
+      "bbox_local": [
+        19.0,
+        194.4,
+        6.3,
+        175.5,
+        200.05,
+        53.6
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Board_Backplate_Armor": {
+      "label": "主板背板与背面护板装甲",
+      "file": "cad/components/verified_parts/Board_Backplate_Armor.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 35161.75,
+      "solids": 39,
+      "bbox_local": [
+        27.5,
+        24.7,
+        45.0,
+        189.9,
+        193.1,
+        48.72
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Mainboard_X570": {
+      "label": "主板 X570 I AORUS PRO WIFI（含板载后置接口）",
+      "file": "cad/components/verified_parts/Mainboard_X570.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 121876.03,
+      "solids": 2730,
+      "bbox_local": [
+        0.0,
+        -0.4,
+        -29.8,
+        170.0,
+        183.4,
+        6.6
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Memory_DDR4_Kit": {
+      "label": "Kingston FURY Beast DDR4 Kit (2x seated v5)",
+      "file": "cad/components/verified_parts/Memory_DDR4_Kit.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 35288.87,
+      "solids": 1126,
+      "bbox_local": [
+        28.33,
+        40.7,
+        4.5,
+        161.68,
+        56.5,
+        38.54
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "CPU_Ryzen5800X": {
+      "label": "AMD Ryzen 7 5800X 处理器",
+      "file": "cad/components/verified_parts/CPU_Ryzen5800X.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 5505.22,
+      "solids": 1449,
+      "bbox_local": [
+        -20.0,
+        -20.0,
+        -2.3,
+        20.0,
+        20.0,
+        2.15
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "CPU_Cooler_IS53XT": {
+      "label": "ID-COOLING IS-53-XT BLACK CPU 散热器（冷头贴 IHS）",
+      "file": "cad/components/verified_parts/CPU_Cooler_IS53XT.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 125081.86,
+      "solids": 119,
+      "bbox_local": [
+        -46.0,
+        -47.0,
+        0.0,
+        47.0,
+        47.0,
+        53.0
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "VRM_Heatsink_Armor": {
+      "label": "X570 I AORUS 供电散热装甲（多折面斜面 + 装饰斜槽 + AORUS）",
+      "file": "cad/components/verified_parts/VRM_Heatsink_Armor.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 57754.68,
+      "solids": 13,
+      "bbox_local": [
+        28.5,
+        155.8,
+        8.65,
+        170.0,
+        198.0,
+        38.0
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Chipset_PCH_Cooling": {
+      "label": "X570 芯片组散热底座/装甲/风扇",
+      "file": "cad/components/verified_parts/Chipset_PCH_Cooling.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 36139.32,
+      "solids": 77,
+      "bbox_local": [
+        137.7,
+        62.3,
+        21.45,
+        175.7,
+        153.9,
+        41.3
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "GPU_Gigabyte_4060LP": {
+      "label": "技嘉 RTX 4060 LP 半高三风扇显卡（含金手指）",
+      "file": "cad/components/verified_parts/GPU_Gigabyte_4060LP.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 190519.6,
+      "solids": 436,
+      "bbox_local": [
+        42.0,
+        13.0,
+        56.66,
+        111.0,
+        199.62,
+        97.34
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "PCIe_Riser_Assembly": {
+      "label": "PCIe 4.0 双反向显卡延长线（GIGA-MEGA 风格 LOTES 母座+三股圆线排+公头）",
+      "file": "cad/components/verified_parts/PCIe_Riser_Assembly.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 17824.93,
+      "solids": 113,
+      "bbox_local": [
+        180.25,
+        57.67,
+        23.16,
+        194.84,
+        177.5,
+        63.85
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "PSU_FLEX_500W": {
+      "label": "FLEX-ATX 500W 电源本体（后窗风扇/IEC 对位）",
+      "file": "cad/components/verified_parts/PSU_FLEX_500W.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 72706.13,
+      "solids": 178,
+      "bbox_local": [
+        112.0,
+        45.0,
+        56.5,
+        194.0,
+        202.09,
+        97.28
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "PSU_Power_Cables": {
+      "label": "电源直流供电线束（ATX24 / EPS8 / 显卡供电，无碰撞走线）",
+      "file": "cad/components/verified_parts/PSU_Power_Cables.FCStd",
+      "in_master_by_default_visible": false,
+      "in_master_link": true,
+      "volume_mm3": 16142.38,
+      "solids": 135,
+      "bbox_local": [
+        34.0,
+        4.99,
+        4.73,
+        166.62,
+        188.8,
+        81.6
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    },
+    "Case_Fans_Noctua_8015": {
+      "label": "机箱双 80×15 猫扇风扇（Noctua 官方 NF-A8 STEP 轴向缩放 15mm）",
+      "file": "cad/components/verified_parts/Case_Fans_Noctua_8015.FCStd",
+      "in_master_by_default_visible": true,
+      "in_master_link": true,
+      "volume_mm3": 55934.25,
+      "solids": 12,
+      "bbox_local": [
+        3.0,
+        19.5,
+        15.0,
+        18.0,
+        180.5,
+        95.0
+      ],
+      "views": [
+        "iso_zpos.png",
+        "iso_zneg.png",
+        "face_zpos.png",
+        "face_zneg.png",
+        "side_front.png",
+        "side_back.png",
+        "side_right.png"
+      ]
+    }
+  },
+  "master_views": [
+    "iso_front_right.png",
+    "iso_front_left.png",
+    "iso_rear_left_io.png",
+    "iso_rear_right_psu.png",
+    "front.png",
+    "rear.png",
+    "left_fan_panel.png",
+    "right_hex_panel.png",
+    "top_dual_fan.png",
+    "bottom_grille.png",
+    "interior_iso_no_panels.png",
+    "interior_iso_open_core.png",
+    "compare_left_allhex_installed.png",
+    "compare_right_allhex_installed.png",
+    "rear_io_closeup.png"
+  ]
+}

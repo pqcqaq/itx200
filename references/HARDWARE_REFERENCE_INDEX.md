@@ -67,5 +67,13 @@
 - 精修建模脚本：`scripts/fix_parts/vrm_armor/refine_vrm_armor.py`（生成 `cad/components/verified_parts/VRM_Heatsink_Armor.FCStd`，自检与邻件避位报告 `references/normal_assembly/fix_vrm_armor_report.json`）。
 
 ## 7. 组装与验证记录（非下载资料）
-- 总装文件：`cad/final/ITX200_MASTER_ASSEMBLY.FCStd`（18 个 `App::Link` 相对路径链接到 `cad/components/verified_parts/`）。
+- 总装文件：`cad/final/ITX200_MASTER_ASSEMBLY.FCStd`（27 个 `App::Link` 相对路径链接到 `cad/components/verified_parts/`）。
 - 本轮各专项建模与验证报告：`references/normal_assembly/fix_*_report.json`；整机全量精确干涉审计：`references/normal_assembly/cross_component_overlap_audit.json`；全新重开验收：`references/normal_assembly/final_gui_reopen_check.json`。
+
+## 8. PET-CF 机箱分件材料与热熔螺母连接资料
+- **官方物性表**：`references/materials/Bambu_PET_CF_TDS_V3.0.pdf`（Bambu Lab PET-CF Technical Data Sheet V3.0：XY/Z 拉伸强度 74/35 MPa、弹性模量 4730/2160 MPa、断裂伸长率 4.5%/2.4%、缺口冲击 8.6 / 层间 4.5 kJ/m²；喷嘴 260–290 °C、热床 80–100 °C、腔温 45–60 °C、烘干 80 °C 8–12 h）。官方使用指南另载最大悬垂约 70°、桥接约 30 mm。
+- **热熔螺母选型**：Ruthex / CNC Kitchen 标准 **M3×5.7（OD 4.6 mm，深 5.7 mm）**，预置直孔 Ø4.0–4.2 mm（本 CAD 直接打印孔径取 Ø4.20、孔深 6.30 mm）；注意 VORON `M3x5x4` 外径为 5.0 mm 不通用。沉头螺钉按 **ISO 10642 M3**（头径 Ø6.72、90°，沉孔外口 Ø6.90、过孔 Ø3.50）。
+- **分件设计与验收文件**：
+  - 建模脚本：`scripts/fix_parts/case_split/build_split_case.py`；报告：`references/normal_assembly/fix_case_split_report.json`。
+  - 打印与装配说明：`docs/PETCF_CASE_SPLIT_GUIDE.md`；热熔螺母孔径试块：`cad/components/Case_Insert_Test_Coupon.FCStd`。
+  - 干净机箱特写：`previews/normal_assembly/closeups/case_petcf_*.png`（外观 hero、后左风扇位、顶蜂窝、分件爆炸、内部隐藏连接、前置 USB 安装与半剖啮合共 7 张）。

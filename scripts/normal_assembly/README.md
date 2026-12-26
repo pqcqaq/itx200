@@ -18,17 +18,20 @@
    - `rebuilt/` 独立组件是示意块级配合审查模型（板无安装孔、PCIe/ATX/EPS 插座是无内腔实心示意块、示意块组内互叠，机箱后板未开 IO/电源孔），且总装脚本未考虑可见性把散热隐藏配件/参考框一起拷入。
 3. 而项目 R3 原生组件在原机箱坐标下经我们**逐实体精确布尔实测**互相之间以及跟机框开孔均为零干涉——是真正适配这台 200×200×100 机箱的几何。因此主总装从这些经过实测的原生几何拆出独立组件文件（外加用户指定的官方 ID-COOLING 散热和 15 mm 猫扇）。
 
-## 用户确认的配件配置（当前主总装 18 个链接组件）
+## 用户确认的配件配置（当前主总装 27 个链接组件：26 可见 + 电源线束默认隐藏）
 
 | 组件 Key（链接文件名前缀） | 内容 | 装机位置与配合说明 |
 |---|---|---|
-| `Case_Frame` | 一体蜂窝机箱框架 | 原位（200×200×100，坐标基准） |
+| `Case_Panel_Front` / `Case_Panel_Rear` / `Case_Panel_Top` / `Case_Panel_Bottom` | PET-CF 前、后、顶、底四块围边外表面板（按立式方位命名，R10 圆角 + 45° 斜接细缝，替换原 `Case_Frame`） | 组成立式外框（`X∈[0,100], Y∈[0,200], Z∈[0,200]`）；前板保留电源键/USB/蜂窝进风与 4 个内侧 USB 螺母凸台，后板保留全部 I/O/显卡/PSU 窗孔；顶板 `Case_Panel_Top`（原 `Case_Panel_Left_Fan`）为双 8015 风扇位带装饰圆环；底板 `Case_Panel_Bottom`（原 `Case_Panel_Right`）为蜂窝格栅+斜纹槽 |
+| `Case_Panel_Left` / `Case_Panel_Right` | PET-CF 立式左、右侧板（分别为原 `Case_Panel_Bottom` / 原 `Case_Panel_Top`） | 左侧板 `Case_Panel_Left`（`X∈[0,3]`）开 `121 × 121 mm` 直角风扇方孔（左缘距 CPU 散热器风扇框 `1 mm`）与扩大蜂窝进风孔，原线束孔已封平；右侧板 `Case_Panel_Right`（`X∈[97.5,100]`）保留斜边蜂窝散热阵与平行斜纹装饰槽 |
+| `Case_Midplate_Front` / `Case_Midplate_Rear` | 前部/后部中间隔板（`Z∈[50,55]`，保留原主板铜柱孔、延长线孔位与线束通道） | 由侧板内藏牛腿托板（M3×10 从隔板顶面拧入）与上方悬挂凸台（M3×8 从隔板底面拧入）固定 |
+| `Case_Fasteners_Inserts` / `Case_Fasteners_Screws` | 机箱新增 M3×5.7 黄铜热熔螺母（27 颗）与 ISO 10642 沉头螺钉（M3×8 ×24 + M3×10 ×3，共 27 颗）装配位置模型 | 左/右侧板各 6 颗周边沉头螺钉；前隔板保留 3 颗 M3×10；PET-CF 打印与热熔螺母孔径说明详见 `docs/PETCF_CASE_SPLIT_GUIDE.md`。旧 `Case_Frame.FCStd` 保留在磁盘但不再被主总装链接 |
 | `Mainboard_X570` | X570 I AORUS PRO WIFI 主板（含 AM4 插座、内存槽、PCIe 槽、接口座、铜柱螺钉） | PCB `Z 43.4..45.0`，插槽面朝 `-Z`（此机箱下层为 CPU/内存舱、上层为显卡/电源舱的原生水平分层布局） |
 | `Board_Backplate_Armor` | AM4 钢背板与主板背面护板装甲 | 位于主板背面 `+Z` 侧（`Z 45..48.72`） |
 | `CPU_Ryzen5800X` | AMD Ryzen 7 5800X（40×40 直角方基板 + 背面 1,331 根 PGA 金针阵列 + Pin-1 金三角 + 圆角 IHS 激光刻字丝印槽） | 坐在 AM4 插槽内，IHS 冷头接触面 `Z=34.6`（刻字内凹不凸出）；背面金针按主板 `P004` 1,331 个触孔中心精确生成并插入孔板至 `Z=39.05`（半径 0.30 < 孔半径 0.322，0 干涉） |
 | `CPU_Cooler_IS53XT` | **ID-COOLING IS-53-XT BLACK**（`CoolerAssembly` 本体 109 件，排除隐藏拆解配件组） | 冷头银接触面 `Z_local=0` 贴 CPU IHS 底面（世界 `Z=34.6`），绕 X 旋转 180° 使散热本体朝下挂装。**详见下方高度说明** |
 | `Memory_DDR4_Kit` | 金士顿 FURY Beast Black DDR4 黑马甲内存（v5 精修；单条独立母模型另存 `cad/components/Kingston_FURY_Beast_DDR4.FCStd`） | 一体封闭起伏顶桥 U 壳 + 左鳍块 5 斜透槽 + 官方斜纹 FURY/BEAST/DDR4 凸框字标；MO-309 圆弧插入边（矢高 0.5 mm，平齐金手指内端对应 2.6/2.1 mm 焊盘长），每面 144（77+67）/ 0.85 mm 节距与主板触点逐根对齐；插入槽中心 `Y=44.3/52.9`、金手指尖 `Z=38.5`，厚件 `Z≤30.70` 避槽，对主板槽体/护边/防呆键/触点与内部各特征实测全 0 重叠（脚本 `scripts/fix_parts/memory_fury/refine_fury_v5.py`） |
-| `RearIO_Shield_Ports` | 后置 I/O 端口组与 AORUS 一体挡板 | 原位穿后板开口，与主板/机框 0 干涉 |
+| `RearIO_Shield_Ports` | X570 I AORUS PRO WIFI 一体式后置 I/O 罩 | AORUS 面板、开孔标识、顶部卡扣与下沿金属边。USB、视频、网口、音频和天线连接器随 `Mainboard_X570` 主板组件 |
 | `VRM_Heatsink_Armor` | 供电散热装甲（重做：多折面斜面 + 装饰斜槽 + AORUS 字标） | 主斜面按官图标定坡度下倾约 17°（内脊 `Y≈164, Z≈17.1` 至外沿 `Y≈191, Z≈8.67`），4 个互不重叠分块主体各为单实体，含 4 条深斜槽（黑底衬）、下部细斜纹槽、斜面 `AORUS` 浮雕字与底部邻件避位腔；原位 0 干涉（脚本 `scripts/fix_parts/vrm_armor/refine_vrm_armor.py`） |
 | `Chipset_PCH_Cooling` | X570 芯片组底座/装甲/风扇 | 原位，0 干涉 |
 | `Case_Fans_Noctua_8015` | **15 mm 猫扇**（Noctua 官网 NF-A8 PWM 官方 STEP 仅轴向缩 0.6 到 15 mm，剔除 NA-AVP 超厚附件与贴纸圆片，叶轮缝合封成闭合实心体，配 8 颗钢螺丝，无旧棕色 L 支架） | 中心 `(Y=59.5, Z=55)` 与 `(Y=140.5, Z=55)` 对准侧壁风孔；孔距 71.5 mm 实测零偏差；外框 `X [3.0,18.0]` 贴内壁；叶轮全在框内，全机 0 干涉 |
@@ -41,9 +44,9 @@
 
 ### IS-53-XT 高度的物理事实（需要知晓）
 
-- CPU 插槽在本机箱的插槽口下方，IHS 冷头贴合面为 `Z = 34.6 mm`，机框底平面为 `Z = 0 mm`（两者之间约 34.6 mm 距离），机框底中央为开放区域（无完整底板实体）。
-- IS-53-XT 官方本体高度为 **`53 mm`**（高于原生 32 mm 薄散热）。冷头贴 IHS 向下挂装后，风扇外底面位于 **`Z = -18.4 mm`**（比机框底平面低 **18.4 mm**）。
-- 经逐实体精确布尔检查：它与机框底框实体以及所有其他配件（主板、CPU、内存、供电/芯片装甲、显卡、电源、转接、风扇、面板件、线束）**重叠体积全部为 0**（从机框底开放区穿过，不撞任何零件）。
+- 注：本节硬件行的 `Z` 坐标为平放建模坐标（平放底板 `Z=0`）。立式装配后平放底板已转至立式左侧板（`Case_Panel_Left`，`X∈[0,3]`），其上的大开口位于立式机箱左侧板，用于 `120 mm` 风扇方孔。
+- IS-53-XT 官方本体高度为 **`53 mm`**（高于原生 32 mm 薄散热）。冷头贴 IHS 向下挂装后，风扇外底面位于 **`Z = -18.4 mm`**（比机箱底平面低 **18.4 mm**）。
+- 经逐实体精确布尔检查：它与新底板以及所有其他配件（主板、CPU、内存、供电/芯片装甲、显卡、电源、转接、风扇、面板件、线束）**重叠体积全部为 0**（从底板让位孔穿过，不撞任何零件）。
 - 因此若整机竖直放在桌面/底板上且机框底部有封底板，需底部敞开或在机脚/支架下预留约 **`19 mm`** 让位空间；若必须完全收进 `Z = 0..100` 内，则只能使用 ≤34 mm 级超薄散热或抬高主板位重排上下层布局（当前严格按用户要求采用 IS-53-XT）。
 
 ### 为什么没把七彩虹 RTX 5060 Ti Mini W OC 装进本机主配置
@@ -59,7 +62,7 @@
 
    > 注意：FreeCAD GUI 若已打开同名旧组件文档（如 `PSU_Power_Cables`），`doc.save()` 会把内存里的旧几何覆盖回磁盘。`apply_colors_and_finalize.py` 已做防护：先关闭主总装与所有 `verified_parts` 组件文档（无保存），再从磁盘全新 `openDocument` 后上色保存。手工改组件文件前也请先在 GUI 关掉对应旧文档。
 3. **构建/更新 `App::Link` 主总装**（在 `freecadcmd` 或 GUI Python 中执行 `scripts/normal_assembly/build_master_assembly.py` 的 `main()`）：
-   自动链接 `verified_parts` 下全部 18 个组件（含已生成的 `PSU_Power_Cables`），保存后全新重开验证外部相对路径链接加载和包围盒。
+   自动链接 manifest 中组件与 `PSU_Power_Cables` 共 **27 个组件**（其中 PET-CF 机箱 10 个组件由 `scripts/fix_parts/case_split/build_split_case.py` 生成），保存后全新重开验证外部相对路径链接加载和包围盒。
 4. **并行精确跨组件干涉审计**（独立 `freecadcmd` 工作进程池 + 看门狗自动拆分重试，不占 GUI 线程）：
    运行 `python scripts/normal_assembly/run_overlap_parallel.py` → 输出 `references/normal_assembly/cross_component_overlap_audit.json`。
 5. **GUI 上色、全套预览渲染、爆炸恢复、保存与全新重开验收**（在 FreeCAD GUI 中执行 `scripts/normal_assembly/apply_colors_and_finalize.py` 的 `main()`）：

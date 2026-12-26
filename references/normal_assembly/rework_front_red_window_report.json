@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "window_local_rect_mm": [
+    25.0,
+    -85.5,
+    146.0,
+    -12.0
+  ],
+  "window_size_mm": [
+    121.0,
+    73.5
+  ],
+  "window_corner_r_mm": 8.0,
+  "hex_piece_count": 227,
+  "bosses_inside_window": 0,
+  "front_bosses_total": 19,
+  "min_window_to_boss_mm": 1.8,
+  "front_shelf_boss_world_z_mm": [
+    30.0,
+    46.0,
+    182.0
+  ],
+  "bom_new_screws": {
+    "M3x8 ISO 10642": 24,
+    "M3x10 ISO 10642": 3
+  },
+  "bom_new_inserts": 27,
+  "cross_link_overlaps_gt_1e-4_mm3": []
+}

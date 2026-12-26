@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "removed_unused_lid_bosses_total": 16,
+  "removed_per_wall": {
+    "Case_Panel_Front": 3,
+    "Case_Panel_Rear": 1,
+    "Case_Panel_Top": 5,
+    "Case_Panel_Bottom": 7
+  },
+  "active_inserts_preserved": 31,
+  "outer_envelope_bb_unchanged": true
+}

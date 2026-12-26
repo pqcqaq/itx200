@@ -4,7 +4,8 @@ A FreeCAD ITX case assembly project with a GIGABYTE X570 I AORUS PRO WIFI refere
 
 ## Start here
 
-- Final FreeCAD assembly: `cad/final/ITX200_Fit_AORUS_REAL_ASTRA_FINAL.FCStd`
+- Main FreeCAD assembly (PET-CF split case, 27 external `App::Link` components): `cad/final/ITX200_MASTER_ASSEMBLY.FCStd`
+- Earlier assembled snapshot: `cad/final/ITX200_Fit_AORUS_REAL_ASTRA_FINAL.FCStd`
 - Final validation record: `references/final_assembly_validation.md`
 - Reference index: `references/COMPONENT_CROSS_INDEX.md`
 - Image catalog: `references/user_images/IMAGE_CATALOG.md`

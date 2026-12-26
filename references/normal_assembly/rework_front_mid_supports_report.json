@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "z_removed_mm": [
+    14.0,
+    30.0
+  ],
+  "moved_boss_z_from_to_mm": [
+    46.0,
+    128.0
+  ],
+  "front_window_world_rect_mm": [
+    12.5,
+    86.0,
+    55.5,
+    118.5
+  ],
+  "front_window_corner_r_mm": 7.0,
+  "hex_piece_count": 119,
+  "front_bosses_count": 20,
+  "min_window_to_boss_mm": 3.0,
+  "bom_new_screws": {
+    "M3x8 ISO 10642": 24,
+    "M3x10 ISO 10642": 4
+  },
+  "bom_new_inserts": 28,
+  "screw_solids": 28,
+  "insert_solids": 28,
+  "cross_link_overlaps_gt_1e-4_mm3": []
+}

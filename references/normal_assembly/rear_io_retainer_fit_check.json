@@ -1,0 +1,32 @@
+{
+  "link_count": 28,
+  "faceplate_outer_y_mm": 200.0,
+  "rear_outer_y_mm": 200.0,
+  "faceplate_flush_with_rear": true,
+  "retainer_shape_valid": true,
+  "retainer_solids": 1,
+  "retainer_bbox_world": [
+    47.6,
+    194.4,
+    26.0,
+    53.6,
+    198.96,
+    179.5
+  ],
+  "retainer_panel_overlap_mm3": 0.0,
+  "retainer_component_overlaps": [],
+  "retainer_to_cover_overlap_mm3": 0.0,
+  "hook_foot_y_mm": [
+    194.4,
+    195.15
+  ],
+  "rear_panel_inner_wall_y_mm": 195.2,
+  "hook_to_rear_inner_wall_clearance_mm": 0.05,
+  "step_recess_bridge_below_outer_mm": 1.04,
+  "hook_foot_recess_below_outer_mm": 4.85,
+  "midplate_relief_notches_added": 3,
+  "midplate_modified_vol_removed_mm3": 54.15,
+  "rear_panel_modified": false,
+  "invalid_links": [],
+  "passed": true
+}

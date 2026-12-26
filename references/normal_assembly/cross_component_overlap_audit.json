@@ -1,7 +1,25 @@
 {
-  "total_solid_pair_checks": 9268,
-  "overlapping_solid_pairs_gt1mm3": 0,
+  "total_solid_pair_checks": 3659,
+  "overlapping_solid_pairs_gt1mm3": 1,
   "timed_out_uncomputed_jobs": [],
-  "cross_component_pairs": [],
-  "feature_pair_overlaps": []
+  "cross_component_pairs": [
+    {
+      "a": "Case_Panel_Rear",
+      "b": "PSU_FLEX_500W",
+      "n_solid_overlaps": 1,
+      "vol_mm3": 15.0,
+      "vol_cm3": 0.015
+    }
+  ],
+  "feature_pair_overlaps": [
+    {
+      "a_comp": "Case_Panel_Rear",
+      "b_comp": "PSU_FLEX_500W",
+      "a_obj": "Case_Panel_Rear_0000",
+      "b_obj": "PSU_FLEX_500W_0000",
+      "a_label": "机箱后面板",
+      "b_label": "电源钢壳及三排长圆孔",
+      "vol_mm3": 15.0
+    }
+  ]
 }

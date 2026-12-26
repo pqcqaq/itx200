@@ -1,10 +1,60 @@
 {
   "components": [
     {
-      "key": "Case_Frame",
-      "label": "机箱一体框架 200×200×100",
-      "file": "Case_Frame.FCStd",
-      "relative_file_from_master": "../components/verified_parts/Case_Frame.FCStd",
+      "key": "Case_Panel_Front",
+      "label": "机箱前面板（前置 USB / 电源按键 / 蜂窝进风 / R10 圆角）",
+      "file": "Case_Panel_Front.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Case_Panel_Front.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        -0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "n_features": 1,
+      "internal_pair_overlaps_gt1mm3": [],
+      "petcf_split_case": true
+    },
+    {
+      "key": "Case_Panel_Rear",
+      "label": "机箱后面板（主板 I/O / 显卡挡板 / PSU 排风与 IEC 窗 / R10 斜接角）",
+      "file": "Case_Panel_Rear.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Case_Panel_Rear.FCStd",
+      "datum_translation": [
+        0.0,
+        200.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        200.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.7071067811865476,
+        -0.7071067811865475,
+        0.0
+      ],
+      "n_features": 1,
+      "internal_pair_overlaps_gt1mm3": [],
+      "petcf_split_case": true
+    },
+    {
+      "key": "Case_Panel_Left",
+      "label": "机箱左侧板（121×121 风扇方孔 / 扩大蜂窝进风孔）",
+      "file": "Case_Panel_Left.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Case_Panel_Left.FCStd",
       "datum_translation": [
         0.0,
         0.0,
@@ -22,11 +72,187 @@
         1.0
       ],
       "n_features": 1,
-      "internal_pair_overlaps_gt1mm3": []
+      "internal_pair_overlaps_gt1mm3": [],
+      "petcf_split_case": true
+    },
+    {
+      "key": "Case_Panel_Right",
+      "label": "机箱右侧板（斜边蜂窝散热阵 / 平行斜纹槽 / 内缩凹槽圈）",
+      "file": "Case_Panel_Right.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Case_Panel_Right.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "rotation_q": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_features": 1,
+      "internal_pair_overlaps_gt1mm3": [],
+      "petcf_split_case": true
+    },
+    {
+      "key": "Case_Panel_Top",
+      "label": "机箱顶板（双 8015 风扇位 / 双圆环装饰槽）",
+      "file": "Case_Panel_Top.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Case_Panel_Top.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "n_features": 1,
+      "internal_pair_overlaps_gt1mm3": [],
+      "petcf_split_case": true
+    },
+    {
+      "key": "Case_Panel_Bottom",
+      "label": "机箱底板（蜂窝散热格栅 / 斜向装饰槽）",
+      "file": "Case_Panel_Bottom.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Case_Panel_Bottom.FCStd",
+      "datum_translation": [
+        200.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        200.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.5,
+        -0.5,
+        -0.5,
+        0.5
+      ],
+      "n_features": 1,
+      "internal_pair_overlaps_gt1mm3": [],
+      "petcf_split_case": true
+    },
+    {
+      "key": "Case_Midplate_Front",
+      "label": "机箱前部中间隔板",
+      "file": "Case_Midplate_Front.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Case_Midplate_Front.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        55.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        55.0
+      ],
+      "rotation_q": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_features": 1,
+      "internal_pair_overlaps_gt1mm3": [],
+      "petcf_split_case": true
+    },
+    {
+      "key": "Case_Midplate_Rear",
+      "label": "机箱后部中间隔板",
+      "file": "Case_Midplate_Rear.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Case_Midplate_Rear.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        55.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        55.0
+      ],
+      "rotation_q": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_features": 1,
+      "internal_pair_overlaps_gt1mm3": [],
+      "petcf_split_case": true
+    },
+    {
+      "key": "Case_Fasteners_Inserts",
+      "label": "机箱 M3×5.7 黄铜热熔螺母组（装配位置参考）",
+      "file": "Case_Fasteners_Inserts.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Case_Fasteners_Inserts.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 1,
+      "internal_pair_overlaps_gt1mm3": [],
+      "petcf_split_case": true
+    },
+    {
+      "key": "Case_Fasteners_Screws",
+      "label": "机箱 M3 ISO 10642 90° 沉头螺丝组（装配位置参考）",
+      "file": "Case_Fasteners_Screws.FCStd",
+      "relative_file_from_master": "../components/verified_parts/Case_Fasteners_Screws.FCStd",
+      "datum_translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_features": 1,
+      "internal_pair_overlaps_gt1mm3": [],
+      "petcf_split_case": true
     },
     {
       "key": "Mainboard_X570",
-      "label": "主板 X570 I AORUS PRO WIFI（含 AM4/内存槽/PCIe 槽）",
+      "label": "主板 X570 I AORUS PRO WIFI（含板载后置接口）",
       "file": "Mainboard_X570.FCStd",
       "relative_file_from_master": "../components/verified_parts/Mainboard_X570.FCStd",
       "datum_translation": [
@@ -45,7 +271,7 @@
         0.0,
         1.0
       ],
-      "n_features": 70,
+      "n_features": 92,
       "internal_pair_overlaps_gt1mm3": []
     },
     {
@@ -682,7 +908,7 @@
     },
     {
       "key": "RearIO_Shield_Ports",
-      "label": "后置 I/O 接口组与一体挡板",
+      "label": "GIGABYTE X570 I AORUS PRO WIFI integrated rear I/O cover",
       "file": "RearIO_Shield_Ports.FCStd",
       "relative_file_from_master": "../components/verified_parts/RearIO_Shield_Ports.FCStd",
       "datum_translation": [
@@ -701,7 +927,7 @@
         0.0,
         1.0
       ],
-      "n_features": 17,
+      "n_features": 4,
       "internal_pair_overlaps_gt1mm3": []
     },
     {
@@ -945,5 +1171,7 @@
       "internal_pair_overlaps_gt1mm3": []
     }
   ],
-  "notes": []
+  "notes": [
+    "Case_Frame replaced by 6 exterior PET-CF panels + 2 midplates + M3x5.7 brass inserts and M3 ISO10642 countersunk screw kits; legacy Case_Frame.FCStd retained on disk unlinked."
+  ]
 }

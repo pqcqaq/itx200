@@ -27,7 +27,10 @@ def main():
             "datum_translation": [0.0, 0.0, 0.0],
             "rotation_q": [0.0, 0.0, 0.0, 1.0],
         })
-    hidden_link_keys = {"PSU_Power_Cables"}
+    for c in S.COMPARISON_COMPONENTS:
+        if (S.COMP_DIR / c["file"]).exists() and not any(e["key"] == c["key"] for e in entries):
+            entries.append(dict(c, relative_file_from_master=f"../components/verified_parts/{c['file']}"))
+    hidden_link_keys = set(S.HIDDEN_LINK_KEYS)
     label_map = {s["key"]: s["label"] for s in S.NATIVE_COMPONENTS}
     # Always source placement and label from part_spec to reflect latest placements/rotations
     for e in entries:
@@ -70,7 +73,8 @@ def main():
         lk.setLink(croot)
         t = e["datum_translation"]
         q = e.get("rotation_q", [0.0, 0.0, 0.0, 1.0])
-        lk.LinkPlacement = App.Placement(App.Vector(*t), App.Rotation(*q))
+        G = App.Placement(App.Vector(*S.MASTER_ORIENTATION_T), App.Rotation(*S.MASTER_ORIENTATION_Q))
+        lk.LinkPlacement = G.multiply(App.Placement(App.Vector(*t), App.Rotation(*q)))
         lk.Visibility = e["key"] not in hidden_link_keys
         if "ComponentKey" not in lk.PropertiesList:
             lk.addProperty("App::PropertyString", "ComponentKey", "Assembly")
@@ -82,7 +86,7 @@ def main():
     notes.Label = "总装说明与装机顺序"
     root.addObject(notes)
     notes_info = {
-        "AssemblySteps": "1 机箱框架 -> 2 主板铜柱/背板/供电与芯片组装甲 -> 3 CPU 入 AM4 槽与背面背板对齐 -> 4 CPU 薄散热冷头贴 IHS -> 5 DDR4 内存入槽 -> 6 后置 IO 挡板与接口 -> 7 机箱侧壁双 8015 风扇与前置 USB/电源键安装并插面板线 -> 8 PCIe 转接公头入主板 PCIe 槽、软排线就位、母座固定 -> 9 FLEX 电源入位对准后窗风扇孔与 IEC 孔并固定 -> 10 半高显卡金手指插入转接母座、挡板贴后窗、显卡固定 -> 11 连接电源 24pin/EPS8/显卡供电线束并理顺走线。",
+        "AssemblySteps": "PET-CF 分件机箱装配：1 侧板内侧孔位热熔 M3×5.7 黄铜螺母（四壁凸台与内翻边凸台）-> 2 前/后/左/右四侧板靠内侧隐藏耳板与铜螺母用 M3×8 沉头螺钉预连成圆角斜接壳体（暂不锁死）-> 3 主板铜柱/背板/供电与芯片组散热装甲 -> 4 CPU 入 AM4 槽 -> 5 CPU 薄散热冷头贴 IHS -> 6 DDR4 内存入槽 -> 7 主板后置接口与一体 I/O 罩对位 -> 8 前置 USB（用原 Front_USB_Fasteners 4 颗螺母与 M3×10 螺钉拧入前面板内凸台）与电源键安装并插线 -> 9 前/后两块中间隔板就位并用 M3×10（下方牛腿）/M3×8（上方凸台+隔板垫）沉头螺钉固定 -> 10 PCIe 转接与延长线、FLEX 电源、半高显卡与线束就位 -> 11 顶板双 8015 风扇固定 -> 12 合上左侧板、右侧板与底板并以 M3×8 沉头螺钉拧入周边内凸台铜螺母锁紧。机箱电源线束链接默认隐藏。",
         "GPUSizeNote": "机箱设计为半高（Low Profile 69 mm 高、40 mm 厚）显卡位，原生适配技嘉 GV-N4060OC-8GL。七彩虹 RTX 5060 Ti Mini W OC 官方高度 123 mm 为全高卡，超过机箱半高卡槽空间，保留为 cad/components 下独立组件文件不强行装入。",
         "LinkMechanism": "App::Link external links with relative paths (../components/verified_parts/*.FCStd).",
     }

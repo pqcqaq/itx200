@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "source_component": "RearIO_Shield_Ports",
+  "moved_port_features": [
+    {
+      "target": "Mainboard_X570_RearIO_P000",
+      "label": "USB-A  ·  Blue"
+    },
+    {
+      "target": "Mainboard_X570_RearIO_P001",
+      "label": "USB-A  ·  Blue001"
+    },
+    {
+      "target": "Mainboard_X570_RearIO_P002",
+      "label": "USB-A  ·  BIOS"
+    },
+    {
+      "target": "Mainboard_X570_RearIO_P003",
+      "label": "USB-A  ·  Blue002"
+    },
+    {
+      "target": "Mainboard_X570_RearIO_P004",
+      "label": "USB-A  ·  Gen2"
+    },
+    {
+      "target": "Mainboard_X570_RearIO_P005",
+      "label": "HDMI · 接口舌片"
+    },
+    {
+      "target": "Mainboard_X570_RearIO_P006",
+      "label": "HDMI · 接口舌片001"
+    },
+    {
+      "target": "Mainboard_X570_RearIO_P007",
+      "label": "DP · 接口舌片"
+    },
+    {
+      "target": "Mainboard_X570_RearIO_P008",
+      "label": "USB-C · 接口舌片"
+    },
+    {
+      "target": "Mainboard_X570_RearIO_P009",
+      "label": "天线绝缘体"
+    },
+    {
+      "target": "Mainboard_X570_RearIO_P010",
+      "label": "天线绝缘体001"
+    },
+    {
+      "target": "Mainboard_X570_RearIO_P014",
+      "label": "不锈钢端口外壳"
+    },
+    {
+      "target": "Mainboard_X570_RearIO_P015",
+      "label": "音频座 / Q-Flash Plus / 插芯"
+    },
+    {
+      "target": "Mainboard_X570_RearIO_P016",
+      "label": "双天线接口及连接器触点"
+    }
+  ],
+  "shield_features_retained": [
+    "RearIO_Shield_Ports_P011",
+    "RearIO_Shield_Ports_P012",
+    "RearIO_Shield_Ports_P013"
+  ],
+  "faceplate_outer_y_mm": 200.0,
+  "faceplate_shift_y_mm": 0.0,
+  "rear_panel_inner_y_mm": 195.2,
+  "retainer_feature": "RearIO_Shield_Retainers",
+  "mainboard_feature_count": 92,
+  "rear_io_cover_feature_count": 4,
+  "invalid_features": [],
+  "retainer_tab_centers_z_world_mm": [
+    68.32,
+    102.75,
+    137.18
+  ],
+  "inner_hook_foot_y_mm": [
+    194.4,
+    195.15
+  ],
+  "inner_hook_to_rear_inner_wall_clearance_mm": 0.05,
+  "bridge_recess_below_outer_face_mm": 1.04,
+  "hook_recess_below_outer_face_mm": 4.85,
+  "midplate_relief_notches": 3,
+  "rear_panel_modified": false
+}

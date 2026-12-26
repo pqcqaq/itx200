@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "outer_planar_face_count": 1,
+  "bevel_face_types": [
+    "Cylinder",
+    "Plane"
+  ],
+  "bevel_face_count": 7,
+  "hex_piece_count": 227,
+  "min_window_to_boss_mm": 1.8,
+  "vol_new_mm3": 49696.33,
+  "cross_link_overlaps_gt_1e-4_mm3": []
+}

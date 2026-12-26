@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "screws_after_total": 30,
+  "inserts_after_total": 30,
+  "bom_new_screws": {
+    "M3x8 ISO 10642": 24,
+    "M3x10 ISO 10642": 6
+  },
+  "lid_screws_each_side": {
+    "Case_Panel_Left": 6,
+    "Case_Panel_Right": 6
+  },
+  "keep_world_yz_mm": {
+    "Case_Panel_Left": [
+      [
+        6.75,
+        44.0
+      ],
+      [
+        6.75,
+        184.0
+      ],
+      [
+        100.0,
+        7.75
+      ],
+      [
+        104.0,
+        192.25
+      ],
+      [
+        191.45,
+        15.0
+      ],
+      [
+        191.45,
+        191.0
+      ]
+    ],
+    "Case_Panel_Right": [
+      [
+        7.75,
+        46.0
+      ],
+      [
+        7.75,
+        110.0
+      ],
+      [
+        12.0,
+        7.75
+      ],
+      [
+        12.0,
+        192.25
+      ],
+      [
+        188.5,
+        192.25
+      ],
+      [
+        190.45,
+        164.0
+      ]
+    ]
+  },
+  "cross_link_overlaps_gt_1e-4_mm3": [],
+  "left_cones": 6,
+  "right_cones": 6,
+  "original_cover_screw_holes_total": 28,
+  "cover_screws_removed_from_28": 16,
+  "inserts_removed_from_46_bom": 16
+}

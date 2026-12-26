@@ -1,0 +1,1325 @@
+{
+  "passed": true,
+  "elapsed_s": 78.6,
+  "architecture": "6 outer panels + 2 midplates + 2 hardware kits replace Case_Frame -> master links 18-1+10 = 27",
+  "print_design": {
+    "envelope_limit_mm": [
+      200,
+      200,
+      100
+    ],
+    "corner_radius_mm": 10.0,
+    "miter_normal_seam_mm": 0.2,
+    "lid_reveal_gap_mm": 0.15,
+    "pilot_bore_for_M3x5_7_insert_mm": 4.2,
+    "insert_pocket_depth_mm": 6.3,
+    "modeled_insert_body_dia_mm": 4.1,
+    "screw_clearance_dia_mm": 3.5,
+    "countersink_open_dia_mm": 6.9,
+    "countersink_angle_deg": 90,
+    "suggested_pre_hole_tolerance_note": "Pilot holes modeled at exact printable dia 4.20 mm (Ruthex M3x5.7 OD4.6 range 4.0-4.2); run a 3-hole test coupon first to calibrate XY shrinkage."
+  },
+  "joint_counts": {
+    "total": 27,
+    "by_kind": {
+      "lid_bottom_rail": 6,
+      "midplate_above_boss": 3,
+      "corner": 9,
+      "midplate_shelf": 3,
+      "lid_top_rail": 6
+    },
+    "corners": {
+      "FL": {
+        "count": 3,
+        "centers": [
+          [
+            11.0,
+            19.5,
+            "Front->boss"
+          ],
+          [
+            11.0,
+            63.0,
+            "Front->boss"
+          ],
+          [
+            11.0,
+            79.5,
+            "Left->boss"
+          ]
+        ]
+      },
+      "FR": {
+        "count": 2,
+        "centers": [
+          [
+            186.0,
+            63.0,
+            "Front->boss"
+          ],
+          [
+            11.0,
+            79.5,
+            "Right->boss"
+          ]
+        ]
+      },
+      "BL": {
+        "count": 3,
+        "centers": [
+          [
+            11.0,
+            19.5,
+            "Rear->boss"
+          ],
+          [
+            186.5,
+            35.0,
+            "Left->boss"
+          ],
+          [
+            186.5,
+            79.5,
+            "Left->boss"
+          ]
+        ]
+      },
+      "BR": {
+        "count": 1,
+        "centers": [
+          [
+            188.5,
+            19.5,
+            "Rear->boss"
+          ]
+        ]
+      }
+    },
+    "lid_screws": {
+      "top": 6,
+      "bottom": 6
+    },
+    "lid_by_side": {
+      "top": {
+        "Front": 5,
+        "Rear": 2,
+        "Left": 2,
+        "Right": 2
+      },
+      "bottom": {
+        "Front": 2,
+        "Rear": 2,
+        "Left": 6,
+        "Right": 7
+      }
+    },
+    "mid_shelf_by_side": {
+      "shelf": 6,
+      "above": 3
+    },
+    "usb_nut_bosses_added": 4
+  },
+  "bom_new_screws": {
+    "M3x8 ISO 10642": 24,
+    "M3x10 ISO 10642": 3
+  },
+  "bom_new_inserts": 27,
+  "placements": {
+    "Case_Panel_Front": {
+      "label": "机箱前面板（前置 USB / 电源按键 / 蜂窝进风 / R10 圆角）",
+      "placement_t": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        -0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "Case_Panel_Rear": {
+      "label": "机箱后面板（主板 I/O / 显卡挡板 / PSU 排风与 IEC 窗 / R10 斜接角）",
+      "placement_t": [
+        0.0,
+        200.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.7071067811865476,
+        -0.7071067811865475,
+        0.0
+      ]
+    },
+    "Case_Panel_Top": {
+      "label": "机箱顶板（双 8015 风扇位 / 双圆环装饰槽）",
+      "placement_t": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "Case_Panel_Bottom": {
+      "label": "机箱底板（蜂窝散热格栅 / 斜向装饰槽）",
+      "placement_t": [
+        200.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.5,
+        -0.5,
+        -0.5,
+        0.5
+      ]
+    },
+    "Case_Panel_Right": {
+      "label": "机箱右侧板（斜边蜂窝散热阵 / 平行斜纹槽 / 内缩凹槽圈）",
+      "placement_t": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "rotation_q": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Case_Panel_Left": {
+      "label": "机箱左侧板（121×121 风扇方孔 / 扩大蜂窝进风孔）",
+      "placement_t": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "Case_Midplate_Front": {
+      "label": "机箱前部中间隔板（保留原主板/延长线孔位，内藏牛腿沉头固定）",
+      "placement_t": [
+        0.0,
+        0.0,
+        55.0
+      ],
+      "rotation_q": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Case_Midplate_Rear": {
+      "label": "机箱后部中间隔板（保留原孔位与中央通道，内藏牛腿沉头固定）",
+      "placement_t": [
+        0.0,
+        0.0,
+        55.0
+      ],
+      "rotation_q": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Case_Fasteners_Inserts": {
+      "label": "机箱 M3×5.7 黄铜热熔螺母组（装配位置参考）",
+      "placement_t": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "Case_Fasteners_Screws": {
+      "label": "机箱 M3 ISO 10642 90° 沉头螺丝组（装配位置参考）",
+      "placement_t": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_q": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "sliver_report": {
+    "Case_Panel_Front": {
+      "n_solids_total": 1,
+      "n_solids_kept": 1,
+      "tiny_removed_n": 0,
+      "tiny_removed_vol": 0,
+      "other_solids_vol": [
+        52007.66
+      ],
+      "bbox": [
+        3.0,
+        -0.0,
+        3.15,
+        197.0,
+        16.5,
+        97.35
+      ]
+    },
+    "Case_Panel_Rear": {
+      "n_solids_total": 1,
+      "n_solids_kept": 1,
+      "tiny_removed_n": 0,
+      "tiny_removed_vol": 0,
+      "other_solids_vol": [
+        39053.19
+      ],
+      "bbox": [
+        3.0,
+        181.0,
+        3.15,
+        197.0,
+        200.0,
+        97.35
+      ]
+    },
+    "Case_Panel_Top": {
+      "n_solids_total": 1,
+      "n_solids_kept": 1,
+      "tiny_removed_n": 0,
+      "tiny_removed_vol": 0,
+      "other_solids_vol": [
+        38377.72
+      ],
+      "bbox": [
+        -0.0,
+        3.0,
+        3.15,
+        16.5,
+        197.0,
+        97.35
+      ]
+    },
+    "Case_Panel_Bottom": {
+      "n_solids_total": 1,
+      "n_solids_kept": 1,
+      "tiny_removed_n": 0,
+      "tiny_removed_vol": 0,
+      "other_solids_vol": [
+        45576.01
+      ],
+      "bbox": [
+        180.5,
+        3.0,
+        3.15,
+        200.0,
+        197.0,
+        97.35
+      ]
+    },
+    "Case_Panel_Right": {
+      "n_solids_total": 1,
+      "n_solids_kept": 1,
+      "tiny_removed_n": 0,
+      "tiny_removed_vol": 0,
+      "other_solids_vol": [
+        71892.43
+      ],
+      "bbox": [
+        -0.0,
+        -0.0,
+        97.5,
+        200.0,
+        200.0,
+        100.0
+      ]
+    },
+    "Case_Panel_Left": {
+      "n_solids_total": 1,
+      "n_solids_kept": 1,
+      "tiny_removed_n": 0,
+      "tiny_removed_vol": 0,
+      "other_solids_vol": [
+        67000.1
+      ],
+      "bbox": [
+        -0.0,
+        -0.0,
+        -0.0,
+        200.0,
+        200.0,
+        3.0
+      ]
+    },
+    "Case_Midplate_Front": {
+      "n_solids_total": 1,
+      "n_solids_kept": 1,
+      "tiny_removed_n": 0,
+      "tiny_removed_vol": 0,
+      "other_solids_vol": [
+        30136.42
+      ],
+      "bbox": [
+        3.25,
+        3.25,
+        50.0,
+        196.75,
+        72.5,
+        55.0
+      ]
+    },
+    "Case_Midplate_Rear": {
+      "n_solids_total": 1,
+      "n_solids_kept": 1,
+      "tiny_removed_n": 0,
+      "tiny_removed_vol": 0,
+      "other_solids_vol": [
+        17089.11
+      ],
+      "bbox": [
+        3.25,
+        156.0,
+        50.0,
+        196.75,
+        195.05,
+        55.0
+      ]
+    }
+  },
+  "rear_retainer_slots_world_old_coords": [
+    [
+      59.72,
+      194.4,
+      48.28,
+      65.92,
+      200.5,
+      51.88
+    ],
+    [
+      94.15,
+      194.4,
+      48.28,
+      100.35,
+      200.5,
+      51.88
+    ],
+    [
+      128.58,
+      194.4,
+      48.28,
+      134.78,
+      200.5,
+      51.88
+    ]
+  ],
+  "roundtrip": {
+    "Case_Panel_Front": {
+      "bbox_max_err_mm": 0.0,
+      "vol_rel_err": 0.0
+    },
+    "Case_Panel_Rear": {
+      "bbox_max_err_mm": 0.0,
+      "vol_rel_err": 0.0
+    },
+    "Case_Panel_Top": {
+      "bbox_max_err_mm": 0.0,
+      "vol_rel_err": 0.0
+    },
+    "Case_Panel_Bottom": {
+      "bbox_max_err_mm": 0.0,
+      "vol_rel_err": 0.0
+    },
+    "Case_Panel_Right": {
+      "bbox_max_err_mm": 0.0,
+      "vol_rel_err": 0.0
+    },
+    "Case_Panel_Left": {
+      "bbox_max_err_mm": 0.0,
+      "vol_rel_err": 0.0
+    },
+    "Case_Midplate_Front": {
+      "bbox_max_err_mm": 0.0,
+      "vol_rel_err": 0.0
+    },
+    "Case_Midplate_Rear": {
+      "bbox_max_err_mm": 0.0,
+      "vol_rel_err": 0.0
+    }
+  },
+  "verification": {
+    "envelope": {
+      "Case_Panel_Front": [
+        3.0,
+        -0.0,
+        3.15,
+        197.0,
+        16.5,
+        97.35
+      ],
+      "Case_Panel_Rear": [
+        3.0,
+        181.0,
+        3.15,
+        197.0,
+        200.0,
+        97.35
+      ],
+      "Case_Panel_Top": [
+        -0.0,
+        3.0,
+        3.15,
+        16.5,
+        197.0,
+        97.35
+      ],
+      "Case_Panel_Bottom": [
+        180.5,
+        3.0,
+        3.15,
+        200.0,
+        197.0,
+        97.35
+      ],
+      "Case_Panel_Right": [
+        -0.0,
+        -0.0,
+        97.5,
+        200.0,
+        200.0,
+        100.0
+      ],
+      "Case_Panel_Left": [
+        -0.0,
+        -0.0,
+        -0.0,
+        200.0,
+        200.0,
+        3.0
+      ],
+      "Case_Midplate_Front": [
+        3.25,
+        3.25,
+        50.0,
+        196.75,
+        72.5,
+        55.0
+      ],
+      "Case_Midplate_Rear": [
+        3.25,
+        156.0,
+        50.0,
+        196.75,
+        195.05,
+        55.0
+      ]
+    },
+    "validity": {
+      "Case_Panel_Front": {
+        "isValid": true,
+        "n_solids": 1,
+        "volume_mm3": 52007.66
+      },
+      "Case_Panel_Rear": {
+        "isValid": true,
+        "n_solids": 1,
+        "volume_mm3": 39053.19
+      },
+      "Case_Panel_Top": {
+        "isValid": true,
+        "n_solids": 1,
+        "volume_mm3": 38377.72
+      },
+      "Case_Panel_Bottom": {
+        "isValid": true,
+        "n_solids": 1,
+        "volume_mm3": 45576.01
+      },
+      "Case_Panel_Right": {
+        "isValid": true,
+        "n_solids": 1,
+        "volume_mm3": 71892.43
+      },
+      "Case_Panel_Left": {
+        "isValid": true,
+        "n_solids": 1,
+        "volume_mm3": 67000.1
+      },
+      "Case_Midplate_Front": {
+        "isValid": true,
+        "n_solids": 1,
+        "volume_mm3": 30136.42
+      },
+      "Case_Midplate_Rear": {
+        "isValid": true,
+        "n_solids": 1,
+        "volume_mm3": 17089.11
+      },
+      "Case_Fasteners_Inserts": {
+        "isValid": true,
+        "n_solids": 46,
+        "volume_mm3": 1219.11
+      },
+      "Case_Fasteners_Screws": {
+        "isValid": true,
+        "n_solids": 46,
+        "volume_mm3": 3661.98
+      }
+    },
+    "cross_new_overlaps": [],
+    "neighbor_overlaps": [
+      {
+        "key": "Case_Panel_Front",
+        "n_solids_checked": 1,
+        "n_hits_gt_1e-4": 0,
+        "max_vol_mm3": 0.0,
+        "hits": []
+      },
+      {
+        "key": "Case_Panel_Rear",
+        "n_solids_checked": 1,
+        "n_hits_gt_1e-4": 0,
+        "max_vol_mm3": 0.0,
+        "hits": []
+      },
+      {
+        "key": "Case_Panel_Top",
+        "n_solids_checked": 1,
+        "n_hits_gt_1e-4": 0,
+        "max_vol_mm3": 0.0,
+        "hits": []
+      },
+      {
+        "key": "Case_Panel_Bottom",
+        "n_solids_checked": 1,
+        "n_hits_gt_1e-4": 0,
+        "max_vol_mm3": 0.0,
+        "hits": []
+      },
+      {
+        "key": "Case_Panel_Right",
+        "n_solids_checked": 1,
+        "n_hits_gt_1e-4": 0,
+        "max_vol_mm3": 0.0,
+        "hits": []
+      },
+      {
+        "key": "Case_Panel_Left",
+        "n_solids_checked": 1,
+        "n_hits_gt_1e-4": 0,
+        "max_vol_mm3": 0.0,
+        "hits": []
+      },
+      {
+        "key": "Case_Midplate_Front",
+        "n_solids_checked": 1,
+        "n_hits_gt_1e-4": 0,
+        "max_vol_mm3": 0.0,
+        "hits": []
+      },
+      {
+        "key": "Case_Midplate_Rear",
+        "n_solids_checked": 1,
+        "n_hits_gt_1e-4": 0,
+        "max_vol_mm3": 0.0,
+        "hits": []
+      },
+      {
+        "key": "Case_Fasteners_Inserts",
+        "n_solids_checked": 46,
+        "n_hits_gt_1e-4": 0,
+        "max_vol_mm3": 0.0,
+        "hits": []
+      },
+      {
+        "key": "Case_Fasteners_Screws",
+        "n_solids_checked": 46,
+        "n_hits_gt_1e-4": 0,
+        "max_vol_mm3": 0.0,
+        "hits": []
+      }
+    ],
+    "hardware_internal_overlaps": []
+  },
+  "joints": [
+    {
+      "kind": "lid_bottom_rail",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Panel_Left",
+      "p0_world": [
+        16.0,
+        6.75,
+        3.2
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "lateral_center": 16.0
+    },
+    {
+      "kind": "lid_bottom_rail",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Panel_Left",
+      "p0_world": [
+        156.0,
+        6.75,
+        3.2
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "lateral_center": 156.0
+    },
+    {
+      "kind": "lid_bottom_rail",
+      "boss_owner": "Case_Panel_Rear",
+      "ear_owner": "Case_Panel_Left",
+      "p0_world": [
+        9.0,
+        191.45,
+        3.2
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "lateral_center": 9.0
+    },
+    {
+      "kind": "lid_bottom_rail",
+      "boss_owner": "Case_Panel_Rear",
+      "ear_owner": "Case_Panel_Left",
+      "p0_world": [
+        185.0,
+        191.45,
+        3.2
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "lateral_center": 185.0
+    },
+    {
+      "kind": "lid_bottom_rail",
+      "boss_owner": "Case_Panel_Top",
+      "ear_owner": "Case_Panel_Left",
+      "p0_world": [
+        7.75,
+        104.0,
+        3.2
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "lateral_center": 104.0
+    },
+    {
+      "kind": "lid_bottom_rail",
+      "boss_owner": "Case_Panel_Bottom",
+      "ear_owner": "Case_Panel_Left",
+      "p0_world": [
+        192.25,
+        100.0,
+        3.2
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "lateral_center": 100.0
+    },
+    {
+      "kind": "midplate_above_boss",
+      "boss_owner": "Case_Panel_Top",
+      "ear_owner": "Case_Midplate_Rear",
+      "p0_world": [
+        7.75,
+        187.5,
+        55.2
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "t_ear_mm": 5.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "hole_xy": [
+        7.75,
+        187.5
+      ]
+    },
+    {
+      "kind": "midplate_above_boss",
+      "boss_owner": "Case_Panel_Rear",
+      "ear_owner": "Case_Midplate_Rear",
+      "p0_world": [
+        25.0,
+        190.45,
+        55.2
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "t_ear_mm": 5.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "hole_xy": [
+        25.0,
+        190.45
+      ]
+    },
+    {
+      "kind": "midplate_above_boss",
+      "boss_owner": "Case_Panel_Rear",
+      "ear_owner": "Case_Midplate_Rear",
+      "p0_world": [
+        38.0,
+        190.45,
+        55.2
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "t_ear_mm": 5.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "hole_xy": [
+        38.0,
+        190.45
+      ]
+    },
+    {
+      "kind": "corner",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Panel_Top",
+      "p0_world": [
+        11.0,
+        12.0,
+        19.5
+      ],
+      "axis_u_world": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "corner_pair": "Front-Left",
+      "zc": 19.5,
+      "corner": "FL",
+      "z_band": 0,
+      "wb": 10.0
+    },
+    {
+      "kind": "corner",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Panel_Top",
+      "p0_world": [
+        11.0,
+        12.0,
+        63.0
+      ],
+      "axis_u_world": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "corner_pair": "Front-Left",
+      "zc": 63.0,
+      "corner": "FL",
+      "z_band": 2,
+      "wb": 10.0
+    },
+    {
+      "kind": "corner",
+      "boss_owner": "Case_Panel_Top",
+      "ear_owner": "Case_Panel_Front",
+      "p0_world": [
+        12.0,
+        11.0,
+        79.5
+      ],
+      "axis_u_world": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "corner_pair": "Left-Front",
+      "zc": 79.5,
+      "corner": "FL",
+      "z_band": 3,
+      "wb": 10.0
+    },
+    {
+      "kind": "corner",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Panel_Bottom",
+      "p0_world": [
+        186.0,
+        12.0,
+        63.0
+      ],
+      "axis_u_world": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "corner_pair": "Front-Right",
+      "zc": 63.0,
+      "corner": "FR",
+      "z_band": 2,
+      "wb": 10.0
+    },
+    {
+      "kind": "corner",
+      "boss_owner": "Case_Panel_Bottom",
+      "ear_owner": "Case_Panel_Front",
+      "p0_world": [
+        188.0,
+        11.0,
+        79.5
+      ],
+      "axis_u_world": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "corner_pair": "Right-Front",
+      "zc": 79.5,
+      "corner": "FR",
+      "z_band": 3,
+      "wb": 10.0
+    },
+    {
+      "kind": "corner",
+      "boss_owner": "Case_Panel_Rear",
+      "ear_owner": "Case_Panel_Top",
+      "p0_world": [
+        11.0,
+        186.2,
+        19.5
+      ],
+      "axis_u_world": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "corner_pair": "Rear-Left",
+      "zc": 19.5,
+      "corner": "BL",
+      "z_band": 0,
+      "wb": 10.0
+    },
+    {
+      "kind": "corner",
+      "boss_owner": "Case_Panel_Top",
+      "ear_owner": "Case_Panel_Rear",
+      "p0_world": [
+        12.0,
+        186.5,
+        35.0
+      ],
+      "axis_u_world": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "corner_pair": "Left-Rear",
+      "zc": 35.0,
+      "corner": "BL",
+      "z_band": 1,
+      "wb": 10.0
+    },
+    {
+      "kind": "corner",
+      "boss_owner": "Case_Panel_Top",
+      "ear_owner": "Case_Panel_Rear",
+      "p0_world": [
+        12.0,
+        186.5,
+        79.5
+      ],
+      "axis_u_world": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "corner_pair": "Left-Rear",
+      "zc": 79.5,
+      "corner": "BL",
+      "z_band": 3,
+      "wb": 10.0
+    },
+    {
+      "kind": "corner",
+      "boss_owner": "Case_Panel_Rear",
+      "ear_owner": "Case_Panel_Bottom",
+      "p0_world": [
+        188.5,
+        186.2,
+        19.5
+      ],
+      "axis_u_world": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "t_ear_mm": 3.0,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "corner_pair": "Rear-Right",
+      "zc": 19.5,
+      "corner": "BR",
+      "z_band": 0,
+      "wb": 10.0
+    },
+    {
+      "kind": "midplate_shelf",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Midplate_Front",
+      "p0_world": [
+        170.0,
+        9.5,
+        49.8
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "t_ear_mm": 5.0,
+      "screw": "M3x10 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "hole_xy": [
+        18.0,
+        9.5
+      ]
+    },
+    {
+      "kind": "midplate_shelf",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Midplate_Front",
+      "p0_world": [
+        154.0,
+        9.5,
+        49.8
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "t_ear_mm": 5.0,
+      "screw": "M3x10 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "hole_xy": [
+        18.0,
+        9.5
+      ]
+    },
+    {
+      "kind": "midplate_shelf",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Midplate_Front",
+      "p0_world": [
+        18.0,
+        9.5,
+        49.8
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "t_ear_mm": 5.0,
+      "screw": "M3x10 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "hole_xy": [
+        18.0,
+        9.5
+      ]
+    },
+    {
+      "kind": "lid_top_rail",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Panel_Right",
+      "p0_world": [
+        168.0,
+        7.75,
+        97.3
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "t_ear_mm": 2.5,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "lateral_center": 90.0
+    },
+    {
+      "kind": "lid_top_rail",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Panel_Right",
+      "p0_world": [
+        26.0,
+        7.75,
+        97.3
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "t_ear_mm": 2.5,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "lateral_center": 90.0
+    },
+    {
+      "kind": "lid_top_rail",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Panel_Right",
+      "p0_world": [
+        7.75,
+        12.0,
+        97.3
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "t_ear_mm": 2.5,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "lateral_center": 90.0
+    },
+    {
+      "kind": "lid_top_rail",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Panel_Right",
+      "p0_world": [
+        192.25,
+        30.0,
+        97.3
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "t_ear_mm": 2.5,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "lateral_center": 90.0
+    },
+    {
+      "kind": "lid_top_rail",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Panel_Right",
+      "p0_world": [
+        7.75,
+        188.5,
+        97.3
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "t_ear_mm": 2.5,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "lateral_center": 90.0
+    },
+    {
+      "kind": "lid_top_rail",
+      "boss_owner": "Case_Panel_Front",
+      "ear_owner": "Case_Panel_Right",
+      "p0_world": [
+        23.0,
+        190.45,
+        97.3
+      ],
+      "axis_u_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "t_ear_mm": 2.5,
+      "screw": "M3x8 ISO 10642",
+      "insert": "M3x5.7 (OD4.6, printed pilot D4.2)",
+      "lateral_center": 90.0
+    }
+  ],
+  "cover_screw_reduction": {
+    "screws_per_cover": 6,
+    "keep_world_yz_mm": {
+      "Case_Panel_Left": [
+        [
+          6.75,
+          44.0
+        ],
+        [
+          6.75,
+          184.0
+        ],
+        [
+          100.0,
+          7.75
+        ],
+        [
+          104.0,
+          192.25
+        ],
+        [
+          191.45,
+          15.0
+        ],
+        [
+          191.45,
+          191.0
+        ]
+      ],
+      "Case_Panel_Right": [
+        [
+          7.75,
+          46.0
+        ],
+        [
+          7.75,
+          110.0
+        ],
+        [
+          12.0,
+          7.75
+        ],
+        [
+          12.0,
+          192.25
+        ],
+        [
+          188.5,
+          192.25
+        ],
+        [
+          190.45,
+          164.0
+        ]
+      ]
+    },
+    "note": "Covers rebuilt as clean un-patched single solids with 6 countersunk holes each; 16 screws and 16 brass inserts removed; unused inner lid bosses on wall panels retained internally as spare mounting points."
+  },
+  "mid_supports_rework": {
+    "removed_world_z_mm": [
+      14.0,
+      30.0
+    ],
+    "moved_from_z_to_z_mm": [
+      46.0,
+      128.0
+    ],
+    "front_window_world_rect_mm": [
+      12.5,
+      86.0,
+      55.5,
+      118.5
+    ],
+    "front_window_corner_r_mm": 7.0,
+    "note": "2 lower shelf screws/inserts removed; Z=46 shelf boss moved up to Z=128 with a flat midplate bridge tab to midplate spine; remaining 4 M3x10 screws hold Case_Midplate_Front."
+  },
+  "front_red_window_rework": {
+    "window_local_rect_mm": [
+      25.0,
+      -85.5,
+      146.0,
+      -12.0
+    ],
+    "window_corner_r_mm": 8.0,
+    "deleted_boss_local_x_centers_mm": [
+      34.0,
+      50.0,
+      72.0
+    ],
+    "shelf_screw_world_z_mm": [
+      30.0,
+      46.0,
+      182.0
+    ]
+  }
+}

@@ -78,13 +78,20 @@ def run():
         fpath = group["file"]
         out_dir = Path(group["out_dir"])
         out_dir.mkdir(parents=True, exist_ok=True)
-        # close if already open with exact FileName (never touches ASTRA/master unless explicitly targeted)
+        # Reuse already-open doc if present so App::Links in master never lose their source document
+        pre_open = None
         for name, d in list(App.listDocuments().items()):
             if d.FileName and Path(d.FileName).resolve() == Path(fpath).resolve():
-                App.closeDocument(name)
+                pre_open = name
         doc = App.openDocument(fpath)
         Gui.setActiveDocument(doc.Name)
         v = Gui.getDocument(doc.Name).activeView()
+        if v is None:
+            try:
+                Gui.getDocument(doc.Name).new3dView()
+            except Exception:
+                pass
+            v = Gui.getDocument(doc.Name).activeView()
         v.setCameraType("Orthographic")
         feats = []
         for o in doc.Objects:
@@ -118,9 +125,10 @@ def run():
             v.fitAll() if vw.get("fit_all") else None
             render(v, tuple(vw["cam_dir"]), tuple(vw["up"]), out_dir / vw["name"], target_xyz=vw.get("target"), height_mm=vw.get("height"), shapes=vis_shapes, margin=vw.get("margin", 1.10), w=vw.get("w", 1600), h=vw.get("h", 1200))
             saved.append(str(out_dir / vw["name"]))
-        # restore visibility before closing (do NOT save)
+        # restore visibility and NEVER close pre-existing docs (preserve master link integrity)
         for o in feats:
             o.ViewObject.Visibility = True
-        App.closeDocument(doc.Name)
+        if pre_open is None:
+            App.closeDocument(doc.Name)
     DONE_PATH.write_text(json.dumps({"ok": True, "saved": saved}), encoding="utf-8")
     return "rendered %d images" % len(saved)

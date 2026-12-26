@@ -13,7 +13,7 @@ from pivy import coin
 import part_spec as S
 
 PREV_DIR = S.ROOT / "previews" / "normal_assembly"
-HIDDEN_KEYS = {"PSU_Power_Cables"}
+HIDDEN_KEYS = set(S.HIDDEN_LINK_KEYS)
 
 
 def set_colors_in_docs(docs):
@@ -44,6 +44,12 @@ def set_camera(v, cam_dir, up):
 
 def render_links(v, link_objs, cam_dir, up, out_path, w=1700, h=1300, margin=1.08):
     set_camera(v, cam_dir, up)
+    try:
+        v.setAxisCross(False)
+        v.setCornerCrossVisible(False)
+        v.getViewer().setEnabledNaviCube(False)
+    except Exception:
+        pass
     # Collect visible link world shapes
     objs = [l for l in link_objs if l.Visibility]
     if not objs:
@@ -96,19 +102,27 @@ def main():
 
     App.ParamGet("User parameter:BaseApp/Preferences/Document").SetBool("CreateBackupFiles", False)
 
-    comp_keys = {p.stem for p in S.COMP_DIR.glob("*.FCStd")}
-    # 0. Close master and any verified_parts component docs first so no stale in-memory copy can overwrite disk
+    manifest_path = S.REPORT_DIR / "component_extraction_manifest.json"
+    manifest_files = []
+    if manifest_path.exists():
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        manifest_files = [e["file"] for e in manifest["components"]]
+    if S.CABLE_COMPONENT_KEY + ".FCStd" not in manifest_files:
+        manifest_files.append(S.CABLE_COMPONENT_KEY + ".FCStd")
+    comp_paths = [S.COMP_DIR / fn for fn in sorted(set(manifest_files))]
+    comp_keys = {p.stem for p in comp_paths}
+    # 0. Close master and active verified_parts component docs first so no stale in-memory copy can overwrite disk
     for name, d in list(App.listDocuments().items()):
         fn = (d.FileName or "").replace("\\", "/")
-        if name == S.MASTER_PATH.stem or "verified_parts" in fn or name in comp_keys:
+        if name == S.MASTER_PATH.stem or name in comp_keys or ("verified_parts" in fn and name in {p.stem for p in S.COMP_DIR.glob("*.FCStd")}):
             try:
                 App.closeDocument(name)
             except Exception:
                 pass
 
-    # 1. Color and save component files (always freshly opened from disk)
+    # 1. Color and save active component files (never touch legacy unlinked Case_Frame.FCStd)
     comp_docs = []
-    for p in sorted(S.COMP_DIR.glob("*.FCStd")):
+    for p in comp_paths:
         doc = App.openDocument(str(p))
         set_colors_in_docs([doc])
         doc.recompute()
@@ -157,72 +171,95 @@ def main():
     orig_pl = {l.ComponentKey: App.Placement(l.LinkPlacement) for l in links}
 
     vis_keys = all_keys - HIDDEN_KEYS
+    # Whole-master rigid orientation G (Option C): (x,y,z)_old -> (z_old, y_old, 200 - x_old).
+    # Cameras keep world Z up; displayed scene is rotated, not the camera.
+    R_rot = App.Rotation(*S.MASTER_ORIENTATION_Q)
+
+    def rc(d):
+        """Rotate a camera direction tuple from legacy design coordinates to new world coordinates."""
+        vv = R_rot.multVec(App.Vector(*d))
+        return (vv.x, vv.y, vv.z)
+
     set_links_vis(links, vis_keys)
     master.recompute()
-    render_links(v, links, (1.15, -1.25, 0.85), (0, 0, 1), PREV_DIR / "full_isometric.png")
-    render_links(v, links, (0, -1, 0), (0, 0, 1), PREV_DIR / "front_panel_view.png")
-    render_links(v, links, (0, 1, 0), (0, 0, 1), PREV_DIR / "rear_io_psu_view.png")
-    render_links(v, links, (0, 0, 1), (0, 1, 0), PREV_DIR / "top_view.png")
+    render_links(v, links, rc((-1.15, -1.35, 0.95)), (0, 0, 1), PREV_DIR / "full_isometric.png")
+    render_links(v, links, rc((0, -1, 0)), (0, 0, 1), PREV_DIR / "front_panel_view.png")
+    render_links(v, links, rc((0, 1, 0)), (0, 0, 1), PREV_DIR / "rear_io_psu_view.png")
+    render_links(v, links, rc((0, 0, 1)), rc((0, 1, 0)), PREV_DIR / "top_view.png")
 
-    # Interior view without case frame (PSU power cables stay hidden)
-    set_links_vis(links, vis_keys - {"Case_Frame"})
+    CASE_SPLIT_KEYS = {
+        "Case_Panel_Front", "Case_Panel_Rear", "Case_Panel_Top", "Case_Panel_Bottom",
+        "Case_Panel_Right", "Case_Panel_Left", "Case_Midplate_Front", "Case_Midplate_Rear",
+        "Case_Fasteners_Inserts", "Case_Fasteners_Screws",
+    }
+    # Interior view without case panels/midplates (PSU power cables stay hidden)
+    set_links_vis(links, vis_keys - CASE_SPLIT_KEYS)
     master.recompute()
-    render_links(v, links, (1.15, -1.25, 0.85), (0, 0, 1), PREV_DIR / "interior_iso_no_case.png")
-    render_links(v, links, (0, 0, 1), (0, 1, 0), PREV_DIR / "interior_top_no_case.png")
-    render_links(v, links, (0, -1, 0), (0, 0, 1), PREV_DIR / "interior_front_xz_no_case.png")
+    render_links(v, links, rc((1.15, -1.25, 0.85)), (0, 0, 1), PREV_DIR / "interior_iso_no_case.png")
+    render_links(v, links, rc((0, 0, 1)), rc((0, 1, 0)), PREV_DIR / "interior_top_no_case.png")
+    render_links(v, links, rc((0, -1, 0)), (0, 0, 1), PREV_DIR / "interior_front_xz_no_case.png")
 
     # Riser cable detailed inspection views (match against user GIGA-MEGA reference)
     set_links_vis(links, {"PCIe_Riser_Assembly"})
     master.recompute()
-    render_links(v, links, (0.9, -1.0, 0.75), (0, 0, 1), PREV_DIR / "pcie_riser_alone_iso1.png")
-    render_links(v, links, (-0.85, -1.0, 0.8), (0, 0, 1), PREV_DIR / "pcie_riser_alone_iso2.png")
-    render_links(v, links, (0, -1, 0.05), (0, 0, 1), PREV_DIR / "pcie_riser_alone_front.png")
+    render_links(v, links, rc((0.9, -1.0, 0.75)), (0, 0, 1), PREV_DIR / "pcie_riser_alone_iso1.png")
+    render_links(v, links, rc((-0.85, -1.0, 0.8)), (0, 0, 1), PREV_DIR / "pcie_riser_alone_iso2.png")
+    render_links(v, links, rc((0, -1, 0.05)), (0, 0, 1), PREV_DIR / "pcie_riser_alone_front.png")
     set_links_vis(links, {"Mainboard_X570", "GPU_Gigabyte_4060LP", "PCIe_Riser_Assembly"})
     master.recompute()
-    render_links(v, links, (0.6, -1.0, 0.7), (0, 0, 1), PREV_DIR / "gpu_riser_mating.png")
-    render_links(v, links, (0, -1, 0), (0, 0, 1), PREV_DIR / "gpu_riser_side_xz.png")
+    render_links(v, links, rc((0.6, -1.0, 0.7)), (0, 0, 1), PREV_DIR / "gpu_riser_mating.png")
+    render_links(v, links, rc((0, -1, 0)), (0, 0, 1), PREV_DIR / "gpu_riser_side_xz.png")
 
     # Memory FURY Beast seated in DIMM slots
     set_links_vis(links, {"Memory_DDR4_Kit"})
     master.recompute()
-    render_links(v, links, (0.7, -1.0, 0.75), (0, 0, 1), PREV_DIR / "memory_fury_alone_iso.png")
-    render_links(v, links, (0.4, -1.0, 0.35), (0, 0, 1), PREV_DIR / "memory_fury_alone_front.png")
+    render_links(v, links, rc((0.7, -1.0, 0.75)), (0, 0, 1), PREV_DIR / "memory_fury_alone_iso.png")
+    render_links(v, links, rc((0.4, -1.0, 0.35)), (0, 0, 1), PREV_DIR / "memory_fury_alone_front.png")
     set_links_vis(links, {"Mainboard_X570", "Memory_DDR4_Kit", "CPU_Ryzen5800X"})
     master.recompute()
-    render_links(v, links, (0.45, -1.0, -0.55), (0, 0, 1), PREV_DIR / "memory_in_dimm_slots_under.png")
-    render_links(v, links, (0.1, -1.0, -0.05), (0, 0, 1), PREV_DIR / "memory_in_dimm_slots_side.png")
+    render_links(v, links, rc((0.45, -1.0, -0.55)), (0, 0, 1), PREV_DIR / "memory_in_dimm_slots_under.png")
+    render_links(v, links, rc((0.1, -1.0, -0.05)), (0, 0, 1), PREV_DIR / "memory_in_dimm_slots_side.png")
 
-    # CPU 5800X package (IHS laser etching on Z=34.6 face; 1331 PGA gold pins & pin-1 triangle on substrate socket side)
+    # CPU 5800X package (IHS laser etching on old Z=34.6 face; 1331 PGA gold pins & pin-1 triangle on substrate socket side)
     set_links_vis(links, {"CPU_Ryzen5800X"})
     master.recompute()
-    render_links(v, links, (0.0, 0.0, -1.0), (0, -1, 0), PREV_DIR / "cpu_ihs_etching_face.png")
-    render_links(v, links, (0.0, 0.0, 1.0), (0, -1, 0), PREV_DIR / "cpu_pins_pga_face.png")
-    render_links(v, links, (0.6, -0.75, 0.85), (0, 0, 1), PREV_DIR / "cpu_pins_angle.png")
-    render_links(v, links, (0.75, -0.85, -0.75), (0, 0, 1), PREV_DIR / "cpu_package_angle.png")
+    render_links(v, links, rc((0.0, 0.0, -1.0)), rc((0, -1, 0)), PREV_DIR / "cpu_ihs_etching_face.png")
+    render_links(v, links, rc((0.0, 0.0, 1.0)), rc((0, -1, 0)), PREV_DIR / "cpu_pins_pga_face.png")
+    render_links(v, links, rc((0.6, -0.75, 0.85)), (0, 0, 1), PREV_DIR / "cpu_pins_angle.png")
+    render_links(v, links, rc((0.75, -0.85, -0.75)), (0, 0, 1), PREV_DIR / "cpu_package_angle.png")
     set_links_vis(links, {"Mainboard_X570", "CPU_Ryzen5800X"})
     master.recompute()
-    render_links(v, links, (0.45, -0.8, -0.6), (0, 0, 1), PREV_DIR / "cpu_in_socket_check.png")
+    render_links(v, links, rc((0.45, -0.8, -0.6)), (0, 0, 1), PREV_DIR / "cpu_in_socket_check.png")
     set_links_vis(links, {"Mainboard_X570", "CPU_Ryzen5800X", "CPU_Cooler_IS53XT", "Board_Backplate_Armor"})
     master.recompute()
-    render_links(v, links, (0.6, -1.0, 0.55), (0, 0, 1), PREV_DIR / "is53_cooler_mounted_closeup.png")
-    render_links(v, links, (0.5, -1.0, -0.4), (0, 0, 1), PREV_DIR / "is53_cooler_from_below.png")
+    render_links(v, links, rc((0.6, -1.0, 0.55)), (0, 0, 1), PREV_DIR / "is53_cooler_mounted_closeup.png")
+    render_links(v, links, rc((0.5, -1.0, -0.4)), (0, 0, 1), PREV_DIR / "is53_cooler_from_below.png")
 
     # Fans and IEC C14 inlet closeups
     set_links_vis(links, {"Case_Fans_Noctua_8015"})
     master.recompute()
-    render_links(v, links, (1.0, -0.5, 0.5), (0, 0, 1), PREV_DIR / "noctua_15mm_fans_closeup.png")
+    render_links(v, links, rc((1.0, -0.5, 0.5)), (0, 0, 1), PREV_DIR / "noctua_15mm_fans_closeup.png")
     set_links_vis(links, {"PSU_FLEX_500W"})
     master.recompute()
-    render_links(v, links, (0, 1, 0), (0, 0, 1), PREV_DIR / "psu_iec_c14_straight_rear.png")
-    render_links(v, links, (0.3, 1.0, 0.35), (0, 0, 1), PREV_DIR / "psu_iec_c14_closeup.png")
-    set_links_vis(links, {"PSU_FLEX_500W", "Case_Frame"})
+    render_links(v, links, rc((0, 1, 0)), (0, 0, 1), PREV_DIR / "psu_iec_c14_straight_rear.png")
+    render_links(v, links, rc((0.3, 1.0, 0.35)), (0, 0, 1), PREV_DIR / "psu_iec_c14_closeup.png")
+    set_links_vis(links, {"PSU_FLEX_500W", "Case_Panel_Rear"})
     master.recompute()
-    render_links(v, links, (0, 1, 0), (0, 0, 1), PREV_DIR / "rear_iec_straight_in_case.png")
-    render_links(v, links, (0.15, 1.0, 0.15), (0, 0, 1), PREV_DIR / "rear_iec_in_case.png")
+    render_links(v, links, rc((0, 1, 0)), (0, 0, 1), PREV_DIR / "rear_iec_straight_in_case.png")
+    render_links(v, links, rc((0.15, 1.0, 0.15)), (0, 0, 1), PREV_DIR / "rear_iec_in_case.png")
 
     # Exploded view (translate link placements only, then restore exactly)
     explode_offsets = {
-        "Case_Frame": (0, 0, -60),
+        "Case_Panel_Front": (0, -85, 0),
+        "Case_Panel_Rear": (0, 85, 0),
+        "Case_Panel_Left": (-95, 0, 0),
+        "Case_Panel_Bottom": (95, 0, 0),
+        "Case_Panel_Right": (0, 0, 95),
+        "Case_Panel_Left": (0, 0, -95),
+        "Case_Midplate_Front": (-40, 0, 25),
+        "Case_Midplate_Rear": (40, 0, 25),
+        "Case_Fasteners_Inserts": (0, 0, 0),
+        "Case_Fasteners_Screws": (0, 0, 0),
         "Board_Backplate_Armor": (0, 0, -25),
         "Mainboard_X570": (0, 0, 0),
         "CPU_Ryzen5800X": (0, 0, -35),
@@ -241,13 +278,15 @@ def main():
         "PSU_FLEX_500W": (55, 0, 60),
         "PSU_Power_Cables": (55, 0, 60),
     }
+    # Exploded view: legacy offsets defined in design coordinates, rotate them by G (Option C) for the new world.
     for l in links:
         o = orig_pl[l.ComponentKey]
         dx, dy, dz = explode_offsets.get(l.ComponentKey, (0, 0, 0))
-        l.LinkPlacement = App.Placement(App.Vector(o.Base.x + dx, o.Base.y + dy, o.Base.z + dz), o.Rotation)
+        dv = R_rot.multVec(App.Vector(dx, dy, dz))
+        l.LinkPlacement = App.Placement(App.Vector(o.Base.x + dv.x, o.Base.y + dv.y, o.Base.z + dv.z), o.Rotation)
     set_links_vis(links, vis_keys)
     master.recompute()
-    render_links(v, links, (1.15, -1.25, 0.85), (0, 0, 1), PREV_DIR / "exploded_components.png", w=1800, h=1500)
+    render_links(v, links, rc((-1.15, -1.35, 0.95)), (0, 0, 1), PREV_DIR / "exploded_components.png", w=1800, h=1500)
 
     # Restore exact placements and visibility (PSU power cables stay hidden), save master
     for l in links:
@@ -263,7 +302,7 @@ def main():
     for l in links:
         o = orig_pl[l.ComponentKey]
         max_pos_err = max(max_pos_err, (l.LinkPlacement.Base - o.Base).Length)
-    set_camera(v, (1.15, -1.25, 0.85), (0, 0, 1))
+    set_camera(v, rc((-1.15, -1.35, 0.95)), (0, 0, 1))
     v.fitAll()
     master.save()
     master_path_str = master.FileName
@@ -303,7 +342,7 @@ def main():
     Gui.setActiveDocument(reopened.Name)
     rv = Gui.getDocument(reopened.Name).activeView()
     rv.setCameraType("Orthographic")
-    set_camera(rv, (1.15, -1.25, 0.85), (0, 0, 1))
+    set_camera(rv, rc((-1.15, -1.35, 0.95)), (0, 0, 1))
     rv.fitAll()
     print("FINALIZE OK:", json.dumps(res, ensure_ascii=False))
     return res

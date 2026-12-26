@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "usb_centers_world_z_old_mm": [
+    26.0,
+    13.0
+  ],
+  "usb_centers_world_z_new_mm": [
+    29.5,
+    17.5
+  ],
+  "dz_upper_mm": 3.5,
+  "dz_lower_mm": 4.5,
+  "center_pitch_old_mm": 13.0,
+  "center_pitch_new_mm": 12.0,
+  "cutout_vertical_gap_old_mm": 6.5,
+  "cutout_vertical_gap_new_mm": 5.5,
+  "moved_usb_ports_and_fasteners_and_4_bosses_together": true,
+  "leads_min_distance_mm": 0.0,
+  "cross_link_overlaps_gt_1e-4_mm3": []
+}
