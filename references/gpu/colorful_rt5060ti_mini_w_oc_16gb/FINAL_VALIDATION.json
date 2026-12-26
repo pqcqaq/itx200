@@ -1,0 +1,57 @@
+{
+  "part_feature_objects": 121,
+  "total_solids": 5454,
+  "invalid_or_empty_count": 0,
+  "invalid_names": [],
+  "overall_envelope_incl_bracket_and_screws_mm": {
+    "x_min": -13.5,
+    "y_min": -15.2,
+    "z_min": 0.0,
+    "x_max": 180.0,
+    "y_max": 123.0,
+    "z_max": 39.8,
+    "length_x": 193.5,
+    "height_y": 138.2,
+    "thickness_z": 39.8
+  },
+  "cage_front_bezel_envelope_mm": {
+    "x_min": -0.0,
+    "y_min": 11.4,
+    "z_min": 2.1,
+    "x_max": 180.0,
+    "y_max": 123.0,
+    "z_max": 39.8,
+    "length_x": 180.0,
+    "height_y": 111.6,
+    "thickness_z": 37.7
+  },
+  "backplate_plate_envelope_mm": {
+    "x_min": 1.19,
+    "y_min": 12.22,
+    "z_min": 0.8,
+    "x_max": 179.93,
+    "y_max": 122.53,
+    "z_max": 2.1,
+    "length_x": 178.74,
+    "height_y": 110.31,
+    "thickness_z": 1.3
+  },
+  "envelope_checks": {
+    "overall_length_target_193_5": true,
+    "overall_height_target_138_2": true,
+    "overall_thickness_target_39_8": true,
+    "shroud_length_target_180": true,
+    "cage_top_Y_target_123": true,
+    "all_shapes_valid_nonempty": true
+  },
+  "cross_module_interference": {
+    "done": true,
+    "candidate_pairs_checked": 125,
+    "hit_count": 0,
+    "top_hits": []
+  },
+  "explode_restored_exact": true,
+  "build_time_seconds": 28.35,
+  "final_saved_file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\Colorful_iGame_RTX5060Ti_Mini_W_OC_16GB.FCStd",
+  "final_file_size_bytes": 6983589
+}

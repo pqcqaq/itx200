@@ -1,0 +1,461 @@
+{
+  "cap_units": 10.0,
+  "glyphs": {
+    "M": {
+      "w": 14.0,
+      "adv": 28.6,
+      "adv_compact": 16.0,
+      "strokes": [
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            3.333,
+            0.0
+          ],
+          [
+            3.333,
+            7.333
+          ],
+          [
+            10.667,
+            7.333
+          ],
+          [
+            10.667,
+            0.0
+          ],
+          [
+            14.0,
+            0.0
+          ],
+          [
+            14.0,
+            10.0
+          ],
+          [
+            0.0,
+            10.0
+          ]
+        ],
+        [
+          [
+            5.333,
+            0.0
+          ],
+          [
+            8.667,
+            0.0
+          ],
+          [
+            8.667,
+            6.333
+          ],
+          [
+            5.333,
+            6.333
+          ]
+        ]
+      ]
+    },
+    "i": {
+      "w": 3.333,
+      "adv": 28.6,
+      "adv_compact": 5.333,
+      "strokes": [
+        [
+          [
+            0.0,
+            7.333
+          ],
+          [
+            3.333,
+            7.333
+          ],
+          [
+            3.333,
+            10.0
+          ],
+          [
+            0.0,
+            10.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            3.333,
+            0.0
+          ],
+          [
+            3.333,
+            6.333
+          ],
+          [
+            0.0,
+            6.333
+          ]
+        ]
+      ]
+    },
+    "i_bar": {
+      "w": 3.333,
+      "adv": 28.6,
+      "adv_compact": 5.333,
+      "strokes": [
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            3.333,
+            0.0
+          ],
+          [
+            3.333,
+            10.0
+          ],
+          [
+            0.0,
+            10.0
+          ]
+        ]
+      ]
+    },
+    "n": {
+      "w": 14.0,
+      "adv": 28.6,
+      "adv_compact": 16.0,
+      "strokes": [
+        [
+          [
+            0.0,
+            7.333
+          ],
+          [
+            3.87,
+            7.333
+          ],
+          [
+            7.94,
+            0.0
+          ],
+          [
+            14.0,
+            0.0
+          ],
+          [
+            14.0,
+            2.667
+          ],
+          [
+            10.23,
+            2.667
+          ],
+          [
+            6.16,
+            10.0
+          ],
+          [
+            0.0,
+            10.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            3.333,
+            0.0
+          ],
+          [
+            3.333,
+            6.333
+          ],
+          [
+            0.0,
+            6.333
+          ]
+        ],
+        [
+          [
+            10.667,
+            3.667
+          ],
+          [
+            14.0,
+            3.667
+          ],
+          [
+            14.0,
+            10.0
+          ],
+          [
+            10.667,
+            10.0
+          ]
+        ]
+      ]
+    },
+    "G": {
+      "w": 14.0,
+      "adv": 28.6,
+      "adv_compact": 16.0,
+      "strokes": [
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            14.0,
+            0.0
+          ],
+          [
+            14.0,
+            6.333
+          ],
+          [
+            5.4,
+            6.333
+          ],
+          [
+            5.4,
+            3.667
+          ],
+          [
+            10.667,
+            3.667
+          ],
+          [
+            10.667,
+            2.667
+          ],
+          [
+            3.333,
+            2.667
+          ],
+          [
+            3.333,
+            7.333
+          ],
+          [
+            14.0,
+            7.333
+          ],
+          [
+            14.0,
+            10.0
+          ],
+          [
+            0.0,
+            10.0
+          ]
+        ]
+      ]
+    },
+    "a": {
+      "w": 13.8,
+      "adv": 28.6,
+      "adv_compact": 15.8,
+      "strokes": [
+        [
+          [
+            0.0,
+            7.333
+          ],
+          [
+            13.8,
+            7.333
+          ],
+          [
+            13.8,
+            10.0
+          ],
+          [
+            0.0,
+            10.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            3.333,
+            0.0
+          ],
+          [
+            3.333,
+            3.667
+          ],
+          [
+            10.467,
+            3.667
+          ],
+          [
+            10.467,
+            0.0
+          ],
+          [
+            13.8,
+            0.0
+          ],
+          [
+            13.8,
+            6.333
+          ],
+          [
+            0.0,
+            6.333
+          ]
+        ]
+      ]
+    },
+    "m": {
+      "w": 14.0,
+      "adv": 28.6,
+      "adv_compact": 16.0,
+      "strokes": [
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            3.333,
+            0.0
+          ],
+          [
+            3.333,
+            7.333
+          ],
+          [
+            10.667,
+            7.333
+          ],
+          [
+            10.667,
+            0.0
+          ],
+          [
+            14.0,
+            0.0
+          ],
+          [
+            14.0,
+            10.0
+          ],
+          [
+            0.0,
+            10.0
+          ]
+        ],
+        [
+          [
+            5.333,
+            0.0
+          ],
+          [
+            8.667,
+            0.0
+          ],
+          [
+            8.667,
+            6.333
+          ],
+          [
+            5.333,
+            6.333
+          ]
+        ]
+      ]
+    },
+    "e": {
+      "w": 14.1,
+      "adv": 28.6,
+      "adv_compact": 16.1,
+      "strokes": [
+        [
+          [
+            0.0,
+            7.333
+          ],
+          [
+            13.3,
+            7.333
+          ],
+          [
+            14.1,
+            10.0
+          ],
+          [
+            0.0,
+            10.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            3.667
+          ],
+          [
+            8.5,
+            3.667
+          ],
+          [
+            9.3,
+            6.333
+          ],
+          [
+            0.0,
+            6.333
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            8.8,
+            0.0
+          ],
+          [
+            9.6,
+            2.667
+          ],
+          [
+            0.0,
+            2.667
+          ]
+        ]
+      ]
+    }
+  },
+  "spaces": {
+    "Mini": [
+      "M",
+      "i_bar",
+      "n",
+      "i_bar"
+    ],
+    "iGame": [
+      "i",
+      "G",
+      "a",
+      "m",
+      "e"
+    ]
+  },
+  "notes": "All glyph local coordinates are normalized to cap height cap_units = 10.0: baseline y=0 (bottom-left (0,0)), cap top y=10, glyph ink frame x in [0, w] (w = glyph max ink width). Y points up. Every stroke polygon is simple, CCW, and mutually non-overlapping within its glyph (inner strokes are separated by real physical gaps of 1.0 unit, so FreeCAD Part.Face extrusion + compound works without any boolean hole cutting). Vertical grid follows the measured 30-grid rhythm (bar thickness 2.667, inner gap 1.0, stroke width s=3.333): top band [7.333,10], mid band [3.667,6.333], bottom band [0,2.667]. IMPORTANT key mapping: on the real GPU front emboss, the two 'i' of 'Mini' are DOTLESS full-height rectangular bars (verified on measure_text_orient.png row 1, official_03.jpg, closeup2, front_view_w.jpg), whereas the 'i' of 'iGame' HAS a detached square dot above a shorter stem. Therefore 'Mini' references keys ['M','i_bar','n','i_bar'] and 'iGame' references ['i','G','a','m','e']. 'M' and 'm' share the same arch+center-stem construction. 'n' is the angular square-zigzag glyph (8-vertex diagonal arm-foot + two separated vertical bars), not a rounded arch. 'a' is a detached top horizontal bar above a square arch (two separate strokes). 'G' is one 12-vertex concave square G. 'e' on the front emboss has a full-length top bar and shorter mid/bottom bars with slanted right ends (verified on front_view_w.jpg and front_emboss_igame_mini_closeup1.jpg). advance widths: 'adv' = 28.6 is the measured uniform on-card center-to-center pitch (103px pitch / 36px cap height in measure_text_orient.png row 1 = 28.6 cap units) so advancing by 'adv' reproduces the real widely-spaced vertical card layout. 'adv_compact' = w + 2.0 is the recommended compact word advance (2.0 units tracking, measured from uniform letter gaps in the printed iGAME Mini logo) for a tight horizontal word look."
+}

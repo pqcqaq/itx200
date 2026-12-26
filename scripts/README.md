@@ -16,7 +16,7 @@ exec(compile(p.read_bytes(), str(p), "exec"), {"__file__": str(p), "__name__": "
 
 ## 阶段与输入
 
-表中输入、输出均省略 `.FCStd` 后缀。输出相对仓库根目录的 `build/`，带预览的脚本另写入 `build/previews/`。
+表中输入、输出均省略 `.FCStd` 后缀。输出相对仓库根目录的 `build/`，带预览的脚本另写入 `build/previews/`。`build_colorful_5060ti_mini_w_oc.py` 为例外：它独立新建模型并输出到 `cad/components/`，预览与实物对比图写入 `previews/gpu_5060ti_mini_w_oc/`，不读写 `build/`。
 
 | 入口 | 需打开的文档 | 结果 |
 |---|---|---|
@@ -30,6 +30,7 @@ exec(compile(p.read_bytes(), str(p), "exec"), {"__file__": str(p), "__name__": "
 | `gpu_real_astra.py` | `ITX200_Fit_AORUS_ASTRA_Refined` | 复制并生成 `ITX200_Fit_AORUS_GPU_REAL_ASTRA` |
 | `build_real_cooler.py` | `ITX200_Fit_AORUS_ASTRA_Refined` | 复制并生成 `ITX200_Fit_AORUS_COOLER_REAL_ASTRA` |
 | `psu_wiring_astra.py` | `ITX200_Fit_AORUS_ASTRA_Refined` 和 `MeanWell_LOP200_24` | 依次生成 `ITX200_Fit_AORUS_PSU_Wiring_ASTRA` 和 `MeanWell_LOP200_24_ASTRA_Refined` |
+| `build_colorful_5060ti_mini_w_oc.py` | 无（独立新建文档） | 生成独立模型 `cad/components/Colorful_iGame_RTX5060Ti_Mini_W_OC_16GB.FCStd`，预览与对比图输出到 `previews/gpu_5060ti_mini_w_oc/`，并做包络/实体有效性/跨模块干涉校验（详见 `references/gpu/colorful_rt5060ti_mini_w_oc_16gb/README.md`） |
 
 `assemble_r3.FCMacro` 顺序加载同目录的 `AORUS_R2.FCMacro`、`board_r3.py`、`front_r3.py`，三者共用宏环境。请保留相对位置，通过主宏运行。`refined_freecad.py` 仅有占位注释。
 

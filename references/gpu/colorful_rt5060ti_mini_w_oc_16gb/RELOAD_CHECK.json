@@ -1,0 +1,22 @@
+{
+  "reloaded_ok": true,
+  "part_feature_count": 121,
+  "total_solids": 5454,
+  "invalid_count": 0,
+  "invalid_names": [],
+  "hidden_part_features": 0,
+  "optimal_bbox_mm": [
+    -13.5,
+    -15.2,
+    0.0,
+    180.0,
+    123.0,
+    39.8
+  ],
+  "dims_mm": [
+    193.5,
+    138.2,
+    39.8
+  ],
+  "has_root_group": true
+}

@@ -1,0 +1,66 @@
+ch_p1_000.png -> idx=0 before=配外露的散热鳍片,精致感进一步强化.那么一起来看看这款Colorful iGame GeForce RTX 5060 Ti Mini OC 16GB的表现如何.
+ch_p2_001.png -> idx=1 before=ost频率提升至2632MHz,默认功耗限制设置维持RTX 5060 Ti 180W的标准,结合这款卡迷你型的形态和定位来看,这样的标称性能参数已经称得上慷慨.
+ch_p2_002.png -> idx=2 before=32MHz,默认功耗限制设置维持RTX 5060 Ti 180W的标准,结合这款卡迷你型的形态和定位来看,这样的标称性能参数已经称得上慷慨. GPU-Z信息图.
+ch_p2_003.png -> idx=3 before=/202512/19/165027k9eho3ziaupzaoeo.png" target="_blank"> GPU-Z信息图. GPU-Z BIOS信息图:
+ch_p2_004.png -> idx=4 before=arget="_blank"> GPU-Z BIOS信息图: Colorful iGame GeForce RTX 5060 Ti Mini OC 16GB评测
+ch_p3_005.jpg -> idx=5 before=0 Mini系列由前代的银白风格,演化为更加沉稳的全黑化配色,搭配外露的散热鳍片,精致感进一步强化 ... 产品解析 以黑色为主的包装盒配色,左侧附有产品彩图.
+ch_p3_006.jpg -> idx=6 before=ycontenttop]--> 产品解析 以黑色为主的包装盒配色,左侧附有产品彩图. 内层包装纸盒设计较为考究,左侧为产品勾线图,右侧围Mini型号的LOGO.
+ch_p3_007.jpg -> idx=7 before=rget="_blank"> 内层包装纸盒设计较为考究,左侧为产品勾线图,右侧围Mini型号的LOGO. 向两侧抽开并垂直,拿掉顶部的保护泡棉即可看到显卡本体.
+ch_p3_008.jpg -> idx=8 before=> 向两侧抽开并垂直,拿掉顶部的保护泡棉即可看到显卡本体. 附件包含说明书,质保卡和感谢卡.
+ch_p3_009.jpg -> idx=9 before=yjnzg5wvye.jpg" target="_blank"> 附件包含说明书,质保卡和感谢卡. 显卡正面,全黑配色搭配少量银色金属颗粒的外观,别有一番观感.
+ch_p3_010.jpg -> idx=10 before=/div> 附件包含说明书,质保卡和感谢卡. 显卡正面,全黑配色搭配少量银色金属颗粒的外观,别有一番观感.
+ch_p3_011.jpg -> idx=11 before=r> 显卡正面,全黑配色搭配少量银色金属颗粒的外观,别有一番观感. 显卡背面,配色同样为黑色.
+ch_p3_012.jpg -> idx=12 before=r> 显卡背面,配色同样为黑色. 左侧的GeForce RTX Logo标识.
+ch_p3_013.jpg -> idx=13 before=jhw8at.jpg" target="_blank"> 左侧的GeForce RTX Logo标识. 右侧的条纹凹刻的装饰纹路,以及iGame系列的LOGO.
+ch_p3_014.jpg -> idx=14 before=刻的装饰纹路,以及iGame系列的LOGO. RTX 50系列标配的三个DP2.1b和一个HDMI 2.1b输出接口组合.同时可以看到在挡板处设有大量散热开孔.
+ch_p3_015.jpg -> idx=15 before=k"> RTX 50系列标配的三个DP2.1b和一个HDMI 2.1b输出接口组合.同时可以看到在挡板处设有大量散热开孔. 显卡顶部.在上半部分设有散热出风口.
+ch_p3_016.jpg -> idx=16 before=> 显卡顶部.在上半部分设有散热出风口. 顶部左侧的Mini型号标识,设有RGB灯效.
+ch_p3_017.gif -> idx=17 before=顶部左侧的Mini型号标识,设有RGB灯效. 默认RGB灯效.
+ch_p3_018.jpg -> idx=18 before=灯效. 默认RGB灯效. 顶部中置的GeForce RTX标识.
+ch_p3_019.jpg -> idx=19 before=> 顶部中置的GeForce RTX标识. 顶部右侧的单8-pin PCIe电源接口.
+ch_p3_020.jpg -> idx=20 before=> 顶部右侧的单8-pin PCIe电源接口. 显卡底部,采用全封闭设计,设有竖向装饰条纹.
+ch_p3_021.jpg -> idx=21 before=v> 显卡底部,采用全封闭设计,设有竖向装饰条纹. 显卡尾部,设有散热开孔.
+ch_p3_022.jpg -> idx=22 before=> 显卡尾部,设有散热开孔. 显卡正面左侧,设有Mini字样的装饰,同时设有散热开孔.
+ch_p3_023.jpg -> idx=23 before=jpg" target="_blank"> 显卡正面左侧,设有Mini字样的装饰,同时设有散热开孔. 显卡正面右侧,设有iGame字样的装饰,同样设有散热开孔.
+ch_p3_024.jpg -> idx=24 before=> 显卡正面右侧,设有iGame字样的装饰,同样设有散热开孔. 显卡搭配一颗7叶风扇.
+ch_p3_025.jpg -> idx=25 before=同样设有散热开孔. 显卡搭配一颗7叶风扇. 采用连框式扇叶设计.
+ch_p3_026.jpg -> idx=26 before=7叶风扇. 采用连框式扇叶设计. 风扇轴心上的iGame装饰贴.
+ch_p3_027.jpg -> idx=27 before=设计. 风扇轴心上的iGame装饰贴. 风扇尺寸为98mm规格.
+ch_p3_028.jpg -> idx=28 before=. 风扇尺寸为98mm规格. 显卡长度约179mm(不含挡板).
+ch_p3_029.jpg -> idx=29 before=/div> 显卡长度约179mm(不含挡板). 高度约138mm(含挡板).
+ch_p3_030.jpg -> idx=30 before=m(不含挡板). 高度约138mm(含挡板). 厚度约40mm.
+ch_p3_031.jpg -> idx=31 before=高度约138mm(含挡板). 厚度约40mm. 分解.
+ch_p3_032.jpg -> idx=32 before=igi9z.jpg"> 厚度约40mm. 分解.
+ch_p3_033.jpg -> idx=33 before=2e6eex.jpg"> 分解. 风扇外壳内侧.
+ch_p3_034.jpg -> idx=34 before=.jpg"> 风扇外壳内侧. 风扇与灯条的接头.
+ch_p3_035.jpg -> idx=35 before=> 风扇外壳内侧. 风扇与灯条的接头. 顶部灯条的排线.
+ch_p3_036.jpg -> idx=36 before=头. 顶部灯条的排线. 散热片模块正面,可以看到采用了全黑喷涂.
+ch_p3_037.jpg -> idx=37 before=iv> 散热片模块正面,可以看到采用了全黑喷涂. 在风扇左右两侧均设有加高的散热鳍片.
+ch_p3_038.jpg -> idx=38 before=iv> 散热片模块正面,可以看到采用了全黑喷涂. 在风扇左右两侧均设有加高的散热鳍片.
+ch_p3_039.jpg -> idx=39 before=> 在风扇左右两侧均设有加高的散热鳍片. 散热模块底面.
+ch_p3_040.jpg -> idx=40 before=散热模块底面. 一体式的镀镍铜底.除核心与显存接触面外均有黑色喷涂.
+ch_p3_041.jpg -> idx=41 before=get="_blank"> 一体式的镀镍铜底.除核心与显存接触面外均有黑色喷涂. 供电MOSFET位置的散热片对应垫高后,附加底座板并结合导热垫以覆盖对应器件.
+ch_p3_042.jpg -> idx=42 before=除核心与显存接触面外均有黑色喷涂. 供电MOSFET位置的散热片对应垫高后,附加底座板并结合导热垫以覆盖对应器件.
+ch_p3_043.jpg -> idx=43 before=供电MOSFET位置的散热片对应垫高后,附加底座板并结合导热垫以覆盖对应器件. 配备四条6mm热管以保证导热能力.
+ch_p3_044.jpg -> idx=44 before=19/165302e6ps0nazz6zadunu.jpg"> 配备四条6mm热管以保证导热能力.
+ch_p3_045.jpg -> idx=45 before=/div> 配备四条6mm热管以保证导热能力. 散热片模块俯视角度正反全貌.
+ch_p3_046.jpg -> idx=46 before=12/19/165303xcij20bj2zp6piaa.jpg"> 散热片模块俯视角度正反全貌.
+ch_p3_047.jpg -> idx=47 before=散热片模块俯视角度正反全貌. 背板内侧.显存位置均配有导热垫.
+ch_p3_048.jpg -> idx=48 before=> 背板内侧.显存位置均配有导热垫. 板卡正面.
+ch_p3_049.jpg -> idx=49 before=div>背板内侧.显存位置均配有导热垫. 板卡正面. 板卡背面.
+ch_p3_050.jpg -> idx=50 before=板卡背面. 对应GeForce RTX 5060 Ti的GB206-300 GPU.
+ch_p3_051.jpg -> idx=51 before=206-300 GPU. 显存由8片Samsung 16Gb 32bit 28Gbps GDDR7颗粒以双面布局组成16GB 128bit 28Gbps的配置.
+ch_p3_052.jpg -> idx=52 before=显存由8片Samsung 16Gb 32bit 28Gbps GDDR7颗粒以双面布局组成16GB 128bit 28Gbps的配置.
+ch_p3_053.jpg -> idx=53 before=2bit 28Gbps GDDR7颗粒以双面布局组成16GB 128bit 28Gbps的配置. 6相GPU供电.
+ch_p3_054.jpg -> idx=54 before=abfcdacdb0.jpg" target="_blank"> 6相GPU供电. GPU供电每相搭配一颗Vishay SiC653A DrMOS (50A).
+ch_p3_055.jpg -> idx=55 before=t="_blank"> GPU供电每相搭配一颗Vishay SiC653A DrMOS (50A). GPU供电主控AOS ENC0(AOZ73004CQI).
+ch_p3_056.jpg -> idx=56 before=" target="_blank"> GPU供电主控AOS ENC0(AOZ73004CQI). 2相显存供电,每相搭配一颗uPI QA3111 MOSFET.
+ch_p3_057.jpg -> idx=57 before=63vkk2ze2p.jpg" target="_blank"> 2相显存供电,每相搭配一颗uPI QA3111 MOSFET. 显存供电主控为uS5650Q.
+ch_p3_058.jpg -> idx=58 before=> 显存供电主控为uS5650Q. 用于灯光控制的Holtek HT32F52231.
+ch_p4_059.jpg -> idx=59 before= WHQL 系统: Windows 11 v25H2 软件: GPU-Z 2.68.0 3DMark 2.31 Furmark v1.39.2.0 测试环境照:
+ch_p4_060.jpg -> idx=60 before= WHQL 系统: Windows 11 v25H2 软件: GPU-Z 2.68.0 3DMark 2.31 Furmark v1.39.2.0 测试环境照:
+ch_p5_061.png -> idx=61 before=的温度,功耗,噪声测试.为节省测试时间以及突出有效信息,3DMark性能部分仅测试Fire Strike Ultra及更高的项目的显卡分数,结果以列表成绩汇总.
+ch_p5_062.png -> idx=62 before=183RPM.相较于前代2000RPM左右的烤机风扇转速,这代的风扇转速策略明显更加激进,随之带来的噪音表现也明显更差. Furmark压力测试10分钟测试图:
+ch_p5_063.png -> idx=63 before=k压力测试时的GPU温度表现.测试在另行搭建的平台下进行. 标准横置方向: GPU约68℃.显存约62℃,风扇转速约2870RPM,平均频率2375.3MHz.
+ch_p5_064.png -> idx=64 before=3MHz. 吊装(I/O口朝上)方向: GPU约70℃,显存约62℃,风扇转速约2970RPM,平均频率2371.3MHz. 相比于横置时,温度和转速略有提高.
+ch_p5_065.png -> idx=65 before=口朝下)方向: GPU约71℃,显存约66℃,风扇转速约3130RPM,平均频率2363.5MHz. 相比横置时温度和风扇转速都有明显升高,已开始影响使用体验.

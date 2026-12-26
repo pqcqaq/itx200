@@ -1,0 +1,62 @@
+{
+  "BP_MINI_DebossInlay": {
+    "solids": 7,
+    "vol": 27.47,
+    "z": [
+      0.84,
+      1.12
+    ],
+    "bbox": [
+      16.2,
+      98.8,
+      40.8,
+      104.8
+    ],
+    "disp": "Shaded"
+  },
+  "BP_MetalPlate": {
+    "solids": 1,
+    "vol": 23995.88,
+    "z": [
+      0.8,
+      2.1
+    ],
+    "bbox": [
+      1.19,
+      12.22,
+      179.93,
+      122.53
+    ],
+    "disp": "Flat Lines"
+  },
+  "Cage_FrontEmboss_Chrome": {
+    "solids": 17,
+    "vol": 47.4,
+    "z": [
+      39.41,
+      39.75
+    ],
+    "bbox": [
+      4.59,
+      42.55,
+      174.83,
+      86.56
+    ],
+    "disp": "Shaded"
+  },
+  "Cage_MetalFrame": {
+    "solids": 1,
+    "vol": 50038.01,
+    "z": [
+      2.1,
+      39.8
+    ],
+    "bbox": [
+      0.0,
+      11.4,
+      180.0,
+      123.0
+    ],
+    "disp": "Shaded"
+  }
+}

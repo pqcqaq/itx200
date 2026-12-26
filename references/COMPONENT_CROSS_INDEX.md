@@ -5,6 +5,7 @@ This index maps the user supplied image archive to the detailed evidence documen
 | Component | Evidence document | Main image groups |
 |---|---|---|
 | 技嘉低矮显卡外观 | `gpu/USER_IMAGE_EVIDENCE.md`, `gpu/DETAILED_SPEC.md` | 三风扇装机图、侧视样件、不同挡板样件 |
+| 七彩虹 iGame RTX 5060 Ti Mini W OC 16GB（星钻白） | `gpu/colorful_rt5060ti_mini_w_oc_16gb/README.md`, `gpu/colorful_rt5060ti_mini_w_oc_16gb/DIMENSIONS_AND_SOURCES.md` | 官方白底图、超能网白色 W 拆解高清图、IT 之家实测、PCIe/CEM/KiCad 标准、PCB/散热/背板/外壳/挡板三维标定与校验 |
 | FLEX-ATX 外壳和走线 | `psu/USER_IMAGE_EVIDENCE.md`, `psu/DETAILED_SPEC.md` | 来源、外形包络和供电拓扑 |
 | Mean Well LOP-200-24 | `lop200/USER_IMAGE_EVIDENCE.md`, `lop200/lop200_sources.md` | 开放式电源、LOP/EPP 对照表 |
 | PCIe 转接线 | `riser/USER_IMAGE_EVIDENCE.md`, `riser/DETAILED_SPEC.md` | 转接板外观和商品图安装孔标注 |

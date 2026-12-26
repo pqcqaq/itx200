@@ -1,0 +1,101 @@
+[
+ {
+  "center": [
+   159.79,
+   45.28
+  ],
+  "length": 19.15,
+  "width": 4.25,
+  "angle_deg": 135.7
+ },
+ {
+  "center": [
+   159.59,
+   50.11
+  ],
+  "length": 19.1,
+  "width": 7.6,
+  "angle_deg": 135.7
+ },
+ {
+  "center": [
+   159.59,
+   55.14
+  ],
+  "length": 19.35,
+  "width": 7.8,
+  "angle_deg": 135.7
+ },
+ {
+  "center": [
+   159.26,
+   59.76
+  ],
+  "length": 19.05,
+  "width": 7.65,
+  "angle_deg": 135.7
+ },
+ {
+  "center": [
+   159.28,
+   64.76
+  ],
+  "length": 19.3,
+  "width": 7.75,
+  "angle_deg": 135.7
+ },
+ {
+  "center": [
+   159.08,
+   69.49
+  ],
+  "length": 19.25,
+  "width": 7.65,
+  "angle_deg": 135.7
+ },
+ {
+  "center": [
+   158.86,
+   74.24
+  ],
+  "length": 19.2,
+  "width": 7.6,
+  "angle_deg": 135.7
+ },
+ {
+  "center": [
+   159.38,
+   82.29
+  ],
+  "length": 15.5,
+  "width": 7.5,
+  "angle_deg": 135.7
+ },
+ {
+  "center": [
+   160.4,
+   85.74
+  ],
+  "length": 12.05,
+  "width": 7.4,
+  "angle_deg": 135.7
+ },
+ {
+  "center": [
+   161.38,
+   89.26
+  ],
+  "length": 8.65,
+  "width": 7.45,
+  "angle_deg": 135.7
+ },
+ {
+  "center": [
+   162.44,
+   92.71
+  ],
+  "length": 5.25,
+  "width": 4.4,
+  "angle_deg": 135.7
+ }
+]
