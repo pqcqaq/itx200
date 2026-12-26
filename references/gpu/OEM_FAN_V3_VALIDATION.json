@@ -1,0 +1,45 @@
+{
+  "product": "GIGABYTE GV-N4060OC-8GL",
+  "model": "cad/components/rebuilt/ITX200_GPU_ASTRA_V2.FCStd",
+  "script": "scripts/gpu_astra_v2.py",
+  "reopened": true,
+  "valid_shape_objects": 24,
+  "all_shapes_valid": true,
+  "envelope_mm": {
+    "x": [0.0, 69.0],
+    "y": [0.0, 182.0],
+    "z": [0.0, 40.0]
+  },
+  "fans": {
+    "count": 3,
+    "estimated_aperture_diameter_mm": 42.0,
+    "estimated_frame_size_mm": [44.0, 44.0],
+    "curved_blades_per_fan": 9,
+    "curved_blade_solids": 27
+  },
+  "pcie_x16": {
+    "stations_per_face": 82,
+    "pitch_mm": 1.0,
+    "visible_pad_solids": 156,
+    "key_relief_y_mm": [89.4, 92.6],
+    "mating_datum": {
+      "insertion_edge_x_mm": 2.0,
+      "pcb_midplane_z_mm": 2.8,
+      "contact_span_y_mm": [50.5, 132.1]
+    }
+  },
+  "preview_files": [
+    "previews/gpu/oem_fan_v3/fan_face.png",
+    "previews/gpu/oem_fan_v3/isometric.png",
+    "previews/gpu/oem_fan_v3/side.png",
+    "previews/gpu/oem_fan_v3/bracket.png",
+    "previews/gpu/oem_fan_v3/edge_connector.png",
+    "previews/gpu/oem_fan_v3/installed_scale.png"
+  ],
+  "notes": [
+    "Fan size and blade form are photo-scaled visual estimates.",
+    "The G-style center hub marks are visual interpretations of the gallery hub graphic.",
+    "The installed-scale image uses a temporary review scene. The assembly document was not edited.",
+    "No power cable is included."
+  ]
+}

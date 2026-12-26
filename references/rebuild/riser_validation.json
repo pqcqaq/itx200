@@ -1,0 +1,14 @@
+{
+  "document": "ITX200_RISER_REBUILT",
+  "features": 10,
+  "invalid": [],
+  "bounds": [
+    0.0,
+    0.0,
+    -0.4,
+    18.45,
+    200.0,
+    7.0
+  ],
+  "nominal": "204 x 200 x 7 mm"
+}

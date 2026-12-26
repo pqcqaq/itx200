@@ -1,0 +1,81 @@
+{
+  "before_reopen": {
+    "document": "COLORFUL_GTX1650_SUPER_LINGDONGSHA_LE_4G_ASTRA",
+    "features": 152,
+    "invalid": [],
+    "bounds_mm": [
+      -0.0,
+      -0.35,
+      0.0,
+      121.0,
+      180.3,
+      43.58
+    ],
+    "overall_size_mm": [
+      121.0,
+      180.65,
+      43.58
+    ],
+    "official_length_mm": 180.0,
+    "official_fan_diameter_mm": 90.0,
+    "estimated_card_width_mm": 121.0,
+    "estimated_height_mm": 42.0,
+    "fan_blade_count": 9,
+    "display_ports": [
+      "DisplayPort",
+      "HDMI",
+      "DVI-D"
+    ],
+    "power_connector": "6-pin PCIe",
+    "groups": [
+      "PCB",
+      "GPUCore",
+      "Heatsink",
+      "Fan",
+      "Shroud",
+      "Bracket",
+      "Power",
+      "Backside"
+    ]
+  },
+  "after_reopen": {
+    "document": "COLORFUL_GTX1650_SUPER_LINGDONGSHA_LE_4G_ASTRA",
+    "features": 152,
+    "invalid": [],
+    "bounds_mm": [
+      0.0,
+      -0.35,
+      0.0,
+      121.0,
+      180.3,
+      43.58
+    ],
+    "overall_size_mm": [
+      121.0,
+      180.65,
+      43.58
+    ],
+    "official_length_mm": 180.0,
+    "official_fan_diameter_mm": 90.0,
+    "estimated_card_width_mm": 121.0,
+    "estimated_height_mm": 42.0,
+    "fan_blade_count": 9,
+    "display_ports": [
+      "DisplayPort",
+      "HDMI",
+      "DVI-D"
+    ],
+    "power_connector": "6-pin PCIe",
+    "groups": [
+      "PCB",
+      "GPUCore",
+      "Heatsink",
+      "Fan",
+      "Shroud",
+      "Bracket",
+      "Power",
+      "Backside"
+    ]
+  },
+  "reopened": true
+}

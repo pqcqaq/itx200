@@ -1,0 +1,58 @@
+{
+  "document": "MORNSUN_LOF450_20B12",
+  "feature_count": 120,
+  "solids": 847,
+  "invalid": [],
+  "bounds_mm": [
+    -0.0,
+    -0.0,
+    0.0,
+    127.0,
+    76.2,
+    38.5
+  ],
+  "PCB_thickness_mm": 1.6,
+  "mounting_centers_mm": [
+    [
+      5.6,
+      5.7
+    ],
+    [
+      121.4,
+      5.7
+    ],
+    [
+      121.4,
+      70.5
+    ],
+    [
+      5.6,
+      70.5
+    ]
+  ],
+  "bore_gauge_diameter_mm": 3.49,
+  "bore_blockage_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "groups": [
+    "Substrate",
+    "Mains",
+    "Primary",
+    "Bulk",
+    "Secondary",
+    "Controls",
+    "Output",
+    "PrimaryPlate",
+    "SecondaryPlate",
+    "Underside"
+  ],
+  "reopened": true,
+  "interference": {
+    "candidate_pairs": 158,
+    "overlaps_mm3": [],
+    "threshold_mm3": 1e-05
+  }
+}

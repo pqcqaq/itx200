@@ -1,0 +1,71 @@
+{
+  "document": "ID_COOLING_IS_53_XT_BLACK",
+  "shape_objects": 132,
+  "invalid_shapes": [],
+  "nominal_bounds_mm": [
+    -47,
+    -47,
+    0,
+    47,
+    47,
+    53
+  ],
+  "assembly_bounds_mm": [
+    -47.00000000000001,
+    -47.00000000000001,
+    0.0,
+    47.00000000000001,
+    47.00000000000001,
+    53.0
+  ],
+  "assembly_size_mm": [
+    94.00000000000001,
+    94.00000000000001,
+    53.0
+  ],
+  "envelope_pass": true,
+  "fins": 55,
+  "fan_blades": 7,
+  "heatpipes": 4,
+  "fan_model": "ID-COOLING original IS-53-XT BLACK fan",
+  "fan_frame_bounds_mm": [
+    -46.0,
+    -46.0,
+    35.99999999999999,
+    46.0,
+    46.0,
+    53.0
+  ],
+  "fan_frame_size_mm": [
+    92.0,
+    92.0,
+    17.000000000000007
+  ],
+  "fan_mounting_hole_pitch_mm": [
+    83.0,
+    83.0
+  ],
+  "fan_mounting_hole_centers_mm": [
+    [
+      -41.5,
+      -41.5
+    ],
+    [
+      41.5,
+      -41.5
+    ],
+    [
+      -41.5,
+      41.5
+    ],
+    [
+      41.5,
+      41.5
+    ]
+  ],
+  "fan_mounting_hole_pitch_source": "Photo-derived reconstruction of the original IS-53-XT BLACK fan mount pattern",
+  "assembly_solids": 119,
+  "accessories_excluded": true,
+  "fan_blade_frame_overlap_mm3": 0.0,
+  "fan_neighbour_blade_overlap_mm3": 0.0
+}

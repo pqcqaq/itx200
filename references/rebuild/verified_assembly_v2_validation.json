@@ -1,0 +1,257 @@
+{
+  "document": "ITX200_VERIFIED_ASSEMBLY_V2",
+  "invalid": [],
+  "components": {
+    "CaseFrontIOFans": {
+      "objects": 24,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.0,
+        200.0,
+        200.00000000000006,
+        100.0
+      ],
+      "visible": true
+    },
+    "Mainboard": {
+      "objects": 36,
+      "bounds_mm": [
+        20.5,
+        23.9,
+        33.1,
+        190.5,
+        197.9,
+        49.7
+      ],
+      "visible": true
+    },
+    "CPU": {
+      "objects": 6,
+      "bounds_mm": [
+        66.0,
+        53.0,
+        39.5,
+        106.0,
+        93.0,
+        43.88
+      ],
+      "visible": true
+    },
+    "Memory": {
+      "objects": 19,
+      "bounds_mm": [
+        165.5,
+        40.9,
+        39.5,
+        185.9,
+        174.25,
+        73.5
+      ],
+      "visible": true
+    },
+    "M2PM9A1": {
+      "objects": 15,
+      "bounds_mm": [
+        132.0,
+        70.0,
+        50.0,
+        154.15,
+        150.15,
+        52.38
+      ],
+      "visible": true
+    },
+    "GPU_GIGABYTE": {
+      "objects": 21,
+      "bounds_mm": [
+        43.1,
+        13.8,
+        56.0,
+        112.1,
+        195.8,
+        96.0
+      ],
+      "visible": true
+    },
+    "PSU_FLEX": {
+      "objects": 25,
+      "bounds_mm": [
+        112.0,
+        43.9,
+        56.5,
+        193.5,
+        196.45000000000002,
+        97.0
+      ],
+      "visible": true
+    },
+    "Riser": {
+      "objects": 16,
+      "bounds_mm": [
+        -26.0,
+        -10.0,
+        48.0,
+        106.0,
+        198.0,
+        61.0
+      ],
+      "visible": true
+    },
+    "IEC_C14": {
+      "objects": 26,
+      "bounds_mm": [
+        145.0,
+        39.2,
+        58.0,
+        189.2,
+        75.2,
+        91.0
+      ],
+      "visible": true
+    },
+    "Cooler": {
+      "objects": 109,
+      "bounds_mm": [
+        38.999999999999986,
+        25.999999999999986,
+        43.9,
+        133.0,
+        120.00000000000001,
+        96.9
+      ],
+      "visible": true
+    },
+    "GPU_COLORFUL_OPTION": {
+      "objects": 161,
+      "bounds_mm": [
+        260.0,
+        -0.35,
+        0.0,
+        381.0,
+        180.3,
+        43.580000000000005
+      ],
+      "visible": false
+    },
+    "PSU_MORNSUN_OPTION": {
+      "objects": 131,
+      "bounds_mm": [
+        260.0,
+        140.0,
+        0.0,
+        387.0,
+        216.2,
+        38.5
+      ],
+      "visible": false
+    }
+  },
+  "bbox_overlap_candidates": [
+    [
+      "CaseFrontIOFans",
+      "Mainboard"
+    ],
+    [
+      "CaseFrontIOFans",
+      "CPU"
+    ],
+    [
+      "CaseFrontIOFans",
+      "Memory"
+    ],
+    [
+      "CaseFrontIOFans",
+      "M2PM9A1"
+    ],
+    [
+      "CaseFrontIOFans",
+      "GPU_GIGABYTE"
+    ],
+    [
+      "CaseFrontIOFans",
+      "PSU_FLEX"
+    ],
+    [
+      "CaseFrontIOFans",
+      "Riser"
+    ],
+    [
+      "CaseFrontIOFans",
+      "IEC_C14"
+    ],
+    [
+      "CaseFrontIOFans",
+      "Cooler"
+    ],
+    [
+      "Mainboard",
+      "CPU"
+    ],
+    [
+      "Mainboard",
+      "Memory"
+    ],
+    [
+      "Mainboard",
+      "Riser"
+    ],
+    [
+      "Mainboard",
+      "Cooler"
+    ],
+    [
+      "Memory",
+      "PSU_FLEX"
+    ],
+    [
+      "Memory",
+      "IEC_C14"
+    ],
+    [
+      "M2PM9A1",
+      "Cooler"
+    ],
+    [
+      "GPU_GIGABYTE",
+      "PSU_FLEX"
+    ],
+    [
+      "GPU_GIGABYTE",
+      "Riser"
+    ],
+    [
+      "GPU_GIGABYTE",
+      "Cooler"
+    ],
+    [
+      "PSU_FLEX",
+      "IEC_C14"
+    ],
+    [
+      "PSU_FLEX",
+      "Cooler"
+    ],
+    [
+      "Riser",
+      "Cooler"
+    ]
+  ],
+  "intentional_contacts": [
+    "Mainboard-CPU",
+    "CPU-Cooler",
+    "Mainboard-Memory",
+    "Mainboard-M2PM9A1",
+    "GPU-Riser",
+    "PSU-IEC_C14",
+    "Case-all"
+  ],
+  "unresolved_fit": [
+    "Riser local L is an explicit 200 mm estimate and must be matched to the purchased cable before manufacturing",
+    "Cable harnesses are omitted from the clean presentation assembly",
+    "Case/front I/O candidate has no exact vendor mechanical drawing"
+  ],
+  "reopened_shape_objects": 610,
+  "reopened_invalid": [],
+  "reopened": true
+}

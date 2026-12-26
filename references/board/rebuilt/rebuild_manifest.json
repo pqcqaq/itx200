@@ -1,0 +1,82 @@
+[
+  {
+    "file": "ITX200_REBUILT_MAINBOARD.FCStd",
+    "shape_objects": 36,
+    "invalid_shapes": [],
+    "bounds": [
+      0.0,
+      0.0,
+      0.0,
+      170.0,
+      174.0,
+      16.6
+    ],
+    "mounting_hardware_present": false,
+    "dimm_contact_solids": [
+      288,
+      288
+    ]
+  },
+  {
+    "file": "ITX200_REBUILT_CPU_RYZEN7_5800X.FCStd",
+    "shape_objects": 6,
+    "invalid_shapes": [],
+    "bounds": [
+      0.0,
+      0.0,
+      -0.45,
+      40.0,
+      40.0,
+      3.93
+    ],
+    "package_mm": [
+      40.0,
+      40.0
+    ],
+    "pga_pin_count": 1331,
+    "lid_text": "RYZEN 7 5800X",
+    "golden_triangle": true
+  },
+  {
+    "file": "ITX200_REBUILT_DDR4_MEMORY.FCStd",
+    "shape_objects": 19,
+    "invalid_shapes": [],
+    "bounds": [
+      0.0,
+      0.0,
+      0.0,
+      20.4,
+      133.35,
+      34.0
+    ],
+    "sku": "KF432C16BB/8",
+    "module_mm": [
+      133.35,
+      34.0,
+      7.2
+    ],
+    "contacts_per_module": 288
+  },
+  {
+    "file": "ITX200_REBUILT_M2_2280.FCStd",
+    "shape_objects": 15,
+    "invalid_shapes": [],
+    "bounds": [
+      0.0,
+      0.0,
+      0.0,
+      22.15,
+      80.15,
+      2.38
+    ],
+    "sku": "MZVL21T0HCLR-00B00",
+    "capacity": "1 TB",
+    "module_mm": [
+      80.15,
+      22.15,
+      2.38
+    ],
+    "connector": "M-key",
+    "sidedness": "single-sided reference"
+  }
+]

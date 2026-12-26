@@ -1,0 +1,14 @@
+{
+  "document": "ITX200_GPU_REBUILT",
+  "features": 23,
+  "invalid": [],
+  "bounds": [
+    0.0,
+    0.0,
+    0.4,
+    69.0,
+    183.6,
+    39.0
+  ],
+  "nominal": "69 x 182 x 40 mm"
+}

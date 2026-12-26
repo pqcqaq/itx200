@@ -1,0 +1,59 @@
+{
+  "document": "ITX200_PSU_ASTRA_V2",
+  "features": 33,
+  "invalid": [],
+  "bounds_mm": [
+    0.0,
+    -1.1,
+    0.0,
+    81.5,
+    154.51999999999998,
+    40.5
+  ],
+  "nominal": "81.5 × 150 × 40.5 mm",
+  "shell_bounds_mm": [
+    81.5,
+    150.0,
+    40.5
+  ],
+  "wire_harnesses_present": false,
+  "contact_counts": {
+    "ATX24": 24,
+    "EPS8": 8,
+    "PCIe8": 8
+  },
+  "contacts_within_housings": {
+    "ATX24": true,
+    "EPS8": true,
+    "PCIe8": true
+  },
+  "fan_model": "OEM FLEX-ATX fan appearance, photo-estimated; exact SKU unestablished",
+  "fan_frame_size_mm": [
+    40.0,
+    10.0,
+    40.0
+  ],
+  "fan_hole_pitch_mm": [
+    32.0,
+    32.0
+  ],
+  "fan_hole_diameter_mm": 4.3,
+  "fan_blade_count": 7,
+  "fan_cable_present": false,
+  "c14_installed": true,
+  "c14_flange_offset_xyz_mm": [
+    36.8,
+    152.6,
+    36.75
+  ],
+  "fan_frame_material": "photo-estimated black OEM frame",
+  "fan_impeller_color": "dark graphite",
+  "fan_pads_color": "black",
+  "reopened": true,
+  "c14_installation_parts": 13,
+  "c14_flange_translation_xyz_mm": [
+    36.8,
+    152.6,
+    36.75
+  ]
+}

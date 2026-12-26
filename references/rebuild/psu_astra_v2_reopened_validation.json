@@ -1,0 +1,30 @@
+{
+  "document": "ITX200_PSU_ASTRA_V2",
+  "reopened": true,
+  "shape_objects": 25,
+  "invalid": [],
+  "bounds_mm": [
+    0.0,
+    -1.1,
+    0.0,
+    81.5,
+    151.45,
+    40.5
+  ],
+  "shell_bounds_mm": [
+    81.5,
+    150.0,
+    40.5
+  ],
+  "wire_components_present": false,
+  "contact_counts": {
+    "ATX24": 24,
+    "EPS8": 8,
+    "PCIe8": 8
+  },
+  "contacts_within_housings": {
+    "ATX24": true,
+    "EPS8": true,
+    "PCIe8": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "document": "ITX200_PSU_REBUILT",
+  "features": 10,
+  "invalid": [],
+  "bounds": [
+    0.0,
+    -64.0,
+    0.0,
+    81.5,
+    150.8,
+    40.9
+  ],
+  "nominal": "81.5 x 150 x 40.5 mm"
+}

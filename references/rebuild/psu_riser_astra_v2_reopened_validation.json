@@ -1,0 +1,30 @@
+{
+  "ITX200_PSU_ASTRA_V2": {
+    "reopened": true,
+    "objects_with_shape": 27,
+    "invalid": [],
+    "bounds_mm": [
+      0.0,
+      -43.13361069407337,
+      0.0,
+      81.8,
+      151.9,
+      40.5
+    ]
+  },
+  "ITX200_RISER_ASTRA_V2": {
+    "reopened": true,
+    "objects_with_shape": 16,
+    "invalid": [],
+    "bounds_mm": [
+      -66.0,
+      -8.0,
+      0.0,
+      66.0,
+      200.0,
+      13.0
+    ],
+    "mount_hole_pitch_mm": 108.0,
+    "L_model_estimate_mm": 200.0
+  }
+}
