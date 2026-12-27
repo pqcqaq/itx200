@@ -501,8 +501,8 @@ P["io_bracket"] = {
     # leftmost X = -13.5, bottommost Y = -15.2 (max card Y = 123.0 -> 123.0 - (-15.2) = 138.2; 180 - (-13.5) = 193.5)
     "plate_x_front": -2.9,     # outer rear face of bracket (ports face -X)
     "plate_thickness": 1.1,    # plate from X=-2.9 to -1.8 (port shells start around -1.66..-1.9 -> flush fit!)
-    "plate_z_min": 1.2,
-    "plate_z_max": 20.4,       # bracket width in Z ~19.2 mm (standard single bracket 18.42-20mm)
+    "plate_z_min": 3.5,
+    "plate_z_max": 39.8,       # dual-slot bracket main plate Z span (36.3 mm wide across both slots of 39.8 mm thick card)
     "port_z_center": 9.3,      # ports centered on connector Z (PCB front 5.9 + shell height/2 ~3.2)
     "plate_y_min": -11.9,      # main flat plate Y span 120.65 mm -> top at 108.75
     "plate_y_max": 108.75,
@@ -600,332 +600,38 @@ P['exterior'].update({'bezel_corner_r': 2.2,
               'target_w': 31.0,
               'frame_xz': [7.75, 23.2, 42.4, 33.4]},
  'top_geforce': {'center_xz': [90.0, 27.8], 'height': 8.4, 'width': 91.2}})
-P['fan'].update({'center_xy': [89.52, 67.1],
- 'hub_r': 13.22,
- 'hub_z_bottom': 30.0,
- 'hub_z_top': 38.1,
- 'sticker_r': 11.6,
- 'blade_count': 7,
- 'blade_r_root': 12.8,
- 'blade_r_tip': 45.6,
- 'blade_chord_root': 19.0,
- 'blade_chord_tip': 29.5,
- 'blade_sweep_deg': -46.0,
- 'blade_z_center': 34.0,
- 'blade_thickness': 1.15,
- 'blade_pitch_root': 14.0,
- 'blade_pitch_tip': 18.0,
- 'tip_ring_r_in': 44.8,
- 'tip_ring_r_out': 47.02,
- 'tip_ring_z_bottom': 29.6,
- 'tip_ring_z_top': 38.3,
- 'frame_ring_r_in': 49.33,
- 'frame_ring_r_out': 55.1,
- 'frame_ring_z_bottom': 36.52,
- 'frame_ring_z_top': 39.2,
- 'strut_count': 4,
- 'strut_z_bottom': 26.7,
- 'strut_z_top': 29.4,
- 'strut_width': 5.5})
-P['cooler'].update({'fin_x_min': 8.2,
- 'fin_x_max': 173.3,
- 'fin_stack_y_min': 25.5,
- 'fin_stack_y_max': 111.8,
- 'fin_z_min': 13.5,
- 'fin_z_max': 28.6,
- 'fin_pitch': 1.6,
- 'fin_thickness': 0.32,
- 'baseplate_x_min': 70.6,
- 'baseplate_x_max': 133.5,
- 'baseplate_y_min': 23.0,
- 'baseplate_y_max': 100.0,
- 'baseplate_z_bottom': 8.6,
- 'baseplate_z_top': 13.5,
- 'copper_contact_center': [95.5, 60.5],
- 'copper_contact_size': [32.5, 32.2],
- 'vrm_contact_bar': {'x_min': 30.9,
-                     'x_max': 37.5,
-                     'y_min': 24.5,
-                     'y_max': 107.5,
-                     'boss_y_min': 42.0,
-                     'boss_y_max': 94.8,
-                     'z_bar_bottom': 10.5,
-                     'z_boss_bottom': 8.35},
- 'fan_fin_recess_r': 55.5,
- 'fan_fin_recess_z_below': 26.4,
- 'front_sec_fin_z_min': 28.4,
- 'front_sec_fin_z_max': 38.4,
- 'front_sec_fin_pitch': 1.6,
- 'front_sec_fin_thickness': 0.35,
- 'win_main_fin_cut_z': 26.4,
- 'fan_well_inner_floor_z': 20.2})
-P['vrm']['core_phase_ys'] = [88.4, 79.9, 71.2, 62.7, 54.1, 45.5]
-P['vrm']['core_drmos_x'] = 34.4
-P['vrm']['core_ind_x'] = 44.2
-P['vrm']['core_ind_body_xy'] = [9.2, 6.8]
-P['vrm']['core_left_caps_x'] = 24.5
-P['vrm']['core_left_caps_ys'] = [88.7, 80.2, 71.6, 63.0, 54.4, 45.8]
-P['vrm']['core_left_cap_size_xy'] = [6.6, 4.3]
-P['vrm']['core_right_caps_ys'] = []
-P['vrm']['core_c_col_x'] = 54.3
-P['vrm']['core_c_col_ys'] = [41.5, 47.05, 52.6, 58.15, 63.7, 69.25, 74.8, 80.35, 85.9, 91.45]
-P['vrm']['core_c_col_size_xy'] = [3.0, 4.2]
-P['vrm']['r22_center'] = [143.0, 86.67]
-P['vrm']['r22_body_xy'] = [7.7, 11.4]
-P['vrm']['r20_centers'] = [[141.64, 75.28], [141.82, 48.87]]
-P['vrm']['r20_body_xy'] = [9.1, 6.65]
-P['vrm']['mem_mosfet_centers'] = [[143.59, 66.97], [143.59, 58.27]]
-P['vrm']['aux_inductors'] = [{'center': [43.5, 28.4], 'size_xy': [5.0, 5.0], 'h': 3.2, 'mark': '2R2'},
- {'center': [42.0, 20.0], 'size_xy': [4.5, 4.5], 'h': 2.8, 'mark': '1R0'},
- {'center': [128.4, 26.3], 'size_xy': [3.8, 3.8], 'h': 2.5, 'mark': ''}]
-P['vrm']['bios_ic'] = {'center': [76.5, 108.2], 'size_xy': [4.0, 5.5], 'h': 0.85}
-P['vrm']['ind_330_top'] = {'center': [87.0, 105.4], 'size_xy': [4.4, 8.0], 'h': 1.8, 'mark': ''}
-P['gpu_package'].update({'center': [95.5, 60.8],
- 'substrate_w': 34.5,
- 'substrate_h': 34.5,
- 'substrate_t': 1.25,
- 'die_w': 12.6,
- 'die_h': 15.0,
- 'die_t': 1.05})
-P['memory_front'] = [{'name': 'M3', 'center': [86.7, 88.3], 'size_xy': [12.5, 14.2], 'label': 'M3'},
- {'name': 'M4', 'center': [104.0, 88.3], 'size_xy': [12.5, 14.2], 'label': 'M4'},
- {'name': 'M1', 'center': [122.9, 67.2], 'size_xy': [14.2, 12.3], 'label': 'M1'},
- {'name': 'M2', 'center': [122.9, 50.4], 'size_xy': [14.2, 12.3], 'label': 'M2'}]
-P['memory_back'] = [{'name': 'M503', 'center': [86.5, 88.2], 'size_xy': [13.0, 14.5], 'label': 'M503'},
- {'name': 'M504', 'center': [104.2, 88.2], 'size_xy': [13.0, 14.5], 'label': 'M504'},
- {'name': 'M501', 'center': [122.5, 66.8], 'size_xy': [14.3, 12.5], 'label': 'M501'},
- {'name': 'M502', 'center': [122.5, 49.8], 'size_xy': [14.3, 12.5], 'label': 'M502'}]
-P['headers_pcb_front'] = [{'name': 'LED1', 'center': [141.56, 18.9], 'size_xy': [10.4, 4.6], 'h': 4.2},
- {'name': 'FAN', 'center': [155.06, 19.0], 'size_xy': [10.4, 4.6], 'h': 4.2}]
-P['pcb_back_ics'] = [{'name': 'U21', 'part': 'uS5650Q', 'center': [8.2, 68.8], 'mark': 'uS5650Q'},
- {'name': 'U10', 'part': 'AOZ73004CQI', 'center': [6.2, 50.4], 'mark': 'ENCO'}]
-P['silkscreen_pcb'].update({'board_id': 'GB206MW8', 'board_id_center': [53.0, 103.2], 'board_id_size': 2.3, 'board_id_target_w': 20.0})
-P['pcb']['core_spring_holes'] = [[71.8, 83.8], [119.6, 83.9], [71.6, 36.6], [119.8, 36.8]]
-P['pcb']['extra_drill_holes'] = [[148.2, 104.7, 2.6], [163.3, 104.7, 2.6]]
-P['pcb']['extra_small_ics'] = [{'name': 'U4', 'center': [30.0, 27.5], 'size_xy': [3.8, 4.4], 'h': 1.0, 'kind': 'qfn'}, {'name': 'U5', 'center': [152.2, 32.5], 'size_xy': [5.2, 5.0], 'h': 0.85, 'kind': 'qfn'}, {'name': 'U51', 'center': [136.5, 98.0], 'size_xy': [3.2, 3.2], 'h': 0.8, 'kind': 'qfn'}, {'name': 'U61', 'center': [132.5, 101.5], 'size_xy': [4.0, 3.0], 'h': 0.9, 'kind': 'soic'}]
-P['pcb']['aux_copper_pads'] = True
-P['pcb']['aux_inductor_pad_expand'] = 1.5
-P['pcb_back_extra']['barcode_sticker'] = {'x_min': 75.9, 'x_max': 97.7, 'y_min': 6.7, 'y_max': 13.7}
-P['pcb_back_extra']['cap330_back'] = [{'center': [135.7, 69.6], 'size_xy': [4.5, 7.7]}, {'center': [135.7, 52.4], 'size_xy': [4.5, 7.7]}]
-P['pcb_back_extra']['core_mlcc_box'] = {'center': [94.5, 60.0], 'size_xy': [17.0, 15.0]}
-P['backplate']['outer_x_min'] = 1.19
-P['backplate']['outer_x_max'] = 179.93
-P['backplate']['outer_y_min'] = 12.22
-P['backplate']['outer_y_max'] = 122.53
-P['backplate']['corner_radius'] = 4.5
-P['backplate']['perimeter_screws_xy'] = [[17.26, 16.77], [119.78, 16.59], [173.71, 18.52], [4.88, 105.45], [133.53, 111.77], [173.72, 116.5]]
-P['backplate']['perimeter_screw_head_r'] = 2.15
-P['backplate']['core_spring_screws_xy'] = [[71.8, 83.8], [119.6, 83.9], [71.6, 36.6], [119.8, 36.8]]
-P['backplate']['vent_slots'] = [{'center': [162.54, 43.28], 'length': 19.25, 'width': 1.65, 'angle_deg': 134.74},
- {'center': [162.55, 48.21], 'length': 19.3, 'width': 1.65, 'angle_deg': 134.74},
- {'center': [162.57, 53.13], 'length': 19.25, 'width': 1.65, 'angle_deg': 134.74},
- {'center': [162.63, 58.07], 'length': 19.3, 'width': 1.65, 'angle_deg': 134.74},
- {'center': [162.63, 63.01], 'length': 19.3, 'width': 1.65, 'angle_deg': 134.74},
- {'center': [162.65, 67.92], 'length': 19.35, 'width': 1.65, 'angle_deg': 134.74},
- {'center': [162.6, 72.86], 'length': 19.3, 'width': 1.65, 'angle_deg': 134.74},
- {'center': [162.57, 77.85], 'length': 19.35, 'width': 1.65, 'angle_deg': 134.74},
- {'center': [163.79, 81.55], 'length': 15.95, 'width': 1.65, 'angle_deg': 134.74},
- {'center': [165.04, 85.23], 'length': 12.4, 'width': 1.65, 'angle_deg': 134.74},
- {'center': [166.26, 88.94], 'length': 8.95, 'width': 1.65, 'angle_deg': 134.74},
- {'center': [167.53, 92.63], 'length': 5.5, 'width': 1.65, 'angle_deg': 134.74},
- {'center': [168.2, 96.92], 'length': 2.15, 'width': 1.65, 'angle_deg': 134.74}]
-P['backplate']['slot_angle_deg'] = 134.74
-P['backplate']['groove_angle_deg'] = 134.95
-P['backplate']['groove_pitch_normal'] = 3.48
-P['backplate']['groove_width'] = 1.0
-P['backplate']['inner_groove_filleted_xy'] = [[10.51, 30.25],
- [10.576, 29.074],
- [10.773, 27.914],
- [11.099, 26.782],
- [11.55, 25.694],
- [12.119, 24.664],
- [12.801, 23.703],
- [13.585, 22.825],
- [14.463, 22.041],
- [15.424, 21.359],
- [16.454, 20.79],
- [17.542, 20.339],
- [18.674, 20.013],
- [19.834, 19.816],
- [21.01, 19.75],
- [154.234, 19.75],
- [154.653, 19.785],
- [155.06, 19.89],
- [155.444, 20.062],
- [155.793, 20.295],
- [156.099, 20.584],
- [156.351, 20.92],
- [156.544, 21.293],
- [156.672, 21.694],
- [156.731, 22.11],
- [156.719, 22.53],
- [156.637, 22.942],
- [156.487, 23.335],
- [156.273, 23.697],
- [156.002, 24.018],
- [70.106, 109.914],
- [70.024, 109.991],
- [69.939, 110.064],
- [69.849, 110.131],
- [69.756, 110.193],
- [69.659, 110.25],
- [69.559, 110.302],
- [69.457, 110.348],
- [69.352, 110.388],
- [69.245, 110.422],
- [69.137, 110.45],
- [69.027, 110.472],
- [68.916, 110.487],
- [68.804, 110.497],
- [68.692, 110.5],
- [21.06, 110.5],
- [19.879, 110.434],
- [18.712, 110.235],
- [17.576, 109.908],
- [16.483, 109.455],
- [15.447, 108.883],
- [14.482, 108.198],
- [13.6, 107.41],
- [12.812, 106.528],
- [12.127, 105.563],
- [11.555, 104.527],
- [11.102, 103.434],
- [10.775, 102.298],
- [10.576, 101.131],
- [10.51, 99.95]]
-P['backplate']['outer_groove_rect_xyxy_r'] = [5.3, 177.77, 14.52, 120.45, 9.5]
-P['backplate']['emboss_clip_poly_xy'] = [[165.4, 24.4],
- [168.6, 31.4],
- [168.0, 101.2],
- [164.2, 105.0],
- [125.8, 109.0],
- [71.0, 109.0],
- [156.8, 22.6],
- [162.8, 22.2]]
-P['backplate']['geforce_box'] = {'center': [40.66, 36.3], 'size_xy': [48.3, 8.24], 'text': 'GEFORCE'}
-P['backplate']['rtx_box'] = {'center': [26.9, 47.33], 'size_xy': [19.75, 7.81], 'text': 'RTX'}
-P['backplate']['tm_pos'] = [40.29, 42.87]
-P['backplate']['mini_deboss_box'] = {'center': [28.5, 101.8], 'size_xy': [24.6, 6.0], 'text': 'MINI'}
-P['backplate']['sticker_box'] = {'x_min': 16.65, 'x_max': 60.98, 'y_min': 54.48, 'y_max': 66.7}
-P['backplate']['power_cutout_poly_xy'] = [[145.41, 123.6],
- [145.39, 115.8],
- [152.82, 115.59],
- [152.8, 109.62],
- [160.05, 109.4],
- [160.06, 115.38],
- [166.9, 115.39],
- [166.91, 123.6]]
-P['backplate']['inner_pads'] = [{'center': [86.5, 88.2], 'size_xy': [13.8, 15.2], 'role': 'Back memory M503 pad'},
- {'center': [104.2, 88.2], 'size_xy': [13.8, 15.2], 'role': 'Back memory M504 pad'},
- {'center': [122.5, 66.8], 'size_xy': [15.0, 13.3], 'role': 'Back memory M501 pad'},
- {'center': [122.5, 49.8], 'size_xy': [15.0, 13.3], 'role': 'Back memory M502 pad'}]
-P['io_bracket']['plate_x_front'] = -3.0
-P['io_bracket']['plate_thickness'] = 1.0
-P['io_bracket']['plate_z_min'] = 4.7
-P['io_bracket']['plate_z_max'] = 31.1
-P['io_bracket']['flange_outer_x'] = -13.5
-P['io_bracket']['hook_bottom_y'] = -15.2
-P['io_bracket']['outer_polygon_yz'] = [[104.71, 30.57],
- [99.21, 30.6],
- [93.73, 30.63],
- [88.26, 30.65],
- [82.81, 30.68],
- [77.37, 30.71],
- [71.96, 30.74],
- [66.56, 30.76],
- [61.17, 30.79],
- [55.8, 30.82],
- [50.45, 30.84],
- [45.12, 30.87],
- [39.8, 30.9],
- [34.49, 30.92],
- [29.21, 30.95],
- [23.93, 30.98],
- [18.68, 31.0],
- [13.44, 31.03],
- [8.21, 31.06],
- [3.0, 31.08],
- [-4.76, 30.69],
- [-5.5, 30.25],
- [-7.71, 29.16],
- [-14.57, 28.86],
- [-15.2, 28.23],
- [-15.2, 22.27],
- [-14.82, 21.48],
- [-9.18, 21.62],
- [-5.01, 18.71],
- [-9.19, 14.89],
- [-14.82, 14.68],
- [-15.2, 13.98],
- [-15.2, 7.84],
- [-14.82, 7.21],
- [-8.94, 7.43],
- [-5.26, 4.73],
- [3.0, 4.69],
- [3.0, 4.66],
- [8.21, 4.67],
- [13.43, 4.68],
- [18.68, 4.69],
- [23.93, 4.7],
- [29.2, 4.71],
- [34.49, 4.72],
- [39.8, 4.73],
- [45.12, 4.74],
- [50.45, 4.75],
- [55.8, 4.76],
- [61.17, 4.77],
- [66.56, 4.78],
- [71.96, 4.79],
- [77.37, 4.8],
- [82.81, 4.81],
- [88.26, 4.82],
- [93.73, 4.83],
- [99.21, 4.84],
- [104.71, 4.85]]
-P['io_bracket']['port_cutouts_yz'] = [{'kind': 'DP',
-  'y_min': 81.44,
-  'y_max': 97.27,
-  'z_min': 7.11,
-  'z_max': 11.34,
-  'y_center': 89.36,
-  'z_center': 9.23},
- {'kind': 'DP',
-  'y_min': 59.75,
-  'y_max': 76.41,
-  'z_min': 7.11,
-  'z_max': 11.36,
-  'y_center': 68.08,
-  'z_center': 9.23},
- {'kind': 'DP',
-  'y_min': 38.44,
-  'y_max': 55.54,
-  'z_min': 7.12,
-  'z_max': 11.36,
-  'y_center': 46.99,
-  'z_center': 9.24},
- {'kind': 'HDMI',
-  'y_min': 18.14,
-  'y_max': 33.41,
-  'z_min': 6.81,
-  'z_max': 11.39,
-  'y_center': 25.77,
-  'z_center': 9.1}]
-P['io_bracket']['vent_windows_yz'] = [{'y_min': 73.71, 'y_max': 93.49, 'z_min': 12.28, 'z_max': 27.88, 'r': 1.8},
- {'y_min': 67.04, 'y_max': 70.63, 'z_min': 18.15, 'z_max': 27.88, 'r': 1.5},
- {'y_min': 52.11, 'y_max': 65.24, 'z_min': 12.33, 'z_max': 28.0, 'r': 1.8},
- {'y_min': 45.77, 'y_max': 50.21, 'z_min': 18.01, 'z_max': 27.97, 'r': 1.5},
- {'y_min': 30.27, 'y_max': 43.75, 'z_min': 12.37, 'z_max': 28.13, 'r': 1.8},
- {'y_min': 24.13, 'y_max': 27.89, 'z_min': 17.34, 'z_max': 28.14, 'r': 1.5},
- {'y_min': 15.65, 'y_max': 22.13, 'z_min': 12.33, 'z_max': 28.07, 'r': 1.2}]
-P['io_bracket']['screws_yz'] = [[98.09, 22.68], [97.93, 14.42], [89.96, 14.7], [69.27, 14.65], [48.15, 14.7], [25.64, 14.62]]
-_oc = []
-for _p in P['pcb']['outline_clean_xy']:
-    if abs(_p[0] - 139.5) < 0.05 and abs(_p[1] - 11.65) < 0.05:
-        continue
-    if abs(_p[0] - 128.78) < 0.05 and abs(_p[1] - 11.65) < 0.05:
-        _p = [128.78, 14.3]
-    if not _oc or (abs(_p[0] - _oc[-1][0]) > 1e-4 or abs(_p[1] - _oc[-1][1]) > 1e-4):
-        _oc.append([float(_p[0]), float(_p[1])])
-P['pcb']['outline_clean_xy'] = _oc
-P['pcb']['rohs_sticker'] = {'center': [134.5, 15.3], 'size_xy': [8.6, 4.4]}
-# === VERIFIED_V4_OVERRIDES_END ===
+P['fan'].update({
+    'frame_ring_z_bottom': 36.52,
+    'frame_ring_z_top': 39.2,
+    'housing_wall_top_z': 36.72,
+    'strut_z_bottom': 26.7,
+    'strut_z_top': 28.2,
+    'noctua_scale_k': 1.05,
+    'noctua_bottom_z': 28.4,
+    'noctua_ring_overlap_mm': 2.5,
+    'noctua_ring_r_out': 46.95,
+    'noctua_ring_z_bot': 28.6,
+    'noctua_sticker_r': 14.5,
+    'noctua_logo_size': 18.5,
+    'noctua_color': (0.949, 0.949, 0.941),
+})
+
+P['pcb']['outline_clean_xy'] = [
+    (0.0, 4.2), (13.6, 4.2), (13.6, 11.65), (31.6, 11.65),
+    (31.6, 4.8), (40.7, 4.8), (40.7, 12.0), (44.48, 12.0),
+    (44.48, 0.0), (128.78, 0.0),
+    (128.78, 9.60), (131.50, 9.60), (131.50, 3.70), (143.60, 3.70),
+    (143.60, 8.80), (139.40, 8.80), (139.40, 14.3), (166.7, 14.3),
+    (166.7, 32.5), (149.8, 46.5), (149.8, 80.0), (165.83, 103.5),
+    (165.83, 119.1), (0.0, 119.1),
+]
+P['pcb']['rohs_sticker'] = {"center": [136.6, 6.0], "size_xy": [8.8, 3.8]}
+P['pcb']['pcie_edge_bevel'] = {
+    'tail_u_notch': [[128.78, 131.50, 9.60, 1.35]],
+    'lead_u_notch': [[40.70, 44.48, 12.00, 1.89]],
+    'chamfer_region_h_mm': 1.30,
+    'tip_half_thickness_mm': 0.40,
+    'bevel_x_span': [44.48, 128.78],
+    'bottom_corner_fillet_r_mm': 0.65,
+}
+P['pcb']['pcie_edge_bevel']['prsnt_pad_length_mm'] = 3.91

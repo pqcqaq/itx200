@@ -153,6 +153,118 @@ def _notch_cut_tools(p, z0, h):
     return C.compound([tools[0], tools[1], tri1, tri2])
 
 
+def _u_notch_round_tool(x_left, x_right, y_straight_top, r, z0, h):
+    xc = 0.5 * (x_left + x_right)
+    box = C.box_min(x_left, -2.0, z0 - 1.0, x_right - x_left, y_straight_top + 2.0, h + 2.0)
+    cyl = C.cyl_z(xc, y_straight_top, z0 - 1.0, r, h + 2.0)
+    return box.fuse(cyl)
+
+
+def _yz_extrude_x(pts_yz, x0, x1):
+    w = Part.makePolygon([V(x0, y, z) for y, z in pts_yz] + [V(x0, pts_yz[0][0], pts_yz[0][1])])
+    return Part.Face(w).extrude(V(float(x1 - x0), 0, 0))
+
+
+def _bevel_gold_strip(x0, x1, y_lo, y_hi, y_full, z_edge_pt, z_full_pt, th, outward_sign):
+    # Parallelogram lying exactly on bevel line between (y_lo..y_hi), offset outward along bevel normal by th
+    def z_on_line(y):
+        t = y / y_full
+        return z_edge_pt + (z_full_pt - z_edge_pt) * t
+    dy, dz = y_full, (z_full_pt - z_edge_pt) * outward_sign
+    length = math.hypot(dy, dz)
+    ny, nz = -dz / length, (dy / length) * outward_sign
+    p0 = (y_lo, z_on_line(y_lo))
+    p1 = (y_hi, z_on_line(y_hi))
+    pts = [p0, p1, (p1[0] + th * ny, p1[1] + th * nz), (p0[0] + th * ny, p0[1] + th * nz)]
+    return _yz_extrude_x(pts, x0, x1)
+
+
+def build_gold_pads(p, z_front, z_back):
+    pads_data = json.load(open(p["pcb"]["gold_finger_pads_json"], encoding="utf-8"))
+    eb = p["pcb"]["pcie_edge_bevel"]
+    prsnt_len = eb.get("prsnt_pad_length_mm", 3.91)
+    gold_front, gold_back = [], []
+    pin1_x = p["pcb"]["pin1_x"]
+    gt = p["pcb"]["gold_thickness"]
+    for pd in pads_data:
+        px = pin1_x + pd["x_from_pin1"]
+        w = pd["w"]
+        if pd["h"] < 4.2:
+            # CEM 4.0 PRSNT short finger length 3.91 mm (top aligned at Y=5.6, leaving 0.39 mm extra gap above Y=1.30)
+            h = prsnt_len
+            y_bot = p["pcb"]["pcie_edge_bevel"]["chamfer_region_h_mm"] + 0.39
+            py = y_bot + h * 0.5
+        else:
+            py = pd["y_center"]
+            h = pd["h"]
+        if pd["side"] == "B":
+            gold_front.append(C.box_min(px - w * 0.5, py - h * 0.5, z_front - 0.005, w, h, gt + 0.005))
+        else:
+            gold_back.append(C.box_min(px - w * 0.5, py - h * 0.5, z_back - gt, w, h, gt + 0.005))
+    return gold_front, gold_back
+
+
+def apply_pcie_edge_details(pcb_shape, p, z_back, z_front):
+    eb = p["pcb"]["pcie_edge_bevel"]
+    t_pcb = z_front - z_back
+    void_tools = []
+
+    # Tail latch U-notch right after pin 82 and left leading-edge U-slot before pin 1
+    for (xl, xr, ys, rr) in eb["tail_u_notch"] + eb["lead_u_notch"]:
+        tl = _u_notch_round_tool(xl, xr, ys, rr, z_back, t_pcb)
+        pcb_shape = pcb_shape.cut(tl)
+        void_tools.append(tl)
+
+    # CEM leading-edge chamfer region Y in [0, y_chamfer]: double-sided bevel to thickness 2*tip_half at card bottom edge
+    yc = eb["chamfer_region_h_mm"]
+    tip_half = eb["tip_half_thickness_mm"]
+    z_mid = 0.5 * (z_front + z_back)
+    z_edge_f = z_mid + tip_half
+    z_edge_b = z_mid - tip_half
+    bx0, bx1 = eb["bevel_x_span"]
+    # Front bevel cuts material above line (y=-0.6 -> z_ext, y=yc -> z_front)
+    slope = (z_front - z_edge_f) / yc
+    y_ext = -0.8
+    z_ext_f = z_edge_f + slope * y_ext
+    z_ext_b = z_edge_b - slope * y_ext
+    cut_f = _yz_extrude_x([(y_ext, z_ext_f), (yc, z_front), (yc, z_front + 2.0), (y_ext, z_front + 2.0)], bx0 - 1.0, bx1 + 1.0)
+    cut_b = _yz_extrude_x([(y_ext, z_ext_b), (yc, z_back), (yc, z_back - 2.0), (y_ext, z_back - 2.0)], bx0 - 1.0, bx1 + 1.0)
+    pcb_shape = pcb_shape.cut(cut_f).cut(cut_b).removeSplitter()
+
+    # Small rounded bottom corners on PCIe tongue (real card has R~0.65 rounded bottom corners, not big cut-off triangles)
+    r_c = eb.get("bottom_corner_fillet_r_mm", 0.0)
+    if r_c > 0.05:
+        tab_l = eb["bevel_x_span"][0]
+        tab_r = eb["bevel_x_span"][1]
+        cb_l = C.box_min(tab_l - 0.2, -0.2, z_back - 1.0, r_c + 0.2, r_c + 0.2, t_pcb + 2.0)
+        cc_l = Part.makeCylinder(r_c, t_pcb + 3.0, V(tab_l + r_c, r_c, z_back - 1.5))
+        cb_r = C.box_min(tab_r - r_c, -0.2, z_back - 1.0, r_c + 0.2, r_c + 0.2, t_pcb + 2.0)
+        cc_r = Part.makeCylinder(r_c, t_pcb + 3.0, V(tab_r - r_c, r_c, z_back - 1.5))
+        pcb_shape = pcb_shape.cut(cb_l.cut(cc_l)).cut(cb_r.cut(cc_r)).removeSplitter()
+
+    # CEM chamfer region (Y 0..1.3) is metal-free: bevelled edge stays bare black PCB, no gold strips added.
+    bev_f, bev_b = [], []
+    return pcb_shape, bev_f, bev_b, void_tools
+
+
+def _rohs_shapes(p, z_front):
+    rd = p["pcb"].get("rohs_sticker", {"center": [136.6, 6.0], "size_xy": [8.8, 3.8]})
+    rohs_cx, rohs_cy = rd["center"]
+    rohs_wx, rohs_hy = rd["size_xy"]
+    rohs_sticker = C.rbox(rohs_cx, rohs_cy, z_front + 0.03, rohs_wx, rohs_hy, 0.06, 0.2, axis="Z")
+    rohs_txt = C.compound([
+        T.fit_text_at("RoHS", 1.3, 0.02, (rohs_cx, rohs_cy + 0.7, z_front + 0.06), ux=(1, 0, 0), uy=(0, 1, 0), font=T.FONT_TEXT, embed=0.008, target_w=4.6, stretch=True),
+        T.fit_text_at("COMPLIANT", 0.75, 0.02, (rohs_cx, rohs_cy - 0.85, z_front + 0.06), ux=(1, 0, 0), uy=(0, 1, 0), font=T.FONT_TEXT, embed=0.008, target_w=6.2, stretch=True),
+    ])
+    # Thin white rectangular border frame printed on sticker face
+    bw = 0.22
+    outer = C.box_c(rohs_cx, rohs_cy, z_front + 0.06, rohs_wx - 0.3, rohs_hy - 0.3, 0.02)
+    inner = C.box_c(rohs_cx, rohs_cy, z_front + 0.06, rohs_wx - 0.3 - 2 * bw, rohs_hy - 0.3 - 2 * bw, 0.04)
+    frame = outer.cut(inner)
+    rohs_txt = C.compound([rohs_txt, frame])
+    return rohs_sticker, rohs_txt
+
+
 def build_pcb(doc, root_group, p=None):
     if p is None:
         from params import P as p
@@ -185,8 +297,9 @@ def build_pcb(doc, root_group, p=None):
 
     # ---- 1. PCB bare board ----
     pcb_shape = C.poly_prism(p["pcb"]["outline_clean_xy"], z_back, t_pcb)
-    # Cut key notch
+    # Cut key notch and apply PCIe CEM leading-edge bevel + tail latch U-notch/hook ear + lead U-notch
     pcb_shape = pcb_shape.cut(_notch_cut_tools(p, z_back, t_pcb))
+    pcb_shape, bev_gold_f, bev_gold_b, pcie_void_tools = apply_pcie_edge_details(pcb_shape, p, z_back, z_front)
 
     # Drill holes
     drill_tools = []
@@ -217,19 +330,9 @@ def build_pcb(doc, root_group, p=None):
     for hx, hy, hd in p["pcb"].get("extra_drill_holes", []):
         dark_hole_rings.append(C.annulus_z(hx, hy, z_back - 0.025, hd * 0.5 + 0.7, hd * 0.5, 0.03))
 
-    # Gold fingers (164 pads from KiCad / CEM exact positions)
-    pads_data = json.load(open(p["pcb"]["gold_finger_pads_json"], encoding="utf-8"))
-    gold_front, gold_back = [], []
+    # Gold fingers (164 pads from KiCad positions with CEM 4.0 PRSNT length 3.91mm)
+    gold_front, gold_back = build_gold_pads(p, z_front, z_back)
     pin1_x = p["pcb"]["pin1_x"]
-    gt = p["pcb"]["gold_thickness"]
-    for pd in pads_data:
-        px = pin1_x + pd["x_from_pin1"]
-        py = pd["y_center"]
-        w, h = pd["w"], pd["h"]
-        if pd["side"] == "B":
-            gold_front.append(C.box_min(px - w * 0.5, py - h * 0.5, z_front - 0.005, w, h, gt + 0.005))
-        else:
-            gold_back.append(C.box_min(px - w * 0.5, py - h * 0.5, z_back - gt, w, h, gt + 0.005))
 
     # Gold tab bottom bevel visual strip (thin lighter substrate edge)
     C.add_feature(doc, g_board, "PCB_BareBoard", "显卡 PCB 异形板体 · GB206MW8（含右侧贯穿风道凹口与安装孔）", pcb_shape, p_color(p, "pcb"), spec="PCB 1.6 mm thick, custom irregular outline with right-side through-flow concave cutout", lines=False)
@@ -254,8 +357,8 @@ def build_pcb(doc, root_group, p=None):
     C.add_feature(doc, g_board, "PCB_LeftEarSilverScrew", "左下外露 PCB 耳银色十字螺丝头", bl_screw, (0.82, 0.84, 0.87), lines=False)
     C.add_feature(doc, g_board, "PCB_LeftEarScrewCross", "左下螺丝十字槽", bl_cross, (0.18, 0.19, 0.21), lines=False)
     C.add_feature(doc, g_board, "PCB_SpringHoleDarkPads", "核心弹簧孔深色阻焊盘与背面固定孔黑环", C.compound(dark_hole_rings), (0.09, 0.10, 0.11), lines=False)
-    C.add_feature(doc, g_board, "PCB_GoldFingers_Front", "PCIe x16 金手指正面 B 面 · 82 触点（1.0mm 间距）", C.compound(gold_front), p_color(p, "gold_pad"), spec="PCIe CEM x16 edge fingers, side B (component side), pin pitch 1.000 mm, key notch after pin 11", lines=False)
-    C.add_feature(doc, g_board, "PCB_GoldFingers_Back", "PCIe x16 金手指背面 A 面 · 82 触点（含 PRSNT 短触点）", C.compound(gold_back), p_color(p, "gold_pad"), spec="PCIe CEM x16 edge fingers, side A (solder side), A1 PRSNT short pad", lines=False)
+    C.add_feature(doc, g_board, "PCB_GoldFingers_Front", "PCIe x16 金手指正面 B 面 · 82 触点（黑色斜切倒角边）", C.compound(gold_front + bev_gold_f), p_color(p, "gold_pad"), spec="PCIe CEM x16 edge fingers side B, 1.0mm pitch, pads Y 1.3..5.6 above bare black PCB bevel zone Y 0..1.3 (metal-free chamfer region)", lines=False)
+    C.add_feature(doc, g_board, "PCB_GoldFingers_Back", "PCIe x16 金手指背面 A 面 · 82 触点（含 PRSNT 与黑色斜切边）", C.compound(gold_back + bev_gold_b), p_color(p, "gold_pad"), spec="PCIe CEM x16 edge fingers side A, PRSNT short pads, pads Y 1.3..5.6 above bare black PCB bevel zone Y 0..1.3 (metal-free chamfer region)", lines=False)
 
     # Keepout for gold finger area and tab margins
     keep_front.append((pin1_x + 41.5, 5.8, 84.3 + 2, 11.6))
@@ -828,13 +931,7 @@ def build_pcb(doc, root_group, p=None):
             if ((ix * 7 + iy * 11 + ix * iy) % 5) < 2 or (ix in (0, 1, 6, 7) and iy in (0, 1, 7, 8)):
                 qr_marks.append(C.box_c(34.5 + ix * 0.58, 5.6 + iy * 0.54, z_front + 0.065, 0.48, 0.46, 0.015))
     # RoHS black-background sticker with white text (audit B-F10), partially overhanging Y=14.3 edge like real card
-    rohs_cx, rohs_cy = p["pcb"].get("rohs_sticker", {"center": [134.5, 15.3], "size_xy": [8.6, 4.4]})["center"]
-    rohs_wx, rohs_hy = p["pcb"].get("rohs_sticker", {"center": [134.5, 15.3], "size_xy": [8.6, 4.4]})["size_xy"]
-    rohs_sticker = C.rbox(rohs_cx, rohs_cy, z_front + 0.03, rohs_wx, rohs_hy, 0.06, 0.2, axis="Z")
-    rohs_txt = C.compound([
-        T.fit_text_at("RoHS", 1.5, 0.02, (rohs_cx, rohs_cy + 0.9, z_front + 0.06), ux=(1, 0, 0), uy=(0, 1, 0), font=T.FONT_TEXT, embed=0.008, target_w=5.6, stretch=True),
-        T.fit_text_at("COMPLIANT", 0.85, 0.02, (rohs_cx, rohs_cy - 1.0, z_front + 0.06), ux=(1, 0, 0), uy=(0, 1, 0), font=T.FONT_TEXT, embed=0.008, target_w=7.0, stretch=True),
-    ])
+    rohs_sticker, rohs_txt = _rohs_shapes(p, z_front)
 
     C.add_feature(doc, g_silk, "PCB_Silk_Front", "PCB 正面丝印（GB206MW8、M1~M4、C 列位号、U5/U4、G1、J4、FAN/LED1 等）", C.compound(silks_front), p_color(p, "silk_white"), lines=False)
     C.add_feature(doc, g_silk, "PCB_QRSticker_Front", "正面左下二维码白贴纸", qr_sticker, p_color(p, "sticker_white"), lines=False)

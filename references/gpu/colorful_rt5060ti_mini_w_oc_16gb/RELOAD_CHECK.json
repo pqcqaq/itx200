@@ -1,16 +1,12 @@
 {
   "reloaded_ok": true,
-  "part_feature_count": 121,
-  "total_solids": 5454,
+  "part_feature_count": 119,
+  "total_solids": 5449,
   "invalid_count": 0,
   "invalid_names": [],
-  "hidden_part_features": 0,
   "optimal_bbox_mm": [
-    -13.5,
-    -15.2,
-    0.0,
-    180.0,
-    123.0,
+    193.5,
+    138.2,
     39.8
   ],
   "dims_mm": [
@@ -18,5 +14,71 @@
     138.2,
     39.8
   ],
-  "has_root_group": true
+  "has_root_group": true,
+  "io_bracket_dual_slot_check": {
+    "plate_z_min_mm": 3.5,
+    "plate_z_max_mm": 39.8,
+    "plate_z_width_mm": 36.3,
+    "plate_solids": 1,
+    "plate_valid": true,
+    "flange_type": "single bent 1.1mm XZ sheet at Y=104.3..105.4 with 2 outer notches and 4.6x6.6 oval slot, small offset L spring finger (no ear_web block, no extra tab_top bar)",
+    "io_vs_non_io_overlaps_gt0_5mm3": [],
+    "passed": true
+  },
+  "noctua_fan_check": {
+    "rotor_feature": "Fan_Blades_Noctua",
+    "design": "Thin white tip ring fused with small hub and 7 NF-A8 chord-preserving radial-fit blades (1 Solid), narrow white stator ring R 48.4..54.75 with thin dark seam ring, original white_fan color",
+    "hub_r_mm": 14.8,
+    "thin_ring_out_r_mm": 46.95,
+    "thin_ring_band_r_mm": [
+      45.5,
+      46.95
+    ],
+    "stator_ring_r_mm": [
+      48.4,
+      54.75
+    ],
+    "fan_internal_pair_overlaps": [],
+    "fan_vs_all_other_parts_overlaps": [],
+    "passed": true
+  },
+  "pcie_gold_finger_check": {
+    "passed": true,
+    "bevel_chamfer_zone_mm": [
+      0.0,
+      1.3
+    ],
+    "bevel_gold_strips": "none_black_pcb_bevel",
+    "bevel_tip_thickness_mm": 0.825,
+    "bevel_mid_thickness_mm": 1.212,
+    "body_thickness_mm": 1.6,
+    "bottom_corner_fillet_r_mm": 0.65,
+    "pad_bottom_y_mm": 1.3,
+    "prsnt_pad_length_mm": 3.91,
+    "prsnt_extra_gap_mm": 0.39,
+    "prsnt_pad_bottom_y_mm": 1.69,
+    "gold_pad_ymin_values_front": [
+      1.3,
+      1.69
+    ],
+    "gold_pad_ymin_values_back": [
+      1.3,
+      1.69
+    ],
+    "chamfer_region_gold_volume_overlap_mm3": 0.0,
+    "tail_u_notch_x_mm": [
+      128.78,
+      131.5
+    ],
+    "hook_ear_x_mm": [
+      131.5,
+      143.6
+    ],
+    "lead_u_notch_x_mm": [
+      40.7,
+      44.48
+    ],
+    "pcb_solids": 1,
+    "pcb_valid": true
+  }
 }

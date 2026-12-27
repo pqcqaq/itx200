@@ -12,6 +12,7 @@ from FreeCAD import Vector as V
 
 import common as C
 import text_util as T
+import noctua_fan_adapter as NFA
 
 
 def _pc(p, k):
@@ -79,6 +80,91 @@ def _yz_prism(pts_yz, x0, length_x):
     wire = Part.makePolygon([V(a, b, 0.0) for a, b in clean] + [V(clean[0][0], clean[0][1], 0.0)])
     s = Part.Face(wire).extrude(V(0, 0, length_x))
     return C.place_local(s, (x0, 0, 0), (0, 1, 0), (0, 0, 1))
+
+
+def _xz_prism(pts_xz, y0, dy):
+    clean = []
+    for x, z in pts_xz:
+        p = (float(x), float(z))
+        if not clean or abs(p[0] - clean[-1][0]) > 1e-5 or abs(p[1] - clean[-1][1]) > 1e-5:
+            clean.append(p)
+    if len(clean) > 1 and abs(clean[0][0] - clean[-1][0]) < 1e-5 and abs(clean[0][1] - clean[-1][1]) < 1e-5:
+        clean = clean[:-1]
+    wire = Part.makePolygon([V(a, y0, b) for a, b in clean] + [V(clean[0][0], y0, clean[0][1])])
+    return Part.Face(wire).extrude(V(0.0, float(dy), 0.0))
+
+
+def build_io_bracket_features(doc, g_io, io):
+    ix0 = io["plate_x_front"]
+    ix1 = ix0 + io["plate_thickness"]
+    ix_len = ix1 - ix0 + 2.0
+    bracket = _yz_prism(io["outer_polygon_yz"], ix0, ix1 - ix0)
+
+    port_cuts = []
+    for pc in io["port_cutouts_yz"]:
+        yw = pc["y_max"] - pc["y_min"]
+        zh = pc["z_max"] - pc["z_min"]
+        port_cuts.append(C.rbox(0.5 * (ix0 + ix1), pc["y_center"], pc["z_center"], ix1 - ix0 + 1.0, yw, zh, 0.7, axis="X"))
+
+    vent_cuts = []
+    for vw in io["vent_windows_yz"]:
+        yw = vw["y_max"] - vw["y_min"]
+        zh = vw["z_max"] - vw["z_min"]
+        rr = min(vw["r"], yw * 0.45, zh * 0.45)
+        vent_cuts.append(C.rbox(0.5 * (ix0 + ix1), 0.5 * (vw["y_min"] + vw["y_max"]), 0.5 * (vw["z_min"] + vw["z_max"]), ix1 - ix0 + 1.0, yw, zh, rr, axis="X"))
+
+    boss_keep = []
+    io_hole_tools = []
+    for sy, sz in io["screws_yz"]:
+        boss_keep.append(C.cyl_dir((ix0 - 1.0, sy, sz), (1, 0, 0), 2.95, ix_len + 2.0))
+        io_hole_tools.append(C.cyl_dir((ix0 - 0.3, sy, sz), (1, 0, 0), 2.45, 1.05))
+        io_hole_tools.append(C.cyl_dir((ix0 - 0.3, sy, sz), (1, 0, 0), 1.05, (ix1 - ix0) + 0.8))
+
+    vents_comp = C.compound(vent_cuts).cut(C.compound(boss_keep)) if vent_cuts else C.box_c(-100, 0, 0, 0.1, 0.1, 0.1)
+    bracket = bracket.cut(C.compound(port_cuts + [vents_comp] + io_hole_tools)).removeSplitter()
+
+    # 1:1 bent sheet-metal flange in XZ plane (thickness along Y ~1.1 mm) with 2 outer notches, 1 oval slot and small finger tongue
+    fy0 = io.get("flange_y_min", 104.3)
+    fyt = io.get("flange_y_thickness", 1.1)
+    fyc = fy0 + 0.5 * fyt
+    flange_sheet = _xz_prism(io["flange_polygon_xz"], fy0, fyt)
+
+    sx, sz = io["flange_slot_xz_center"]
+    sw, sh = io["flange_slot_size_xz"]
+    sr = sw * 0.5
+    dz_off = max(0.0, (sh - sw) * 0.5)
+    slot_parts = [
+        C.cyl_dir((sx, fy0 - 1.0, sz - dz_off), (0, 1, 0), sr, fyt + 2.0),
+        C.cyl_dir((sx, fy0 - 1.0, sz + dz_off), (0, 1, 0), sr, fyt + 2.0),
+        C.box_c(sx, fyc, sz, sw, fyt + 2.0, max(0.1, sh - sw)),
+    ]
+    oval_slot = slot_parts[0].fuse(slot_parts[1:]).removeSplitter()
+    flange_sheet = flange_sheet.cut(oval_slot).removeSplitter()
+
+    # Small offset L-bent EMI spring finger: thin tab standing off flange in +Y with clear air gap behind it
+    fbx, fby, fbz, fbdx, fbdy, fbdz = io["finger_tab_bridge_min_size"]
+    tpx, tpy, tpz, tpd_x, tpd_y, tpd_z = io["finger_tab_plate_min_size"]
+    bridge = C.box_min(fbx, fby, fbz, fbdx, fbdy, fbdz)
+    finger_plate = C.box_min(tpx, tpy, tpz, tpd_x, tpd_y, tpd_z)
+    finger_tab = bridge.fuse(finger_plate).removeSplitter()
+
+    bracket_all = bracket.fuse(flange_sheet).fuse(finger_tab).removeSplitter()
+    if bracket_all.Volume < 1000 or not bracket_all.isValid() or len(bracket_all.Solids) != 1:
+        raise RuntimeError("Dual-slot IO bracket fused shape invalid or not single solid: nsol=%d" % len(bracket_all.Solids))
+
+    out = []
+    out.append(C.add_feature(doc, g_io, "IO_BracketPlate", "双槽全高 I/O 金属挡板（3 DP + 1 HDMI 冲孔、7 散热窗、6 螺丝沉孔、双钩爪与 1:1 折弯法兰）", bracket_all, (0.80, 0.81, 0.83), spec="Dual-slot full-height nickel bracket: main plate Z 3.5..39.8 mm (36.3 mm wide); 3 DP + 1 HDMI aligned cutouts at Z 5.6..12.8; 7 vent windows; 90-deg bent 1.1 mm sheet flange in XZ plane at Y 104.3..105.4 to X=-13.5 with 2 rectangular outer notches and 4.6x6.6 oval slot hole, plus narrow spring finger tongue to Y=115.6; fork hooks Y=-15.2; exact 193.5 x 138.2 x 39.8 mm envelope", lines=False))
+    stamp_txt = T.fit_text_at("5-HP-2-18", 1.6, 0.02, (ix0, 0.9, 13.0), ux=(0, 0, 1), uy=(0, 1, 0), font=T.FONT_TEXT, embed=0.008, target_w=10.0, stretch=True)
+    out.append(C.add_feature(doc, g_io, "IO_StampCode_Print", "挡板左侧 5-HP-2-18 浅灰钢印字", stamp_txt, (0.42, 0.43, 0.45), lines=False))
+
+    io_screws = []
+    io_crosses = []
+    for sy, sz in io["screws_yz"]:
+        io_screws.append(C.screw_at((ix0 + 0.22, sy, sz), normal=(-1, 0, 0), head_r=1.95, head_h=0.52, washer_r=0.0, washer_h=0.0, shank_r=0.85, shank_l=0.8, cross=True))
+        io_crosses.append(_cross_mark_at((ix0 + 0.22, sy, sz), (-1, 0, 0), arm_len=2.2, w=0.34, protrude=0.04, embed=0.03))
+    out.append(C.add_feature(doc, g_io, "IO_BracketScrews", "双槽 I/O 挡板固定十字螺丝（6 颗，沉孔内）", C.compound(io_screws), (0.80, 0.82, 0.85), lines=False))
+    out.append(C.add_feature(doc, g_io, "IO_ScrewCrossMarks", "I/O 挡板螺丝十字暗纹", C.compound(io_crosses), (0.22, 0.23, 0.25), lines=False))
+    return out
 
 
 def _cross_mark_at(pos, normal_vec, arm_len=3.2, w=0.42, protrude=0.04, embed=0.03):
@@ -163,12 +249,12 @@ def build_exterior(doc, root_group, p=None):
     top = C.make_group(doc, "Exterior_Assembly", "03 金属外框、金属背板与 I/O 挡板 · 星钻白浮雕与 ARGB", parent=root_group, props={
         "CageSpec": "One-piece cast metal outer frame, white matte fine-sparkle powder coat; front stadium fin windows + circular fan bezel; side embossed Mini / iGame chrome text",
         "BackplateSpec": "Metal backplate (white for Mini W), GEFORCE RTX print, MINI deboss, diagonal groove texture, fan-through vent cutouts, 8-pin top cutout, serial sticker, 4 spring screws + 6 perimeter screws",
-        "IOSpec": "Standard full-height single bracket (120.65 mm CEM height) with 3x DP 2.1b + 1x HDMI 2.1b and ventilation cutouts; no OC button on this Mini W OC",
+        "IOSpec": "Dual-slot full-height I/O bracket (card thickness 39.8 mm) with 3x DP 2.1b + 1x HDMI 2.1b and wide ventilation cutouts; no OC button on this Mini W OC",
     })
     g_cage = C.make_group(doc, "Cage_Group", "一体成型白色金属外框与正面浮雕字", parent=top)
     g_topside = C.make_group(doc, "Cage_Group_TopSide", "顶部侧面格栅、MINI ARGB 灯板、GEFORCE RTX 浮雕与 8pin U 形槽", parent=top)
     g_bp = C.make_group(doc, "BP_Group", "白色金属背板（斜纹刻槽、镂空槽、丝印、螺丝、内侧导热垫）", parent=top)
-    g_io = C.make_group(doc, "IO_Group", "全高 I/O 金属挡板（3 DP + 1 HDMI 开孔、散热窗、螺丝与折耳）", parent=top)
+    g_io = C.make_group(doc, "IO_Group", "双槽全高 I/O 金属挡板（3 DP + 1 HDMI 开孔、散热窗、螺丝与折耳）", parent=top)
 
     # ================= 1. One-piece cast metal cage =================
     # Outer block from Z=2.1 (on backplate inner face) to front face Z=39.8
@@ -445,73 +531,9 @@ def build_exterior(doc, root_group, p=None):
     emblem = C.place_local(emblem, (tcx - 0.3, tcy, bz_out + 0.08), (1, 0, 0), (0, -1, 0))
     C.add_feature(doc, g_bp, "BP_TriangleBadge", "背板立体三角形边框与精确 iGame 徽标", C.compound([tri_ring, emblem]), (0.70, 0.73, 0.77), spec="Raised triangular bevel frame flush-topped with traced iGame emblem inside, positioned left of vent slot column per homography", lines=False)
 
-    # ================= 4. I/O bracket (homography-verified YZ outline, 7 vents, 6 screws, flanges) =================
-    ix0 = io["plate_x_front"]
-    ix1 = ix0 + io["plate_thickness"]
-    ix_len = ix1 - ix0 + 2.0
-    bracket = _yz_prism(io["outer_polygon_yz"], ix0, ix1 - ix0)
-
-    # Cutouts on bracket main plane
-    port_cuts = []
-    for pc in io["port_cutouts_yz"]:
-        yw = pc["y_max"] - pc["y_min"]
-        zh = pc["z_max"] - pc["z_min"]
-        port_cuts.append(C.rbox(0.5 * (ix0 + ix1), pc["y_center"], pc["z_center"], ix1 - ix0 + 1.0, yw, zh, 0.7, axis="X"))
-
-    vent_cuts = []
-    for vw in io["vent_windows_yz"]:
-        yw = vw["y_max"] - vw["y_min"]
-        zh = vw["z_max"] - vw["z_min"]
-        rr = min(vw["r"], yw * 0.45, zh * 0.45)
-        vent_cuts.append(C.rbox(0.5 * (ix0 + ix1), 0.5 * (vw["y_min"] + vw["y_max"]), 0.5 * (vw["z_min"] + vw["z_max"]), ix1 - ix0 + 1.0, yw, zh, rr, axis="X"))
-
-    # Keep solid screw boss seats around all 6 measured screws (vents get U-notches around bosses instead of cutting through screws)
-    boss_keep = []
-    io_hole_tools = []
-    for sy, sz in io["screws_yz"]:
-        boss_keep.append(C.cyl_dir((ix0 - 1.0, sy, sz), (1, 0, 0), 2.95, ix_len + 2.0))
-        # counterbore from outer face ix0 down to ix0 + 0.75, through hole r=1.05
-        io_hole_tools.append(C.cyl_dir((ix0 - 0.3, sy, sz), (1, 0, 0), 2.45, 1.05))
-        io_hole_tools.append(C.cyl_dir((ix0 - 0.3, sy, sz), (1, 0, 0), 1.05, (ix1 - ix0) + 0.8))
-
-    vents_comp = C.compound(vent_cuts).cut(C.compound(boss_keep)) if vent_cuts else C.box_c(-100, 0, 0, 0.1, 0.1, 0.1)
-    bracket = bracket.cut(C.compound(port_cuts + [vents_comp] + io_hole_tools)).removeSplitter()
-
-    # High-Y bent side flange extending outward in -X to flange_outer_x (-13.5) with oval slot and outer notches
-    fx_out = io["flange_outer_x"]
-    flange_web = C.rbox_min(fx_out, 104.5, 4.9, (ix1 - fx_out), 1.8, 25.6, 0.5, axis="X")
-    oval_slot = C.rbox(-8.8, 105.3, 18.5, 3.2, 4.2, 9.0, 1.5, axis="Y")
-    fn1 = C.box_min(fx_out - 0.5, 104.0, 4.4, 2.6, 3.0, 3.4)
-    fn2 = C.box_min(fx_out - 0.5, 104.0, 27.4, 2.6, 3.0, 3.4)
-    flange_web = flange_web.cut(C.compound([oval_slot, fn1, fn2])).removeSplitter()
-
-    # Vertical strap up to top mounting ear (fuses flange to horizontal thumbscrew tab)
-    ear_web = C.box_min(-4.5, 105.0, 8.0, 2.5, 14.0, 18.0)
-    # Horizontal L mounting tab in XZ plane at Y=118.0..119.5 reaching X = -13.5 with round thumbscrew hole and fork notches
-    tab_top = C.rbox(-8.0, 118.75, 17.0, 11.0, 1.5, 16.0, 0.6, axis="Y")
-    th_hole = C.cyl_dir((-8.2, 117.2, 17.0), (0, 1, 0), 2.4, 4.0)
-    tn1 = C.box_min(-14.0, 117.5, 8.4, 2.9, 2.8, 2.8)
-    tn2 = C.box_min(-14.0, 117.5, 23.0, 2.9, 2.8, 2.6)
-    tab_top = tab_top.cut(C.compound([th_hole, tn1, tn2])).removeSplitter()
-
-    bracket_all = bracket.fuse(flange_web).fuse(ear_web).fuse(tab_top).removeSplitter()
-    # Re-drill thumbscrew through-hole cleanly in case fusions touched it
-    bracket_all = bracket_all.cut(th_hole).removeSplitter()
-    if bracket_all.Volume < 1000 or not bracket_all.isValid():
-        raise RuntimeError("IO bracket fused shape invalid or too small")
-
-    C.add_feature(doc, g_io, "IO_BracketPlate", "全高 I/O 金属挡板（实测 YZ 外形含双钩爪/V 缺口、7 个散热窗、4 接口冲孔、6 螺丝沉孔与 -X 外伸折耳法兰）", bracket_all, (0.80, 0.81, 0.83), spec="Nickel full-height bracket traced from homography of io_bracket_ports.jpg; main flat plate Z 4.7..31.1, fork hooks reach Y=-15.2, top flange reaches X=-13.5 giving exact 193.5 x 138.2 mm overall envelope", lines=False)
-    stamp_txt = T.fit_text_at("5-HP-2-18", 1.6, 0.02, (ix0, 1.2, 10.5), ux=(0, 0, 1), uy=(0, 1, 0), font=T.FONT_TEXT, embed=0.008, target_w=10.0, stretch=True)
-    C.add_feature(doc, g_io, "IO_StampCode_Print", "挡板左侧 5-HP-2-18 浅灰钢印字", stamp_txt, (0.42, 0.43, 0.45), lines=False)
-
-    # Bracket Phillips screws on outer face X = ix0 (recessed in counterbores) + dark cross inlays
-    io_screws = []
-    io_crosses = []
-    for sy, sz in io["screws_yz"]:
-        io_screws.append(C.screw_at((ix0 + 0.22, sy, sz), normal=(-1, 0, 0), head_r=1.95, head_h=0.52, washer_r=0.0, washer_h=0.0, shank_r=0.85, shank_l=0.8, cross=True))
-        io_crosses.append(_cross_mark_at((ix0 + 0.22, sy, sz), (-1, 0, 0), arm_len=2.2, w=0.34, protrude=0.04, embed=0.03))
-    C.add_feature(doc, g_io, "IO_BracketScrews", "I/O 挡板固定十字螺丝（6 颗，沉孔内）", C.compound(io_screws), (0.80, 0.82, 0.85), lines=False)
-    C.add_feature(doc, g_io, "IO_ScrewCrossMarks", "I/O 挡板螺丝十字暗纹", C.compound(io_crosses), (0.22, 0.23, 0.25), lines=False)
+    # ================= 4. Dual-slot full-height I/O bracket =================
+    build_io_bracket_features(doc, g_io, io)
+    NFA.trim_fan_stator_to_pocket(doc)
 
     doc.recompute()
 

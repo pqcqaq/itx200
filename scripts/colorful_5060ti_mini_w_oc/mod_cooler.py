@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Cooler (coldplate, thermal pads, 4x6mm heatpipes, fin stacks) and 95mm 7-blade ring fan.
+"""Cooler (coldplate, thermal pads, 4x6mm heatpipes, fin stacks) and 95mm-class fan with Noctua NF-A9x14 impeller.
 
 All object names prefixed 'Cool_' or 'Fan_' to avoid cross-module collisions.
 Coordinates follow params.P frame:
@@ -13,10 +13,33 @@ from FreeCAD import Vector as V
 
 import common as C
 import text_util as T
+import noctua_fan_adapter as NFA
 
 
 def p_color(p, key):
     return C.COL.get(key, (0.5, 0.5, 0.5))
+
+
+def build_white_thin_ring_fan(doc, g_fan, p):
+    fa = p["fan"]
+    fc_x, fc_y = fa["center_xy"]
+    for o in list(doc.Objects):
+        if o.Name.startswith("Fan_") and o.TypeId == "Part::Feature":
+            doc.removeObject(o.Name)
+
+    rotor, stator, hub_top_exact, info = NFA.build_thin_ring_rotor_and_stator(fc_x, fc_y)
+    wcol = (0.949, 0.949, 0.941)
+    g_fan.Label = "95mm 白色环扇（猫头鹰 7 叶薄连框转子 / 窄定子外环 / iGame 铭牌）"
+    imp = C.add_feature(doc, g_fan, "Fan_Blades_Noctua", "白色环扇转子（猫头鹰七叶扇叶 + 薄叶尖连框一体实体）", rotor, wcol, spec="Noctua NF-A8 official 7-blade shape fused with clean small hub R=14.8 and thin outer ring band R 45.5..46.95 (1.45 mm thin ring), ONE white rotor Solid, original white_fan color", lines=False)
+    C.add_feature(doc, g_fan, "Fan_StatorFrameAndStruts", "定子外环与 4 根后支架（窄外环与细黑缝间隔）", stator, (0.93, 0.93, 0.92), lines=False)
+    sticker = Part.makeCylinder(12.2, 0.05, V(fc_x, fc_y, hub_top_exact))
+    C.add_feature(doc, g_fan, "Fan_HubSticker", "轮毂圆形铭牌贴纸", sticker, (0.949, 0.949, 0.941), lines=False)
+    logo = T.igame_emblem_local(15.0, depth=0.04, embed=0.0, include_inner_ring=True, include_outer_ring=True)
+    logo = C.place_local(logo, (fc_x, fc_y, hub_top_exact + 0.05), (1, 0, 0), (0, 1, 0))
+    C.add_feature(doc, g_fan, "Fan_HubLogo", "轮毂 iGame 精确几何徽标与缺口细环刻线", logo, (0.50, 0.53, 0.56), lines=False)
+    doc.recompute()
+    NFA.trim_fan_stator_to_pocket(doc)
+    return imp, info
 
 
 def _window_profile_prism(x_a, x_b, y_min, y_max, r, z0, z1, fan_cx, fan_cy, cut_r):
@@ -85,15 +108,15 @@ def build_cooler(doc, root_group, p=None):
     die_top_z = zs["gpu_die_top_z"]
     m_top_z = z_front_pcb + p["memory_height"]
 
-    top = C.make_group(doc, "Cooler_Assembly", "02 散热模组与 95mm 七叶环型风扇 · 4×6mm 热管 / 镀镍铜底 / 回流焊鳍片", parent=root_group, props={
+    top = C.make_group(doc, "Cooler_Assembly", "02 散热模组与 95mm 白色环扇（猫头鹰扇叶） · 4×6mm 热管 / 镀镍铜底 / 回流焊鳍片", parent=root_group, props={
         "CoolerDesign": "Vortex cooler (旋涡散热器): nickel-plated copper baseplate, 4x 6mm heatpipes, reflow-soldered fin stack, exposed secondary fin windows",
-        "FanSpec": "95 mm class ring fan: 7 swept blades connected by outer blade-tip ring, dual ball bearing, 4 rear stator struts, iGame logo hub sticker",
+        "FanSpec": "95 mm class white ring fan: Noctua official NF-A9x14 impeller uniformly scaled and fused with white outer ring band into one rotor, full-height stator housing wall and outer ring, iGame hub sticker",
         "ThermalPads": "Front memory pads (M1-M4), DrMOS long pad, R10 inductor pad strip, right memory VRM pad",
     })
     g_base = C.make_group(doc, "Cool_Group_Baseplate", "镀镍铜底座、裸铜接触块与导热垫", parent=top)
     g_hp = C.make_group(doc, "Cool_Group_Heatpipes", "4 根 6mm 镀镍热管（回流焊穿鳍）", parent=top)
     g_fins = C.make_group(doc, "Cool_Group_Fins", "主散热鳍片组与正面外露第二层鳍片", parent=top)
-    g_fan = C.make_group(doc, "Fan_Group_95mm", "95mm 七叶环型风扇 · 叶尖圆环 / 定子外环 / 后支架 / iGame 铭牌", parent=top)
+    g_fan = C.make_group(doc, "Fan_Group_95mm", "95mm 白色环扇（猫头鹰扇叶 + 一体外环转子 / 定子外环 / iGame 铭牌）", parent=top)
 
     # ---------------- 1. Coldplate baseplate, copper boss & VRM shelves ----------------
     bz0, bz1 = co["baseplate_z_bottom"], co["baseplate_z_top"]
@@ -308,62 +331,8 @@ def build_cooler(doc, root_group, p=None):
 
     C.add_feature(doc, g_fins, "Cool_FrontSecondaryFins", "正面左右外露第二层鳍片（圆弧让位内缘，细密水平鳍片）", C.compound(sec_fins), p_color(p, "fin_silver"), spec=f"{len(sec_fins)} secondary exposed fin strips inside left/right stadium windows with circular cutout around central fan bezel (matches Expreview 'second layer of fins' description)", lines=False)
 
-    # ---------------- 4. 95 mm 7-blade ring fan ----------------
-    fc_x, fc_y = fa["center_xy"]
-    hz0, hz1 = fa["hub_z_bottom"], fa["hub_z_top"]
-    hub = C.cyl_z(fc_x, fc_y, hz0, fa["hub_r"], hz1 - hz0)
-    # Slight dome/bevel ring on hub top edge
-    hub_ring = C.annulus_z(fc_x, fc_y, hz1 - 0.4, fa["hub_r"], fa["hub_r"] - 0.8, 0.6)
-    C.add_feature(doc, g_fan, "Fan_Hub", "风扇中心轮毂（双滚珠轴承）", C.compound([hub, hub_ring]), p_color(p, "white_fan"), spec="Fan rotor hub, dual ball bearing per official spec", lines=False)
-
-    # 7 swept twisted blades via tested loft builder
-    blades = C.fan_rotor_blades_compound(
-        (fc_x, fc_y), fa["blade_z_center"],
-        n_blades=fa["blade_count"],
-        r_root=fa["blade_r_root"],
-        r_tip=fa["blade_r_tip"],
-        chord_root=fa["blade_chord_root"],
-        chord_tip=fa["blade_chord_tip"],
-        sweep_span_deg=fa["blade_sweep_deg"],
-        thickness=fa["blade_thickness"],
-        phase_deg=8.0,
-        pitch_root_deg=fa["blade_pitch_root"],
-        pitch_tip_deg=fa["blade_pitch_tip"],
-        camber=0.9,
-    )
-    C.add_feature(doc, g_fan, "Fan_Blades_7", "7 片后掠宽扇叶（扭转曲面放样）", blades, p_color(p, "white_fan"), spec="7 swept cambered blades per official iGame ring fan spec", lines=False)
-
-    # Rotating blade-tip outer ring (signature ring fan feature)
-    tr_z0, tr_z1 = fa["tip_ring_z_bottom"], fa["tip_ring_z_top"]
-    tip_ring = C.annulus_z(fc_x, fc_y, tr_z0, fa["tip_ring_r_out"], fa["tip_ring_r_in"], tr_z1 - tr_z0)
-    C.add_feature(doc, g_fan, "Fan_BladeTipRing", "叶尖连接白色转动圆环（环型风扇特征结构）", tip_ring, p_color(p, "white_fan"), spec="Outer ring band connecting blade tips for stiffness and airflow pressure (环形风扇叶尖连接环)", lines=False)
-
-    # Stator outer frame ring (thin dark gap r=48.25..49.25 at r=48.75 between tip ring and stator ring, wide bright band 49.25..55.1)
-    fr_z0, fr_z1 = fa["frame_ring_z_bottom"], fa["frame_ring_z_top"]
-    frame_ring = C.annulus_z(fc_x, fc_y, fr_z0, fa["frame_ring_r_out"], fa["frame_ring_r_in"], fr_z1 - fr_z0)
-    rear_disc = C.annulus_z(fc_x, fc_y, fa["strut_z_bottom"], fa["hub_r"] + 3.5, 3.0, fa["strut_z_top"] - fa["strut_z_bottom"])
-    # Motor cup housing wall (r 47.25..49.5) stays well inside shroud inner top/bottom walls (distance ~53.3 mm from fan axis)
-    housing_wall = C.annulus_z(fc_x, fc_y, fa["strut_z_bottom"], 49.5, 47.25, (fr_z0 + 0.2) - fa["strut_z_bottom"])
-    struts = []
-    for k in range(fa["strut_count"]):
-        struts.append(_fan_strut(fc_x, fc_y, 15.0 + k * (360.0 / fa["strut_count"]), fa["hub_r"] + 1.5, 49.5, fa["strut_z_bottom"], fa["strut_z_top"], fa["strut_width"]))
-    stator_solid = frame_ring
-    for part_s in [rear_disc, housing_wall] + struts:
-        stator_solid = stator_solid.fuse(part_s)
-    stator_solid = stator_solid.removeSplitter()
-    C.add_feature(doc, g_fan, "Fan_StatorFrameAndStruts", "定子外环与 4 根后支架（融合一体，外环亮面带至 R=55.1）", stator_solid, (0.93, 0.93, 0.92), spec="Front stator ring (R 49.33..55.1 at Z 36.52..39.2 inside shroud circular cut) fused via motor cup wall R 47.25..49.5 to rear disc and 4 struts", lines=False)
-
-    # Hub sticker + exact traced iGame emblem (12 polygons + 2 open inner ring arcs + outer rim ring)
-    stk_z = hz1 + 0.03
-    sticker = C.cyl_z(fc_x, fc_y, stk_z - 0.04, fa["sticker_r"], 0.06)
-    C.add_feature(doc, g_fan, "Fan_HubSticker", "轮毂圆形铭牌贴纸", sticker, (0.94, 0.94, 0.92), lines=False)
-    if hasattr(T, "igame_emblem_local"):
-        logo = T.igame_emblem_local(14.8, depth=0.045, embed=0.0, include_inner_ring=True, include_outer_ring=True)
-        logo = C.place_local(logo, (fc_x, fc_y, stk_z + 0.02), (1, 0, 0), (0, 1, 0))
-    else:
-        logo = C.igame_logo_local(13.0, depth=0.04)
-        logo = C.place_local(logo, (fc_x, fc_y, stk_z + 0.02), (1, 0, 0), (0, 1, 0))
-    C.add_feature(doc, g_fan, "Fan_HubLogo", "轮毂 iGame 精确几何徽标与缺口细环刻线", logo, (0.50, 0.53, 0.56), spec="Traced iGame geometric emblem with two open inner decorative ring arcs and outer rim ring from expw_15 macro photo", lines=False)
+    # ---------------- 4. 95 mm Noctua-derived fan (official NF-A9x14 impeller uniformly scaled) ----------------
+    build_white_thin_ring_fan(doc, g_fan, p)
 
     doc.recompute()
 
