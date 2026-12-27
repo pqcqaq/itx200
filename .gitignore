@@ -13,3 +13,8 @@ Thumbs.db
 *.FCBak
 
 .workbuddy/
+
+# Downloaded ADT-Link STEP / PDF and temporary mesh/zip caches (kept locally only)
+references/pcie_riser/_adt_3d_tmp/
+references/pcie_riser/_fc_tmp/
+references/pcie_riser/_scratch/_adt_M33JK_3D.zip
