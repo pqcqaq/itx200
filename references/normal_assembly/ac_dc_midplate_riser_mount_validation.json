@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "design": "Continuous same-plane extension in original 5 mm plate thickness (world X 50..55), flush on both faces; only material outside the original outer silhouette is added so all original holes, slots, tabs and blind pockets are preserved untouched; R4.5 concave inner fillet; integral coaxial boss OD 8 mm from X=55 to X=58.5 (fused 0.5 mm into plate) with D4.2 through hole to riser ear face at X=58.8.",
+  "original_files_untouched": [
+    "cad/components/Case_Midplate_Front.FCStd",
+    "cad/components/Case_Midplate_Rear.FCStd"
+  ],
+  "variant_files": [
+    "cad/components/Case_Midplate_Front_ACDC.FCStd",
+    "cad/components/Case_Midplate_Rear_ACDC.FCStd"
+  ],
+  "front_fill_world_mm": {
+    "y": [43.5, 72.5],
+    "z": [125.3, 180.75],
+    "plate_thickness_x": [50.0, 55.0],
+    "concave_fillet_center_corner_yz": [43.5, 125.3],
+    "fillet_radius_mm": 4.5
+  },
+  "rear_fill_world_mm": {
+    "y": [156.0, 183.5],
+    "z": [125.3, 180.75],
+    "plate_thickness_x": [50.0, 55.0],
+    "concave_fillet_center_corner_yz": [183.5, 125.3],
+    "fillet_radius_mm": 4.5
+  },
+  "mounting_holes_world_yz": {
+    "front": [56.27, 129.45],
+    "rear": [164.27, 129.45],
+    "diameter_mm": 4.2,
+    "boss_outer_diameter_mm": 8.0,
+    "boss_face_x_mm": 58.5
+  },
+  "verified_results": {
+    "Case_Midplate_Front": {
+      "is_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 35305.1,
+      "original_material_lost_mm3": 0.0,
+      "original_hole_probes_checked": 16,
+      "original_holes_filled_count": 0,
+      "restored_hole_from_previous_bug_world_yz": [60.0, 171.0],
+      "external_overlap_pairs_checked": 59,
+      "external_overlaps": []
+    },
+    "Case_Midplate_Rear": {
+      "is_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 21797.7,
+      "original_material_lost_mm3": 0.0,
+      "original_hole_probes_checked": 16,
+      "original_holes_filled_count": 0,
+      "restored_holes_from_previous_bug_world_yz": [[160.88, 173.33], [167.0, 171.0]],
+      "external_overlap_pairs_checked": 106,
+      "external_overlaps": []
+    }
+  },
+  "preview_images": [
+    "previews/normal_assembly/acdc_midplate_front_continuous_holes_restored.png",
+    "previews/normal_assembly/acdc_midplate_rear_continuous_holes_restored.png"
+  ],
+  "script": "scripts/fix_parts/pcie_riser/acdc_fullheight/build_midplate_extensions.py"
+}

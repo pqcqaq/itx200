@@ -141,19 +141,12 @@ def build_io_bracket_features(doc, g_io, io):
     oval_slot = slot_parts[0].fuse(slot_parts[1:]).removeSplitter()
     flange_sheet = flange_sheet.cut(oval_slot).removeSplitter()
 
-    # Small offset L-bent EMI spring finger: thin tab standing off flange in +Y with clear air gap behind it
-    fbx, fby, fbz, fbdx, fbdy, fbdz = io["finger_tab_bridge_min_size"]
-    tpx, tpy, tpz, tpd_x, tpd_y, tpd_z = io["finger_tab_plate_min_size"]
-    bridge = C.box_min(fbx, fby, fbz, fbdx, fbdy, fbdz)
-    finger_plate = C.box_min(tpx, tpy, tpz, tpd_x, tpd_y, tpd_z)
-    finger_tab = bridge.fuse(finger_plate).removeSplitter()
-
-    bracket_all = bracket.fuse(flange_sheet).fuse(finger_tab).removeSplitter()
+    bracket_all = bracket.fuse(flange_sheet).removeSplitter()
     if bracket_all.Volume < 1000 or not bracket_all.isValid() or len(bracket_all.Solids) != 1:
         raise RuntimeError("Dual-slot IO bracket fused shape invalid or not single solid: nsol=%d" % len(bracket_all.Solids))
 
     out = []
-    out.append(C.add_feature(doc, g_io, "IO_BracketPlate", "双槽全高 I/O 金属挡板（3 DP + 1 HDMI 冲孔、7 散热窗、6 螺丝沉孔、双钩爪与 1:1 折弯法兰）", bracket_all, (0.80, 0.81, 0.83), spec="Dual-slot full-height nickel bracket: main plate Z 3.5..39.8 mm (36.3 mm wide); 3 DP + 1 HDMI aligned cutouts at Z 5.6..12.8; 7 vent windows; 90-deg bent 1.1 mm sheet flange in XZ plane at Y 104.3..105.4 to X=-13.5 with 2 rectangular outer notches and 4.6x6.6 oval slot hole, plus narrow spring finger tongue to Y=115.6; fork hooks Y=-15.2; exact 193.5 x 138.2 x 39.8 mm envelope", lines=False))
+    out.append(C.add_feature(doc, g_io, "IO_BracketPlate", "双槽全高 I/O 金属挡板（3 DP + 1 HDMI 冲孔、7 散热窗、6 螺丝沉孔、双钩爪与 1:1 折弯法兰）", bracket_all, (0.80, 0.81, 0.83), spec="Dual-slot full-height nickel bracket: main plate Z 3.5..39.8 mm (36.3 mm wide); 3 DP + 1 HDMI aligned cutouts at Z 5.6..12.8; 7 vent windows; 90-deg bent 1.1 mm sheet flange in XZ plane at Y 104.3..105.4 to X=-13.5 with 2 rectangular outer notches and 4.6x6.6 oval slot hole (spring finger tongue removed); fork hooks Y=-15.2", lines=False))
     stamp_txt = T.fit_text_at("5-HP-2-18", 1.6, 0.02, (ix0, 0.9, 13.0), ux=(0, 0, 1), uy=(0, 1, 0), font=T.FONT_TEXT, embed=0.008, target_w=10.0, stretch=True)
     out.append(C.add_feature(doc, g_io, "IO_StampCode_Print", "挡板左侧 5-HP-2-18 浅灰钢印字", stamp_txt, (0.42, 0.43, 0.45), lines=False))
 

@@ -1,0 +1,69 @@
+{
+  "housing_count": 1,
+  "items": [
+    {
+      "file": "near_00.brep",
+      "orig_name": "Part__Feature123",
+      "label_ascii": "R33JK 4.0 AI 20220908",
+      "min": [
+        -50.5,
+        -37.665,
+        0.1
+      ],
+      "max": [
+        50.5,
+        -30.065,
+        3.1
+      ],
+      "dims": [
+        101.0,
+        7.6,
+        3.0
+      ],
+      "volume": 1210.86,
+      "nsolids": 1,
+      "nfaces": 17
+    },
+    {
+      "file": "near_01.brep",
+      "orig_name": "Part__Feature125",
+      "label_ascii": "M2 H=5mm 20220810_RGB1315861",
+      "min": [
+        -2.435,
+        -36.301,
+        -2.25
+      ],
+      "max": [
+        2.435,
+        -31.43,
+        3.557
+      ],
+      "dims": [
+        4.871,
+        4.871,
+        5.807
+      ],
+      "volume": 23.65,
+      "nsolids": 1,
+      "nfaces": 61
+    }
+  ],
+  "elapsed_import_s": 35.38,
+  "chosen_housing": {
+    "bbox_min": [
+      -44.49605871821239,
+      -54.24589098198994,
+      -4.470000692836648
+    ],
+    "bbox_max": [
+      44.50394323130829,
+      -43.095874464247366,
+      4.310000929643799
+    ],
+    "volume": 5167.211791818727,
+    "nsolids": 1,
+    "nfaces": 195
+  },
+  "contact_count": 124,
+  "elapsed_total_s": 43.6
+}

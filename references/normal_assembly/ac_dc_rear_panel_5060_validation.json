@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "params": {
+    "local_x_min": -197.0,
+    "local_x_max": -3.0,
+    "local_y_min": -97.35,
+    "local_y_max": -3.15,
+    "rim_radius": 10.0,
+    "inner_plate_local_z": 4.8,
+    "windows": [
+      [
+        5.1,
+        49.9,
+        23.37,
+        182.12,
+        0.0
+      ],
+      [
+        59.0,
+        96.3,
+        22.3,
+        143.7,
+        1.5
+      ]
+    ],
+    "io_inner_pocket": [
+      3.05,
+      52.2,
+      23.2,
+      182.3,
+      199.0
+    ],
+    "gpu_inner_pocket": [
+      55.3,
+      96.4,
+      4.2,
+      129.0,
+      197.05
+    ],
+    "cut_psu_c14": false
+  },
+  "outer_profile_rim_centers_world_YZ": [
+    [
+      190.0,
+      10.0
+    ],
+    [
+      190.0,
+      190.0
+    ]
+  ],
+  "expected_chassis_top_bottom_r10_centers_YZ": [
+    [
+      190.0,
+      190.0
+    ],
+    [
+      190.0,
+      10.0
+    ]
+  ],
+  "coaxial_with_chassis_r10": true,
+  "outer_world_y_mm": 200.0,
+  "inner_flat_world_y_mm": 195.2,
+  "outer_face_count": 1,
+  "outer_face_wires": [
+    3
+  ],
+  "volume_mm3": 25579.6,
+  "solid_count": 1,
+  "is_valid": true,
+  "probes_solid_world_Y": {
+    "psu_c14_x78_z20": [
+      [
+        197.05,
+        200.0
+      ]
+    ],
+    "old_gpu_hole_x80_z145": [
+      [
+        195.2,
+        200.0
+      ]
+    ],
+    "mb_io_center_x25_z100": [],
+    "gpu_win_center_x78_z80": []
+  },
+  "strict_overlap_threshold_mm3": 0.01,
+  "overlap_pairs_checked": 40,
+  "overlaps": [],
+  "touched_master": 0,
+  "elapsed_s": 8.85
+}

@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "dimensions": {
+    "cable_centerline_length_per_strand_mm": {
+      "target": 185.0,
+      "measured": 185.0,
+      "measured_occt": [
+        185.0,
+        185.0,
+        185.0
+      ],
+      "z_bot_world_mm": 4.869467859455
+    },
+    "min_bend_radius_mm": {
+      "target_min": 3.5,
+      "measured": 3.5
+    },
+    "slot_body_length_Y_mm": {
+      "target": 89.0,
+      "measured": 89.0
+    },
+    "channel_width_mm": {
+      "target": 1.8,
+      "measured": 1.8
+    },
+    "channel_center_X_mm": {
+      "target": 61.1,
+      "measured": 61.1
+    },
+    "mouth_plane_Z_mm": {
+      "target": 120.65,
+      "measured": 119.0
+    },
+    "cavity_ceiling_Z_mm": {
+      "target": 128.4,
+      "measured": 128.4
+    },
+    "key_tab_center_Y_mm": {
+      "target": 140.25,
+      "measured": 140.255,
+      "segment": [
+        139.36,
+        141.15
+      ]
+    },
+    "gpu_key_notch_center_Y_mm": {
+      "target": 140.25,
+      "measured": 140.25
+    },
+    "daughterboard_center_X_mm": {
+      "target": 61.1,
+      "measured": 61.1
+    },
+    "daughterboard_thickness_mm": {
+      "target": 1.6,
+      "measured": 1.6
+    },
+    "daughterboard_Y_length_mm": {
+      "target": 90.0,
+      "measured": 90.0
+    },
+    "ear_hole_pitch_Y_mm": {
+      "target": 108.0,
+      "measured": 108.0
+    },
+    "oblong_hole_inner_length_Y_mm": {
+      "target": 10.8,
+      "measured": 10.8
+    },
+    "oblong_hole_inner_width_Z_mm": {
+      "target": 4.2,
+      "measured": 4.2
+    },
+    "ears_overall_span_Y_mm": {
+      "target": 122.0,
+      "measured": 122.0
+    },
+    "stiffener_bar_length_Y_mm": {
+      "target": 93.0,
+      "measured": 93.0
+    }
+  },
+  "ribbon_vs_slot_housing_overlap_mm3": 0.0,
+  "external_overlap_pairs_checked": 82,
+  "external_overlaps": [],
+  "internal_non_intentional_overlaps": [],
+  "m4_vs_riser_overlaps": [],
+  "intentional_embed_note": "Ribbon roots inside own male plug (unchanged factory anchor); tips embed 1.35 mm into daughterboard PCB back face (stop at X=61.65 vs PCB front X=61.90 -> no front-face hole).",
+  "touched_master": 0,
+  "elapsed_s": 44.16,
+  "link_includes_new_features": true
+}
