@@ -1,0 +1,34 @@
+{
+  "normal_plate_thickness_mm": 3.0,
+  "grille_thickness_mm": 2.0,
+  "grille_local_z_range": [
+    0.0,
+    2.0
+  ],
+  "grille_world_z_range_mm": [
+    198.0,
+    200.0
+  ],
+  "grille_flush_with": "outer top surface (world Z=200.0); recessed 1.0 mm on inner face",
+  "hex_count_per_window": 85,
+  "hex_count_total": 170,
+  "hex_radius_mm": 3.2,
+  "lattice_web_mm": 1.2,
+  "min_measured_hex_web_mm": 1.2,
+  "hex_field_max_vertex_radius_mm": 36.5,
+  "open_area_per_window_mm2": 2261.4,
+  "fan_screw_bores_preserved": 8,
+  "decorative_ring_grooves_preserved": true,
+  "bbox_max_diff_mm": 0.0,
+  "volume_mm3": 43292.376,
+  "orig_volume_mm3": 34477.381,
+  "solids": 1,
+  "valid": true,
+  "web_sample_point_local": [
+    68.259,
+    39.829
+  ],
+  "comparison_links_hidden_by_default_in_master": true,
+  "overlaps_visible_links_excluding_original_top_mm3": {},
+  "interference_free": true
+}

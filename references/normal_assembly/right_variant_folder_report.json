@@ -1,0 +1,26 @@
+{
+  "restored_right_preset": 1,
+  "group_labels": {
+    "Grp_Right_Variants_Folder": "右侧板方案【切换文件夹】（展开后切换子方案）",
+    "Grp_Right_Standard": "右侧板方案1：原版斜边蜂窝/斜纹槽右侧板",
+    "Grp_Right_AllHex": "右侧板方案2：全蜂窝右侧板（无斜纹槽）"
+  },
+  "group_tree": {
+    "Grp_Right_Variants_Folder": [
+      "Grp_Right_Standard",
+      "Grp_Right_AllHex"
+    ]
+  },
+  "master_first4_groups": [
+    "Grp_Top_Variants_Folder",
+    "Grp_Left_Variants_Folder",
+    "Grp_Right_Variants_Folder",
+    "Grp_CPU_Cooler_Body"
+  ],
+  "link_count_total": 33,
+  "visible_link_count": 23,
+  "right_checks": {
+    "right_1_ok": true,
+    "right_2_ok": true
+  }
+}

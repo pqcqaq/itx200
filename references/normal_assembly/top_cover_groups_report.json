@@ -1,0 +1,43 @@
+{
+  "link_count_total": 32,
+  "visible_link_count": 26,
+  "visible_top_links": [
+    "Case_Fans_Noctua_8015",
+    "Case_Panel_Top"
+  ],
+  "groups": {
+    "Grp_Top_Orig": {
+      "label": "顶盖方案1：原版双圆孔顶盖 + 双8015风扇（默认当前）",
+      "members": [
+        "Case_Panel_Top",
+        "Case_Fans_Noctua_8015"
+      ],
+      "visible": true
+    },
+    "Grp_Top_AllHex": {
+      "label": "顶盖方案2：双圆窗蜂窝顶盖 + 双8015风扇（备选）",
+      "members": [
+        "Case_Panel_Top_AllHex",
+        "Case_Fans_Noctua_8015_Alt"
+      ],
+      "visible": false
+    },
+    "Grp_Top_FullHex": {
+      "label": "顶盖方案3：无风扇位整片蜂窝顶盖（无顶扇）",
+      "members": [
+        "Case_Panel_Top_FullHex"
+      ],
+      "visible": false
+    }
+  },
+  "switch_test": {
+    "preset2_visible_top_items": [
+      "Case_Fans_Noctua_8015_Alt",
+      "Case_Panel_Top_AllHex"
+    ],
+    "preset2_ok": true,
+    "preset3_ok": true
+  },
+  "all_linkplacements_unchanged": true,
+  "alt_fan_bbox_diff_mm": 0.0
+}

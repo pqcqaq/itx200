@@ -16,7 +16,8 @@ PLACEMENTS = {
     "Mainboard_X570": (20.5, 23.9, 43.4),
     "RearIO_Shield_Ports": (0.0, 0.0, 0.0),
     "VRM_Heatsink_Armor": (0.0, 0.0, 0.0),
-    "CPU_Cooler_IS53XT": (79.7, 107.7, 34.6),
+    "CPU_Cooler_IS53XT_Heatsink": (79.7, 107.7, 34.6),
+    "CPU_Cooler_IS53XT_Fan": (79.7, 107.7, 34.6),
     "Memory_DDR4_Kit": (0.0, 0.0, 0.0),
 }
 IS53_ROT = (1.0, 0.0, 0.0, 0.0)
@@ -107,7 +108,7 @@ def run():
         lk = tdoc.addObject("App::Link", "L_" + k)
         src = opened[k].getObject("ComponentRoot")
         lk.setLink(src)
-        rot = App.Rotation(*IS53_ROT) if k == "CPU_Cooler_IS53XT" else App.Rotation()
+        rot = App.Rotation(*IS53_ROT) if k in ("CPU_Cooler_IS53XT", "CPU_Cooler_IS53XT_Heatsink", "CPU_Cooler_IS53XT_Fan") else App.Rotation()
         lk.LinkPlacement = App.Placement(App.Vector(*PLACEMENTS[k]), rot)
         lk.ViewObject.Visibility = True
         links[k] = lk

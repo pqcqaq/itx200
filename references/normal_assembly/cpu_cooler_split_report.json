@@ -1,0 +1,42 @@
+{
+  "split_from": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\CPU_Cooler_IS53XT.FCStd",
+  "heatsink_file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\CPU_Cooler_IS53XT_Heatsink.FCStd",
+  "fan_file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\CPU_Cooler_IS53XT_Fan.FCStd",
+  "heatsink_feature_count": 82,
+  "fan_feature_count": 27,
+  "heatsink_local_z_range": [
+    0.0,
+    36.0
+  ],
+  "fan_local_z_range": [
+    36.0,
+    53.0
+  ],
+  "fan_to_heatsink_cross_overlap_mm3": 0.0,
+  "master_linkplacement_base": [
+    34.6,
+    107.7,
+    120.3
+  ],
+  "master_linkplacement_q": [
+    0.70710678,
+    0.0,
+    -0.70710678,
+    0.0
+  ],
+  "reassembled_solids_old": 119,
+  "reassembled_solids_new": 119,
+  "reassembled_volume_old_mm3": 125081.8581,
+  "reassembled_volume_new_mm3": 125081.8581,
+  "reassembled_world_bb": [
+    -18.4,
+    60.7,
+    73.3,
+    34.6,
+    154.7,
+    167.3
+  ],
+  "reassembled_bbox_max_diff_mm": 0.0,
+  "overlaps_other_visible_links_mm3": {},
+  "interference_free": true
+}

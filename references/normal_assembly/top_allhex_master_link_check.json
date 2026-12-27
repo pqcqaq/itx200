@@ -1,0 +1,57 @@
+{
+  "saved_master": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/cad/final/ITX200_MASTER_ASSEMBLY.FCStd",
+  "link_count": 30,
+  "visible_links": [
+    "Case_Panel_Front",
+    "Case_Panel_Rear",
+    "Case_Midplate_Front",
+    "Case_Midplate_Rear",
+    "Case_Fasteners_Inserts",
+    "Case_Fasteners_Screws",
+    "Mainboard_X570",
+    "Board_Backplate_Armor",
+    "CPU_Ryzen5800X",
+    "CPU_Cooler_IS53XT",
+    "Memory_DDR4_Kit",
+    "RearIO_Shield_Ports",
+    "VRM_Heatsink_Armor",
+    "Chipset_PCH_Cooling",
+    "Case_Fans_Noctua_8015",
+    "Front_USB_Ports",
+    "Front_USB_Fasteners",
+    "Power_Button_Switch",
+    "Front_Panel_Leads",
+    "GPU_Gigabyte_4060LP",
+    "PCIe_Riser_Assembly",
+    "PSU_FLEX_500W",
+    "Case_Panel_Left",
+    "Case_Panel_Right",
+    "Case_Panel_Top",
+    "Case_Panel_Bottom"
+  ],
+  "hidden_links": [
+    "PSU_Power_Cables",
+    "Case_Panel_Left_AllHex",
+    "Case_Panel_Right_AllHex",
+    "Case_Panel_Top_AllHex"
+  ],
+  "new_link_label": "机箱顶板（全蜂窝薄壁对比版 / 2.0mm）",
+  "new_link_linked_doc_file": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/cad/components/Case_Panel_Top_AllHex.FCStd",
+  "new_link_world_bbox": [
+    3.15,
+    3.0,
+    183.5,
+    97.35,
+    197.0,
+    200.0
+  ],
+  "orig_top_world_bbox": [
+    3.15,
+    3.0,
+    183.5,
+    97.35,
+    197.0,
+    200.0
+  ],
+  "hidden_origin_objs_cleaned": 0
+}

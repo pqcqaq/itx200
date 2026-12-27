@@ -1,0 +1,14 @@
+{
+  "linked_in_master": true,
+  "link_count": 31,
+  "visible_count": 26,
+  "hidden_links": [
+    "PSU_Power_Cables",
+    "Case_Panel_Left_AllHex",
+    "Case_Panel_Right_AllHex",
+    "Case_Panel_Top_AllHex",
+    "Case_Panel_Top_FullHex"
+  ],
+  "new_link_volume": 34218.202,
+  "comp_file": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/cad/components/Case_Panel_Top_FullHex.FCStd"
+}

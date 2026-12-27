@@ -1,0 +1,70 @@
+{
+  "cross_6_combinations_all_passed": true,
+  "restored_active_presets": {
+    "left": 1,
+    "top": 3
+  },
+  "group_labels": {
+    "Grp_Top_Variants_Folder": "顶盖方案【切换文件夹】（展开后切换子方案）",
+    "Grp_Left_Variants_Folder": "左侧板方案【切换文件夹】（展开后切换子方案）",
+    "Grp_Top_Orig": "顶盖方案1：原版双圆孔顶盖 + 双8015风扇",
+    "Grp_Top_AllHex": "顶盖方案2：双圆窗蜂窝顶盖 + 双8015风扇",
+    "Grp_Top_FullHex": "顶盖方案3：无风扇位整片蜂窝顶盖（无顶扇）",
+    "Grp_Left_FanHole120": "左侧板方案1：120方孔左板 + CPU散热风扇",
+    "Grp_Left_FullHex": "左侧板方案2：全蜂窝左板（无120孔 + 不带CPU散热风扇）",
+    "Grp_CPU_Cooler_Fan": "CPU散热器风扇组（92mm风扇 / 随左侧板方案1联动）",
+    "Grp_CPU_Cooler_Body": "CPU散热器本体组（鳍片/热管/底座，两方案通用）"
+  },
+  "group_tree": {
+    "Grp_Top_Variants_Folder": [
+      "Grp_Top_Orig",
+      "Grp_Top_AllHex",
+      "Grp_Top_FullHex"
+    ],
+    "Grp_Left_Variants_Folder": [
+      "Grp_Left_FanHole120",
+      "Grp_Left_FullHex"
+    ],
+    "Grp_Left_FanHole120": [
+      "Case_Panel_Left",
+      "Grp_CPU_Cooler_Fan"
+    ],
+    "Grp_CPU_Cooler_Fan": [
+      "CPU_Cooler_IS53XT_Fan"
+    ],
+    "Grp_Left_FullHex": [
+      "Case_Panel_Left_AllHex"
+    ]
+  },
+  "link_count_total": 33,
+  "visible_link_count": 26,
+  "visible_links": [
+    "Board_Backplate_Armor",
+    "CPU_Cooler_IS53XT_Fan",
+    "CPU_Cooler_IS53XT_Heatsink",
+    "CPU_Ryzen5800X",
+    "Case_Fasteners_Inserts",
+    "Case_Fasteners_Screws",
+    "Case_Midplate_Front",
+    "Case_Midplate_Rear",
+    "Case_Panel_Bottom",
+    "Case_Panel_Front",
+    "Case_Panel_Left",
+    "Case_Panel_Rear",
+    "Case_Panel_Right",
+    "Case_Panel_Top_FullHex",
+    "Chipset_PCH_Cooling",
+    "Front_Panel_Leads",
+    "Front_USB_Fasteners",
+    "Front_USB_Ports",
+    "GPU_Gigabyte_4060LP",
+    "Mainboard_X570",
+    "Memory_DDR4_Kit",
+    "PCIe_Riser_Assembly",
+    "PSU_FLEX_500W",
+    "Power_Button_Switch",
+    "RearIO_Shield_Ports",
+    "VRM_Heatsink_Armor"
+  ],
+  "all_linkplacements_unchanged": true
+}

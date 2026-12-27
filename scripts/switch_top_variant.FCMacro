@@ -1,0 +1,69 @@
+# -*- coding: utf-8 -*-
+"""一键切换总装顶部顶盖方案（保留兼容入口；也可使用 switch_case_variants.FCMacro 同时切换顶盖+左侧板）。
+
+用法：把下面 PRESET 改成 1 / 2 / 3 后运行本宏（FreeCAD 菜单：宏 -> 宏... 选中本文件执行）。
+  PRESET = 1 : 原版双圆孔顶盖 + 双8015风扇（默认）
+  PRESET = 2 : 双圆窗蜂窝顶盖 + 双8015风扇
+  PRESET = 3 : 无风扇位整片蜂窝顶盖（顶部不装风扇）
+
+宏只切换可见性（只改 ViewObject.Visibility，不碰外层目录文件夹），不会自动保存文件；
+确认效果满意后自行 Ctrl+S 保存总装。
+"""
+import FreeCAD as App
+
+PRESET = 1  # <-- 改这里：1 / 2 / 3
+
+GROUP_FOR_PRESET = {
+    1: "Grp_Top_Orig",
+    2: "Grp_Top_AllHex",
+    3: "Grp_Top_FullHex",
+}
+
+
+def set_vo(obj, vis):
+    if obj is not None and obj.ViewObject is not None:
+        obj.ViewObject.Visibility = vis
+
+
+def show_subtree(grp):
+    set_vo(grp, True)
+    for ch in grp.Group:
+        if ch.TypeId == "App::DocumentObjectGroup":
+            show_subtree(ch)
+        else:
+            set_vo(ch, True)
+
+
+def hide_subtree(grp):
+    set_vo(grp, False)
+    for ch in grp.Group:
+        if ch.TypeId == "App::DocumentObjectGroup":
+            hide_subtree(ch)
+        else:
+            set_vo(ch, False)
+
+
+def apply_preset(doc, preset):
+    if preset not in GROUP_FOR_PRESET:
+        raise ValueError("PRESET must be 1, 2 or 3")
+    for key, gname in GROUP_FOR_PRESET.items():
+        g = doc.getObject(gname)
+        if g is None:
+            raise RuntimeError("Group not found in master: " + gname)
+        if key == preset:
+            show_subtree(g)
+        else:
+            hide_subtree(g)
+    # Outer organizational folder stays visible
+    set_vo(doc.getObject("Grp_Top_Variants_Folder"), True)
+    for o in doc.Objects:
+        if o.TypeId in ("App::Origin", "App::Line", "App::Plane", "App::Point") and o.ViewObject is not None:
+            o.ViewObject.Visibility = False
+    doc.recompute()
+    print("已切换到顶盖方案 %d（未自动保存）" % preset)
+
+
+doc = App.getDocument("ITX200_MASTER_ASSEMBLY")
+if doc is None:
+    doc = App.openDocument(r"D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/cad/final/ITX200_MASTER_ASSEMBLY.FCStd")
+apply_preset(doc, PRESET)

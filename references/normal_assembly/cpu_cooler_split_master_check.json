@@ -1,0 +1,20 @@
+{
+  "link_count_total": 33,
+  "visible_link_count": 26,
+  "hidden_link_names": [
+    "Case_Fans_Noctua_8015",
+    "Case_Fans_Noctua_8015_Alt",
+    "Case_Panel_Left_AllHex",
+    "Case_Panel_Right_AllHex",
+    "Case_Panel_Top",
+    "Case_Panel_Top_AllHex",
+    "PSU_Power_Cables"
+  ],
+  "heatsink_link_solids_native": 92,
+  "fan_link_solids_native": 27,
+  "combined_solids_old": 119,
+  "combined_bbox_max_diff_mm": 0.0,
+  "fan_group_independent_toggle_ok": true,
+  "archived_old_file_to": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/archive/CPU_Cooler_IS53XT_combined_backup.FCStd",
+  "old_file_still_in_components": false
+}

@@ -1,0 +1,37 @@
+{
+  "cross_12_combinations_passed": 12,
+  "active_presets": {
+    "left": 1,
+    "top": 3,
+    "right": 1
+  },
+  "visible_link_count": 26,
+  "visible_links": [
+    "Board_Backplate_Armor",
+    "CPU_Cooler_IS53XT_Fan",
+    "CPU_Cooler_IS53XT_Heatsink",
+    "CPU_Ryzen5800X",
+    "Case_Fasteners_Inserts",
+    "Case_Fasteners_Screws",
+    "Case_Midplate_Front",
+    "Case_Midplate_Rear",
+    "Case_Panel_Bottom",
+    "Case_Panel_Front",
+    "Case_Panel_Left",
+    "Case_Panel_Rear",
+    "Case_Panel_Right",
+    "Case_Panel_Top_FullHex",
+    "Chipset_PCH_Cooling",
+    "Front_Panel_Leads",
+    "Front_USB_Fasteners",
+    "Front_USB_Ports",
+    "GPU_Gigabyte_4060LP",
+    "Mainboard_X570",
+    "Memory_DDR4_Kit",
+    "PCIe_Riser_Assembly",
+    "PSU_FLEX_500W",
+    "Power_Button_Switch",
+    "RearIO_Shield_Ports",
+    "VRM_Heatsink_Armor"
+  ]
+}

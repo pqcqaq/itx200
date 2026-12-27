@@ -63,8 +63,10 @@ CABLE_COMPONENT_LABEL = "电源直流供电线束（ATX24 / EPS8 / 显卡供电�
 COMPARISON_COMPONENTS = [
     {"key": "Case_Panel_Left_AllHex", "label": "机箱左侧板（全蜂窝对比版 / 无120方孔）", "file": "Case_Panel_Left_AllHex.FCStd", "placement_t": [0.0, 0.0, 0.0], "rotation_q": [0.0, 0.0, 0.0, 1.0]},
     {"key": "Case_Panel_Right_AllHex", "label": "机箱右侧板（全蜂窝对比版）", "file": "Case_Panel_Right_AllHex.FCStd", "placement_t": [0.0, 0.0, 100.0], "rotation_q": [1.0, 0.0, 0.0, 0.0]},
+    {"key": "Case_Panel_Top_AllHex", "label": "机箱顶板（全蜂窝薄壁对比版 / 2.0mm）", "file": "Case_Panel_Top_AllHex.FCStd", "placement_t": [0.0, 0.0, 0.0], "rotation_q": [0.5, 0.5, 0.5, 0.5]},
+    {"key": "Case_Panel_Top_FullHex", "label": "机箱顶板（无风扇位 / 整片蜂窝 2.0mm）", "file": "Case_Panel_Top_FullHex.FCStd", "placement_t": [0.0, 0.0, 0.0], "rotation_q": [0.5, 0.5, 0.5, 0.5]},
 ]
-HIDDEN_LINK_KEYS = {CABLE_COMPONENT_KEY, "Case_Panel_Left_AllHex", "Case_Panel_Right_AllHex"}
+HIDDEN_LINK_KEYS = {CABLE_COMPONENT_KEY, "Case_Panel_Left_AllHex", "Case_Panel_Right_AllHex", "Case_Panel_Top_AllHex", "Case_Panel_Top_FullHex"}
 
 # Whole-master rigid orientation for convenient viewing (user-chosen Option C):
 # rotate every component placement rigidly by G: (x, y, z)_old -> (z_old, y_old, 200 - x_old).
@@ -78,8 +80,15 @@ MASTER_ORIENTATION_T = [0.0, 0.0, 200.0]
 MASTER_ORIENTATION_Q = [0.0, 0.7071067811865476, 0.0, 0.7071067811865476]
 
 
+# CPU cooler split into two linked components in master (superseding single CPU_Cooler_IS53XT link):
+SPLIT_COOLER_COMPONENTS = [
+    {"key": "CPU_Cooler_IS53XT_Heatsink", "label": "CPU散热器本体（IS-53-XT 鳍片/热管/底座）", "file": "CPU_Cooler_IS53XT_Heatsink.FCStd", "placement_t": [79.7, 107.7, 34.6], "rotation_q": [1.0, 0.0, 0.0, 0.0]},
+    {"key": "CPU_Cooler_IS53XT_Fan", "label": "CPU散热器风扇（IS-53-XT 92mm 风扇）", "file": "CPU_Cooler_IS53XT_Fan.FCStd", "placement_t": [79.7, 107.7, 34.6], "rotation_q": [1.0, 0.0, 0.0, 0.0]},
+]
+
+
 def placement_tuple_for_key(key):
-    for s in NATIVE_COMPONENTS + COMPARISON_COMPONENTS:
+    for s in NATIVE_COMPONENTS + COMPARISON_COMPONENTS + SPLIT_COOLER_COMPONENTS:
         if s["key"] == key:
             return s.get("placement_t", s.get("datum", [0.0, 0.0, 0.0])), s.get("rotation_q", [0.0, 0.0, 0.0, 1.0])
     if key == CABLE_COMPONENT_KEY:

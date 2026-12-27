@@ -148,7 +148,7 @@ def render_component_batch(keys):
         idx["components"][key] = {
             "label": root_label,
             "file": f"cad/components/verified_parts/{key}.FCStd",
-            "in_master_by_default_visible": key not in {"PSU_Power_Cables", "Case_Panel_Left_AllHex", "Case_Panel_Right_AllHex"} and key != "Case_Frame",
+            "in_master_by_default_visible": key not in {"PSU_Power_Cables", "Case_Panel_Left_AllHex", "Case_Panel_Right_AllHex", "Case_Panel_Top_AllHex", "Case_Panel_Top_FullHex"} and key != "Case_Frame",
             "in_master_link": key != "Case_Frame",
             "volume_mm3": round(vol, 2),
             "solids": nsol,
@@ -169,14 +169,14 @@ def render_master_batch():
     out_dir = OUT_ROOT / "00_MASTER_ASSEMBLY"
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    for k in ("Case_Panel_Left_AllHex", "Case_Panel_Right_AllHex", "PSU_Power_Cables"):
+    for k in ("Case_Panel_Left_AllHex", "Case_Panel_Right_AllHex", "Case_Panel_Top_AllHex", "Case_Panel_Top_FullHex", "PSU_Power_Cables"):
         p = COMP_DIR / f"{k}.FCStd"
         if p.exists():
             App.openDocument(str(p))
     mdoc.recompute()
 
     links = {o.ComponentKey: o for o in mdoc.Objects if o.TypeId == "App::Link" and "ComponentKey" in o.PropertiesList}
-    default_hidden = {"PSU_Power_Cables", "Case_Panel_Left_AllHex", "Case_Panel_Right_AllHex"}
+    default_hidden = {"PSU_Power_Cables", "Case_Panel_Left_AllHex", "Case_Panel_Right_AllHex", "Case_Panel_Top_AllHex", "Case_Panel_Top_FullHex"}
     default_vis = {k: (k not in default_hidden) for k in links}
 
     specs = [
@@ -194,6 +194,8 @@ def render_master_batch():
         {"name": "interior_iso_open_core.png", "cam_dir": (-1.2, -1.1, 0.85), "up": (0, 0, 1), "hide": set(CASE_OUTER_PANELS | CASE_MID_FASTENERS)},
         {"name": "compare_left_allhex_installed.png", "cam_dir": (-1.3, -0.7, 0.55), "up": (0, 0, 1), "hide": {"Case_Panel_Left"}},
         {"name": "compare_right_allhex_installed.png", "cam_dir": (1.3, -0.7, 0.55), "up": (0, 0, 1), "hide": {"Case_Panel_Right"}},
+        {"name": "compare_top_allhex_installed.png", "cam_dir": (0.85, -0.9, 0.85), "up": (0, 0, 1), "hide": {"Case_Panel_Top"}},
+        {"name": "compare_top_fullhex_installed.png", "cam_dir": (0.85, -0.9, 0.85), "up": (0, 0, 1), "hide": {"Case_Panel_Top", "Case_Fans_Noctua_8015"}},
         {"name": "rear_io_closeup.png", "cam_dir": (-0.35, 1.0, 0.3), "up": (0, 0, 1), "hide": set(), "target": (34, 195, 103), "height": 105},
     ]
 
@@ -214,6 +216,13 @@ def render_master_batch():
             if s["name"].startswith("compare_right"):
                 cur_vis.discard("Case_Panel_Right")
                 cur_vis.add("Case_Panel_Right_AllHex")
+            if s["name"].startswith("compare_top"):
+                cur_vis.discard("Case_Panel_Top")
+                cur_vis.add("Case_Panel_Top_AllHex")
+            if s["name"].startswith("compare_top_fullhex"):
+                cur_vis.discard("Case_Panel_Top_AllHex")
+                cur_vis.discard("Case_Fans_Noctua_8015")
+                cur_vis.add("Case_Panel_Top_FullHex")
             for k, l in links.items():
                 vis = k in cur_vis
                 l.Visibility = vis

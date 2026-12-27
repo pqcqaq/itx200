@@ -230,7 +230,7 @@ def main():
     set_links_vis(links, {"Mainboard_X570", "CPU_Ryzen5800X"})
     master.recompute()
     render_links(v, links, rc((0.45, -0.8, -0.6)), (0, 0, 1), PREV_DIR / "cpu_in_socket_check.png")
-    set_links_vis(links, {"Mainboard_X570", "CPU_Ryzen5800X", "CPU_Cooler_IS53XT", "Board_Backplate_Armor"})
+    set_links_vis(links, {"Mainboard_X570", "CPU_Ryzen5800X", "CPU_Cooler_IS53XT_Heatsink", "CPU_Cooler_IS53XT_Fan", "Board_Backplate_Armor"})
     master.recompute()
     render_links(v, links, rc((0.6, -1.0, 0.55)), (0, 0, 1), PREV_DIR / "is53_cooler_mounted_closeup.png")
     render_links(v, links, rc((0.5, -1.0, -0.4)), (0, 0, 1), PREV_DIR / "is53_cooler_from_below.png")
@@ -263,7 +263,8 @@ def main():
         "Board_Backplate_Armor": (0, 0, -25),
         "Mainboard_X570": (0, 0, 0),
         "CPU_Ryzen5800X": (0, 0, -35),
-        "CPU_Cooler_IS53XT": (0, 0, -75),
+        "CPU_Cooler_IS53XT_Heatsink": (0, 0, -75),
+        "CPU_Cooler_IS53XT_Fan": (0, 0, -105),
         "Memory_DDR4_Kit": (0, 0, -40),
         "RearIO_Shield_Ports": (0, 40, 0),
         "VRM_Heatsink_Armor": (0, 0, -25),

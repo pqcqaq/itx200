@@ -1,0 +1,145 @@
+# -*- coding: utf-8 -*-
+"""一键切换总装顶盖 / 左侧板 / 右侧板方案（适配嵌套分组，互不叠加）。
+
+用法（二选一）：
+1. 直接在 FreeCAD 菜单【宏 -> 宏...】运行本文件（默认 INTERACTIVE = True）：
+   会弹出一个窗口，三个下拉框分别选【顶盖方案 / 左侧板方案 / 右侧板方案】，不想改的选“保持不变”，点 OK 一次切完。
+2. 把 INTERACTIVE 改为 False，直接改下面三个常量后运行：
+   TOP_PRESET  : None / 1（双圆孔顶盖+双8015风扇）/ 2（双圆窗蜂窝顶盖+双8015风扇）/ 3（无风扇位整片蜂窝顶盖，无顶扇）
+   LEFT_PRESET : None / 1（120方孔左板 + CPU散热风扇）/ 2（全蜂窝左板，不带CPU散热风扇）
+   RIGHT_PRESET: None / 1（原版斜边蜂窝/斜纹槽右侧板）/ 2（全蜂窝右侧板）
+
+重要提醒：
+- 模型树里三个【...方案目录（点左侧三角展开/收起 · 勿按空格！）】只是收纳文件夹，请保持常显。
+  展开/收起文件夹请点名称左侧的小三角，绝对不要对外层文件夹按空格（否则 FreeCAD 会把整组内容全关掉或全点亮叠加）。
+- 本宏只切换可见性，不会自动保存文件；确认效果满意后自行 Ctrl+S 保存总装。
+"""
+import FreeCAD as App
+
+INTERACTIVE = True
+TOP_PRESET = None     # None / 1 / 2 / 3
+LEFT_PRESET = None    # None / 1 / 2
+RIGHT_PRESET = None   # None / 1 / 2
+
+TOP_MAP = {1: "Grp_Top_Orig", 2: "Grp_Top_AllHex", 3: "Grp_Top_FullHex"}
+LEFT_MAP = {1: "Grp_Left_FanHole120", 2: "Grp_Left_FullHex"}
+RIGHT_MAP = {1: "Grp_Right_Standard", 2: "Grp_Right_AllHex"}
+
+FOLDER_NAMES = ("Grp_Top_Variants_Folder", "Grp_Left_Variants_Folder", "Grp_Right_Variants_Folder")
+
+
+def _vo_set(obj, vis):
+    # ONLY ViewObject.Visibility (native Spacebar semantics). Never write App-level obj.Visibility.
+    if obj is not None and obj.ViewObject is not None:
+        obj.ViewObject.Visibility = bool(vis)
+
+
+def _snapshot_family(doc, mapping):
+    return {k: bool(doc.getObject(gn).ViewObject.Visibility) for k, gn in mapping.items()}
+
+
+def _apply_family(doc, mapping, target_or_snapshot, fixed_labels=()):
+    # Set child group flags AFTER outer folders are visible; never touch outer folders afterwards.
+    if isinstance(target_or_snapshot, dict):
+        states = target_or_snapshot
+    else:
+        states = {k: (k == target_or_snapshot) for k in mapping}
+    # Hide non-target groups first, then show target groups last (deterministic even from mixed state)
+    for k in sorted(mapping.keys(), key=lambda x: bool(states.get(x))):
+        g = doc.getObject(mapping[k])
+        if g is None:
+            raise RuntimeError("Group not found in master: " + mapping[k])
+        if states.get(k, False):
+            _vo_set(g, True)
+        else:
+            _vo_set(g, False)
+    for label_name, vis in fixed_labels:
+        _vo_set(doc.getObject(label_name), vis)
+
+
+def apply_presets(doc, top=None, left=None, right=None):
+    # Snapshot current child-group states BEFORE touching outer folders (in case user hid an outer folder)
+    snap_t = _snapshot_family(doc, TOP_MAP)
+    snap_l = _snapshot_family(doc, LEFT_MAP)
+    snap_r = _snapshot_family(doc, RIGHT_MAP)
+    snap_cooler_fan = bool(doc.getObject("Grp_CPU_Cooler_Fan").ViewObject.Visibility)
+    snap_cooler_body = bool(doc.getObject("Grp_CPU_Cooler_Body").ViewObject.Visibility)
+
+    # 1) Ensure all 3 outer folders and cooler body folder are visible FIRST
+    for fn in FOLDER_NAMES:
+        _vo_set(doc.getObject(fn), True)
+    _vo_set(doc.getObject("Grp_CPU_Cooler_Body"), True)
+    doc.recompute()
+
+    # 2) Apply child preset states (never touch outer folders after this step)
+    _apply_family(doc, TOP_MAP, snap_t if top is None else top)
+    if left is None:
+        _apply_family(doc, LEFT_MAP, snap_l, fixed_labels=[("Grp_CPU_Cooler_Fan", snap_cooler_fan)])
+        _vo_set(doc.getObject("CPU_Cooler_IS53XT_Fan"), snap_cooler_fan)
+    else:
+        _apply_family(doc, LEFT_MAP, left, fixed_labels=[("Grp_CPU_Cooler_Fan", left == 1)])
+        _vo_set(doc.getObject("CPU_Cooler_IS53XT_Fan"), left == 1)
+        # CPU cooler heatsink body is common to both left presets
+        _vo_set(doc.getObject("Grp_CPU_Cooler_Body"), True)
+        _vo_set(doc.getObject("CPU_Cooler_IS53XT_Heatsink"), True)
+    _apply_family(doc, RIGHT_MAP, snap_r if right is None else right)
+
+    # Ensure heatsink body remains as snapshot when left is None
+    if left is None:
+        _vo_set(doc.getObject("Grp_CPU_Cooler_Body"), True)
+        _vo_set(doc.getObject("CPU_Cooler_IS53XT_Heatsink"), snap_cooler_body)
+
+    for o in doc.Objects:
+        if o.TypeId in ("App::Origin", "App::Line", "App::Plane", "App::Point") and o.ViewObject is not None:
+            o.ViewObject.Visibility = False
+
+    doc.recompute()
+
+
+def _ask_presets_dialog():
+    try:
+        from PySide import QtWidgets
+    except Exception:
+        try:
+            from PySide2 import QtWidgets
+        except Exception:
+            return None
+
+    dlg = QtWidgets.QDialog()
+    dlg.setWindowTitle("切换机箱外观方案（顶盖 / 左侧板 / 右侧板）")
+    lay = QtWidgets.QFormLayout(dlg)
+    cb_t = QtWidgets.QComboBox()
+    cb_t.addItems(["保持不变", "方案1：双圆孔顶盖 + 双8015风扇", "方案2：双圆窗蜂窝顶盖 + 双8015风扇", "方案3：无风扇位整片蜂窝顶盖（无顶扇）"])
+    cb_l = QtWidgets.QComboBox()
+    cb_l.addItems(["保持不变", "方案1：120方孔左板 + CPU散热风扇", "方案2：全蜂窝左板（不带CPU散热风扇）"])
+    cb_r = QtWidgets.QComboBox()
+    cb_r.addItems(["保持不变", "方案1：原版斜边蜂窝/斜纹槽右侧板", "方案2：全蜂窝右侧板"])
+    lay.addRow("顶盖方案：", cb_t)
+    lay.addRow("左侧板方案：", cb_l)
+    lay.addRow("右侧板方案：", cb_r)
+    bb = QtWidgets.QDialogButtonBox(QtWidgets.QDialogButtonBox.Ok | QtWidgets.QDialogButtonBox.Cancel)
+    bb.accepted.connect(dlg.accept)
+    bb.rejected.connect(dlg.reject)
+    lay.addRow(bb)
+    if dlg.exec() != QtWidgets.QDialog.Accepted:
+        return "CANCELLED"
+    return (cb_t.currentIndex() or None, cb_l.currentIndex() or None, cb_r.currentIndex() or None)
+
+
+def main():
+    doc = App.getDocument("ITX200_MASTER_ASSEMBLY")
+    if doc is None:
+        doc = App.openDocument(r"D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/cad/final/ITX200_MASTER_ASSEMBLY.FCStd")
+    t, l, r = TOP_PRESET, LEFT_PRESET, RIGHT_PRESET
+    if INTERACTIVE:
+        res = _ask_presets_dialog()
+        if res == "CANCELLED":
+            print("已取消切换。")
+            return
+        if res is not None:
+            t, l, r = res
+    apply_presets(doc, t, l, r)
+    print("方案切换完成（顶盖=%s, 左侧板=%s, 右侧板=%s；未自动保存，满意后 Ctrl+S）" % (t, l, r))
+
+
+main()
