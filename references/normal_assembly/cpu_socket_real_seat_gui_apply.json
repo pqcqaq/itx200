@@ -1,0 +1,32 @@
+{
+  "heatsink_world_bb": [
+    1.6,
+    60.7,
+    73.3,
+    37.6,
+    154.7,
+    167.3
+  ],
+  "cpu_world_bb": [
+    37.6,
+    87.7,
+    100.3,
+    42.45,
+    127.7,
+    140.3
+  ],
+  "fan_world_bb": [
+    -15.4,
+    61.7,
+    74.3,
+    1.6,
+    153.7,
+    166.3
+  ],
+  "ihs_top_above_pcb_mm": 5.8,
+  "bare_fin_top_above_pcb_mm": 41.8,
+  "all_other_linkplacements_unchanged": true,
+  "all_link_visibilities_unchanged": true,
+  "all_group_visibilities_unchanged": true,
+  "visible_link_count": 22
+}

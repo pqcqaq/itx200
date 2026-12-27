@@ -1,0 +1,65 @@
+{
+  "old_grille_thickness_mm": 3.0,
+  "inner_cut_depth_mm": 1.5,
+  "new_grille_thickness_mm": 1.5,
+  "grille_local_z_range": [
+    0.0,
+    1.5
+  ],
+  "grille_world_x_range_mm": [
+    0.0,
+    1.5
+  ],
+  "frame_thickness_mm": 3.0,
+  "grille_field_local_xy": [
+    16.0,
+    184.0,
+    16.0,
+    184.0
+  ],
+  "hex_holes_count": 313,
+  "screw_countersunk_holes_preserved": 6,
+  "outer_border_face_area_mm2": 10820.71,
+  "outer_groove_face_area_mm2": 666.56,
+  "removed_volume_mm3": 16492.91,
+  "old_volume_mm3": 67488.018,
+  "new_volume_mm3": 50995.108,
+  "verified_web_probes_1p5mm": 12,
+  "verified_frame_probes_3mm": 8,
+  "solids": 1,
+  "valid": true,
+  "bbox_max_diff_mm": 0.0,
+  "interference": {
+    "heatsink": {
+      "heatsink_world_x_range_mm": [
+        1.6,
+        37.6
+      ],
+      "overlap_volume_before_mm3": 619.667,
+      "overlap_volume_after_mm3": 0.0,
+      "min_distance_after_mm": 0.1,
+      "overlap_volume_after_sum_of_parts_mm3": 0.0
+    },
+    "excluded_mutually_exclusive_or_uninstalled": [
+      {
+        "link": "CPU_Cooler_IS53XT_Fan",
+        "vol_before": 1499.256,
+        "vol_after": 1431.668
+      },
+      {
+        "link": "Case_Panel_Left",
+        "vol_before": 48570.698,
+        "vol_after": 41536.448
+      }
+    ],
+    "installed_overlaps_before_nonexcluded": [
+      {
+        "link": "CPU_Cooler_IS53XT_Heatsink",
+        "vol_before": 622.52,
+        "vol_after": 0.0
+      }
+    ],
+    "installed_overlaps_after_nonexcluded": []
+  },
+  "source_fcstd": "cad/components/Case_Panel_Left_AllHex.FCStd (verified also rebuilt from pre-thin git HEAD baseline)"
+}

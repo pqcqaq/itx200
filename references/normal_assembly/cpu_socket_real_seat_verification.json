@@ -1,0 +1,73 @@
+{
+  "verified_from_saved_disk_files_reopened": true,
+  "official_spec_source": [
+    "https://www.idcooling.com/product/detail?id=553&name=IS-53-XT BLACK",
+    "https://www.idcooling.com.cn/product/detail?id=355&name=IS-53-XT BLACK"
+  ],
+  "official_spec": {
+    "overall_with_fan_mm": [94, 94, 53],
+    "fan_mm": [92, 92, 17],
+    "bare_heatsink_height_derived_mm": 36
+  },
+  "model_dimensions_before_after": {
+    "heatsink_footprint_mm": [94.0, 94.0],
+    "heatsink_height_local_mm": 36.0,
+    "fan_footprint_mm": [92.0, 92.0],
+    "fan_thickness_local_mm": 17.0,
+    "note": "Cooler component geometries unchanged; only seating LinkPlacements and CPU/socket internals corrected."
+  },
+  "world_x_positions_mm": {
+    "pcb_front_surface_x": 43.4,
+    "old_ihs_top_x": 34.6,
+    "old_ihs_above_pcb_mm": 8.8,
+    "new_ihs_top_x": 37.6,
+    "new_ihs_above_pcb_mm": 5.8,
+    "old_bare_fin_top_x": -1.4,
+    "old_bare_fin_above_pcb_mm": 44.8,
+    "new_bare_fin_top_x": 1.6,
+    "new_bare_fin_above_pcb_mm": 41.8,
+    "io_shield_outer_edge_x": 3.1,
+    "io_shield_outer_edge_above_pcb_mm": 40.3,
+    "new_bare_fin_past_io_shield_edge_mm": 1.5,
+    "fan_top_x_if_installed": -15.4,
+    "pin_tip_x": 42.45,
+    "pin_tip_clearance_to_pcb_mm": 0.95
+  },
+  "placements_changed": {
+    "CPU_Ryzen5800X": {"base_before": [36.9, 107.7, 120.3], "base_after": [39.9, 107.7, 120.3]},
+    "CPU_Cooler_IS53XT_Heatsink": {"base_before": [34.6, 107.7, 120.3], "base_after": [37.6, 107.7, 120.3]},
+    "CPU_Cooler_IS53XT_Fan": {"base_before": [34.6, 107.7, 120.3], "base_after": [37.6, 107.7, 120.3]}
+  },
+  "component_files_modified": {
+    "cad/components/Mainboard_X570.FCStd": [
+      "Mainboard_X570_P003 rebuilt as socket housing with 5.0mm outer rim, well cavity, 1332 pin holes (R0.322) and central capacitor window (1 valid solid)",
+      "Mainboard_X570_P004 inset inside well, all 1332 holes preserved, at X 41.2..42.1 (1 valid solid)",
+      "Mainboard_X570_P005 21 capacitors seated on PCB inside P003 window at X 42.28..43.4"
+    ],
+    "cad/components/CPU_Ryzen5800X.FCStd": [
+      "Gold_Pins_PGA_1331 (1331 pins, R0.30) extended in local z to 2.55 so tips reach world X=42.45 into P004+P003 pin holes"
+    ]
+  },
+  "pin_hole_alignment_verified_on_saved_files": {
+    "pins_total": 1331,
+    "pins_matched_in_P003_pin_holes": 1331,
+    "pins_matched_in_P004_pin_holes": 1331
+  },
+  "interference_checks_verified_on_saved_files": {
+    "cpu_vs_mainboard_overlaps": 0,
+    "heatsink_vs_mainboard_overlaps": 0,
+    "fan_vs_mainboard_overlaps": 0,
+    "heatsink_vs_cpu_overlaps": 0,
+    "fan_vs_cpu_overlaps": 0,
+    "heatsink_vs_fan_overlaps": 0,
+    "core_vs_all_other_visible_links_overlaps": 0,
+    "core_vs_Case_Panel_Left_installed_overlaps": 0,
+    "interference_free": true
+  },
+  "preserved_user_state": {
+    "visible_links_in_master": 22,
+    "top_left_right_panels_and_cpu_fan_hidden_per_user": true,
+    "app_visibility_and_gui_visibility_synced_and_verified_in_xml": true,
+    "all_other_linkplacements_unchanged": true
+  }
+}

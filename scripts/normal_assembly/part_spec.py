@@ -25,7 +25,7 @@ NATIVE_COMPONENTS = [
     {"key": "Case_Fasteners_Screws", "label": "机箱 M3 ISO 10642 90° 沉头螺丝组（装配位置参考）", "groups": [], "datum": [0.0, 0.0, 0.0], "local_offset": [0.0, 0.0, 0.0], "placement_t": [0.0, 0.0, 0.0], "rotation_q": [0.0, 0.0, 0.0, 1.0]},
     {"key": "Mainboard_X570", "label": "主板 X570 I AORUS PRO WIFI（含板载后置接口）", "groups": ["Mainboard"], "datum": [20.5, 23.9, 43.4], "local_offset": [20.5, 23.9, 43.4], "placement_t": [20.5, 23.9, 43.4]},
     {"key": "Board_Backplate_Armor", "label": "主板背板与背面护板装甲", "groups": ["BoardBack"], "datum": [0.0, 0.0, 0.0], "local_offset": [0.0, 0.0, 0.0], "placement_t": [0.0, 0.0, 0.0]},
-    {"key": "CPU_Ryzen5800X", "label": "AMD Ryzen 7 5800X 处理器", "groups": [], "from_group_subset": ("CpuKit", ["Processor", "IHS"]), "datum": [79.7, 107.7, 36.9], "local_offset": [79.7, 107.7, 36.9], "placement_t": [79.7, 107.7, 36.9]},
+    {"key": "CPU_Ryzen5800X", "label": "AMD Ryzen 7 5800X 处理器", "groups": [], "from_group_subset": ("CpuKit", ["Processor", "IHS"]), "datum": [79.7, 107.7, 39.9], "local_offset": [79.7, 107.7, 39.9], "placement_t": [79.7, 107.7, 39.9]},
     {
         "key": "CPU_Cooler_IS53XT",
         "label": "ID-COOLING IS-53-XT BLACK CPU 散热器（冷头贴 IHS）",
@@ -61,7 +61,7 @@ CABLE_COMPONENT_LABEL = "电源直流供电线束（ATX24 / EPS8 / 显卡供电�
 
 # Optional visual comparison variants: linked in master by default hidden, never in extraction manifest
 COMPARISON_COMPONENTS = [
-    {"key": "Case_Panel_Left_AllHex", "label": "机箱左侧板（全蜂窝对比版 / 无120方孔）", "file": "Case_Panel_Left_AllHex.FCStd", "placement_t": [0.0, 0.0, 0.0], "rotation_q": [0.0, 0.0, 0.0, 1.0]},
+    {"key": "Case_Panel_Left_AllHex", "label": "机箱左侧板（全蜂窝 / 内侧打薄1.5mm）", "file": "Case_Panel_Left_AllHex.FCStd", "placement_t": [0.0, 0.0, 0.0], "rotation_q": [0.0, 0.0, 0.0, 1.0]},
     {"key": "Case_Panel_Right_AllHex", "label": "机箱右侧板（全蜂窝对比版）", "file": "Case_Panel_Right_AllHex.FCStd", "placement_t": [0.0, 0.0, 100.0], "rotation_q": [1.0, 0.0, 0.0, 0.0]},
     {"key": "Case_Panel_Top_AllHex", "label": "机箱顶板（全蜂窝薄壁对比版 / 2.0mm）", "file": "Case_Panel_Top_AllHex.FCStd", "placement_t": [0.0, 0.0, 0.0], "rotation_q": [0.5, 0.5, 0.5, 0.5]},
     {"key": "Case_Panel_Top_FullHex", "label": "机箱顶板（无风扇位 / 整片蜂窝 2.0mm）", "file": "Case_Panel_Top_FullHex.FCStd", "placement_t": [0.0, 0.0, 0.0], "rotation_q": [0.5, 0.5, 0.5, 0.5]},
@@ -82,8 +82,8 @@ MASTER_ORIENTATION_Q = [0.0, 0.7071067811865476, 0.0, 0.7071067811865476]
 
 # CPU cooler split into two linked components in master (superseding single CPU_Cooler_IS53XT link):
 SPLIT_COOLER_COMPONENTS = [
-    {"key": "CPU_Cooler_IS53XT_Heatsink", "label": "CPU散热器本体（IS-53-XT 鳍片/热管/底座）", "file": "CPU_Cooler_IS53XT_Heatsink.FCStd", "placement_t": [79.7, 107.7, 34.6], "rotation_q": [1.0, 0.0, 0.0, 0.0]},
-    {"key": "CPU_Cooler_IS53XT_Fan", "label": "CPU散热器风扇（IS-53-XT 92mm 风扇）", "file": "CPU_Cooler_IS53XT_Fan.FCStd", "placement_t": [79.7, 107.7, 34.6], "rotation_q": [1.0, 0.0, 0.0, 0.0]},
+    {"key": "CPU_Cooler_IS53XT_Heatsink", "label": "CPU散热器本体（IS-53-XT 鳍片/热管/底座）", "file": "CPU_Cooler_IS53XT_Heatsink.FCStd", "placement_t": [79.7, 107.7, 37.6], "rotation_q": [1.0, 0.0, 0.0, 0.0]},
+    {"key": "CPU_Cooler_IS53XT_Fan", "label": "CPU散热器风扇（IS-53-XT 92mm 风扇）", "file": "CPU_Cooler_IS53XT_Fan.FCStd", "placement_t": [79.7, 107.7, 37.6], "rotation_q": [1.0, 0.0, 0.0, 0.0]},
 ]
 
 
