@@ -1,0 +1,18 @@
+{
+  "rear_panel_old_volume_mm3": 40116.114,
+  "rear_panel_new_volume_mm3": 40310.744,
+  "rear_panel_solid_count": 1,
+  "retainer_new_volume_mm3": 265.46,
+  "retainer_world_bbox": [
+    47.6,
+    194.4,
+    26.0,
+    52.6,
+    198.96,
+    179.5
+  ],
+  "retainer_max_y_under_rear_panel_mm": 195.15,
+  "rear_panel_inner_wall_y_mm": 195.2,
+  "retainer_to_panel_clearance_mm": 0.05,
+  "panel_new_shield_overlap_mm3": 0.0
+}

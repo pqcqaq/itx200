@@ -1,0 +1,18 @@
+{
+  "shield_faceplate_world_z_length_mm": 158.75,
+  "shield_faceplate_world_x_height_mm": 44.45,
+  "shield_faceplate_world_bbox": [
+    5.25,
+    194.35,
+    23.37,
+    49.7,
+    200.0,
+    182.12
+  ],
+  "port_holes_preserved_count": 17,
+  "retainer_object_present": false,
+  "shield_overlaps_with_visible_links_mm3": {},
+  "midplate_new_volume_mm3": 17089.106,
+  "midplate_edge_straight_and_filled": true,
+  "link_count": 29
+}

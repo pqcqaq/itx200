@@ -4,8 +4,8 @@ A FreeCAD ITX case assembly project with a GIGABYTE X570 I AORUS PRO WIFI refere
 
 ## Start here
 
-- Main FreeCAD assembly (PET-CF split case, 27 external `App::Link` components): `cad/final/ITX200_MASTER_ASSEMBLY.FCStd`
-- Earlier assembled snapshot: `cad/final/ITX200_Fit_AORUS_REAL_ASTRA_FINAL.FCStd`
+- Final FreeCAD assembly (PET-CF split case, 29 relative `App::Link` components, 26 visible + 3 default-hidden): `cad/final/ITX200_MASTER_ASSEMBLY.FCStd`
+- Standalone GPU model (RTX 5060 Ti Mini W OC, latest dual-slot / thin-frame fan / PCIe edge revision): `cad/components/Colorful_iGame_RTX5060Ti_Mini_W_OC_16GB.FCStd`
 - Final validation record: `references/final_assembly_validation.md`
 - Reference index: `references/COMPONENT_CROSS_INDEX.md`
 - Image catalog: `references/user_images/IMAGE_CATALOG.md`
@@ -13,13 +13,12 @@ A FreeCAD ITX case assembly project with a GIGABYTE X570 I AORUS PRO WIFI refere
 
 ## Repository layout
 
-- `cad/final/` contains the reviewable final assembly.
-- `cad/components/` contains independent component copies.
-- `cad/source/` contains earlier source and comparison FreeCAD files.
+- `cad/final/` contains only the final master assembly.
+- `cad/components/` contains the latest component `.FCStd` files referenced by the master assembly, plus the standalone RTX 5060 Ti model.
 - `scripts/` contains the FreeCAD build and refinement scripts.
 - `references/` contains source URLs, user image evidence, dimensions, retrieval logs and validation notes.
-- `previews/` contains generated FreeCAD views.
-- `archive/legacy/` contains earlier FreeCAD models and derived mesh files retained for traceability.
+- `previews/` contains generated FreeCAD views and per-part history renders.
+- `archive/legacy/` contains legacy archive material.
 - `docs/` contains project level notes.
 
 There are no Blender projects in this repository. User supplied technical references and project-related local images are stored under `references/`. Unrelated personal media is excluded.
