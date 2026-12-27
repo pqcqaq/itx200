@@ -52,7 +52,9 @@
 
 ### 为什么没把七彩虹 RTX 5060 Ti Mini W OC 装进本机主配置
 
-本机箱卡位按半高（Low Profile 69 mm 高、40 mm 厚）显卡设计。七彩虹 RTX 5060 Ti Mini W OC 官方高度 **123 mm**（全高卡），强行放入会超出卡位/与电源干涉；它继续作为独立精细模型保存在 `cad/components/Colorful_iGame_RTX5060Ti_Mini_W_OC_16GB.FCStd`，未强行塞进总装。
+本机箱卡位按半高（Low Profile 69 mm 高、40 mm 厚）显卡设计。七彩虹 RTX 5060 Ti Mini W OC 官方高度 **123 mm**（全高卡），强行放入会超出卡位/与电源干涉；它继续作为独立精细模型保存在 `cad/components/Colorful_iGame_RTX5060Ti_Mini_W_OC_16GB.FCStd`，未强行塞进本主总装。
+
+> **新布局对比总装 `AC_DC_Full_Hight_GPU`**（不影响上面的原主总装）：`cad/final/AC_DC_Full_Hight_GPU.FCStd` 移除了原显卡、FLEX 电源本体与机箱后面板，装入全高双槽七彩虹 RTX 5060 Ti（`LinkPlacement = (56.0, 196.9, 128.0)`：白色外壳顶部 `Z=5.0` 距底板内侧平面 `Z=3.0` 正好 `2.0 mm`，白色外壳 `Y=16.9..196.9`、挡板主面 `198.9..199.9` 均收在 `Y≤200` 内；底板及个别紧固件链接改指向带局部让位切口的变体 `Case_Panel_Bottom_ACDC` / `Case_Fasteners_Inserts_ACDC` / `Case_Fasteners_Screws_ACDC`，切口位于 `Z≥4.0` 不伤底面）。`PCIe_Riser_Assembly` 链接改指向专用变体 `PCIe_Riser_FullHight_GPU.FCStd`：Lotes 槽体、转接 PCB、耳、护线罩整体同向量平移保持出厂相对关系、公头护套同步偏移，三股平面排线中心线总长严格保持 `192.45+7.25π = 215.226547 mm` 不变，最小弯半径 ≥3.5 mm、零自交、与显卡金手指及母槽插接对齐。
 
 ## 复现流程
 

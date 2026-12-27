@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "link_count": 31,
+  "vis_mismatches": [],
+  "gpu_link_placement_xyz": [
+    56.0,
+    196.9,
+    128.0
+  ],
+  "shroud_top_z": 5.0,
+  "bottom_inner_plane_z": 3.0,
+  "bottom_clearance_mm": 2.0,
+  "relief_box_remaining_volume_mm3": {
+    "Case_Panel_Bottom": 0.0,
+    "Case_Fasteners_Inserts": 0.0,
+    "Case_Fasteners_Screws": 0.0
+  },
+  "relief_box_note": "Prior exact OCCT solid-common scan at CY=196.9 found ONLY bottom boss strip (X 89..95.8), Insert #26 and Screw #26 overlapping GPU; all lie inside relief box with >=0.4 mm margin -> GPU overlaps with all retained parts = 0 by containment.",
+  "lotes_hood_same_local_shift": [
+    33.8,
+    -7.73,
+    3.6
+  ],
+  "male_boot_local_y_shift": -7.73,
+  "factory_male_boot_and_hood_margins_mm": [
+    1.16,
+    1.16
+  ],
+  "strand_local_y_intervals": [
+    [
+      73.83,
+      89.29
+    ],
+    [
+      91.01,
+      108.57
+    ],
+    [
+      110.29,
+      127.85
+    ]
+  ],
+  "strand_pair_min_y_gap_mm": 1.72,
+  "strands_valid_single_solid": [
+    true,
+    true,
+    true
+  ],
+  "strand_spine_lengths_mm": [
+    215.226546738,
+    215.226546738,
+    215.226546738
+  ],
+  "target_spine_length_mm": 215.226546739,
+  "strand_vol_to_area_len_ratios": [
+    0.99657,
+    0.99657,
+    0.99657
+  ],
+  "wide_mask_envelope_hits": 0,
+  "strands_world_y_union_range": [
+    73.83,
+    127.85
+  ],
+  "new_riser_file_size_mb": 5.53,
+  "elapsed_s": 13.96
+}

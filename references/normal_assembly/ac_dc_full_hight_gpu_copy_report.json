@@ -1,0 +1,74 @@
+{
+  "ok": true,
+  "new_file": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/cad/final/AC_DC_Full_Hight_GPU.FCStd",
+  "new_doc_name": "AC_DC_Full_Hight_GPU",
+  "new_doc_label": "AC_DC_Full_Hight_GPU",
+  "root_label": "AC_DC_Full_Hight_GPU（无显卡/无电源本体/无后面板）",
+  "links_before_count": 33,
+  "links_after_count": 30,
+  "removed": [
+    {
+      "name": "GPU_Gigabyte_4060LP",
+      "label": "技嘉 RTX 4060 LP 半高三风扇显卡（含金手指）",
+      "target_doc": "GPU_Gigabyte_4060LP"
+    },
+    {
+      "name": "PSU_FLEX_500W",
+      "label": "FLEX-ATX 500W 电源本体（后窗风扇/IEC 对位）",
+      "target_doc": "PSU_FLEX_500W"
+    },
+    {
+      "name": "Case_Panel_Rear",
+      "label": "机箱后面板（主板 I/O / 显卡挡板 / PSU 排风与 IEC 窗 / R10 斜接角）",
+      "target_doc": "Case_Panel_Rear"
+    }
+  ],
+  "remaining_link_names": [
+    "Board_Backplate_Armor",
+    "CPU_Cooler_IS53XT_Fan",
+    "CPU_Cooler_IS53XT_Heatsink",
+    "CPU_Ryzen5800X",
+    "Case_Fans_Noctua_8015",
+    "Case_Fans_Noctua_8015_Alt",
+    "Case_Fasteners_Inserts",
+    "Case_Fasteners_Screws",
+    "Case_Midplate_Front",
+    "Case_Midplate_Rear",
+    "Case_Panel_Bottom",
+    "Case_Panel_Front",
+    "Case_Panel_Left",
+    "Case_Panel_Left_AllHex",
+    "Case_Panel_Right",
+    "Case_Panel_Right_AllHex",
+    "Case_Panel_Top",
+    "Case_Panel_Top_AllHex",
+    "Case_Panel_Top_FullHex",
+    "Chipset_PCH_Cooling",
+    "Front_Panel_Leads",
+    "Front_USB_Fasteners",
+    "Front_USB_Ports",
+    "Mainboard_X570",
+    "Memory_DDR4_Kit",
+    "PCIe_Riser_Assembly",
+    "PSU_Power_Cables",
+    "Power_Button_Switch",
+    "RearIO_Shield_Ports",
+    "VRM_Heatsink_Armor"
+  ],
+  "kept_check_present": [
+    "PCIe_Riser_Assembly",
+    "PSU_Power_Cables",
+    "RearIO_Shield_Ports",
+    "Case_Midplate_Rear",
+    "Case_Fasteners_Screws",
+    "Case_Fasteners_Inserts"
+  ],
+  "vis_diffs_after_recompute": [],
+  "vis_diffs_after_save": [],
+  "original_doc_untouched": {
+    "file_name_same": true,
+    "object_names_same": true,
+    "vis_diffs": []
+  },
+  "target_component_doc_count": 29
+}
