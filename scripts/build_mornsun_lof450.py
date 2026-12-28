@@ -61,9 +61,13 @@ MOUNTS = [(5.6, 5.7), (121.4, 5.7), (121.4, 70.5), (5.6, 70.5)]
 
 
 def group(name, label):
+    folder = doc.getObject("PSU_Group_Folders")
+    if folder is None:
+        folder = doc.addObject("App::DocumentObjectGroup", "PSU_Group_Folders")
+        folder.Label = "显示分组（可整组切换散热片/磁件/接口显隐）"
     g = doc.addObject("App::DocumentObjectGroup", name)
     g.Label = label
-    root.addObject(g)
+    folder.addObject(g)
     return g
 
 
@@ -77,6 +81,7 @@ def add(g, name, label, shape, colour):
     obj.ViewObject.DisplayMode = "Shaded"
     obj.ViewObject.Deviation = 0.12
     obj.ViewObject.AngularDeflection = 10
+    root.addObject(obj)
     g.addObject(obj)
     return obj
 
@@ -507,7 +512,7 @@ def validate(document):
         "mounting_centers_mm": MOUNTS,
         "bore_gauge_diameter_mm": 3.49,
         "bore_blockage_mm3": holes,
-        "groups": [g.Name for g in document.LOF450.Group if g.TypeId == "App::DocumentObjectGroup"],
+        "groups": [g.Name for g in document.getObject("PSU_Group_Folders").Group],
     }
 
 
