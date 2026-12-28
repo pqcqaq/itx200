@@ -1,0 +1,59 @@
+{
+  "product_page_lcsc_C2885796": "https://item.szlcsc.com/3096698.html",
+  "official_datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20260708/EF34FB8DC181AF3CBDFCA0728DB3C4F8.pdf",
+  "manufacturer": "深圳市华灿天禄电子有限公司 (HCTL / LECI DB-14-F series)",
+  "model": "DB-14-F1 (fused IEC C14 appliance inlet, 10A 250VAC, fuse 250VAC 6.3A 2.5W, 5x20mm)",
+  "photos": [
+    {
+      "file": "photos/LCSC_DB14F1_front_drawer_out.jpg",
+      "url": "https://alimg.szlcsc.com/upload/public/product/source/20230216/BD4F2E40524B4602F4D03DA784393294.jpg",
+      "description": "LCSC official front isometric photo with fuse drawer removed and placed beside socket; shows bezel, countersunk ears, cavity sleeves, fuse clips in socket, and drawer lettering/marks.",
+      "size_px": [
+        2028,
+        2028
+      ],
+      "sha256": "09b75545c64ab522d497711d02b42b1c6156d98e666f167771365b26a00b5b0c"
+    },
+    {
+      "file": "photos/LCSC_DB14F1_rear_terminals.jpg",
+      "url": "https://alimg.szlcsc.com/upload/public/product/source/20230216/DF458C772CC5140D8F4AC5F0C0C29B61.jpg",
+      "description": "LCSC official rear isometric photo with loose terminal cover shown below-right; shows three rear blades with teardrop holes, link strap DB-14-FP, rivets, round hole and L/N markings.",
+      "size_px": [
+        2094,
+        2094
+      ],
+      "sha256": "9da961b1211f0073d0ea7719075a9183fe907b9115deb6afbf4738d6788efb86"
+    }
+  ],
+  "user_provided_files": [
+    {
+      "file": "user_drawing.png",
+      "note": "User-supplied dimensioned 4-view drawing; primary authority for all printed nominal dimensions."
+    },
+    {
+      "file": "user_photo_xh.png",
+      "note": "User-supplied XH (讯华微电子) product listing image: 全铜品字插座带保险丝; shows bare socket and wired socket with red/blue/black leads."
+    }
+  ],
+  "project_local_references": [
+    {
+      "path": "references/psu/iec_c14_combined/reference-01.jpg",
+      "note": "Existing project reference photo of similar fused C14 inlet showing rear bare terminals/pockets and old section; left untouched in original directory."
+    }
+  ],
+  "official_datasheet_sha256": "bffc36ebd8ad55f9335502a8fd46efb633988d6b9b4d2a1387de79bb929f129b",
+  "user_provided_files_sha256": {
+    "user_drawing.png": "04e27f37b2d4cc430430840aae703460be84a50ad0ea6098769c219e8cb4aeb7",
+    "user_photo_xh.png": "0913063f5423c97a3bf8792c690faa6a212460488345adb0eb36897a0abae59c"
+  },
+  "measurement_files": {
+    "measurement/rotated_segments_pt.json": {
+      "sha256": "29f0dbe7726a8201815862aa53277462330f9e1265bdf2c9e610fe4dff88770a",
+      "description": "101742 raw segment endpoints [x0,y0,x1,y1] in rotated PDF point coordinates (computed directly from PyMuPDF page.get_drawings() items with point * page.rotation_matrix; page.rotation=270, page.rect 842x595.22 pt). Bezier curves subdivided into 16 segments. Verified isotropic: front/rear_int hole pitch 94.8 pt = 36.0 mm (s=2.633333 pt/mm)."
+    },
+    "measurement/octagon_xz.json": {
+      "sha256": "bf063fba55804b8167ebfc0a77eba0680bee2a8c98a098d772ed11967980001b",
+      "description": "Early octagon vertex estimate (superseded by exact symmetric octagon in build script measured from clean vector lines; kept for provenance)."
+    }
+  }
+}

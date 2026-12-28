@@ -1,0 +1,40 @@
+{
+  "file_sha_before": "7ebdfcb9ea6f3916a6e32404599a5704382eb8270471641ba94f86173a579e74",
+  "component_root_exists": true,
+  "root_type": "App::Part",
+  "root_component_key": "IEC_C14_Fused_DB14F1",
+  "part_feature_count": 28,
+  "invalid_feature_count": 0,
+  "invalid_features": [],
+  "invalid_solid_count": 0,
+  "root_shape_valid": true,
+  "root_solids": 19,
+  "root_size_mm": [
+    44.2,
+    30.5,
+    33.0
+  ],
+  "root_bbox_minmax": [
+    -22.1,
+    -5.0,
+    -0.0,
+    22.1,
+    25.5,
+    33.0
+  ],
+  "link_test": {
+    "link_shape_nonnull": true,
+    "link_solids": 19,
+    "link_solids_after_reopen": 19,
+    "link_shape_valid_after_reopen": true,
+    "link_size_after_reopen_mm": [
+      44.2,
+      30.5,
+      33.0
+    ],
+    "link_target_doc": "IEC_C14_Fused_DB14F1"
+  },
+  "file_sha_after": "7ebdfcb9ea6f3916a6e32404599a5704382eb8270471641ba94f86173a579e74",
+  "file_unchanged_on_disk": true,
+  "headless_all_ok": true
+}
