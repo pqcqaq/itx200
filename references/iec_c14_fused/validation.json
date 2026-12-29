@@ -1,0 +1,373 @@
+{
+  "all_ok": true,
+  "checks": {
+    "all_leaves_valid_solids": true,
+    "all_leaves_bop_check_pass": true,
+    "root_shape_valid": true,
+    "invalid_leaves": [],
+    "zero_pairwise_interference": true,
+    "root_shape_solids_equals_visible_leaves_solids": true,
+    "overall_width_44_20": true,
+    "overall_height_33_00": true,
+    "front_face_at_minus5": true,
+    "blade_tips_at_plus25_5": true,
+    "drawer_closed_at_identity": true,
+    "wire_harness_hidden_by_default": true,
+    "front_pin_positions_lengths_exact": true,
+    "rear_blades_width_z_y_exact": true,
+    "rear_teardrop_hole_position_exact": true,
+    "pins_shafts_exposed_not_wrapped": true
+  },
+  "root_shape_valid": true,
+  "root_shape_solids": 19,
+  "visible_leaf_solids": 19,
+  "total_leaf_count": 28,
+  "total_leaf_solids_incl_hidden": 28,
+  "root_bbox_optimal_xyz_minmax": [
+    -22.1,
+    -5.0,
+    -0.0,
+    22.1,
+    25.5,
+    33.0
+  ],
+  "root_size_xyz_mm": [
+    44.2,
+    30.5,
+    33.0
+  ],
+  "bop_errors": [],
+  "bop_checked_count": 28,
+  "interferences_count": 0,
+  "interferences": [],
+  "probes": {
+    "L_ear_through_hole_open": true,
+    "L_ear_csk_open_at_face": true,
+    "L_ear_solid_below_csk": true,
+    "R_ear_through_hole_open": true,
+    "R_ear_csk_open_at_face": true,
+    "R_ear_solid_below_csk": true,
+    "pin_bboxes_xyz": {
+      "Pin_PE_Long_15mm": [
+        -1.0,
+        1.0,
+        -3.5,
+        11.5,
+        21.85,
+        25.85
+      ],
+      "Pin_L_Short_12mm": [
+        -8.0,
+        -6.0,
+        -0.5,
+        11.5,
+        17.85,
+        21.85
+      ],
+      "Pin_N_Short_12mm": [
+        6.0,
+        8.0,
+        -0.5,
+        11.5,
+        17.85,
+        21.85
+      ]
+    },
+    "rear_blades": {
+      "Rear_Terminal_A_X0_Z26_9": {
+        "y_max": 25.5,
+        "blade_center_xz_matched": [
+          0.0,
+          26.9
+        ]
+      },
+      "Rear_Terminal_B_X7_Z16_8": {
+        "y_max": 25.5,
+        "blade_center_xz_matched": [
+          7.0,
+          16.8
+        ]
+      },
+      "Rear_Terminal_C_X8_5_Z4_28": {
+        "y_max": 25.5,
+        "blade_center_xz_matched": [
+          8.5,
+          4.28
+        ]
+      }
+    }
+  },
+  "rivet_color_check": {
+    "Rivet_C4_PE": {
+      "diffuse_count": 15,
+      "face_count": 15,
+      "has_gold_cross": true
+    },
+    "Rivet_C2_N": {
+      "diffuse_count": 15,
+      "face_count": 15,
+      "has_gold_cross": true
+    },
+    "Rivet_C0_Fuse": {
+      "diffuse_count": 15,
+      "face_count": 15,
+      "has_gold_cross": true
+    },
+    "Rivet_C3_StrapTop": {
+      "diffuse_count": 15,
+      "face_count": 15,
+      "has_gold_cross": true
+    },
+    "Rivet_C1_StrapBot": {
+      "diffuse_count": 15,
+      "face_count": 15,
+      "has_gold_cross": true
+    }
+  },
+  "per_leaf": [
+    {
+      "name": "Base_Housing_PBT",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 227,
+      "solids_volume_mm3": 8827.347
+    },
+    {
+      "name": "Pin_PE_Long_15mm",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 10,
+      "solids_volume_mm3": 115.3
+    },
+    {
+      "name": "Pin_L_Short_12mm",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 10,
+      "solids_volume_mm3": 91.3
+    },
+    {
+      "name": "Pin_N_Short_12mm",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 10,
+      "solids_volume_mm3": 91.3
+    },
+    {
+      "name": "Fuse_Drawer_Body_PA66",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 403,
+      "solids_volume_mm3": 1325.693
+    },
+    {
+      "name": "Fuse_Glass_5x20",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 3,
+      "solids_volume_mm3": 248.918
+    },
+    {
+      "name": "Fuse_EndCap_Left",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 4,
+      "solids_volume_mm3": 66.23
+    },
+    {
+      "name": "Fuse_EndCap_Right",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 4,
+      "solids_volume_mm3": 66.23
+    },
+    {
+      "name": "Fuse_Clip_Left",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 6,
+      "solids_volume_mm3": 16.6
+    },
+    {
+      "name": "Fuse_Clip_Right",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 6,
+      "solids_volume_mm3": 16.6
+    },
+    {
+      "name": "Rear_Terminal_A_X0_Z26_9",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 17,
+      "solids_volume_mm3": 48.42
+    },
+    {
+      "name": "Rear_Terminal_B_X7_Z16_8",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 17,
+      "solids_volume_mm3": 48.068
+    },
+    {
+      "name": "Rear_Terminal_C_X8_5_Z4_28",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 17,
+      "solids_volume_mm3": 47.755
+    },
+    {
+      "name": "Link_Strap_DB14_FP",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 10,
+      "solids_volume_mm3": 75.707
+    },
+    {
+      "name": "Rivet_C4_PE",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 15,
+      "solids_volume_mm3": 1.534
+    },
+    {
+      "name": "Rivet_C2_N",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 15,
+      "solids_volume_mm3": 1.534
+    },
+    {
+      "name": "Rivet_C0_Fuse",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 15,
+      "solids_volume_mm3": 1.534
+    },
+    {
+      "name": "Rivet_C3_StrapTop",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 15,
+      "solids_volume_mm3": 1.534
+    },
+    {
+      "name": "Rivet_C1_StrapBot",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 15,
+      "solids_volume_mm3": 1.534
+    },
+    {
+      "name": "Receptacle_Terminal_A_PE",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 21,
+      "solids_volume_mm3": 180.225
+    },
+    {
+      "name": "Terminal_Protect_Sleeve_A_PE",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 18,
+      "solids_volume_mm3": 121.981
+    },
+    {
+      "name": "Power_Lead_Wire_A_PE",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 3,
+      "solids_volume_mm3": 212.058
+    },
+    {
+      "name": "Receptacle_Terminal_B_N",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 21,
+      "solids_volume_mm3": 180.225
+    },
+    {
+      "name": "Terminal_Protect_Sleeve_B_N",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 18,
+      "solids_volume_mm3": 121.981
+    },
+    {
+      "name": "Power_Lead_Wire_B_N",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 3,
+      "solids_volume_mm3": 212.058
+    },
+    {
+      "name": "Receptacle_Terminal_C_F",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 21,
+      "solids_volume_mm3": 180.225
+    },
+    {
+      "name": "Terminal_Protect_Sleeve_C_F",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 18,
+      "solids_volume_mm3": 121.981
+    },
+    {
+      "name": "Power_Lead_Wire_C_F",
+      "is_valid": true,
+      "solids": 1,
+      "faces": 3,
+      "solids_volume_mm3": 212.058
+    }
+  ],
+  "key_dimensions_mm": {
+    "flange": "44.20 wide x 33.00 high, plate 3.00 thick (Y -3.0..0) with front perimeter bevel",
+    "bezel_front_face_Y": -5.0,
+    "body_depth_from_bezel_front": 20.5,
+    "housing_rear_floor_Y": 15.5,
+    "rear_rim_top_Y": 17.0,
+    "blade_projection_beyond_housing_rear": 10.0,
+    "blade_tip_Y": 25.5,
+    "mounting_holes": "2 x Ø3.50 at X=+-18.00 (36.00 spacing), Z=16.50; front countersink Ø6.00 x 1.25",
+    "front_cavity_shield": "24.00 x 16.00 (Z 14..30), top 45deg chamfers to X=+-7 at Z=30, bottom R2.0, floor Y=11.50 (depth 16.5 within 17 +0/-1)",
+    "front_pins": "2.0 x 4.0 section, L/N at (+-7.0, 19.85) len 12.0 tip Y=-0.5; PE at (0, 23.85) len 15.0 tip Y=-3.5; tip flat 1.0 x 2.3 over 1.5 chamfer",
+    "rear_blades_XZ": [
+      [
+        0.0,
+        26.9
+      ],
+      [
+        7.0,
+        16.8
+      ],
+      [
+        8.5,
+        4.28
+      ]
+    ],
+    "rear_blade_section": "4.80 wide x 0.80 thick, teardrop hole, tip flat 3.0 wide",
+    "fuse_cover": "24.50 x 8.60 (X +-12.25, Z 3.08..11.68), front Y=-5.00, engraved USE ONLY WITH 250V FUSE",
+    "glass_fuse": "5 x 20 mm (Ø5.0 caps, total length X -10..+10), axis Z=7.12, Y=7.2",
+    "panel_cutout_reference_mm": "27.50 x 31.50 R2.00 rounded rectangle, 2-Ø3.50 at 36.00 mm centers (for chassis rear panel)"
+  },
+  "reopen_check": {
+    "reopen_ok": true,
+    "part_feature_count": 28,
+    "invalid_after_reopen": [],
+    "root_solids_after_reopen": 19,
+    "root_size_after_reopen_mm": [
+      44.2,
+      30.5,
+      33.0
+    ],
+    "drawer_placement_after_reopen": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wires_visible_after_reopen": false,
+    "rivet_diffuse_color_faces_match": true
+  }
+}

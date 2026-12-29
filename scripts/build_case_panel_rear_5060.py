@@ -3,15 +3,16 @@
 Single source-of-truth parametric builder for AC_DC rear panel variant:
   cad/components/Case_Panel_Rear_5060.FCStd
 
-Pure analytic CSG - NO copying of original body, NO hole-filler plugs, NO inner skeleton blocks,
-NO feature-shaped cut patches. Edit PARAMS below and run this single file for future changes.
+Pure analytic CSG - NO copying of original body, NO hole-filler plugs, NO feature-shaped cut patches.
+Edit PARAMS below and run this single file for future changes.
 
 Outer profile (world Y-Z cross-section, extruded along world X, then expressed in component local):
 - Outer flat plane at world Y = 200.0, flat from world Z = 10.0 to Z = 190.0.
 - Exact coaxial R10 rolled outer rims matching chassis Case_Panel_Top / Case_Panel_Bottom R10 cylinders:
     Top R10 arc center (world Y=190.0, world Z=190.0), R=10.0, from (Y=200, Z=190) to (Y=197.141414, Z=197.0)
     Bottom R10 arc center (world Y=190.0, world Z=10.0), R=10.0, from (Y=197.141414, Z=3.0) to (Y=200, Z=10.0)
-  45-ish inner bevels down to inner plate face at world Y = 195.2 (inner flat land Z 4.941414..195.058586).
+  Square inner corners (no bevel): inner plate face at world Y = 195.2 runs the full Z 3.0..197.0,
+  so the rear panel butts flush onto the Case_Panel_Top / Case_Panel_Bottom inner faces (Z=197 / Z=3).
 - IO inner thinned counterbore pocket on inner side leaving 1.0 mm IO side ledges (floor at world Y=199.0).
 - Clean GPU tail inner relief pocket (floor at world Y=197.05, outer skin 2.95 mm, clears GPU tail Y<=196.9).
 - 2 clean rounded-rectangle through windows:
@@ -20,6 +21,9 @@ Outer profile (world Y-Z cross-section, extruded along world X, then expressed i
        (encloses GPU bracket X 59.5..95.8 Z 23.3..143.2, bottom foot Z 22.6 and bracket screws)
 - PSU IEC C14 NOT cut; all legacy openings absent by construction. Outer plane has 1 face with 3 wires
   (1 outer perimeter + 2 clean inner windows).
+- 7 hidden inner mounting bosses (corner + midplate-rear) with r2.1 M3x5.7 heat-set insert pilot bores:
+  INS02 (X-rail @Z191), INS03 (X-rail @Z15), INS10 (Y190.45/Z175), INS11 (Y190.45/Z162),
+  INS17 (X19.5/Z189), INS20 (X19.5/Z11.5), INS23 (X94.4/Z177).
 
 Component local convention: local x = worldZ - 200, local y = -worldX, local z = 200 - worldY (identity local placement).
 Run inside FreeCAD via exec/MCP or freecadcmd; updates the linked component body in place to preserve master links.
@@ -58,6 +62,19 @@ PARAMS = {
     "io_inner_pocket": (3.05, 52.20, 23.20, 182.30, 199.00),   # leaves 1.0 mm IO ledge skin (world Y 199.0..200.0)
     "gpu_inner_pocket": (55.30, 96.40, 4.20, 129.00, 197.05),  # outer skin Y 197.05..200.0 (2.95 mm), clears GPU tail Y<=196.9
     "cut_psu_c14": False,
+    # Rear-panel hidden corner / midplate mounting bosses: boss boxes in world coords, bore axis/position.
+    # (box_x0, box_x1, box_y0, box_y1, box_z0, box_z1, bore_axis, bore_cross, bore_z, bore_r, bore_s0, bore_s1)
+    # bore_axis "X": bore_cross = world Y; "Y": bore_cross = world X.
+    # Restores the 7 bosses that hold the 7 rear-corner / midplate inserts (INS02/03/10/11/17/20/23).
+    "corner_bosses": [
+        (3.20, 11.50, 187.70, 195.20, 185.50, 196.50, "X", 191.45, 191.0, 2.10, 3.00, 9.50),     # INS02 lid/left rail
+        (3.20, 11.50, 187.70, 195.20, 9.50, 20.50, "X", 191.45, 15.0, 2.10, 3.00, 9.50),        # INS03 lid/left rail
+        (55.20, 63.60, 185.70, 195.20, 170.00, 180.00, "X", 190.45, 175.0, 2.10, 55.00, 61.50),  # INS10 midplate-rear above boss
+        (55.20, 63.60, 185.70, 195.20, 157.00, 167.00, "X", 190.45, 162.0, 2.10, 55.00, 61.50),  # INS11 midplate-rear above boss
+        (12.00, 27.00, 186.20, 195.20, 184.00, 194.00, "Y", 19.50, 189.0, 2.10, 186.00, 192.50),  # INS17 corner BL top
+        (12.00, 27.00, 186.20, 195.20, 6.50, 16.50, "Y", 19.50, 11.5, 2.10, 186.00, 192.50),     # INS20 corner BL bottom
+        (89.00, 97.30, 185.70, 195.20, 171.50, 182.50, "X", 190.45, 177.0, 2.10, 91.00, 97.40),  # INS23 corner BR
+    ],
 }
 
 
@@ -106,11 +123,6 @@ def build_profile_slab_local(p):
     pa1 = P(c_r + r * math.cos(a1), cz + r * math.sin(a1))
     assert abs(pa0.x - (lx1 - dx)) < 1e-6 and abs(pa0.z - lz_out) < 1e-6
 
-    # Bevel line from arc end to inner plane lz_in: original inner land endpoints local x = lx1 - 1.941414 / lx0 + 1.941414
-    # Original bevel slope dx/dz = 1 (45 deg in local XZ): from (-3, 2.858586) to (-4.941414, 4.8) -> dx = -1.941414 for dz = +1.941414
-    ix_r = pa1.x - (lz_in - pa1.z)
-    ix_l = 2.0 * (-100.0) - ix_r
-
     b2 = math.atan2(-dz, -dx)  # left arc end angle around center (c_l, cz): vector (-dx, -dz)
     b3 = -math.pi / 2.0
     # traverse left arc from angle b2 (~ -2.353 rad) to b3 (-pi/2): midpoint angle average works since b2 < b3? b2 = atan2(-7.14, -7) ≈ -2.353 (> -pi = -3.14, < -pi/2 = -1.57) -> yes b2 < b3
@@ -118,6 +130,11 @@ def build_profile_slab_local(p):
     pb0 = P(c_l + r * math.cos(b2), cz + r * math.sin(b2))
     pbm = P(c_l + r * math.cos(am2), cz + r * math.sin(am2))
     pb1 = P(c_l + r * math.cos(b3), cz + r * math.sin(b3))
+
+    # Square inner corners: straight walls from the arc ends down to inner plane lz_in
+    # (local x = pa1.x -> world Z 197.0, local x = pb0.x -> world Z 3.0; removes the old 45-deg bevels)
+    ix_r = pa1.x
+    ix_l = pb0.x
 
     edges = [
         Part.makeLine(P(c_l, lz_out), pa0),
@@ -157,6 +174,27 @@ def build_shape_local(p, inv_pl):
 
     for (x0, x1, z0, z1, r) in p["windows"]:
         work = work.cut(_local_box_from_world(x0, x1, 190.0, 202.0, z0, z1, r, inv_pl))
+
+    # Fuse the hidden corner / midplate mounting bosses (world-coord boxes with r2.1 insert pilot bores),
+    # then cut the bores so inserts sit inside with 0 overlap.
+    bosses = []
+    for (bx0, bx1, by0, by1, bz0, bz1, axis, bc0, bz, br, bs0, bs1) in p.get("corner_bosses", []):
+        corners = [inv_pl.multVec(V(x, y, z)) for x in (bx0, bx1) for y in (by0, by1) for z in (bz0, bz1)]
+        xs = [c.x for c in corners]; ys = [c.y for c in corners]; zs = [c.z for c in corners]
+        box = Part.makeBox(max(xs) - min(xs), max(ys) - min(ys), max(zs) - min(zs), V(min(xs), min(ys), min(zs)))
+        bosses.append(box)
+    if bosses:
+        work = work.fuse(Part.makeCompound(bosses))
+    for (bx0, bx1, by0, by1, bz0, bz1, axis, bc0, bz, br, bs0, bs1) in p.get("corner_bosses", []):
+        if axis == "X":
+            p0 = inv_pl.multVec(V(bs0, bc0, bz))
+            p1 = inv_pl.multVec(V(bs1, bc0, bz))
+        else:
+            p0 = inv_pl.multVec(V(bc0, bs0, bz))
+            p1 = inv_pl.multVec(V(bc0, bs1, bz))
+        dvec = p1 - p0
+        bore = Part.makeCylinder(br, dvec.Length, p0, dvec)
+        work = work.cut(bore)
 
     work = work.removeSplitter()
     sols = [s for s in work.Solids if s.Volume > 1e-3]

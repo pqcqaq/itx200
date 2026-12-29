@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "model_file": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\components\\MORNSUN_LOF350_20Bxx.FCStd",
+  "geometry_source": "Official MORNSUN LOF350-20Bxx.stp (positions preserved exactly)",
+  "step_items_total": 74,
+  "leaf_feature_count": 124,
+  "part_container_count": 15,
+  "invalid_shape_count": 0,
+  "solid_feature_count": 87,
+  "surface_shell_feature_count": 37,
+  "non_solid_visible_features": [
+    "GrpF36_PFC_FerriteCoreTop",
+    "GrpF36_PFC_MetalClips",
+    "GrpF36_BlackAnodized",
+    "GrpF36_WhiteInsulators",
+    "GrpF36_BlueCaps",
+    "GrpF36_CyanCap",
+    "GrpF36_CopperConductors",
+    "GrpF36_CopperWindings",
+    "GrpF36_YellowX2Cap",
+    "GrpF36_OliveTape",
+    "GrpF36_YellowSideTape",
+    "GrpF36_GreenCore",
+    "GrpF36_DarkStrip",
+    "GrpF36_MetalGrey",
+    "GrpF36_SmallSolder",
+    "SMD_Diode_Package_56",
+    "SMD_Diode_Package_57",
+    "Flat_Ferrite_Inductor_61",
+    "SMD_Diode_Package_70",
+    "SMD_Diode_Package_72",
+    "PanHead_Cross_Screw_73"
+  ],
+  "total_leaf_faces": 6046,
+  "total_leaf_solids": 183,
+  "root_shape_solids": 183,
+  "root_solids_match_leaf_sum": true,
+  "total_solid_volume_mm3": 65232.171,
+  "root_vs_leaf_volume_diff_mm3": 0.0,
+  "overall_optimal_bbox_mm": [
+    -0.977,
+    -0.015,
+    -4.73,
+    132.83,
+    77.141,
+    21.986
+  ],
+  "overall_size_mm": [
+    133.807,
+    77.156,
+    26.716
+  ],
+  "pcb_mounting_hole_centers_empty_probes": {
+    "5.7,5.7": true,
+    "121.3,5.7": true,
+    "5.7,70.5": true,
+    "121.3,70.5": true
+  },
+  "cosmetic_options": {
+    "add_nameplate": true,
+    "add_transformer_copper_bars": true,
+    "add_mounting_silk_rings": true,
+    "display_mode": "Shaded",
+    "deviation": 0.06,
+    "angular_deflection": 10.0
+  },
+  "notes": [
+    "官方 STEP 坐标与相对位置完全保持不变（PCB 顶面 Z=0、底面 Z=-1.6mm、X 0..127、Y 0..76.2）。",
+    "原 STEP 索引 0..35 的有效实体完整保留原 Solid 拓扑（未拆成散装面片）；多个非实体壳体经深拷贝缝合并合为有效实体、PCB #48 由顶面精确拉伸为 1.60 mm 实体、损坏壳体 #58（经隔离渲染确认为立式铜绕组电感）与微贴片 #49/#63 按实测尺寸原位重建为互不重叠的有效实体。",
+    "16 个极微小面片保留在默认隐藏的 Grp_STEP_Micro_Faces_Hidden 组中（isValid=True），未删除任何源几何。",
+    "颜色按官方 LOF350-20B12 实物照片材质调整（黑阳极散热罩、奶油黄变压器+铜绕组、黑套管银顶电容、蓝安规电容、棕保险盒、镀镍/镀锡金属、绿 PCB 白丝印），DisplayMode=Shaded 平滑着色。",
+    "官方 STEP 内部模型日期为 2020-12-23，其器件布局与第 5 页示意图一致；用户选择的建模基准为该官方 STEP 本身。",
+    "已通过 GUI 与独立无头进程双向验证：App::Link 指向 ComponentRoot 可完整继承逐面配色与全部 183 个实体，跨目录相对路径 ../components/MORNSUN_LOF350_20Bxx.FCStd 在未预开组件时能自动加载且布尔求交正常。"
+  ],
+  "reopen_check": {
+    "invalid_shapes_after_reopen": [],
+    "root_solids_after_reopen": 183,
+    "root_solid_volume_sum_after_reopen": 65232.171,
+    "leaf_solid_volume_sum_after_reopen": 65232.171,
+    "volume_diff_after_reopen_mm3": 0.0,
+    "passed": true
+  },
+  "root_shape_faces": 6030,
+  "visible_leaf_feature_count": 108,
+  "hidden_micro_leaf_feature_count": 16,
+  "overall_optimal_bbox_exact_no_mesh_mm": [
+    -0.958,
+    -0.0063,
+    -4.73,
+    132.8135,
+    77.1203,
+    21.9856
+  ],
+  "overall_size_exact_no_mesh_mm": [
+    133.7715,
+    77.1266,
+    26.7156
+  ],
+  "final_saved_file_sha256": "0a1cf92576eecc02951735045153a92f54514191333821c37fc54ae9e452c72c",
+  "app_link_verification": {
+    "target_object": "ComponentRoot (App::Part)",
+    "gui_link_shape_solids": 183,
+    "gui_link_shape_faces": 6030,
+    "gui_link_boolean_common_probe_mm3": 8078.413,
+    "per_face_colors_preserved_through_link": true,
+    "link_render_preview": "previews/lof350/app_link_render.png",
+    "headless_fresh_session_checks": {
+      "standalone": {
+        "feature_count": 124,
+        "part_container_count": 15,
+        "invalid_count": 0,
+        "invalid_names": [],
+        "root_solids": 183,
+        "root_solid_volume": 65232.171,
+        "root_optimal_bbox_mm": [
+          -0.958,
+          -0.006,
+          -4.73,
+          132.813,
+          77.12,
+          21.986
+        ],
+        "root_valid": true,
+        "micro_group_visible": false
+      },
+      "relative_link": {
+        "rel_path_from_final": "../components/MORNSUN_LOF350_20Bxx.FCStd",
+        "reopened_link_nonnull": true,
+        "reopened_link_solids": 183,
+        "reopened_link_shape_valid": true,
+        "boolean_common_probe_mm3": 8078.413,
+        "linked_doc_loaded_automatically": true,
+        "linked_doc_filename": "D:/Develop/Projects/computer cases/ITX200_AORUS_PROJECT/cad/components/MORNSUN_LOF350_20Bxx.FCStd",
+        "component_already_loaded_before_open": false,
+        "linked_object_key": "MORNSUN_LOF350_20Bxx"
+      },
+      "cleanup": {
+        "host_temp_deleted": true,
+        "remaining_temp_files": []
+      }
+    }
+  }
+}

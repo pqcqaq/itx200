@@ -1,0 +1,3175 @@
+{
+  "source_file": "LOF350-20Bxx.stp",
+  "shape_type": "Compound",
+  "solid_count": 36,
+  "face_count_total": 4172,
+  "overall_bbox_mm": {
+    "xmin": -2.547227233654,
+    "ymin": -1.530593123716,
+    "zmin": -4.73000022,
+    "xmax": 133.002122547,
+    "ymax": 77.73086926176,
+    "zmax": 21.49117217962
+  },
+  "solids": [
+    {
+      "index": 0,
+      "volume_mm3": 3265.9181,
+      "area_mm2": 1481.4448,
+      "bbox_mm": {
+        "xmin": 53.261371,
+        "ymin": 3.188099,
+        "zmin": -3.580679,
+        "xmax": 62.13864,
+        "ymax": 28.988462,
+        "zmax": 16.014
+      },
+      "size_mm": [
+        8.877269,
+        25.800363,
+        19.594679
+      ],
+      "center_of_mass_mm": [
+        57.699687,
+        16.276071,
+        7.835142
+      ],
+      "face_type_counts": {
+        "SurfaceOfRevolution": 8,
+        "BSplineSurface": 42
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 50
+    },
+    {
+      "index": 1,
+      "volume_mm3": 2.9908,
+      "area_mm2": 18.5982,
+      "bbox_mm": {
+        "xmin": 40.708073,
+        "ymin": 4.506557,
+        "zmin": 17.9,
+        "xmax": 43.093309,
+        "ymax": 6.8842,
+        "zmax": 19.3
+      },
+      "size_mm": [
+        2.385236,
+        2.377643,
+        1.4
+      ],
+      "center_of_mass_mm": [
+        41.901271,
+        5.700083,
+        18.435294
+      ],
+      "face_type_counts": {
+        "SurfaceOfRevolution": 4,
+        "BSplineSurface": 3
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 7
+    },
+    {
+      "index": 2,
+      "volume_mm3": 2.9908,
+      "area_mm2": 18.5982,
+      "bbox_mm": {
+        "xmin": 40.720498,
+        "ymin": 22.506553,
+        "zmin": 17.9,
+        "xmax": 43.105735,
+        "ymax": 24.884196,
+        "zmax": 19.3
+      },
+      "size_mm": [
+        2.385236,
+        2.377643,
+        1.4
+      ],
+      "center_of_mass_mm": [
+        41.918796,
+        23.700076,
+        18.435294
+      ],
+      "face_type_counts": {
+        "SurfaceOfRevolution": 4,
+        "BSplineSurface": 3
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 7
+    },
+    {
+      "index": 3,
+      "volume_mm3": 29968.5267,
+      "area_mm2": 6178.2407,
+      "bbox_mm": {
+        "xmin": 62.050116,
+        "ymin": 0.204164,
+        "zmin": -3.5,
+        "xmax": 107.290116,
+        "ymax": 34.628164,
+        "zmax": 21.216
+      },
+      "size_mm": [
+        45.24,
+        34.424,
+        24.716
+      ],
+      "center_of_mass_mm": [
+        84.672426,
+        17.416164,
+        10.390728
+      ],
+      "face_type_counts": {
+        "SurfaceOfRevolution": 26,
+        "BSplineSurface": 40
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 66
+    },
+    {
+      "index": 4,
+      "volume_mm3": 4630.3409,
+      "area_mm2": 1807.7696,
+      "bbox_mm": {
+        "xmin": 0.346358,
+        "ymin": 42.415976,
+        "zmin": -3.688635,
+        "xmax": 22.186358,
+        "ymax": 54.375976,
+        "zmax": 20.4
+      },
+      "size_mm": [
+        21.84,
+        11.96,
+        24.088635
+      ],
+      "center_of_mass_mm": [
+        11.266358,
+        48.432076,
+        9.564046
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 61,
+        "SurfaceOfRevolution": 10
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 71
+    },
+    {
+      "index": 5,
+      "volume_mm3": 16.3003,
+      "area_mm2": 49.6286,
+      "bbox_mm": {
+        "xmin": 65.776929,
+        "ymin": 39.79478,
+        "zmin": -3.298756,
+        "xmax": 70.654198,
+        "ymax": 44.472049,
+        "zmax": -1.411487
+      },
+      "size_mm": [
+        4.877269,
+        4.677269,
+        1.887269
+      ],
+      "center_of_mass_mm": [
+        68.215562,
+        42.307081,
+        -2.290636
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 38
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 38
+    },
+    {
+      "index": 6,
+      "volume_mm3": 218.2036,
+      "area_mm2": 221.3036,
+      "bbox_mm": {
+        "xmin": 116.50131,
+        "ymin": 56.711339,
+        "zmin": -0.188635,
+        "xmax": 121.57858,
+        "ymax": 63.688609,
+        "zmax": 7.188636
+      },
+      "size_mm": [
+        5.07727,
+        6.977271,
+        7.377271
+      ],
+      "center_of_mass_mm": [
+        119.051605,
+        60.199926,
+        3.500001
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 7,
+        "SurfaceOfRevolution": 2
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 9
+    },
+    {
+      "index": 7,
+      "volume_mm3": 1016.84,
+      "area_mm2": 644.0429,
+      "bbox_mm": {
+        "xmin": 100.317221,
+        "ymin": 64.534594,
+        "zmin": -2.664969,
+        "xmax": 118.922195,
+        "ymax": 77.622958,
+        "zmax": 15.477212
+      },
+      "size_mm": [
+        18.604974,
+        13.088365,
+        18.142181
+      ],
+      "center_of_mass_mm": [
+        110.912922,
+        71.389337,
+        7.132206
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 74,
+        "SurfaceOfRevolution": 4
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 78
+    },
+    {
+      "index": 8,
+      "volume_mm3": 16.3003,
+      "area_mm2": 49.6286,
+      "bbox_mm": {
+        "xmin": 95.45169,
+        "ymin": 2.094789,
+        "zmin": -3.298756,
+        "xmax": 100.32896,
+        "ymax": 6.772059,
+        "zmax": -1.411487
+      },
+      "size_mm": [
+        4.877269,
+        4.677269,
+        1.887269
+      ],
+      "center_of_mass_mm": [
+        97.890326,
+        4.259758,
+        -2.290636
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 38
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 38
+    },
+    {
+      "index": 9,
+      "volume_mm3": 143.0971,
+      "area_mm2": 152.1961,
+      "bbox_mm": {
+        "xmin": 90.448887,
+        "ymin": 69.682692,
+        "zmin": -1.595211,
+        "xmax": 98.524735,
+        "ymax": 75.637673,
+        "zmax": 9.121572
+      },
+      "size_mm": [
+        8.075848,
+        5.954981,
+        10.716783
+      ],
+      "center_of_mass_mm": [
+        94.486817,
+        72.66019,
+        5.32781
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 42,
+        "SurfaceOfRevolution": 2
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 44
+    },
+    {
+      "index": 10,
+      "volume_mm3": 208.3106,
+      "area_mm2": 222.1097,
+      "bbox_mm": {
+        "xmin": 113.834874,
+        "ymin": 20.359275,
+        "zmin": -2.1,
+        "xmax": 123.015261,
+        "ymax": 27.30205,
+        "zmax": 11.308317
+      },
+      "size_mm": [
+        9.180386,
+        6.942774,
+        13.408317
+      ],
+      "center_of_mass_mm": [
+        118.485471,
+        24.129921,
+        5.69674
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 29,
+        "SurfaceOfRevolution": 12
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 41
+    },
+    {
+      "index": 11,
+      "volume_mm3": 52.5527,
+      "area_mm2": 138.9952,
+      "bbox_mm": {
+        "xmin": 29.137876,
+        "ymin": 12.673556,
+        "zmin": -3.53589,
+        "xmax": 39.329876,
+        "ymax": 18.850826,
+        "zmax": -1.411487
+      },
+      "size_mm": [
+        10.192,
+        6.177269,
+        2.124404
+      ],
+      "center_of_mass_mm": [
+        34.236488,
+        15.753705,
+        -2.622092
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 176,
+        "SurfaceOfRevolution": 68
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 244
+    },
+    {
+      "index": 12,
+      "volume_mm3": 93.1675,
+      "area_mm2": 159.9233,
+      "bbox_mm": {
+        "xmin": 106.482964,
+        "ymin": 11.143771,
+        "zmin": -4.179642,
+        "xmax": 113.400233,
+        "ymax": 21.459354,
+        "zmax": -1.388987
+      },
+      "size_mm": [
+        6.917269,
+        10.315583,
+        2.790656
+      ],
+      "center_of_mass_mm": [
+        109.941599,
+        15.47167,
+        -2.804027
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 39,
+        "SurfaceOfRevolution": 10
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 49
+    },
+    {
+      "index": 13,
+      "volume_mm3": 533.8605,
+      "area_mm2": 1172.91,
+      "bbox_mm": {
+        "xmin": 110.881593,
+        "ymin": 5.45228,
+        "zmin": -3.969967,
+        "xmax": 116.258865,
+        "ymax": 21.532281,
+        "zmax": 20.469999
+      },
+      "size_mm": [
+        5.377272,
+        16.080001,
+        24.439967
+      ],
+      "center_of_mass_mm": [
+        113.174497,
+        15.239432,
+        10.231204
+      ],
+      "face_type_counts": {
+        "SurfaceOfRevolution": 15,
+        "BSplineSurface": 24
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 39
+    },
+    {
+      "index": 14,
+      "volume_mm3": 533.8605,
+      "area_mm2": 1172.91,
+      "bbox_mm": {
+        "xmin": 110.246593,
+        "ymin": 22.779914,
+        "zmin": -3.969967,
+        "xmax": 115.623865,
+        "ymax": 38.859915,
+        "zmax": 20.469999
+      },
+      "size_mm": [
+        5.377272,
+        16.080001,
+        24.439967
+      ],
+      "center_of_mass_mm": [
+        112.539497,
+        32.567066,
+        10.231204
+      ],
+      "face_type_counts": {
+        "SurfaceOfRevolution": 15,
+        "BSplineSurface": 24
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 39
+    },
+    {
+      "index": 15,
+      "volume_mm3": 0.3908,
+      "area_mm2": 4.1755,
+      "bbox_mm": {
+        "xmin": 45.111128,
+        "ymin": 4.311095,
+        "zmin": -3.141996,
+        "xmax": 45.888873,
+        "ymax": 5.088901,
+        "zmax": 0.0
+      },
+      "size_mm": [
+        0.777745,
+        0.777806,
+        3.141996
+      ],
+      "center_of_mass_mm": [
+        45.500002,
+        4.699998,
+        -1.555097
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 1,
+        "SurfaceOfRevolution": 3
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 4
+    },
+    {
+      "index": 16,
+      "volume_mm3": 0.654,
+      "area_mm2": 8.1236,
+      "bbox_mm": {
+        "xmin": 73.861321,
+        "ymin": 72.901356,
+        "zmin": -3.1418,
+        "xmax": 74.638712,
+        "ymax": 73.678686,
+        "zmax": 0.0
+      },
+      "size_mm": [
+        0.777391,
+        0.777331,
+        3.1418
+      ],
+      "center_of_mass_mm": [
+        74.250016,
+        73.290022,
+        -1.561453
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 1,
+        "SurfaceOfRevolution": 3
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 4
+    },
+    {
+      "index": 17,
+      "volume_mm3": 0.654,
+      "area_mm2": 8.1236,
+      "bbox_mm": {
+        "xmin": 17.355057,
+        "ymin": 72.892474,
+        "zmin": -3.1418,
+        "xmax": 18.132449,
+        "ymax": 73.669805,
+        "zmax": 0.0
+      },
+      "size_mm": [
+        0.777391,
+        0.777331,
+        3.1418
+      ],
+      "center_of_mass_mm": [
+        17.743753,
+        73.28114,
+        -1.561453
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 1,
+        "SurfaceOfRevolution": 3
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 4
+    },
+    {
+      "index": 18,
+      "volume_mm3": 172.5049,
+      "area_mm2": 435.8845,
+      "bbox_mm": {
+        "xmin": 120.029957,
+        "ymin": 14.398193,
+        "zmin": -3.580679,
+        "xmax": 126.907947,
+        "ymax": 22.27629,
+        "zmax": 7.388635
+      },
+      "size_mm": [
+        6.87799,
+        7.878097,
+        10.969314
+      ],
+      "center_of_mass_mm": [
+        123.183274,
+        18.336033,
+        3.029891
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 72,
+        "SurfaceOfRevolution": 8
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 80
+    },
+    {
+      "index": 19,
+      "volume_mm3": 93.1675,
+      "area_mm2": 159.9233,
+      "bbox_mm": {
+        "xmin": 65.047964,
+        "ymin": 53.680209,
+        "zmin": -4.179642,
+        "xmax": 71.965234,
+        "ymax": 63.995792,
+        "zmax": -1.388987
+      },
+      "size_mm": [
+        6.917269,
+        10.315583,
+        2.790656
+      ],
+      "center_of_mass_mm": [
+        68.506599,
+        58.008108,
+        -2.804027
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 39,
+        "SurfaceOfRevolution": 10
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 49
+    },
+    {
+      "index": 20,
+      "volume_mm3": 283.2181,
+      "area_mm2": 293.6377,
+      "bbox_mm": {
+        "xmin": 1.274368,
+        "ymin": 29.926372,
+        "zmin": -4.15,
+        "xmax": 10.001637,
+        "ymax": 34.603642,
+        "zmax": 8.038634
+      },
+      "size_mm": [
+        8.727269,
+        4.677269,
+        12.188635
+      ],
+      "center_of_mass_mm": [
+        5.638003,
+        32.265047,
+        3.856907
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 12,
+        "SurfaceOfRevolution": 4
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 16
+    },
+    {
+      "index": 21,
+      "volume_mm3": 425.9681,
+      "area_mm2": 519.3254,
+      "bbox_mm": {
+        "xmin": 48.069222,
+        "ymin": 15.21669,
+        "zmin": -1.286257,
+        "xmax": 52.447856,
+        "ymax": 25.78309,
+        "zmax": 20.989799
+      },
+      "size_mm": [
+        4.378635,
+        10.5664,
+        22.276056
+      ],
+      "center_of_mass_mm": [
+        50.167976,
+        20.49989,
+        10.503434
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 40,
+        "SurfaceOfRevolution": 6
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 46
+    },
+    {
+      "index": 22,
+      "volume_mm3": 425.9681,
+      "area_mm2": 519.3254,
+      "bbox_mm": {
+        "xmin": 48.069222,
+        "ymin": 3.716691,
+        "zmin": -1.286257,
+        "xmax": 52.447856,
+        "ymax": 14.283091,
+        "zmax": 20.989799
+      },
+      "size_mm": [
+        4.378635,
+        10.5664,
+        22.276056
+      ],
+      "center_of_mass_mm": [
+        50.167976,
+        8.999891,
+        10.503434
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 40,
+        "SurfaceOfRevolution": 6
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 46
+    },
+    {
+      "index": 23,
+      "volume_mm3": 93.1675,
+      "area_mm2": 159.9233,
+      "bbox_mm": {
+        "xmin": 106.434768,
+        "ymin": 27.152504,
+        "zmin": -4.179642,
+        "xmax": 113.352037,
+        "ymax": 37.468088,
+        "zmax": -1.388987
+      },
+      "size_mm": [
+        6.917269,
+        10.315583,
+        2.790656
+      ],
+      "center_of_mass_mm": [
+        109.893402,
+        33.140189,
+        -2.804027
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 39,
+        "SurfaceOfRevolution": 10
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 49
+    },
+    {
+      "index": 24,
+      "volume_mm3": 0.1828,
+      "area_mm2": 2.7596,
+      "bbox_mm": {
+        "xmin": 99.477837,
+        "ymin": 17.36978,
+        "zmin": -2.988756,
+        "xmax": 100.355106,
+        "ymax": 18.747049,
+        "zmax": -1.411487
+      },
+      "size_mm": [
+        0.877269,
+        1.377269,
+        1.577269
+      ],
+      "center_of_mass_mm": [
+        99.916471,
+        18.145927,
+        -2.117304
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 10,
+        "SurfaceOfRevolution": 3
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 13
+    },
+    {
+      "index": 25,
+      "volume_mm3": 0.1828,
+      "area_mm2": 2.7596,
+      "bbox_mm": {
+        "xmin": 98.207837,
+        "ymin": 17.36978,
+        "zmin": -2.988756,
+        "xmax": 99.085106,
+        "ymax": 18.747049,
+        "zmax": -1.411487
+      },
+      "size_mm": [
+        0.877269,
+        1.377269,
+        1.577269
+      ],
+      "center_of_mass_mm": [
+        98.646471,
+        18.145927,
+        -2.117304
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 10,
+        "SurfaceOfRevolution": 3
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 13
+    },
+    {
+      "index": 26,
+      "volume_mm3": 0.1828,
+      "area_mm2": 2.7596,
+      "bbox_mm": {
+        "xmin": 99.477837,
+        "ymin": 22.36978,
+        "zmin": -2.988756,
+        "xmax": 100.355106,
+        "ymax": 23.747049,
+        "zmax": -1.411487
+      },
+      "size_mm": [
+        0.877269,
+        1.377269,
+        1.577269
+      ],
+      "center_of_mass_mm": [
+        99.916471,
+        22.970902,
+        -2.117304
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 10,
+        "SurfaceOfRevolution": 3
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 13
+    },
+    {
+      "index": 27,
+      "volume_mm3": 0.1828,
+      "area_mm2": 2.7596,
+      "bbox_mm": {
+        "xmin": 98.207837,
+        "ymin": 22.36978,
+        "zmin": -2.988756,
+        "xmax": 99.085106,
+        "ymax": 23.747049,
+        "zmax": -1.411487
+      },
+      "size_mm": [
+        0.877269,
+        1.377269,
+        1.577269
+      ],
+      "center_of_mass_mm": [
+        98.646471,
+        22.970902,
+        -2.117304
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 10,
+        "SurfaceOfRevolution": 3
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 13
+    },
+    {
+      "index": 28,
+      "volume_mm3": 0.1828,
+      "area_mm2": 2.7596,
+      "bbox_mm": {
+        "xmin": 96.937837,
+        "ymin": 17.36978,
+        "zmin": -2.988756,
+        "xmax": 97.815106,
+        "ymax": 18.747049,
+        "zmax": -1.411487
+      },
+      "size_mm": [
+        0.877269,
+        1.377269,
+        1.577269
+      ],
+      "center_of_mass_mm": [
+        97.376471,
+        18.145927,
+        -2.117304
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 10,
+        "SurfaceOfRevolution": 3
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 13
+    },
+    {
+      "index": 29,
+      "volume_mm3": 0.1828,
+      "area_mm2": 2.7596,
+      "bbox_mm": {
+        "xmin": 95.667837,
+        "ymin": 17.36978,
+        "zmin": -2.988756,
+        "xmax": 96.545106,
+        "ymax": 18.747049,
+        "zmax": -1.411487
+      },
+      "size_mm": [
+        0.877269,
+        1.377269,
+        1.577269
+      ],
+      "center_of_mass_mm": [
+        96.106471,
+        18.145927,
+        -2.117304
+      ],
+      "face_type_counts": {
+        "SurfaceOfRevolution": 3,
+        "BSplineSurface": 10
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 13
+    },
+    {
+      "index": 30,
+      "volume_mm3": 0.1828,
+      "area_mm2": 2.7596,
+      "bbox_mm": {
+        "xmin": 96.937837,
+        "ymin": 22.36978,
+        "zmin": -2.988756,
+        "xmax": 97.815106,
+        "ymax": 23.747049,
+        "zmax": -1.411487
+      },
+      "size_mm": [
+        0.877269,
+        1.377269,
+        1.577269
+      ],
+      "center_of_mass_mm": [
+        97.376471,
+        22.970902,
+        -2.117304
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 10,
+        "SurfaceOfRevolution": 3
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 13
+    },
+    {
+      "index": 31,
+      "volume_mm3": 0.1828,
+      "area_mm2": 2.7596,
+      "bbox_mm": {
+        "xmin": 95.667837,
+        "ymin": 22.36978,
+        "zmin": -2.988756,
+        "xmax": 96.545106,
+        "ymax": 23.747049,
+        "zmax": -1.411487
+      },
+      "size_mm": [
+        0.877269,
+        1.377269,
+        1.577269
+      ],
+      "center_of_mass_mm": [
+        96.106471,
+        22.970902,
+        -2.117304
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 10,
+        "SurfaceOfRevolution": 3
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 13
+    },
+    {
+      "index": 32,
+      "volume_mm3": 49.5493,
+      "area_mm2": 96.6592,
+      "bbox_mm": {
+        "xmin": 73.790044,
+        "ymin": 5.470657,
+        "zmin": -3.642527,
+        "xmax": 84.367313,
+        "ymax": 9.163024,
+        "zmax": -1.411487
+      },
+      "size_mm": [
+        10.577269,
+        3.692367,
+        2.23104
+      ],
+      "center_of_mass_mm": [
+        79.078655,
+        7.316836,
+        -2.643161
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 63,
+        "SurfaceOfRevolution": 32
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 95
+    },
+    {
+      "index": 33,
+      "volume_mm3": 49.5493,
+      "area_mm2": 96.6592,
+      "bbox_mm": {
+        "xmin": 73.790041,
+        "ymin": 1.370656,
+        "zmin": -3.642527,
+        "xmax": 84.367311,
+        "ymax": 5.063022,
+        "zmax": -1.411487
+      },
+      "size_mm": [
+        10.577269,
+        3.692367,
+        2.23104
+      ],
+      "center_of_mass_mm": [
+        79.078652,
+        3.216834,
+        -2.643161
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 63,
+        "SurfaceOfRevolution": 32
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 95
+    },
+    {
+      "index": 34,
+      "volume_mm3": 52.2906,
+      "area_mm2": 118.0671,
+      "bbox_mm": {
+        "xmin": 120.19909,
+        "ymin": 21.889713,
+        "zmin": -3.788634,
+        "xmax": 126.047099,
+        "ymax": 27.851016,
+        "zmax": 11.100001
+      },
+      "size_mm": [
+        5.848009,
+        5.961302,
+        14.888635
+      ],
+      "center_of_mass_mm": [
+        123.222489,
+        24.927751,
+        7.314607
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 35,
+        "SurfaceOfRevolution": 7
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 42
+    },
+    {
+      "index": 35,
+      "volume_mm3": 51.3087,
+      "area_mm2": 111.6876,
+      "bbox_mm": {
+        "xmin": 52.945908,
+        "ymin": 68.225817,
+        "zmin": 13.591637,
+        "xmax": 60.053871,
+        "ymax": 71.143754,
+        "zmax": 20.448363
+      },
+      "size_mm": [
+        7.107963,
+        2.917937,
+        6.856725
+      ],
+      "center_of_mass_mm": [
+        56.499289,
+        69.692117,
+        17.019708
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 25,
+        "SurfaceOfRevolution": 11
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 36
+    }
+  ],
+  "source_url": "https://www.mornsun.cn/index/goods_category/downloadfile/filename/LOF350-20Bxx.stp.html",
+  "step_header_date": "2020-12-23T (from FILE_NAME header; product field PRO/ENGINEER)",
+  "step_file_entities_note": "52 MANIFOLD_SOLID_BREP, 42 CLOSED_SHELL, 38 OPEN_SHELL in STEP text; OpenCASCADE Part.read() sews into 36 closed Solids and 77 Shells total. Surfaces exported as NURBS (0 PLANE, 0 CYLINDRICAL_SURFACE entities; 3708 B_SPLINE_SURFACE, 986 SURFACE_OF_REVOLUTION), but circle edges are analytic Circle curves (1895).",
+  "coordinate_system_step": "Units mm. PCB spans X in [0,127.00], Y in [0,76.20], bottom face at Z=-1.60, top face at Z=0.00. X points from AC input side (left in datasheet top view) to DC output side (right), Y points from datasheet bottom edge (holes 4/3 side) toward top edge (holes 1/2 side), Z points upward into component side. Verified by overlaying projected STEP edges on datasheet top view.",
+  "coordinate_transform_to_datasheet_pcb_bottom_origin": "X_mm = X_step; Y_mm = Y_step; Z_mm_above_PCB_bottom = Z_step + 1.60",
+  "pcb_board_from_step": {
+    "size_mm": [
+      127.0,
+      76.2,
+      1.6
+    ],
+    "top_z_step_mm": 0.0,
+    "bottom_z_step_mm": -1.6001,
+    "outer_wire_bbox_mm": [
+      -0.0069,
+      -0.0063,
+      127.0069,
+      76.2066
+    ],
+    "num_inner_wires_cutouts": 4,
+    "inner_wires": [
+      {
+        "bbox_mm": [
+          3.668,
+          68.468,
+          7.732,
+          72.532
+        ],
+        "circle_centers_mm": [
+          [
+            5.7,
+            70.5
+          ]
+        ]
+      },
+      {
+        "bbox_mm": [
+          119.2681,
+          68.4682,
+          123.3321,
+          72.5322
+        ],
+        "circle_centers_mm": [
+          [
+            121.3001,
+            70.5002
+          ]
+        ]
+      },
+      {
+        "bbox_mm": [
+          119.2681,
+          3.6632,
+          123.3368,
+          7.732
+        ],
+        "circle_centers_mm": [
+          [
+            121.3001,
+            5.7
+          ]
+        ]
+      },
+      {
+        "bbox_mm": [
+          3.668,
+          3.668,
+          7.732,
+          7.732
+        ],
+        "circle_centers_mm": [
+          [
+            5.7,
+            5.7
+          ]
+        ]
+      }
+    ],
+    "hole_circles_in_step": {
+      "radius_mm": 2.032,
+      "diameter_mm": 4.064,
+      "note": "STEP PCB inner cutout loops are R=2.032 (D=4.064 mm); datasheet nominal callout is 4-Ø4.00 mm; PcbLib main hole field is 4.00 mm with 3.5 mm pad size (non-copper-ring mechanical hole style)."
+    },
+    "board_face_area_mm2": 9624.73,
+    "board_wires_data": [
+      {
+        "wire_index": 0,
+        "n_edges": 36,
+        "length": 403.005,
+        "bbox": [
+          -0.0069,
+          -0.0063,
+          127.0069,
+          76.2066
+        ],
+        "edges": [
+          {
+            "type": "BSplineCurve",
+            "len": 0.36664,
+            "bbox": [
+              1.60793,
+              76.17106,
+              -1.60012,
+              1.97284,
+              76.20661,
+              -1.60012
+            ],
+            "xy": [
+              [
+                1.6079,
+                76.1711
+              ],
+              [
+                1.9728,
+                76.2066
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              1.23093,
+              76.0567,
+              -1.60012,
+              1.60793,
+              76.17106,
+              -1.60012
+            ],
+            "xy": [
+              [
+                1.6079,
+                76.1711
+              ],
+              [
+                1.2309,
+                76.0567
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              0.88348,
+              75.87099,
+              -1.60012,
+              1.23093,
+              76.0567,
+              -1.60012
+            ],
+            "xy": [
+              [
+                1.2309,
+                76.0567
+              ],
+              [
+                0.8835,
+                75.871
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              0.57894,
+              75.62106,
+              -1.60012,
+              0.88348,
+              75.87099,
+              -1.60012
+            ],
+            "xy": [
+              [
+                0.8835,
+                75.871
+              ],
+              [
+                0.5789,
+                75.6211
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              0.32901,
+              75.31652,
+              -1.60012,
+              0.57894,
+              75.62106,
+              -1.60012
+            ],
+            "xy": [
+              [
+                0.5789,
+                75.6211
+              ],
+              [
+                0.329,
+                75.3165
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              0.1433,
+              74.96907,
+              -1.60012,
+              0.32901,
+              75.31652,
+              -1.60012
+            ],
+            "xy": [
+              [
+                0.329,
+                75.3165
+              ],
+              [
+                0.1433,
+                74.9691
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              0.02894,
+              74.59207,
+              -1.60012,
+              0.1433,
+              74.96907,
+              -1.60012
+            ],
+            "xy": [
+              [
+                0.1433,
+                74.9691
+              ],
+              [
+                0.0289,
+                74.5921
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.41036,
+            "bbox": [
+              -0.00695,
+              74.18328,
+              -1.60012,
+              0.02894,
+              74.59207,
+              -1.60012
+            ],
+            "xy": [
+              [
+                -0.0069,
+                74.1833
+              ],
+              [
+                0.0289,
+                74.5921
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 72.21008,
+            "bbox": [
+              -0.00695,
+              1.9732,
+              -1.60012,
+              -0.00695,
+              74.18328,
+              -1.60012
+            ],
+            "xy": [
+              [
+                -0.0069,
+                1.9732
+              ],
+              [
+                -0.0069,
+                74.1833
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.36703,
+            "bbox": [
+              -0.00695,
+              1.60793,
+              -1.60012,
+              0.02894,
+              1.9732,
+              -1.60012
+            ],
+            "xy": [
+              [
+                0.0289,
+                1.6079
+              ],
+              [
+                -0.0069,
+                1.9732
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              0.02894,
+              1.23093,
+              -1.60012,
+              0.1433,
+              1.60793,
+              -1.60012
+            ],
+            "xy": [
+              [
+                0.0289,
+                1.6079
+              ],
+              [
+                0.1433,
+                1.2309
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              0.1433,
+              0.88348,
+              -1.60012,
+              0.32901,
+              1.23093,
+              -1.60012
+            ],
+            "xy": [
+              [
+                0.1433,
+                1.2309
+              ],
+              [
+                0.329,
+                0.8835
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              0.32901,
+              0.57894,
+              -1.60012,
+              0.57894,
+              0.88348,
+              -1.60012
+            ],
+            "xy": [
+              [
+                0.329,
+                0.8835
+              ],
+              [
+                0.5789,
+                0.5789
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              0.57894,
+              0.32901,
+              -1.60012,
+              0.88348,
+              0.57894,
+              -1.60012
+            ],
+            "xy": [
+              [
+                0.5789,
+                0.5789
+              ],
+              [
+                0.8835,
+                0.329
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              0.88348,
+              0.1433,
+              -1.60012,
+              1.23093,
+              0.32901,
+              -1.60012
+            ],
+            "xy": [
+              [
+                0.8835,
+                0.329
+              ],
+              [
+                1.2309,
+                0.1433
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              1.23093,
+              0.02894,
+              -1.60012,
+              1.60793,
+              0.1433,
+              -1.60012
+            ],
+            "xy": [
+              [
+                1.2309,
+                0.1433
+              ],
+              [
+                1.6079,
+                0.0289
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.40376,
+            "bbox": [
+              1.60793,
+              -0.00633,
+              -1.60012,
+              2.01015,
+              0.02894,
+              -1.60012
+            ],
+            "xy": [
+              [
+                2.0101,
+                -0.0063
+              ],
+              [
+                1.6079,
+                0.0289
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 123.01961,
+            "bbox": [
+              2.01015,
+              -0.00633,
+              -1.60012,
+              125.02976,
+              -0.00633,
+              -1.60012
+            ],
+            "xy": [
+              [
+                125.0298,
+                -0.0063
+              ],
+              [
+                2.0101,
+                -0.0063
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.36402,
+            "bbox": [
+              125.02976,
+              -0.00633,
+              -1.60012,
+              125.39207,
+              0.02894,
+              -1.60012
+            ],
+            "xy": [
+              [
+                125.3921,
+                0.0289
+              ],
+              [
+                125.0298,
+                -0.0063
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              125.39207,
+              0.02894,
+              -1.60012,
+              125.76907,
+              0.1433,
+              -1.60012
+            ],
+            "xy": [
+              [
+                125.3921,
+                0.0289
+              ],
+              [
+                125.7691,
+                0.1433
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              125.76907,
+              0.1433,
+              -1.60012,
+              126.11652,
+              0.32901,
+              -1.60012
+            ],
+            "xy": [
+              [
+                125.7691,
+                0.1433
+              ],
+              [
+                126.1165,
+                0.329
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              126.11652,
+              0.32901,
+              -1.60012,
+              126.42106,
+              0.57894,
+              -1.60012
+            ],
+            "xy": [
+              [
+                126.1165,
+                0.329
+              ],
+              [
+                126.4211,
+                0.5789
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              126.42106,
+              0.57894,
+              -1.60012,
+              126.67099,
+              0.88348,
+              -1.60012
+            ],
+            "xy": [
+              [
+                126.4211,
+                0.5789
+              ],
+              [
+                126.671,
+                0.8835
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              126.67099,
+              0.88348,
+              -1.60012,
+              126.8567,
+              1.23093,
+              -1.60012
+            ],
+            "xy": [
+              [
+                126.671,
+                0.8835
+              ],
+              [
+                126.8567,
+                1.2309
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              126.8567,
+              1.23093,
+              -1.60012,
+              126.97106,
+              1.60793,
+              -1.60012
+            ],
+            "xy": [
+              [
+                126.8567,
+                1.2309
+              ],
+              [
+                126.9711,
+                1.6079
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.41036,
+            "bbox": [
+              126.97106,
+              1.60793,
+              -1.60012,
+              127.00695,
+              2.01672,
+              -1.60012
+            ],
+            "xy": [
+              [
+                127.0069,
+                2.0167
+              ],
+              [
+                126.9711,
+                1.6079
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 72.21008,
+            "bbox": [
+              127.00695,
+              2.01672,
+              -1.60012,
+              127.00695,
+              74.2268,
+              -1.60012
+            ],
+            "xy": [
+              [
+                127.0069,
+                74.2268
+              ],
+              [
+                127.0069,
+                2.0167
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.36703,
+            "bbox": [
+              126.97106,
+              74.2268,
+              -1.60012,
+              127.00695,
+              74.59207,
+              -1.60012
+            ],
+            "xy": [
+              [
+                126.9711,
+                74.5921
+              ],
+              [
+                127.0069,
+                74.2268
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              126.8567,
+              74.59207,
+              -1.60012,
+              126.97106,
+              74.96907,
+              -1.60012
+            ],
+            "xy": [
+              [
+                126.9711,
+                74.5921
+              ],
+              [
+                126.8567,
+                74.9691
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              126.67099,
+              74.96907,
+              -1.60012,
+              126.8567,
+              75.31652,
+              -1.60012
+            ],
+            "xy": [
+              [
+                126.8567,
+                74.9691
+              ],
+              [
+                126.671,
+                75.3165
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              126.42106,
+              75.31652,
+              -1.60012,
+              126.67099,
+              75.62106,
+              -1.60012
+            ],
+            "xy": [
+              [
+                126.671,
+                75.3165
+              ],
+              [
+                126.4211,
+                75.6211
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              126.11652,
+              75.62106,
+              -1.60012,
+              126.42106,
+              75.87099,
+              -1.60012
+            ],
+            "xy": [
+              [
+                126.4211,
+                75.6211
+              ],
+              [
+                126.1165,
+                75.871
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              125.76907,
+              75.87099,
+              -1.60012,
+              126.11652,
+              76.0567,
+              -1.60012
+            ],
+            "xy": [
+              [
+                126.1165,
+                75.871
+              ],
+              [
+                125.7691,
+                76.0567
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.39397,
+            "bbox": [
+              125.39207,
+              76.0567,
+              -1.60012,
+              125.76907,
+              76.17106,
+              -1.60012
+            ],
+            "xy": [
+              [
+                125.7691,
+                76.0567
+              ],
+              [
+                125.3921,
+                76.1711
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.40536,
+            "bbox": [
+              124.98827,
+              76.17106,
+              -1.60012,
+              125.39207,
+              76.20661,
+              -1.60012
+            ],
+            "xy": [
+              [
+                124.9883,
+                76.2066
+              ],
+              [
+                125.3921,
+                76.1711
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 123.01543,
+            "bbox": [
+              1.97284,
+              76.20661,
+              -1.60012,
+              124.98827,
+              76.20661,
+              -1.60012
+            ],
+            "xy": [
+              [
+                1.9728,
+                76.2066
+              ],
+              [
+                124.9883,
+                76.2066
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "wire_index": 1,
+        "n_edges": 2,
+        "length": 12.767,
+        "bbox": [
+          3.668,
+          68.468,
+          7.732,
+          72.532
+        ],
+        "edges": [
+          {
+            "type": "Circle",
+            "len": 6.38372,
+            "bbox": [
+              3.66799,
+              68.46801,
+              -1.60012,
+              7.73199,
+              70.50001,
+              -1.60012
+            ],
+            "center": [
+              5.69999,
+              70.50001,
+              -1.60012
+            ],
+            "radius": 2.032,
+            "xy": [
+              [
+                7.732,
+                70.5
+              ],
+              [
+                7.6325,
+                69.8721
+              ],
+              [
+                7.3439,
+                69.3056
+              ],
+              [
+                6.8944,
+                68.8561
+              ],
+              [
+                6.3279,
+                68.5675
+              ],
+              [
+                5.7,
+                68.468
+              ],
+              [
+                5.0721,
+                68.5675
+              ],
+              [
+                4.5056,
+                68.8561
+              ],
+              [
+                4.0561,
+                69.3056
+              ],
+              [
+                3.7674,
+                69.8721
+              ],
+              [
+                3.668,
+                70.5
+              ]
+            ]
+          },
+          {
+            "type": "Circle",
+            "len": 6.38372,
+            "bbox": [
+              3.66799,
+              70.50001,
+              -1.60012,
+              7.73199,
+              72.53201,
+              -1.60012
+            ],
+            "center": [
+              5.69999,
+              70.50001,
+              -1.60012
+            ],
+            "radius": 2.032,
+            "xy": [
+              [
+                3.668,
+                70.5
+              ],
+              [
+                3.7674,
+                71.1279
+              ],
+              [
+                4.0561,
+                71.6944
+              ],
+              [
+                4.5056,
+                72.1439
+              ],
+              [
+                5.0721,
+                72.4326
+              ],
+              [
+                5.7,
+                72.532
+              ],
+              [
+                6.3279,
+                72.4326
+              ],
+              [
+                6.8944,
+                72.1439
+              ],
+              [
+                7.3439,
+                71.6944
+              ],
+              [
+                7.6325,
+                71.1279
+              ],
+              [
+                7.732,
+                70.5
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "wire_index": 2,
+        "n_edges": 2,
+        "length": 12.767,
+        "bbox": [
+          119.2681,
+          68.4682,
+          123.3321,
+          72.5322
+        ],
+        "edges": [
+          {
+            "type": "Circle",
+            "len": 6.38372,
+            "bbox": [
+              119.26807,
+              68.46824,
+              -1.60012,
+              123.33207,
+              70.50024,
+              -1.60012
+            ],
+            "center": [
+              121.30007,
+              70.50024,
+              -1.60012
+            ],
+            "radius": 2.032,
+            "xy": [
+              [
+                123.3321,
+                70.5002
+              ],
+              [
+                123.2326,
+                69.8723
+              ],
+              [
+                122.944,
+                69.3059
+              ],
+              [
+                122.4945,
+                68.8563
+              ],
+              [
+                121.928,
+                68.5677
+              ],
+              [
+                121.3001,
+                68.4682
+              ],
+              [
+                120.6722,
+                68.5677
+              ],
+              [
+                120.1057,
+                68.8563
+              ],
+              [
+                119.6562,
+                69.3059
+              ],
+              [
+                119.3675,
+                69.8723
+              ],
+              [
+                119.2681,
+                70.5002
+              ]
+            ]
+          },
+          {
+            "type": "Circle",
+            "len": 6.38372,
+            "bbox": [
+              119.26807,
+              70.50024,
+              -1.60012,
+              123.33207,
+              72.53224,
+              -1.60012
+            ],
+            "center": [
+              121.30007,
+              70.50024,
+              -1.60012
+            ],
+            "radius": 2.032,
+            "xy": [
+              [
+                119.2681,
+                70.5002
+              ],
+              [
+                119.3675,
+                71.1282
+              ],
+              [
+                119.6562,
+                71.6946
+              ],
+              [
+                120.1057,
+                72.1442
+              ],
+              [
+                120.6722,
+                72.4328
+              ],
+              [
+                121.3001,
+                72.5322
+              ],
+              [
+                121.928,
+                72.4328
+              ],
+              [
+                122.4945,
+                72.1442
+              ],
+              [
+                122.944,
+                71.6946
+              ],
+              [
+                123.2326,
+                71.1282
+              ],
+              [
+                123.3321,
+                70.5002
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "wire_index": 3,
+        "n_edges": 26,
+        "length": 12.769,
+        "bbox": [
+          119.2681,
+          3.6632,
+          123.3368,
+          7.732
+        ],
+        "edges": [
+          {
+            "type": "Circle",
+            "len": 0.33816,
+            "bbox": [
+              119.26807,
+              5.52931,
+              -1.60012,
+              119.27526,
+              5.86708,
+              -1.60012
+            ],
+            "center": [
+              121.30007,
+              5.7,
+              -1.60012
+            ],
+            "radius": 2.032,
+            "xy": [
+              [
+                119.2753,
+                5.5293
+              ],
+              [
+                119.275,
+                5.8671
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.03759,
+            "bbox": [
+              119.2753,
+              5.86706,
+              -1.60012,
+              119.27701,
+              5.9046,
+              -1.60012
+            ],
+            "xy": [
+              [
+                119.277,
+                5.9046
+              ],
+              [
+                119.2753,
+                5.8671
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.38486,
+            "bbox": [
+              119.27701,
+              5.9046,
+              -1.60012,
+              119.35567,
+              6.28066,
+              -1.60012
+            ],
+            "xy": [
+              [
+                119.3557,
+                6.2807
+              ],
+              [
+                119.277,
+                5.9046
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.02044,
+            "bbox": [
+              119.35567,
+              6.28066,
+              -1.60012,
+              119.35567,
+              6.3011,
+              -1.60012
+            ],
+            "xy": [
+              [
+                119.3557,
+                6.3011
+              ],
+              [
+                119.3557,
+                6.2807
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.35148,
+            "bbox": [
+              119.35567,
+              6.3011,
+              -1.60012,
+              119.49093,
+              6.62522,
+              -1.60012
+            ],
+            "xy": [
+              [
+                119.4909,
+                6.6252
+              ],
+              [
+                119.3557,
+                6.3011
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.0737,
+            "bbox": [
+              119.49093,
+              6.62522,
+              -1.60012,
+              119.52568,
+              6.69022,
+              -1.60012
+            ],
+            "xy": [
+              [
+                119.4909,
+                6.6252
+              ],
+              [
+                119.5257,
+                6.6902
+              ]
+            ]
+          },
+          {
+            "type": "Circle",
+            "len": 0.32422,
+            "bbox": [
+              119.52568,
+              6.69022,
+              -1.60012,
+              119.70554,
+              6.95956,
+              -1.60012
+            ],
+            "center": [
+              121.30007,
+              5.7,
+              -1.60012
+            ],
+            "radius": 2.032,
+            "xy": [
+              [
+                119.5257,
+                6.6902
+              ],
+              [
+                119.7055,
+                6.9596
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.07579,
+            "bbox": [
+              119.70554,
+              6.95956,
+              -1.60012,
+              119.75362,
+              7.01815,
+              -1.60012
+            ],
+            "xy": [
+              [
+                119.7055,
+                6.9596
+              ],
+              [
+                119.7536,
+                7.0181
+              ]
+            ]
+          },
+          {
+            "type": "Circle",
+            "len": 0.32286,
+            "bbox": [
+              119.75362,
+              7.01815,
+              -1.60012,
+              119.98167,
+              7.24623,
+              -1.60012
+            ],
+            "center": [
+              121.30007,
+              5.7,
+              -1.60012
+            ],
+            "radius": 2.032,
+            "xy": [
+              [
+                119.7536,
+                7.0181
+              ],
+              [
+                119.9817,
+                7.2462
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.07647,
+            "bbox": [
+              119.98167,
+              7.24623,
+              -1.60012,
+              120.04078,
+              7.29474,
+              -1.60012
+            ],
+            "xy": [
+              [
+                119.9817,
+                7.2462
+              ],
+              [
+                120.0408,
+                7.2947
+              ]
+            ]
+          },
+          {
+            "type": "Circle",
+            "len": 0.32286,
+            "bbox": [
+              120.04078,
+              7.29474,
+              -1.60012,
+              120.30896,
+              7.4739,
+              -1.60012
+            ],
+            "center": [
+              121.30007,
+              5.7,
+              -1.60012
+            ],
+            "radius": 2.032,
+            "xy": [
+              [
+                120.0408,
+                7.2947
+              ],
+              [
+                120.309,
+                7.4739
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.07575,
+            "bbox": [
+              120.30896,
+              7.4739,
+              -1.60012,
+              120.37576,
+              7.5096,
+              -1.60012
+            ],
+            "xy": [
+              [
+                120.309,
+                7.4739
+              ],
+              [
+                120.3758,
+                7.5096
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.34928,
+            "bbox": [
+              120.37576,
+              7.5096,
+              -1.60012,
+              120.69758,
+              7.64477,
+              -1.60012
+            ],
+            "xy": [
+              [
+                120.6976,
+                7.6448
+              ],
+              [
+                120.3758,
+                7.5096
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.02274,
+            "bbox": [
+              120.69758,
+              7.64477,
+              -1.60012,
+              120.72032,
+              7.64477,
+              -1.60012
+            ],
+            "xy": [
+              [
+                120.7203,
+                7.6448
+              ],
+              [
+                120.6976,
+                7.6448
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.38329,
+            "bbox": [
+              120.72032,
+              7.64477,
+              -1.60012,
+              121.09482,
+              7.72341,
+              -1.60012
+            ],
+            "xy": [
+              [
+                121.0948,
+                7.7234
+              ],
+              [
+                120.7203,
+                7.6448
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.0407,
+            "bbox": [
+              121.09482,
+              7.72341,
+              -1.60012,
+              121.13548,
+              7.72496,
+              -1.60012
+            ],
+            "xy": [
+              [
+                121.1355,
+                7.725
+              ],
+              [
+                121.0948,
+                7.7234
+              ]
+            ]
+          },
+          {
+            "type": "Circle",
+            "len": 0.33234,
+            "bbox": [
+              121.13546,
+              7.7251,
+              -1.60012,
+              121.46743,
+              7.732,
+              -1.60012
+            ],
+            "center": [
+              121.30007,
+              5.7,
+              -1.60012
+            ],
+            "radius": 2.032,
+            "xy": [
+              [
+                121.1355,
+                7.7253
+              ],
+              [
+                121.4674,
+                7.7251
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.0372,
+            "bbox": [
+              121.4674,
+              7.72306,
+              -1.60012,
+              121.50456,
+              7.72476,
+              -1.60012
+            ],
+            "xy": [
+              [
+                121.5046,
+                7.7231
+              ],
+              [
+                121.4674,
+                7.7248
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.38216,
+            "bbox": [
+              121.50456,
+              7.64614,
+              -1.60012,
+              121.8783,
+              7.72306,
+              -1.60012
+            ],
+            "xy": [
+              [
+                121.8783,
+                7.6461
+              ],
+              [
+                121.5046,
+                7.7231
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.02344,
+            "bbox": [
+              121.8783,
+              7.64291,
+              -1.60012,
+              121.90151,
+              7.64614,
+              -1.60012
+            ],
+            "xy": [
+              [
+                121.9015,
+                7.6429
+              ],
+              [
+                121.8783,
+                7.6461
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.40792,
+            "bbox": [
+              121.90151,
+              7.48235,
+              -1.60012,
+              122.27591,
+              7.64291,
+              -1.60012
+            ],
+            "xy": [
+              [
+                122.2759,
+                7.4823
+              ],
+              [
+                121.9015,
+                7.6429
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.36435,
+            "bbox": [
+              122.27591,
+              7.28083,
+              -1.60012,
+              122.57896,
+              7.48235,
+              -1.60012
+            ],
+            "xy": [
+              [
+                122.2759,
+                7.4823
+              ],
+              [
+                122.579,
+                7.2808
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 7.17595,
+            "bbox": [
+              119.51622,
+              3.66317,
+              -1.60012,
+              123.33678,
+              7.28083,
+              -1.60012
+            ],
+            "xy": [
+              [
+                119.5162,
+                4.7248
+              ],
+              [
+                119.9605,
+                4.1721
+              ],
+              [
+                120.5146,
+                3.8259
+              ],
+              [
+                121.1571,
+                3.6732
+              ],
+              [
+                121.8175,
+                3.735
+              ],
+              [
+                122.4193,
+                4.0041
+              ],
+              [
+                122.9055,
+                4.4545
+              ],
+              [
+                123.2216,
+                5.0392
+              ],
+              [
+                123.3317,
+                5.6949
+              ],
+              [
+                123.2249,
+                6.3542
+              ],
+              [
+                122.9038,
+                6.9432
+              ],
+              [
+                122.579,
+                7.2808
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.40433,
+            "bbox": [
+              119.35924,
+              4.72476,
+              -1.60012,
+              119.51622,
+              5.09678,
+              -1.60012
+            ],
+            "xy": [
+              [
+                119.3592,
+                5.0968
+              ],
+              [
+                119.5162,
+                4.7248
+              ]
+            ]
+          },
+          {
+            "type": "BSplineCurve",
+            "len": 0.40953,
+            "bbox": [
+              119.27702,
+              5.09678,
+              -1.60012,
+              119.35924,
+              5.49739,
+              -1.60012
+            ],
+            "xy": [
+              [
+                119.277,
+                5.4974
+              ],
+              [
+                119.3592,
+                5.0968
+              ]
+            ]
+          },
+          {
+            "type": "Line",
+            "len": 0.03198,
+            "bbox": [
+              119.27555,
+              5.49739,
+              -1.60012,
+              119.27702,
+              5.52933,
+              -1.60012
+            ],
+            "xy": [
+              [
+                119.2755,
+                5.5293
+              ],
+              [
+                119.277,
+                5.4974
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "wire_index": 4,
+        "n_edges": 2,
+        "length": 12.767,
+        "bbox": [
+          3.668,
+          3.668,
+          7.732,
+          7.732
+        ],
+        "edges": [
+          {
+            "type": "Circle",
+            "len": 6.38372,
+            "bbox": [
+              3.668,
+              3.668,
+              -1.60012,
+              7.732,
+              5.7,
+              -1.60012
+            ],
+            "center": [
+              5.7,
+              5.7,
+              -1.60012
+            ],
+            "radius": 2.032,
+            "xy": [
+              [
+                7.732,
+                5.7
+              ],
+              [
+                7.6325,
+                5.0721
+              ],
+              [
+                7.3439,
+                4.5056
+              ],
+              [
+                6.8944,
+                4.0561
+              ],
+              [
+                6.3279,
+                3.7675
+              ],
+              [
+                5.7,
+                3.668
+              ],
+              [
+                5.0721,
+                3.7675
+              ],
+              [
+                4.5056,
+                4.0561
+              ],
+              [
+                4.0561,
+                4.5056
+              ],
+              [
+                3.7675,
+                5.0721
+              ],
+              [
+                3.668,
+                5.7
+              ]
+            ]
+          },
+          {
+            "type": "Circle",
+            "len": 6.38372,
+            "bbox": [
+              3.668,
+              5.7,
+              -1.60012,
+              7.732,
+              7.732,
+              -1.60012
+            ],
+            "center": [
+              5.7,
+              5.7,
+              -1.60012
+            ],
+            "radius": 2.032,
+            "xy": [
+              [
+                3.668,
+                5.7
+              ],
+              [
+                3.7675,
+                6.3279
+              ],
+              [
+                4.0561,
+                6.8944
+              ],
+              [
+                4.5056,
+                7.3439
+              ],
+              [
+                5.0721,
+                7.6325
+              ],
+              [
+                5.7,
+                7.732
+              ],
+              [
+                6.3279,
+                7.6325
+              ],
+              [
+                6.8944,
+                7.3439
+              ],
+              [
+                7.3439,
+                6.8944
+              ],
+              [
+                7.6325,
+                6.3279
+              ],
+              [
+                7.732,
+                5.7
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "electrolytic_capacitors_large_3pcs": [
+    {
+      "center_x_mm": 104.0,
+      "center_y_mm": 62.2,
+      "can_diameter_mm": 10.0,
+      "top_bevel_circle_diameter_mm": 9.6,
+      "inner_top_ring_diameter_mm": 7.0,
+      "top_z_above_pcb_top_mm": 20.1
+    },
+    {
+      "center_x_mm": 103.0,
+      "center_y_mm": 51.1,
+      "can_diameter_mm": 10.0,
+      "top_bevel_circle_diameter_mm": 9.6,
+      "inner_top_ring_diameter_mm": 7.0,
+      "top_z_above_pcb_top_mm": 20.1
+    },
+    {
+      "center_x_mm": 103.6,
+      "center_y_mm": 40.8,
+      "can_diameter_mm": 10.0,
+      "top_bevel_circle_diameter_mm": 9.6,
+      "inner_top_ring_diameter_mm": 7.0,
+      "top_z_above_pcb_top_mm": 20.1
+    }
+  ],
+  "height_crosscheck_step": {
+    "pcb_top_z_step": 0.0,
+    "pcb_bottom_z_step": -1.6,
+    "major_component_top_planes_z_step": [
+      20.8,
+      20.8,
+      21.0
+    ],
+    "datasheet_25p40_decomposition": "25.40 = 20.80 (above PCB top) + 1.60 (PCB thickness) + 3.00 max (below PCB bottom); STEP major top planes at Z=20.80 match exactly.",
+    "model_min_vertex_z_step": -4.73,
+    "model_max_vertex_z_step": 21.22,
+    "model_shape_bbox_zmax_nurbs": 21.491,
+    "note": "STEP (2020-12-23) min pin vertex is 3.13 mm below PCB bottom (-4.73 - (-1.60)), close to 3.00 max; major top planes at Z=20.80 above PCB top equal 25.40-1.60-3.00."
+  },
+  "key_component_crosschecks": {
+    "ADJ_potentiometer_solid6": {
+      "index": 6,
+      "volume_mm3": 218.2036,
+      "area_mm2": 221.3036,
+      "bbox_mm": {
+        "xmin": 116.50131,
+        "ymin": 56.711339,
+        "zmin": -0.188635,
+        "xmax": 121.57858,
+        "ymax": 63.688609,
+        "zmax": 7.188636
+      },
+      "size_mm": [
+        5.07727,
+        6.977271,
+        7.377271
+      ],
+      "center_of_mass_mm": [
+        119.051605,
+        60.199926,
+        3.500001
+      ],
+      "face_type_counts": {
+        "BSplineSurface": 7,
+        "SurfaceOfRevolution": 2
+      },
+      "cylinders": [],
+      "major_planes": [],
+      "n_faces": 9
+    },
+    "main_transformer_horiz_faces": {
+      "xrange_mm": [
+        62.92,
+        106.42
+      ],
+      "yrange_mm": [
+        0.866,
+        33.966
+      ],
+      "top_z_mm": 20.8,
+      "note": "Matches drawing transformer outer rectangle (~62.96..106.38 x 0.80..33.96 mm)."
+    },
+    "right_output_terminals_open_shells": [
+      {
+        "bbox_mm": [
+          117.603,
+          46.675,
+          -3.832,
+          133.002,
+          55.353,
+          8.232
+        ],
+        "associated_pin": "9 (+Vo, upper)"
+      },
+      {
+        "bbox_mm": [
+          117.603,
+          28.175,
+          -3.832,
+          133.002,
+          36.853,
+          8.232
+        ],
+        "associated_pin": "8 (-Vo, lower)"
+      },
+      {
+        "note": "Rightmost X=133.00 mm, i.e. 6.00 mm beyond PCB right edge (datasheet labels 5.80 mm overhang)."
+      }
+    ]
+  }
+}

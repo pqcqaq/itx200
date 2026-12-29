@@ -1,0 +1,876 @@
+{
+  "component_key": "IEC_C14_Fused_DB14F1",
+  "file": "cad/components/IEC_C14_Fused_DB14F1.FCStd",
+  "root_object": "ComponentRoot",
+  "coordinate_convention": "mm; X right in front view, Z up from flange bottom (0..33.00), Y depth toward rear blades from flange back (Y=0; bezel front Y=-5, housing rear floor Y=15.5, blade tips Y=25.5).",
+  "groups": [
+    {
+      "name": "Grp_Housing_Base",
+      "label": "基座外壳（PBT 黑色，含法兰/前框/腔体/尾部隔筋）",
+      "visible": true
+    },
+    {
+      "name": "Grp_Front_Pins_Ni",
+      "label": "C14 前公插销（黄铜镀镍：PE 长销×1、L/N 短销×2）",
+      "visible": true
+    },
+    {
+      "name": "Grp_Fuse_Drawer",
+      "label": "保险丝抽屉组件 DB-14-FG（可整体沿 -Y 拉出，默认闭合）",
+      "visible": true
+    },
+    {
+      "name": "Grp_Rear_Terminals_Tin",
+      "label": "后部端子插片 DB-14-D（黄铜镀锡×3，4.8×0.8 带水滴孔）",
+      "visible": true
+    },
+    {
+      "name": "Grp_Link_Strap_Tin",
+      "label": "连接片铜排 DB-14-FP（黄铜镀锡×1）",
+      "visible": true
+    },
+    {
+      "name": "Grp_Rivets",
+      "label": "端子/保险管铆钉（镀锡铆帽与金色十字压点×5）",
+      "visible": true
+    },
+    {
+      "name": "Grp_Wire_Harness_Optional",
+      "label": "可选外接线束组（默认隐藏，对应商品带线款）",
+      "visible": false
+    }
+  ],
+  "items": [
+    {
+      "name": "Base_Housing_PBT",
+      "label": "DF-14-F1 基座（PBT 黑色，含法兰沉孔/腔体/根部浅方环/尾部隔筋）",
+      "group": "Grp_Housing_Base",
+      "solids": 1,
+      "faces": 227,
+      "is_valid": true,
+      "solids_volume_mm3": 8827.347,
+      "bbox_optimal_mm": [
+        -22.1,
+        -5.0,
+        -0.0,
+        22.1,
+        17.0,
+        33.0
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.2,
+          0.205,
+          0.22
+        ],
+        [
+          0.145,
+          0.15,
+          0.165
+        ],
+        [
+          0.135,
+          0.14,
+          0.155
+        ],
+        [
+          0.175,
+          0.18,
+          0.198
+        ],
+        [
+          0.16,
+          0.165,
+          0.18
+        ],
+        [
+          0.15,
+          0.155,
+          0.17
+        ],
+        [
+          0.095,
+          0.1,
+          0.115
+        ],
+        [
+          0.058,
+          0.062,
+          0.072
+        ]
+      ],
+      "notes": "Single molded PBT body: 44.2x33 flange, 3.0 thick, Ø6 countersinks, stepped bezel, shield cavity, three shallow 5x6 root collars (2.5 mm tall on cavity floor, leaving pin shafts bare), U ceiling ribs, rear pockets & Ø5 hole."
+    },
+    {
+      "name": "Pin_PE_Long_15mm",
+      "label": "DB-14-FC 长插销 PE（黄铜镀镍，15 mm）",
+      "group": "Grp_Front_Pins_Ni",
+      "solids": 1,
+      "faces": 10,
+      "is_valid": true,
+      "solids_volume_mm3": 115.3,
+      "bbox_optimal_mm": [
+        -1.0,
+        -3.5,
+        21.85,
+        1.0,
+        11.5,
+        25.85
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ]
+      ],
+      "notes": "X=0, Z=23.85; 2.0x4.0, length 15.0 from cavity floor Y=11.5 -> tip Y=-3.5, 1.5 chamfer to 1.0x2.3."
+    },
+    {
+      "name": "Pin_L_Short_12mm",
+      "label": "DB-14-FD 短插销 L（黄铜镀镍，12 mm）",
+      "group": "Grp_Front_Pins_Ni",
+      "solids": 1,
+      "faces": 10,
+      "is_valid": true,
+      "solids_volume_mm3": 91.3,
+      "bbox_optimal_mm": [
+        -8.0,
+        -0.5,
+        17.85,
+        -6.0,
+        11.5,
+        21.85
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ]
+      ],
+      "notes": "X=-7.0, Z=19.85; 2.0x4.0, length 12.0 from Y=11.5 -> tip Y=-0.5."
+    },
+    {
+      "name": "Pin_N_Short_12mm",
+      "label": "DB-14-FD 短插销 N（黄铜镀镍，12 mm）",
+      "group": "Grp_Front_Pins_Ni",
+      "solids": 1,
+      "faces": 10,
+      "is_valid": true,
+      "solids_volume_mm3": 91.3,
+      "bbox_optimal_mm": [
+        6.0,
+        -0.5,
+        17.85,
+        8.0,
+        11.5,
+        21.85
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ]
+      ],
+      "notes": "X=+7.0, Z=19.85; 2.0x4.0, length 12.0 from Y=11.5 -> tip Y=-0.5."
+    },
+    {
+      "name": "Fuse_Drawer_Body_PA66",
+      "label": "DB-14-FG 保险盖/抽屉体（PA66 黑色，含刻字与方框凹槽）",
+      "group": "Grp_Fuse_Drawer",
+      "solids": 1,
+      "faces": 403,
+      "is_valid": true,
+      "solids_volume_mm3": 1325.693,
+      "bbox_optimal_mm": [
+        -12.25,
+        -5.0,
+        3.08,
+        12.25,
+        12.2,
+        11.68
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.12,
+          0.125,
+          0.14
+        ],
+        [
+          0.135,
+          0.14,
+          0.158
+        ],
+        [
+          0.27,
+          0.27,
+          0.3
+        ],
+        [
+          0.33,
+          0.33,
+          0.36
+        ]
+      ],
+      "notes": "Front 24.50 x 8.60 at Y=-5.0, open-top internal tray for 5x20 fuse; whole group translates along -Y to open."
+    },
+    {
+      "name": "Fuse_Glass_5x20",
+      "label": "5×20 玻璃保险管管身（250V 6.3A）",
+      "group": "Grp_Fuse_Drawer",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "solids_volume_mm3": 248.918,
+      "bbox_optimal_mm": [
+        -6.6,
+        4.75,
+        4.67,
+        6.6,
+        9.65,
+        9.57
+      ],
+      "visible": true,
+      "transparency": 25,
+      "colors_rgb": [
+        [
+          0.72,
+          0.84,
+          0.88
+        ]
+      ],
+      "notes": "Ø4.9 glass body between caps, axis X at Z=7.12, Y=7.2."
+    },
+    {
+      "name": "Fuse_EndCap_Left",
+      "label": "保险管镀镍铜帽（左）",
+      "group": "Grp_Fuse_Drawer",
+      "solids": 1,
+      "faces": 4,
+      "is_valid": true,
+      "solids_volume_mm3": 66.23,
+      "bbox_optimal_mm": [
+        -10.0,
+        4.7,
+        4.62,
+        -6.6,
+        9.7,
+        9.62
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.87,
+          0.89,
+          0.92
+        ]
+      ],
+      "notes": "Cap Ø5.0, total fuse assembly length 20.0 mm."
+    },
+    {
+      "name": "Fuse_EndCap_Right",
+      "label": "保险管镀镍铜帽（右）",
+      "group": "Grp_Fuse_Drawer",
+      "solids": 1,
+      "faces": 4,
+      "is_valid": true,
+      "solids_volume_mm3": 66.23,
+      "bbox_optimal_mm": [
+        6.6,
+        4.7,
+        4.62,
+        10.0,
+        9.7,
+        9.62
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.87,
+          0.89,
+          0.92
+        ]
+      ],
+      "notes": "Cap Ø5.0, total fuse assembly length 20.0 mm."
+    },
+    {
+      "name": "Fuse_Clip_Left",
+      "label": "DB-14-FJ 保险夹（磷铜镀锡，左）",
+      "group": "Grp_Fuse_Drawer",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "solids_volume_mm3": 16.6,
+      "bbox_optimal_mm": [
+        -9.6,
+        4.05,
+        5.94,
+        -7.0,
+        10.35,
+        10.27
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.8,
+          0.82,
+          0.85
+        ]
+      ],
+      "notes": "Spring C-clip around left end cap, radial clearance 0.08 mm."
+    },
+    {
+      "name": "Fuse_Clip_Right",
+      "label": "DB-14-FJ 保险夹（磷铜镀锡，右）",
+      "group": "Grp_Fuse_Drawer",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "solids_volume_mm3": 16.6,
+      "bbox_optimal_mm": [
+        7.0,
+        4.05,
+        5.94,
+        9.6,
+        10.35,
+        10.27
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.8,
+          0.82,
+          0.85
+        ]
+      ],
+      "notes": "Spring C-clip around right end cap, radial clearance 0.08 mm."
+    },
+    {
+      "name": "Rear_Terminal_A_X0_Z26_9",
+      "label": "DB-14-D 端子 A（PE 侧，X=0, Z=26.90）",
+      "group": "Grp_Rear_Terminals_Tin",
+      "solids": 1,
+      "faces": 17,
+      "is_valid": true,
+      "solids_volume_mm3": 48.42,
+      "bbox_optimal_mm": [
+        -2.4,
+        15.55,
+        21.8,
+        2.4,
+        25.5,
+        27.3
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ]
+      ],
+      "notes": "L-shaped stamped terminal: 4.80x0.80 blade at (X=0.00, Z=26.90), tip Y=25.50 (10.0 past housing rear 15.5), teardrop hole."
+    },
+    {
+      "name": "Rear_Terminal_B_X7_Z16_8",
+      "label": "DB-14-D 端子 B（N 侧，X=+7.00, Z=16.80）",
+      "group": "Grp_Rear_Terminals_Tin",
+      "solids": 1,
+      "faces": 17,
+      "is_valid": true,
+      "solids_volume_mm3": 48.068,
+      "bbox_optimal_mm": [
+        4.6,
+        15.55,
+        16.4,
+        9.4,
+        25.5,
+        21.8
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ]
+      ],
+      "notes": "L-shaped stamped terminal: 4.80x0.80 blade at (X=7.00, Z=16.80), tip Y=25.50 (10.0 past housing rear 15.5), teardrop hole."
+    },
+    {
+      "name": "Rear_Terminal_C_X8_5_Z4_28",
+      "label": "DB-14-D 端子 C（保险丝侧，X=+8.50, Z=4.28）",
+      "group": "Grp_Rear_Terminals_Tin",
+      "solids": 1,
+      "faces": 17,
+      "is_valid": true,
+      "solids_volume_mm3": 47.755,
+      "bbox_optimal_mm": [
+        6.1,
+        15.55,
+        3.88,
+        10.9,
+        25.5,
+        9.2
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ]
+      ],
+      "notes": "L-shaped stamped terminal: 4.80x0.80 blade at (X=8.50, Z=4.28), tip Y=25.50 (10.0 past housing rear 15.5), teardrop hole."
+    },
+    {
+      "name": "Link_Strap_DB14_FP",
+      "label": "DB-14-FP 连接片（黄铜镀锡铜排）",
+      "group": "Grp_Link_Strap_Tin",
+      "solids": 1,
+      "faces": 10,
+      "is_valid": true,
+      "solids_volume_mm3": 75.707,
+      "bbox_optimal_mm": [
+        -10.201,
+        15.55,
+        2.761,
+        -3.798,
+        16.35,
+        20.738
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.88,
+          0.9,
+          0.92
+        ]
+      ],
+      "notes": "Stepped/chamfered link bar polygon from HCTL rear_int vector (X=-Xv), 0.80 mm thick."
+    },
+    {
+      "name": "Rivet_C4_PE",
+      "label": "铆钉 C4（PE 端子铆点）",
+      "group": "Grp_Rivets",
+      "solids": 1,
+      "faces": 15,
+      "is_valid": true,
+      "solids_volume_mm3": 1.534,
+      "bbox_optimal_mm": [
+        -1.05,
+        16.35,
+        22.8,
+        1.05,
+        16.9,
+        24.9
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ],
+        [
+          0.86,
+          0.64,
+          0.2
+        ]
+      ],
+      "notes": "Single solid rivet head with cross recess; per-face tin silver + brass gold cross color, zero overlapping inserts."
+    },
+    {
+      "name": "Rivet_C2_N",
+      "label": "铆钉 C2（N 侧端子铆点）",
+      "group": "Grp_Rivets",
+      "solids": 1,
+      "faces": 15,
+      "is_valid": true,
+      "solids_volume_mm3": 1.534,
+      "bbox_optimal_mm": [
+        5.95,
+        16.35,
+        18.8,
+        8.05,
+        16.9,
+        20.9
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ],
+        [
+          0.86,
+          0.64,
+          0.2
+        ]
+      ],
+      "notes": "Single solid rivet head with cross recess; per-face tin silver + brass gold cross color, zero overlapping inserts."
+    },
+    {
+      "name": "Rivet_C0_Fuse",
+      "label": "DB-14-FT1 保险管铆钉（左/+X 侧）",
+      "group": "Grp_Rivets",
+      "solids": 1,
+      "faces": 15,
+      "is_valid": true,
+      "solids_volume_mm3": 1.534,
+      "bbox_optimal_mm": [
+        7.45,
+        16.35,
+        6.11,
+        9.55,
+        16.9,
+        8.21
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ],
+        [
+          0.86,
+          0.64,
+          0.2
+        ]
+      ],
+      "notes": "Single solid rivet head with cross recess; per-face tin silver + brass gold cross color, zero overlapping inserts."
+    },
+    {
+      "name": "Rivet_C3_StrapTop",
+      "label": "连接片上端铆钉",
+      "group": "Grp_Rivets",
+      "solids": 1,
+      "faces": 15,
+      "is_valid": true,
+      "solids_volume_mm3": 1.534,
+      "bbox_optimal_mm": [
+        -8.02,
+        16.35,
+        18.8,
+        -5.92,
+        16.9,
+        20.9
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ],
+        [
+          0.86,
+          0.64,
+          0.2
+        ]
+      ],
+      "notes": "Single solid rivet head with cross recess; per-face tin silver + brass gold cross color, zero overlapping inserts."
+    },
+    {
+      "name": "Rivet_C1_StrapBot",
+      "label": "DB-14-FT1 保险管铆钉（连接片下端）",
+      "group": "Grp_Rivets",
+      "solids": 1,
+      "faces": 15,
+      "is_valid": true,
+      "solids_volume_mm3": 1.534,
+      "bbox_optimal_mm": [
+        -9.55,
+        16.35,
+        6.14,
+        -7.45,
+        16.9,
+        8.24
+      ],
+      "visible": true,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ],
+        [
+          0.86,
+          0.64,
+          0.2
+        ]
+      ],
+      "notes": "Single solid rivet head with cross recess; per-face tin silver + brass gold cross color, zero overlapping inserts."
+    },
+    {
+      "name": "Receptacle_Terminal_A_PE",
+      "label": "母插簧压接端子 A_PE",
+      "group": "Grp_Wire_Harness_Optional",
+      "solids": 1,
+      "faces": 21,
+      "is_valid": true,
+      "solids_volume_mm3": 180.225,
+      "bbox_optimal_mm": [
+        -2.9,
+        22.0,
+        25.1,
+        2.9,
+        34.5,
+        28.7
+      ],
+      "visible": false,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ]
+      ],
+      "notes": "Optional accessory harness matching user_photo_xh.png right unit; hidden by default so bare socket envelope matches dimension drawing."
+    },
+    {
+      "name": "Terminal_Protect_Sleeve_A_PE",
+      "label": "插簧绝缘护套 A_PE",
+      "group": "Grp_Wire_Harness_Optional",
+      "solids": 1,
+      "faces": 18,
+      "is_valid": true,
+      "solids_volume_mm3": 121.981,
+      "bbox_optimal_mm": [
+        -3.65,
+        25.0,
+        24.3,
+        3.65,
+        35.4,
+        29.5
+      ],
+      "visible": false,
+      "transparency": 30,
+      "colors_rgb": [
+        [
+          0.84,
+          0.88,
+          0.9
+        ]
+      ],
+      "notes": "Optional accessory harness matching user_photo_xh.png right unit; hidden by default so bare socket envelope matches dimension drawing."
+    },
+    {
+      "name": "Power_Lead_Wire_A_PE",
+      "label": "电源引线 A_PE",
+      "group": "Grp_Wire_Harness_Optional",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "solids_volume_mm3": 212.058,
+      "bbox_optimal_mm": [
+        -1.5,
+        32.0,
+        25.4,
+        1.5,
+        62.0,
+        28.4
+      ],
+      "visible": false,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.82,
+          0.09,
+          0.09
+        ]
+      ],
+      "notes": "Optional accessory harness matching user_photo_xh.png right unit; hidden by default so bare socket envelope matches dimension drawing."
+    },
+    {
+      "name": "Receptacle_Terminal_B_N",
+      "label": "母插簧压接端子 B_N",
+      "group": "Grp_Wire_Harness_Optional",
+      "solids": 1,
+      "faces": 21,
+      "is_valid": true,
+      "solids_volume_mm3": 180.225,
+      "bbox_optimal_mm": [
+        4.1,
+        22.0,
+        15.0,
+        9.9,
+        34.5,
+        18.6
+      ],
+      "visible": false,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ]
+      ],
+      "notes": "Optional accessory harness matching user_photo_xh.png right unit; hidden by default so bare socket envelope matches dimension drawing."
+    },
+    {
+      "name": "Terminal_Protect_Sleeve_B_N",
+      "label": "插簧绝缘护套 B_N",
+      "group": "Grp_Wire_Harness_Optional",
+      "solids": 1,
+      "faces": 18,
+      "is_valid": true,
+      "solids_volume_mm3": 121.981,
+      "bbox_optimal_mm": [
+        3.35,
+        25.0,
+        14.2,
+        10.65,
+        35.4,
+        19.4
+      ],
+      "visible": false,
+      "transparency": 30,
+      "colors_rgb": [
+        [
+          0.84,
+          0.88,
+          0.9
+        ]
+      ],
+      "notes": "Optional accessory harness matching user_photo_xh.png right unit; hidden by default so bare socket envelope matches dimension drawing."
+    },
+    {
+      "name": "Power_Lead_Wire_B_N",
+      "label": "电源引线 B_N",
+      "group": "Grp_Wire_Harness_Optional",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "solids_volume_mm3": 212.058,
+      "bbox_optimal_mm": [
+        5.5,
+        32.0,
+        15.3,
+        8.5,
+        62.0,
+        18.3
+      ],
+      "visible": false,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.08,
+          0.26,
+          0.84
+        ]
+      ],
+      "notes": "Optional accessory harness matching user_photo_xh.png right unit; hidden by default so bare socket envelope matches dimension drawing."
+    },
+    {
+      "name": "Receptacle_Terminal_C_F",
+      "label": "母插簧压接端子 C_F",
+      "group": "Grp_Wire_Harness_Optional",
+      "solids": 1,
+      "faces": 21,
+      "is_valid": true,
+      "solids_volume_mm3": 180.225,
+      "bbox_optimal_mm": [
+        5.6,
+        22.0,
+        2.48,
+        11.4,
+        34.5,
+        6.08
+      ],
+      "visible": false,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.86,
+          0.88,
+          0.91
+        ]
+      ],
+      "notes": "Optional accessory harness matching user_photo_xh.png right unit; hidden by default so bare socket envelope matches dimension drawing."
+    },
+    {
+      "name": "Terminal_Protect_Sleeve_C_F",
+      "label": "插簧绝缘护套 C_F",
+      "group": "Grp_Wire_Harness_Optional",
+      "solids": 1,
+      "faces": 18,
+      "is_valid": true,
+      "solids_volume_mm3": 121.981,
+      "bbox_optimal_mm": [
+        4.85,
+        25.0,
+        1.68,
+        12.15,
+        35.4,
+        6.88
+      ],
+      "visible": false,
+      "transparency": 30,
+      "colors_rgb": [
+        [
+          0.84,
+          0.88,
+          0.9
+        ]
+      ],
+      "notes": "Optional accessory harness matching user_photo_xh.png right unit; hidden by default so bare socket envelope matches dimension drawing."
+    },
+    {
+      "name": "Power_Lead_Wire_C_F",
+      "label": "电源引线 C_F",
+      "group": "Grp_Wire_Harness_Optional",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "solids_volume_mm3": 212.058,
+      "bbox_optimal_mm": [
+        7.0,
+        32.0,
+        2.78,
+        10.0,
+        62.0,
+        5.78
+      ],
+      "visible": false,
+      "transparency": 0,
+      "colors_rgb": [
+        [
+          0.1,
+          0.1,
+          0.12
+        ]
+      ],
+      "notes": "Optional accessory harness matching user_photo_xh.png right unit; hidden by default so bare socket envelope matches dimension drawing."
+    }
+  ]
+}

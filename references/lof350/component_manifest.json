@@ -1,0 +1,3987 @@
+{
+  "root": "ComponentRoot",
+  "leaf_count": 124,
+  "components": [
+    {
+      "name": "Magnetic_Core_Coil_00",
+      "label": "输入共模电感/磁件组件（黄胶带+铁氧体磁芯）#00",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 50,
+      "is_valid": true,
+      "volume_mm3": 3265.918,
+      "bbox_optimal_mm": [
+        53.45,
+        3.377,
+        -3.4,
+        61.95,
+        28.5,
+        15.7
+      ],
+      "visible": true,
+      "source_step_indices": [
+        0
+      ],
+      "colors_rgb": [
+        [
+          0.2,
+          0.2,
+          0.22
+        ],
+        [
+          0.95,
+          0.8,
+          0.24
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Small_Ring_Insulator_01",
+      "label": "小型磁环/磁芯垫片 #01",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 7,
+      "is_valid": true,
+      "volume_mm3": 2.991,
+      "bbox_optimal_mm": [
+        40.9,
+        4.695,
+        17.899,
+        42.901,
+        6.696,
+        19.301
+      ],
+      "visible": true,
+      "source_step_indices": [
+        1
+      ],
+      "colors_rgb": [
+        [
+          0.2,
+          0.2,
+          0.22
+        ],
+        [
+          0.97,
+          0.98,
+          0.99
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Small_Ring_Insulator_02",
+      "label": "小型磁环/磁芯垫片 #02",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 7,
+      "is_valid": true,
+      "volume_mm3": 2.991,
+      "bbox_optimal_mm": [
+        40.913,
+        22.695,
+        17.899,
+        42.914,
+        24.696,
+        19.301
+      ],
+      "visible": true,
+      "source_step_indices": [
+        2
+      ],
+      "colors_rgb": [
+        [
+          0.2,
+          0.2,
+          0.22
+        ],
+        [
+          0.97,
+          0.98,
+          0.99
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Main_Transformer_Body",
+      "label": "主变压器本体（奶油黄绝缘胶带与引脚）",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 66,
+      "is_valid": true,
+      "volume_mm3": 29968.527,
+      "bbox_optimal_mm": [
+        62.92,
+        0.866,
+        -3.5,
+        106.42,
+        33.966,
+        20.8
+      ],
+      "visible": true,
+      "source_step_indices": [
+        3
+      ],
+      "colors_rgb": [
+        [
+          0.99,
+          0.96,
+          0.85
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "奶油黄胶带色按实物照片调整；窗口内 Litz 铜线与铜箔由独立外观特征表现"
+    },
+    {
+      "name": "Input_Relay_Filter_Module",
+      "label": "输入 EMI 滤波/屏蔽壳模块（金属壳+顶部标贴）",
+      "group": "Grp_Input_Filter_Fuse",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 71,
+      "is_valid": true,
+      "volume_mm3": 4630.341,
+      "bbox_optimal_mm": [
+        0.766,
+        42.646,
+        -3.5,
+        21.767,
+        54.146,
+        20.004
+      ],
+      "visible": true,
+      "source_step_indices": [
+        4
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.88,
+          0.9,
+          0.92
+        ],
+        [
+          0.8,
+          0.82,
+          0.85
+        ],
+        [
+          0.62,
+          0.24,
+          0.2
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SOT_Package_Bottom_5",
+      "label": "板底贴片功率晶体管 #5",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 38,
+      "is_valid": true,
+      "volume_mm3": 16.3,
+      "bbox_optimal_mm": [
+        65.954,
+        39.978,
+        -3.124,
+        70.477,
+        44.288,
+        -1.591
+      ],
+      "visible": true,
+      "source_step_indices": [
+        5
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.1,
+          0.105,
+          0.12
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Trimmer_Potentiometer_ADJ",
+      "label": "蓝色 ADJ 输出电压可调电位器",
+      "group": "Grp_Controls_LED",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 9,
+      "is_valid": true,
+      "volume_mm3": 218.204,
+      "bbox_optimal_mm": [
+        116.69,
+        56.9,
+        -0.0,
+        121.476,
+        63.5,
+        7.0
+      ],
+      "visible": true,
+      "source_step_indices": [
+        6
+      ],
+      "colors_rgb": [
+        [
+          0.015,
+          0.32,
+          0.78
+        ],
+        [
+          0.97,
+          0.98,
+          0.99
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Blue_Disc_Capacitor_7",
+      "label": "蓝色圆盘安规/压敏电容 #7",
+      "group": "Grp_Blue_Y_Capacitors",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 78,
+      "is_valid": true,
+      "volume_mm3": 1016.84,
+      "bbox_optimal_mm": [
+        100.473,
+        65.028,
+        -2.574,
+        118.377,
+        77.141,
+        14.009
+      ],
+      "visible": true,
+      "source_step_indices": [
+        7
+      ],
+      "colors_rgb": [
+        [
+          0.015,
+          0.32,
+          0.78
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SOT_Package_Bottom_8",
+      "label": "板底贴片功率晶体管 #8",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 38,
+      "is_valid": true,
+      "volume_mm3": 16.3,
+      "bbox_optimal_mm": [
+        95.628,
+        2.278,
+        -3.124,
+        100.152,
+        6.588,
+        -1.591
+      ],
+      "visible": true,
+      "source_step_indices": [
+        8
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.1,
+          0.105,
+          0.12
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Blue_Disc_Capacitor_9",
+      "label": "蓝色圆盘安规/压敏电容 #9",
+      "group": "Grp_Blue_Y_Capacitors",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 44,
+      "is_valid": true,
+      "volume_mm3": 143.097,
+      "bbox_optimal_mm": [
+        90.752,
+        69.666,
+        -1.504,
+        98.221,
+        75.654,
+        8.772
+      ],
+      "visible": true,
+      "source_step_indices": [
+        9
+      ],
+      "colors_rgb": [
+        [
+          0.015,
+          0.32,
+          0.78
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Cap_Electrolytic_Small_10",
+      "label": "小型径向铝电解电容 #10",
+      "group": "Grp_Electrolytic_Capacitors",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 41,
+      "is_valid": true,
+      "volume_mm3": 208.311,
+      "bbox_optimal_mm": [
+        115.978,
+        21.624,
+        -2.1,
+        120.991,
+        26.636,
+        11.105
+      ],
+      "visible": true,
+      "source_step_indices": [
+        10
+      ],
+      "colors_rgb": [
+        [
+          0.36,
+          0.36,
+          0.38
+        ],
+        [
+          0.97,
+          0.98,
+          0.99
+        ],
+        [
+          0.105,
+          0.11,
+          0.125
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "IC_SOIC16_SMD",
+      "label": "板底 SOIC-16 贴片集成电路",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 244,
+      "is_valid": true,
+      "volume_mm3": 52.553,
+      "bbox_optimal_mm": [
+        29.334,
+        12.862,
+        -3.35,
+        39.134,
+        18.662,
+        -1.6
+      ],
+      "visible": true,
+      "source_step_indices": [
+        11
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.1,
+          0.105,
+          0.12
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "TO252_DPAK_12",
+      "label": "TO-252 / DPAK 功率封装 #12",
+      "group": "Grp_Power_Semiconductors",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 49,
+      "is_valid": true,
+      "volume_mm3": 93.168,
+      "bbox_optimal_mm": [
+        106.661,
+        11.332,
+        -4.003,
+        113.222,
+        21.271,
+        -1.578
+      ],
+      "visible": true,
+      "source_step_indices": [
+        12
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.1,
+          0.105,
+          0.12
+        ],
+        [
+          0.88,
+          0.9,
+          0.92
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Aluminum_Fin_Bracket_13",
+      "label": "立式铝合金散热片/支架 #13",
+      "group": "Grp_Power_Semiconductors",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 39,
+      "is_valid": true,
+      "volume_mm3": 533.861,
+      "bbox_optimal_mm": [
+        111.068,
+        5.74,
+        -3.501,
+        116.072,
+        21.243,
+        20.002
+      ],
+      "visible": true,
+      "source_step_indices": [
+        13
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.9,
+          0.92
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Aluminum_Fin_Bracket_14",
+      "label": "立式铝合金散热片/支架 #14",
+      "group": "Grp_Power_Semiconductors",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 39,
+      "is_valid": true,
+      "volume_mm3": 533.861,
+      "bbox_optimal_mm": [
+        110.433,
+        23.068,
+        -3.501,
+        115.437,
+        38.571,
+        20.002
+      ],
+      "visible": true,
+      "source_step_indices": [
+        14
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.9,
+          0.92
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Tin_Pin_Post_15",
+      "label": "镀锡插针/焊脚 #15",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 4,
+      "is_valid": true,
+      "volume_mm3": 0.391,
+      "bbox_optimal_mm": [
+        45.299,
+        4.499,
+        -3.143,
+        45.701,
+        4.901,
+        0.001
+      ],
+      "visible": true,
+      "source_step_indices": [
+        15
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Tin_Pin_Post_16",
+      "label": "镀锡插针/焊脚 #16",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 4,
+      "is_valid": true,
+      "volume_mm3": 0.654,
+      "bbox_optimal_mm": [
+        73.83,
+        72.87,
+        -3.361,
+        74.67,
+        73.71,
+        0.22
+      ],
+      "visible": true,
+      "source_step_indices": [
+        16
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Tin_Pin_Post_17",
+      "label": "镀锡插针/焊脚 #17",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 4,
+      "is_valid": true,
+      "volume_mm3": 0.654,
+      "bbox_optimal_mm": [
+        17.324,
+        72.862,
+        -3.361,
+        18.163,
+        73.701,
+        0.22
+      ],
+      "visible": true,
+      "source_step_indices": [
+        17
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Connector_White_Header_18",
+      "label": "白色尼龙接插件针座 #18",
+      "group": "Grp_Connectors_Terminals",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 80,
+      "is_valid": true,
+      "volume_mm3": 172.505,
+      "bbox_optimal_mm": [
+        120.219,
+        14.587,
+        -3.4,
+        126.719,
+        22.088,
+        7.2
+      ],
+      "visible": true,
+      "source_step_indices": [
+        18
+      ],
+      "colors_rgb": [
+        [
+          0.96,
+          0.95,
+          0.9
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "TO252_DPAK_19",
+      "label": "TO-252 / DPAK 功率封装 #19",
+      "group": "Grp_Power_Semiconductors",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 49,
+      "is_valid": true,
+      "volume_mm3": 93.168,
+      "bbox_optimal_mm": [
+        65.226,
+        53.869,
+        -4.003,
+        71.787,
+        63.807,
+        -1.578
+      ],
+      "visible": true,
+      "source_step_indices": [
+        19
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.1,
+          0.105,
+          0.12
+        ],
+        [
+          0.88,
+          0.9,
+          0.92
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Fuse_Box_FUSE",
+      "label": "输入保险丝 FUSE（棕褐色本体+镀锡引脚）",
+      "group": "Grp_Input_Filter_Fuse",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 16,
+      "is_valid": true,
+      "volume_mm3": 283.218,
+      "bbox_optimal_mm": [
+        1.458,
+        30.11,
+        -4.15,
+        9.818,
+        34.415,
+        7.855
+      ],
+      "visible": true,
+      "source_step_indices": [
+        20
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.34,
+          0.17,
+          0.11
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "TO220_Power_Transistor_21",
+      "label": "TO-220 功率晶体管（黑塑封+银金属背板+镀锡脚） #21",
+      "group": "Grp_Power_Semiconductors",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 46,
+      "is_valid": true,
+      "volume_mm3": 425.968,
+      "bbox_optimal_mm": [
+        48.256,
+        15.413,
+        -1.098,
+        52.455,
+        25.587,
+        20.683
+      ],
+      "visible": true,
+      "source_step_indices": [
+        21
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.1,
+          0.105,
+          0.12
+        ],
+        [
+          0.88,
+          0.9,
+          0.92
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "TO220_Power_Transistor_22",
+      "label": "TO-220 功率晶体管（黑塑封+银金属背板+镀锡脚） #22",
+      "group": "Grp_Power_Semiconductors",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 46,
+      "is_valid": true,
+      "volume_mm3": 425.968,
+      "bbox_optimal_mm": [
+        48.256,
+        3.913,
+        -1.098,
+        52.455,
+        14.087,
+        20.683
+      ],
+      "visible": true,
+      "source_step_indices": [
+        22
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.1,
+          0.105,
+          0.12
+        ],
+        [
+          0.88,
+          0.9,
+          0.92
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "TO252_DPAK_23",
+      "label": "TO-252 / DPAK 功率封装 #23",
+      "group": "Grp_Power_Semiconductors",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 49,
+      "is_valid": true,
+      "volume_mm3": 93.168,
+      "bbox_optimal_mm": [
+        106.613,
+        27.341,
+        -4.003,
+        113.174,
+        37.279,
+        -1.578
+      ],
+      "visible": true,
+      "source_step_indices": [
+        23
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.1,
+          0.105,
+          0.12
+        ],
+        [
+          0.88,
+          0.9,
+          0.92
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SOT_Lead_Cluster_24",
+      "label": "贴片引脚弯脚组 #24",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 13,
+      "is_valid": true,
+      "volume_mm3": 0.183,
+      "bbox_optimal_mm": [
+        99.666,
+        17.558,
+        -2.8,
+        100.167,
+        18.558,
+        -1.6
+      ],
+      "visible": true,
+      "source_step_indices": [
+        24
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SOT_Lead_Cluster_25",
+      "label": "贴片引脚弯脚组 #25",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 13,
+      "is_valid": true,
+      "volume_mm3": 0.183,
+      "bbox_optimal_mm": [
+        98.396,
+        17.558,
+        -2.8,
+        98.897,
+        18.558,
+        -1.6
+      ],
+      "visible": true,
+      "source_step_indices": [
+        25
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SOT_Lead_Cluster_26",
+      "label": "贴片引脚弯脚组 #26",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 13,
+      "is_valid": true,
+      "volume_mm3": 0.183,
+      "bbox_optimal_mm": [
+        99.666,
+        22.558,
+        -2.8,
+        100.167,
+        23.558,
+        -1.6
+      ],
+      "visible": true,
+      "source_step_indices": [
+        26
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SOT_Lead_Cluster_27",
+      "label": "贴片引脚弯脚组 #27",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 13,
+      "is_valid": true,
+      "volume_mm3": 0.183,
+      "bbox_optimal_mm": [
+        98.396,
+        22.558,
+        -2.8,
+        98.897,
+        23.558,
+        -1.6
+      ],
+      "visible": true,
+      "source_step_indices": [
+        27
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SOT_Lead_Cluster_28",
+      "label": "贴片引脚弯脚组 #28",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 13,
+      "is_valid": true,
+      "volume_mm3": 0.183,
+      "bbox_optimal_mm": [
+        97.126,
+        17.558,
+        -2.8,
+        97.627,
+        18.558,
+        -1.6
+      ],
+      "visible": true,
+      "source_step_indices": [
+        28
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SOT_Lead_Cluster_29",
+      "label": "贴片引脚弯脚组 #29",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 13,
+      "is_valid": true,
+      "volume_mm3": 0.183,
+      "bbox_optimal_mm": [
+        95.856,
+        17.558,
+        -2.8,
+        96.357,
+        18.558,
+        -1.6
+      ],
+      "visible": true,
+      "source_step_indices": [
+        29
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SOT_Lead_Cluster_30",
+      "label": "贴片引脚弯脚组 #30",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 13,
+      "is_valid": true,
+      "volume_mm3": 0.183,
+      "bbox_optimal_mm": [
+        97.126,
+        22.558,
+        -2.8,
+        97.627,
+        23.558,
+        -1.6
+      ],
+      "visible": true,
+      "source_step_indices": [
+        30
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SOT_Lead_Cluster_31",
+      "label": "贴片引脚弯脚组 #31",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 13,
+      "is_valid": true,
+      "volume_mm3": 0.183,
+      "bbox_optimal_mm": [
+        95.856,
+        22.558,
+        -2.8,
+        96.357,
+        23.558,
+        -1.6
+      ],
+      "visible": true,
+      "source_step_indices": [
+        31
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SOT23_IC_32",
+      "label": "SOT-23 贴片三极管/IC #32",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 95,
+      "is_valid": true,
+      "volume_mm3": 49.549,
+      "bbox_optimal_mm": [
+        73.979,
+        5.512,
+        -3.61,
+        84.179,
+        9.122,
+        -1.6
+      ],
+      "visible": true,
+      "source_step_indices": [
+        32
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.1,
+          0.105,
+          0.12
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SOT23_IC_33",
+      "label": "SOT-23 贴片三极管/IC #33",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 95,
+      "is_valid": true,
+      "volume_mm3": 49.549,
+      "bbox_optimal_mm": [
+        73.979,
+        1.412,
+        -3.61,
+        84.179,
+        5.022,
+        -1.6
+      ],
+      "visible": true,
+      "source_step_indices": [
+        33
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.1,
+          0.105,
+          0.12
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "LED_Green_Indicator",
+      "label": "绿色 LED 指示灯（绿发光体+白法兰+银引脚）",
+      "group": "Grp_Controls_LED",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 42,
+      "is_valid": true,
+      "volume_mm3": 52.291,
+      "bbox_optimal_mm": [
+        121.206,
+        22.466,
+        -3.602,
+        125.308,
+        27.43,
+        11.105
+      ],
+      "visible": true,
+      "source_step_indices": [
+        34
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.8,
+          0.94,
+          0.8
+        ],
+        [
+          0.12,
+          0.88,
+          0.22
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Hex_Nut_Metal",
+      "label": "镀锌六角螺母",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 36,
+      "is_valid": true,
+      "volume_mm3": 51.309,
+      "bbox_optimal_mm": [
+        53.315,
+        68.433,
+        14.261,
+        59.685,
+        70.951,
+        19.779
+      ],
+      "visible": true,
+      "source_step_indices": [
+        35
+      ],
+      "colors_rgb": [
+        [
+          0.8,
+          0.82,
+          0.85
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "GrpF36_PFC_FerriteCoreTop",
+      "label": "PFC 电感深灰铁氧体磁芯顶面（Z=21.0）",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        59.5,
+        36.1,
+        21.0,
+        89.5,
+        66.1,
+        21.0
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.38,
+          0.38,
+          0.41
+        ]
+      ],
+      "notes": "与黑色阳极散热罩区分材质：实物 PFC 磁芯为深灰色铁氧体"
+    },
+    {
+      "name": "GrpF36_PFC_MetalClips",
+      "label": "PFC 磁芯顶部镀镍金属卡扣压片组",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 10,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        59.5,
+        36.099,
+        20.996,
+        89.5,
+        66.101,
+        21.22
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.8,
+          0.82,
+          0.85
+        ]
+      ],
+      "notes": "PFC 磁芯顶面 8 个独立小压片岛面，实物为银色金属固定卡扣"
+    },
+    {
+      "name": "GrpF36_BlackAnodized",
+      "label": "黑色阳极氧化散热罩与黑色磁件壳体组",
+      "group": "Grp_Heatsink_Anodized",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 504,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        1.912,
+        0.673,
+        -4.15,
+        89.745,
+        75.892,
+        21.224
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.16,
+          0.16,
+          0.168
+        ],
+        [
+          0.06,
+          0.06,
+          0.07
+        ]
+      ],
+      "notes": "由 F36 合并壳体中原始黑色面拆出，顶面为哑光黑阳极氧化色、内部底板加深以呈现散热槽纵深"
+    },
+    {
+      "name": "GrpF36_WhiteInsulators",
+      "label": "白色绝缘骨架与尼龙塑件组（F36）",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 158,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        0.843,
+        9.654,
+        -4.73,
+        82.248,
+        75.592,
+        20.287
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.96,
+          0.95,
+          0.9
+        ]
+      ],
+      "notes": "由 F36 合并壳体中同色原始面 158 面按材料拆分"
+    },
+    {
+      "name": "GrpF36_BlueCaps",
+      "label": "蓝色安规 Y 电容组合（F36）",
+      "group": "Grp_Blue_Y_Capacitors",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 117,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        -0.977,
+        8.799,
+        -0.628,
+        18.127,
+        76.635,
+        14.021
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.015,
+          0.32,
+          0.78
+        ]
+      ],
+      "notes": "由 F36 合并壳体中同色原始面 117 面按材料拆分"
+    },
+    {
+      "name": "GrpF36_CyanCap",
+      "label": "蓝色圆柱电容/压敏件（F36 亮蓝）",
+      "group": "Grp_Blue_Y_Capacitors",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 7,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        9.944,
+        29.628,
+        0.585,
+        15.286,
+        34.489,
+        13.986
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.015,
+          0.32,
+          0.78
+        ]
+      ],
+      "notes": "由 F36 合并壳体中同色原始面 7 面按材料拆分"
+    },
+    {
+      "name": "GrpF36_CopperConductors",
+      "label": "铜绕组与铜导电排线圈组（F36）",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 100,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        59.492,
+        36.099,
+        -3.5,
+        89.501,
+        73.693,
+        20.152
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.86,
+          0.46,
+          0.2
+        ]
+      ],
+      "notes": "由 F36 合并壳体中同色原始面 100 面按材料拆分"
+    },
+    {
+      "name": "GrpF36_CopperWindings",
+      "label": "铜绕组线圈组（F36 暖铜色）",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 27,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        17.892,
+        59.448,
+        -3.506,
+        34.908,
+        68.877,
+        20.265
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "由 F36 合并壳体中同色原始面 27 面按材料拆分"
+    },
+    {
+      "name": "GrpF36_YellowX2Cap",
+      "label": "黄色 X2 薄膜安规电容组（F36）",
+      "group": "Grp_Input_Filter_Fuse",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 25,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        1.228,
+        34.693,
+        -3.82,
+        19.243,
+        41.708,
+        12.608
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.97,
+          0.8,
+          0.2
+        ]
+      ],
+      "notes": "由 F36 合并壳体中同色原始面 25 面按材料拆分"
+    },
+    {
+      "name": "GrpF36_OliveTape",
+      "label": "变压器侧黄绿色胶带组（F36）",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 4,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        57.246,
+        30.314,
+        0.2,
+        59.264,
+        38.814,
+        15.7
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.95,
+          0.92,
+          0.78
+        ]
+      ],
+      "notes": "由 F36 合并壳体中同色原始面 4 面按材料拆分"
+    },
+    {
+      "name": "GrpF36_YellowSideTape",
+      "label": "变压器侧黄色胶带组（F36）",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 2,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        57.246,
+        30.314,
+        0.2,
+        59.264,
+        38.814,
+        15.7
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.95,
+          0.8,
+          0.24
+        ]
+      ],
+      "notes": "由 F36 合并壳体中同色原始面 2 面按材料拆分"
+    },
+    {
+      "name": "GrpF36_GreenCore",
+      "label": "绿色磁芯/包封骨架组（F36）",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 20,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        22.579,
+        9.179,
+        3.756,
+        32.939,
+        48.634,
+        18.01
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.1,
+          0.42,
+          0.24
+        ]
+      ],
+      "notes": "由 F36 合并壳体中同色原始面 20 面按材料拆分"
+    },
+    {
+      "name": "GrpF36_DarkStrip",
+      "label": "深灰黑色磁条/绝缘压条组（F36）",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 5,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        22.35,
+        70.041,
+        17.9,
+        42.65,
+        73.601,
+        18.9
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.2,
+          0.2,
+          0.22
+        ]
+      ],
+      "notes": "由 F36 合并壳体中同色原始面 5 面按材料拆分"
+    },
+    {
+      "name": "GrpF36_MetalGrey",
+      "label": "镀镍金属支架结构件组（F36）",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 9,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        51.42,
+        70.519,
+        -1.6,
+        61.58,
+        73.484,
+        20.683
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.8,
+          0.82,
+          0.85
+        ]
+      ],
+      "notes": "由 F36 合并壳体中同色原始面 9 面按材料拆分"
+    },
+    {
+      "name": "GrpF36_SmallSolder",
+      "label": "焊脚与小型金属触点组（F36）",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Compound",
+      "solids": 0,
+      "faces": 6,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        52.265,
+        54.184,
+        -2.1,
+        52.766,
+        56.684,
+        0.0
+      ],
+      "visible": true,
+      "source_step_indices": [
+        36
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "由 F36 合并壳体中同色原始面 6 面按材料拆分"
+    },
+    {
+      "name": "Terminal_Screw_M35_37",
+      "label": "M3.5 金属框螺钉接线柱（十字盘头 · 铜螺杆镍框） #37",
+      "group": "Grp_Connectors_Terminals",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 132,
+      "is_valid": true,
+      "volume_mm3": 375.523,
+      "bbox_optimal_mm": [
+        117.813,
+        46.857,
+        -3.61,
+        132.83,
+        55.171,
+        8.017
+      ],
+      "visible": true,
+      "source_step_indices": [
+        37
+      ],
+      "colors_rgb": [
+        [
+          0.8,
+          0.82,
+          0.85
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.88,
+          0.68,
+          0.26
+        ],
+        [
+          0.95,
+          0.96,
+          0.98
+        ]
+      ],
+      "notes": "由 STEP 闭合壳面经深拷贝缝合并合为有效实体；铜色螺纹段+银色金属框与盘头配色"
+    },
+    {
+      "name": "Terminal_Screw_M35_38",
+      "label": "M3.5 金属框螺钉接线柱（十字盘头 · 铜螺杆镍框） #38",
+      "group": "Grp_Connectors_Terminals",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 132,
+      "is_valid": true,
+      "volume_mm3": 375.523,
+      "bbox_optimal_mm": [
+        117.813,
+        28.357,
+        -3.61,
+        132.83,
+        36.671,
+        8.017
+      ],
+      "visible": true,
+      "source_step_indices": [
+        38
+      ],
+      "colors_rgb": [
+        [
+          0.8,
+          0.82,
+          0.85
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.88,
+          0.68,
+          0.26
+        ],
+        [
+          0.95,
+          0.96,
+          0.98
+        ]
+      ],
+      "notes": "由 STEP 闭合壳面经深拷贝缝合并合为有效实体；铜色螺纹段+银色金属框与盘头配色"
+    },
+    {
+      "name": "Cap_Electrolytic_39",
+      "label": "铝电解电容（黑套管银顶 Y 防爆纹） #39",
+      "group": "Grp_Electrolytic_Capacitors",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 35,
+      "is_valid": true,
+      "volume_mm3": 803.68,
+      "bbox_optimal_mm": [
+        107.787,
+        41.159,
+        -2.4,
+        115.812,
+        49.19,
+        16.114
+      ],
+      "visible": true,
+      "source_step_indices": [
+        39
+      ],
+      "colors_rgb": [
+        [
+          0.105,
+          0.11,
+          0.125
+        ],
+        [
+          0.78,
+          0.79,
+          0.81
+        ],
+        [
+          0.36,
+          0.36,
+          0.38
+        ],
+        [
+          0.97,
+          0.98,
+          0.99
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "STEP 电容壳体恢复为正体积实体并重新按实物黑套管/银铝顶分色"
+    },
+    {
+      "name": "StepMicroFace_040",
+      "label": "STEP 微小表面细节片 #40（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        111.844,
+        41.183,
+        0.3,
+        112.233,
+        41.206,
+        0.3
+      ],
+      "visible": false,
+      "source_step_indices": [
+        40
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "StepMicroFace_041",
+      "label": "STEP 微小表面细节片 #41（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        109.437,
+        41.918,
+        0.299,
+        109.478,
+        41.95,
+        0.301
+      ],
+      "visible": false,
+      "source_step_indices": [
+        41
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "StepMicroFace_042",
+      "label": "STEP 微小表面细节片 #42（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        109.469,
+        41.893,
+        0.299,
+        109.513,
+        41.927,
+        0.301
+      ],
+      "visible": false,
+      "source_step_indices": [
+        42
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "StepMicroFace_043",
+      "label": "STEP 微小表面细节片 #43（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        109.513,
+        41.203,
+        0.3,
+        111.395,
+        41.903,
+        0.3
+      ],
+      "visible": false,
+      "source_step_indices": [
+        43
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "StepMicroFace_044",
+      "label": "STEP 微小表面细节片 #44（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        109.561,
+        41.205,
+        15.9,
+        111.379,
+        41.87,
+        15.9
+      ],
+      "visible": false,
+      "source_step_indices": [
+        44
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "StepMicroFace_045",
+      "label": "STEP 微小表面细节片 #45（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        109.437,
+        41.915,
+        15.899,
+        109.482,
+        41.95,
+        15.901
+      ],
+      "visible": false,
+      "source_step_indices": [
+        45
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "StepMicroFace_046",
+      "label": "STEP 微小表面细节片 #46（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        109.471,
+        41.888,
+        15.899,
+        109.52,
+        41.924,
+        15.901
+      ],
+      "visible": false,
+      "source_step_indices": [
+        46
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "StepMicroFace_047",
+      "label": "STEP 微小表面细节片 #47（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        109.509,
+        41.859,
+        15.899,
+        109.563,
+        41.897,
+        15.901
+      ],
+      "visible": false,
+      "source_step_indices": [
+        47
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "PCB_MainBoard",
+      "label": "绿色 FR-4 PCB 电路板（STEP 原轮廓 4 孔实体）",
+      "group": "Grp_PCB_Board",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 70,
+      "is_valid": true,
+      "volume_mm3": 15399.541,
+      "bbox_optimal_mm": [
+        -0.012,
+        -0.015,
+        -1.628,
+        127.012,
+        76.211,
+        0.028
+      ],
+      "visible": true,
+      "source_step_indices": [
+        48
+      ],
+      "colors_rgb": [
+        [
+          0.04,
+          0.5,
+          0.25
+        ],
+        [
+          0.03,
+          0.34,
+          0.17
+        ]
+      ],
+      "notes": "由官方 STEP 板顶面（外轮廓+4个内孔环）向下精确拉伸 1.60 mm 得到的单一有效实体，孔位与轮廓与 STEP 完全一致"
+    },
+    {
+      "name": "SMD_MicroResistor_49",
+      "label": "微型贴片电阻 #49（等价有效实体）",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "volume_mm3": 0.387,
+      "bbox_optimal_mm": [
+        122.279,
+        59.306,
+        -1.902,
+        123.079,
+        60.906,
+        -1.6
+      ],
+      "visible": true,
+      "source_step_indices": [
+        49
+      ],
+      "colors_rgb": [
+        [
+          0.15,
+          0.15,
+          0.17
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "原 STEP 微小贴片壳体 isValid=False，按原包围盒中心与尺寸重建为有效贴片电阻实体"
+    },
+    {
+      "name": "StepMicroFace_050",
+      "label": "STEP 微小表面细节片 #50（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        123.05,
+        59.292,
+        -1.914,
+        123.093,
+        59.335,
+        -1.856
+      ],
+      "visible": false,
+      "source_step_indices": [
+        50
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "StepMicroFace_051",
+      "label": "STEP 微小表面细节片 #51（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        122.263,
+        59.29,
+        -1.916,
+        122.31,
+        59.337,
+        -1.854
+      ],
+      "visible": false,
+      "source_step_indices": [
+        51
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "StepMicroFace_052",
+      "label": "STEP 微小表面细节片 #52（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        122.265,
+        60.877,
+        -1.914,
+        122.308,
+        60.92,
+        -1.856
+      ],
+      "visible": false,
+      "source_step_indices": [
+        52
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "Cap_Electrolytic_53",
+      "label": "铝电解电容（黑套管银顶 Y 防爆纹） #53",
+      "group": "Grp_Electrolytic_Capacitors",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 38,
+      "is_valid": true,
+      "volume_mm3": 1531.351,
+      "bbox_optimal_mm": [
+        98.99,
+        57.193,
+        -2.4,
+        109.01,
+        67.211,
+        20.111
+      ],
+      "visible": true,
+      "source_step_indices": [
+        53
+      ],
+      "colors_rgb": [
+        [
+          0.105,
+          0.11,
+          0.125
+        ],
+        [
+          0.36,
+          0.36,
+          0.38
+        ],
+        [
+          0.97,
+          0.98,
+          0.99
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "STEP 电容壳体恢复为正体积实体并重新按实物黑套管/银铝顶分色"
+    },
+    {
+      "name": "StepMicroFace_054",
+      "label": "STEP 微小表面细节片 #54（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        99.317,
+        4.603,
+        -3.115,
+        99.367,
+        4.679,
+        -3.096
+      ],
+      "visible": false,
+      "source_step_indices": [
+        54
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "Cap_Electrolytic_55",
+      "label": "铝电解电容（黑套管银顶 Y 防爆纹） #55",
+      "group": "Grp_Electrolytic_Capacitors",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 38,
+      "is_valid": true,
+      "volume_mm3": 1531.351,
+      "bbox_optimal_mm": [
+        97.989,
+        46.09,
+        -2.4,
+        108.007,
+        56.11,
+        20.111
+      ],
+      "visible": true,
+      "source_step_indices": [
+        55
+      ],
+      "colors_rgb": [
+        [
+          0.105,
+          0.11,
+          0.125
+        ],
+        [
+          0.36,
+          0.36,
+          0.38
+        ],
+        [
+          0.97,
+          0.98,
+          0.99
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "STEP 电容壳体恢复为正体积实体并重新按实物黑套管/银铝顶分色"
+    },
+    {
+      "name": "SMD_Diode_Package_56",
+      "label": "贴片二极管塑封本体与引脚 #56",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 69,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        42.167,
+        45.803,
+        -4.158,
+        47.607,
+        49.37,
+        -1.59
+      ],
+      "visible": true,
+      "source_step_indices": [
+        56
+      ],
+      "colors_rgb": [
+        [
+          0.1,
+          0.105,
+          0.12
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "STEP 壳体保持原拓扑 isValid=True，按引脚镀锡/本体塑封黑分色"
+    },
+    {
+      "name": "SMD_Diode_Package_57",
+      "label": "贴片二极管塑封本体与引脚 #57",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 69,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        107.38,
+        1.931,
+        -4.158,
+        112.821,
+        5.497,
+        -1.59
+      ],
+      "visible": true,
+      "source_step_indices": [
+        57
+      ],
+      "colors_rgb": [
+        [
+          0.1,
+          0.105,
+          0.12
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "STEP 壳体保持原拓扑 isValid=True，按引脚镀锡/本体塑封黑分色"
+    },
+    {
+      "name": "Choke_F58_Core",
+      "label": "立式电感磁芯（等价实体重建）",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 392.012,
+      "bbox_optimal_mm": [
+        108.847,
+        53.057,
+        0.997,
+        114.353,
+        58.563,
+        17.503
+      ],
+      "visible": true,
+      "source_step_indices": [
+        58
+      ],
+      "colors_rgb": [
+        [
+          0.22,
+          0.22,
+          0.24
+        ]
+      ],
+      "notes": "原 STEP 该壳体拓扑损坏 isValid=False 且为开放多曲面子件合并；隔离渲染确认其为立式电感（深灰磁芯 r2.75 Z1..17.5、橙铜绕组 r2.75..3.65、黑外缠带 r3.65..3.75 Z1.48..16.52 带 3 个侧窗、双扁平脚中心 Y=58.82/52.82 至 Z=-3.02），按实测尺寸原位重建为互不重叠的有效实体"
+    },
+    {
+      "name": "Choke_F58_CopperWinding",
+      "label": "立式电感橙铜绕组环（等价实体重建）",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 4,
+      "is_valid": true,
+      "volume_mm3": 285.182,
+      "bbox_optimal_mm": [
+        107.98,
+        52.188,
+        1.057,
+        115.223,
+        59.432,
+        17.443
+      ],
+      "visible": true,
+      "source_step_indices": [
+        58
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.5,
+          0.14
+        ]
+      ],
+      "notes": "原 STEP 该壳体拓扑损坏 isValid=False 且为开放多曲面子件合并；隔离渲染确认其为立式电感（深灰磁芯 r2.75 Z1..17.5、橙铜绕组 r2.75..3.65、黑外缠带 r3.65..3.75 Z1.48..16.52 带 3 个侧窗、双扁平脚中心 Y=58.82/52.82 至 Z=-3.02），按实测尺寸原位重建为互不重叠的有效实体"
+    },
+    {
+      "name": "Choke_F58_BlackTapeSleeve",
+      "label": "立式电感黑色外缠绝缘带（含原侧窗）",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 16,
+      "is_valid": true,
+      "volume_mm3": 44.217,
+      "bbox_optimal_mm": [
+        107.849,
+        52.056,
+        1.476,
+        115.354,
+        59.564,
+        16.524
+      ],
+      "visible": true,
+      "source_step_indices": [
+        58
+      ],
+      "colors_rgb": [
+        [
+          0.1,
+          0.1,
+          0.12
+        ]
+      ],
+      "notes": "原 STEP 该壳体拓扑损坏 isValid=False 且为开放多曲面子件合并；隔离渲染确认其为立式电感（深灰磁芯 r2.75 Z1..17.5、橙铜绕组 r2.75..3.65、黑外缠带 r3.65..3.75 Z1.48..16.52 带 3 个侧窗、双扁平脚中心 Y=58.82/52.82 至 Z=-3.02），按实测尺寸原位重建为互不重叠的有效实体"
+    },
+    {
+      "name": "Choke_F58_Pin1",
+      "label": "立式电感扁平引脚 1（等价实体）",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "volume_mm3": 2.299,
+      "bbox_optimal_mm": [
+        111.08,
+        58.545,
+        -3.02,
+        112.12,
+        59.095,
+        1.0
+      ],
+      "visible": true,
+      "source_step_indices": [
+        58
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "原 STEP 该壳体拓扑损坏 isValid=False 且为开放多曲面子件合并；隔离渲染确认其为立式电感（深灰磁芯 r2.75 Z1..17.5、橙铜绕组 r2.75..3.65、黑外缠带 r3.65..3.75 Z1.48..16.52 带 3 个侧窗、双扁平脚中心 Y=58.82/52.82 至 Z=-3.02），按实测尺寸原位重建为互不重叠的有效实体"
+    },
+    {
+      "name": "Choke_F58_Pin2",
+      "label": "立式电感扁平引脚 2（等价实体）",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "volume_mm3": 2.299,
+      "bbox_optimal_mm": [
+        111.08,
+        52.545,
+        -3.02,
+        112.12,
+        53.095,
+        1.0
+      ],
+      "visible": true,
+      "source_step_indices": [
+        58
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "原 STEP 该壳体拓扑损坏 isValid=False 且为开放多曲面子件合并；隔离渲染确认其为立式电感（深灰磁芯 r2.75 Z1..17.5、橙铜绕组 r2.75..3.65、黑外缠带 r3.65..3.75 Z1.48..16.52 带 3 个侧窗、双扁平脚中心 Y=58.82/52.82 至 Z=-3.02），按实测尺寸原位重建为互不重叠的有效实体"
+    },
+    {
+      "name": "SMD_ChipPassive_59",
+      "label": "贴片陶瓷电容/电阻组件 #59",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 163,
+      "is_valid": true,
+      "volume_mm3": 11.007,
+      "bbox_optimal_mm": [
+        27.815,
+        39.034,
+        -2.178,
+        34.221,
+        42.24,
+        -1.622
+      ],
+      "visible": true,
+      "source_step_indices": [
+        59
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.8,
+          0.72,
+          0.56
+        ]
+      ],
+      "notes": "恢复为正体积实体并着米黄陶瓷体+两端镀锡端头"
+    },
+    {
+      "name": "SMD_ChipPassive_60",
+      "label": "贴片陶瓷电容/电阻组件 #60",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 163,
+      "is_valid": true,
+      "volume_mm3": 11.007,
+      "bbox_optimal_mm": [
+        27.815,
+        42.855,
+        -2.178,
+        34.221,
+        46.06,
+        -1.622
+      ],
+      "visible": true,
+      "source_step_indices": [
+        60
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.8,
+          0.72,
+          0.56
+        ]
+      ],
+      "notes": "恢复为正体积实体并着米黄陶瓷体+两端镀锡端头"
+    },
+    {
+      "name": "Flat_Ferrite_Inductor_61",
+      "label": "扁平黑磁芯电感/磁件 #61",
+      "group": "Grp_Magnetics_Windings",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 229,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        22.13,
+        47.945,
+        -1.506,
+        27.649,
+        58.463,
+        12.757
+      ],
+      "visible": true,
+      "source_step_indices": [
+        61
+      ],
+      "colors_rgb": [
+        [
+          0.22,
+          0.22,
+          0.24
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SMD_PowerResistor_62",
+      "label": "贴片功率电阻/磁珠本体 #62",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 16,
+      "is_valid": true,
+      "volume_mm3": 28.173,
+      "bbox_optimal_mm": [
+        95.555,
+        18.558,
+        -3.314,
+        100.478,
+        22.558,
+        -1.8
+      ],
+      "visible": true,
+      "source_step_indices": [
+        62
+      ],
+      "colors_rgb": [
+        [
+          0.15,
+          0.15,
+          0.17
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SMD_MicroResistor_63",
+      "label": "微型贴片电阻 #63（等价有效实体）",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "volume_mm3": 0.387,
+      "bbox_optimal_mm": [
+        121.079,
+        59.306,
+        -1.902,
+        121.879,
+        60.906,
+        -1.6
+      ],
+      "visible": true,
+      "source_step_indices": [
+        63
+      ],
+      "colors_rgb": [
+        [
+          0.15,
+          0.15,
+          0.17
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "原 STEP 微小贴片壳体 isValid=False，按原包围盒中心与尺寸重建为有效贴片电阻实体"
+    },
+    {
+      "name": "StepMicroFace_064",
+      "label": "STEP 微小表面细节片 #64（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        121.85,
+        59.292,
+        -1.914,
+        121.893,
+        59.335,
+        -1.856
+      ],
+      "visible": false,
+      "source_step_indices": [
+        64
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "StepMicroFace_065",
+      "label": "STEP 微小表面细节片 #65（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        121.063,
+        59.29,
+        -1.916,
+        121.11,
+        59.337,
+        -1.854
+      ],
+      "visible": false,
+      "source_step_indices": [
+        65
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "StepMicroFace_066",
+      "label": "STEP 微小表面细节片 #66（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        121.065,
+        60.877,
+        -1.914,
+        121.108,
+        60.92,
+        -1.856
+      ],
+      "visible": false,
+      "source_step_indices": [
+        66
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "StepMicroFace_067",
+      "label": "STEP 微小表面细节片 #67（默认隐藏）",
+      "group": "Grp_STEP_Micro_Faces_Hidden",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 1,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        66.738,
+        41.887,
+        -3.116,
+        66.791,
+        41.965,
+        -3.095
+      ],
+      "visible": false,
+      "source_step_indices": [
+        67
+      ],
+      "colors_rgb": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "notes": "原 STEP 中的微小保留面片（面积/厚度极小），完整保留几何但默认隐藏，不删除任何源几何"
+    },
+    {
+      "name": "Cap_Electrolytic_68",
+      "label": "铝电解电容（黑套管银顶 Y 防爆纹） #68",
+      "group": "Grp_Electrolytic_Capacitors",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 38,
+      "is_valid": true,
+      "volume_mm3": 1531.351,
+      "bbox_optimal_mm": [
+        98.589,
+        35.79,
+        -2.4,
+        108.607,
+        45.81,
+        20.111
+      ],
+      "visible": true,
+      "source_step_indices": [
+        68
+      ],
+      "colors_rgb": [
+        [
+          0.105,
+          0.11,
+          0.125
+        ],
+        [
+          0.36,
+          0.36,
+          0.38
+        ],
+        [
+          0.97,
+          0.98,
+          0.99
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "STEP 电容壳体恢复为正体积实体并重新按实物黑套管/银铝顶分色"
+    },
+    {
+      "name": "SMD_ChipPassive_69",
+      "label": "贴片陶瓷电容/电阻组件 #69",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 163,
+      "is_valid": true,
+      "volume_mm3": 11.007,
+      "bbox_optimal_mm": [
+        41.495,
+        51.441,
+        -2.178,
+        44.701,
+        57.847,
+        -1.622
+      ],
+      "visible": true,
+      "source_step_indices": [
+        69
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.8,
+          0.72,
+          0.56
+        ]
+      ],
+      "notes": "恢复为正体积实体并着米黄陶瓷体+两端镀锡端头"
+    },
+    {
+      "name": "SMD_Diode_Package_70",
+      "label": "贴片二极管塑封本体与引脚 #70",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 69,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        41.317,
+        51.923,
+        -4.158,
+        44.883,
+        57.364,
+        -1.59
+      ],
+      "visible": true,
+      "source_step_indices": [
+        70
+      ],
+      "colors_rgb": [
+        [
+          0.1,
+          0.105,
+          0.12
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "STEP 壳体保持原拓扑 isValid=True，按引脚镀锡/本体塑封黑分色"
+    },
+    {
+      "name": "SMD_ChipPassive_71",
+      "label": "贴片陶瓷电容/电阻组件 #71",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 163,
+      "is_valid": true,
+      "volume_mm3": 11.007,
+      "bbox_optimal_mm": [
+        45.258,
+        22.359,
+        -2.178,
+        48.464,
+        28.765,
+        -1.622
+      ],
+      "visible": true,
+      "source_step_indices": [
+        71
+      ],
+      "colors_rgb": [
+        [
+          0.88,
+          0.89,
+          0.91
+        ],
+        [
+          0.8,
+          0.72,
+          0.56
+        ]
+      ],
+      "notes": "恢复为正体积实体并着米黄陶瓷体+两端镀锡端头"
+    },
+    {
+      "name": "SMD_Diode_Package_72",
+      "label": "贴片二极管塑封本体与引脚 #72",
+      "group": "Grp_SMD_Components",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 69,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        45.076,
+        22.841,
+        -4.158,
+        48.642,
+        28.282,
+        -1.59
+      ],
+      "visible": true,
+      "source_step_indices": [
+        72
+      ],
+      "colors_rgb": [
+        [
+          0.1,
+          0.105,
+          0.12
+        ],
+        [
+          0.88,
+          0.89,
+          0.91
+        ]
+      ],
+      "notes": "STEP 壳体保持原拓扑 isValid=True，按引脚镀锡/本体塑封黑分色"
+    },
+    {
+      "name": "PanHead_Cross_Screw_73",
+      "label": "十字盘头金属螺钉 #73",
+      "group": "Grp_Hardware_Fasteners",
+      "shape_type": "Shell",
+      "solids": 0,
+      "faces": 34,
+      "is_valid": true,
+      "volume_mm3": 0.0,
+      "bbox_optimal_mm": [
+        38.997,
+        11.784,
+        15.995,
+        44.804,
+        17.587,
+        20.803
+      ],
+      "visible": true,
+      "source_step_indices": [
+        73
+      ],
+      "colors_rgb": [
+        [
+          0.95,
+          0.96,
+          0.98
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Nameplate_WhiteSticker",
+      "label": "散热罩白色铭牌贴纸（贴合顶板）",
+      "group": "Grp_Labels_Silkscreen",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "volume_mm3": 73.78,
+      "bbox_optimal_mm": [
+        24.844,
+        31.28,
+        20.81,
+        58.844,
+        46.78,
+        20.95
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.99,
+          0.99,
+          0.99
+        ]
+      ],
+      "notes": "放置于散热顶板无开孔空白区，附 MORNSUN 蓝条与型号文字"
+    },
+    {
+      "name": "Nameplate_BlueBand",
+      "label": "铭牌 MORNSUN 蓝色厂牌条",
+      "group": "Grp_Labels_Silkscreen",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "volume_mm3": 7.166,
+      "bbox_optimal_mm": [
+        25.094,
+        42.965,
+        20.96,
+        58.594,
+        46.53,
+        21.02
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.05,
+          0.56,
+          0.9
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Nameplate_Text_MORNSUN",
+      "label": "铭牌厂牌字 MORNSUN",
+      "group": "Grp_Labels_Silkscreen",
+      "shape_type": "Compound",
+      "solids": 7,
+      "faces": 142,
+      "is_valid": true,
+      "volume_mm3": 0.441,
+      "bbox_optimal_mm": [
+        34.844,
+        43.71,
+        21.018,
+        48.843,
+        45.784,
+        21.072
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.99,
+          0.99,
+          0.99
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Nameplate_Text_Line1",
+      "label": "铭牌参数文字行1（LOF350-20B12）",
+      "group": "Grp_Labels_Silkscreen",
+      "shape_type": "Compound",
+      "solids": 12,
+      "faces": 234,
+      "is_valid": true,
+      "volume_mm3": 0.427,
+      "bbox_optimal_mm": [
+        33.17,
+        40.887,
+        20.944,
+        50.518,
+        42.776,
+        21.006
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.08,
+          0.08,
+          0.1
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Nameplate_Text_Line2",
+      "label": "铭牌参数文字行2（INPUT: 100-240V~ 5）",
+      "group": "Grp_Labels_Silkscreen",
+      "shape_type": "Compound",
+      "solids": 23,
+      "faces": 365,
+      "is_valid": true,
+      "volume_mm3": 0.183,
+      "bbox_optimal_mm": [
+        32.414,
+        38.993,
+        20.953,
+        51.273,
+        40.135,
+        20.997
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.08,
+          0.08,
+          0.1
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Nameplate_Text_Line3",
+      "label": "铭牌参数文字行3（OUTPUT: 12V 25A(20）",
+      "group": "Grp_Labels_Silkscreen",
+      "shape_type": "Compound",
+      "solids": 23,
+      "faces": 375,
+      "is_valid": true,
+      "volume_mm3": 0.185,
+      "bbox_optimal_mm": [
+        32.029,
+        36.593,
+        20.95,
+        51.658,
+        38.007,
+        21.0
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.08,
+          0.08,
+          0.1
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Nameplate_Text_Line4",
+      "label": "铭牌参数文字行4（12V 15A(Air coolin）",
+      "group": "Grp_Labels_Silkscreen",
+      "shape_type": "Compound",
+      "solids": 20,
+      "faces": 290,
+      "is_valid": true,
+      "volume_mm3": 0.119,
+      "bbox_optimal_mm": [
+        35.248,
+        34.344,
+        20.953,
+        48.439,
+        35.722,
+        20.997
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.08,
+          0.08,
+          0.1
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Nameplate_Text_Line5",
+      "label": "铭牌参数文字行5（RoHS  CE  MADE IN ）",
+      "group": "Grp_Labels_Silkscreen",
+      "shape_type": "Compound",
+      "solids": 17,
+      "faces": 296,
+      "is_valid": true,
+      "volume_mm3": 0.174,
+      "bbox_optimal_mm": [
+        32.606,
+        32.221,
+        20.95,
+        51.082,
+        33.306,
+        21.0
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.08,
+          0.08,
+          0.1
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Transformer_WindowDarkBed",
+      "label": "主变压器窗口铁芯暗隙衬底",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "volume_mm3": 16.131,
+      "bbox_optimal_mm": [
+        70.07,
+        9.316,
+        20.8,
+        94.964,
+        25.516,
+        20.84
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.16,
+          0.12,
+          0.09
+        ]
+      ],
+      "notes": "衬于铜绕组下方 0.04 mm 的深棕灰暗隙层，衬托铜 Litz 线束立体感"
+    },
+    {
+      "name": "Transformer_LitzStrand_01",
+      "label": "主变压器窗口铜 Litz 绕组圆线 1",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        9.321,
+        20.839,
+        94.965,
+        10.468,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_LitzStrand_02",
+      "label": "主变压器窗口铜 Litz 绕组圆线 2",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        10.479,
+        20.839,
+        94.965,
+        11.625,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_LitzStrand_03",
+      "label": "主变压器窗口铜 Litz 绕组圆线 3",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        11.636,
+        20.839,
+        94.965,
+        12.782,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_LitzStrand_04",
+      "label": "主变压器窗口铜 Litz 绕组圆线 4",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        12.793,
+        20.839,
+        94.965,
+        13.939,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_LitzStrand_05",
+      "label": "主变压器窗口铜 Litz 绕组圆线 5",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        13.95,
+        20.839,
+        94.965,
+        15.097,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_LitzStrand_06",
+      "label": "主变压器窗口铜 Litz 绕组圆线 6",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        15.107,
+        20.839,
+        94.965,
+        16.254,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_LitzStrand_07",
+      "label": "主变压器窗口铜 Litz 绕组圆线 7",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        16.264,
+        20.839,
+        94.965,
+        17.411,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_LitzStrand_08",
+      "label": "主变压器窗口铜 Litz 绕组圆线 8",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        17.421,
+        20.839,
+        94.965,
+        18.568,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_LitzStrand_09",
+      "label": "主变压器窗口铜 Litz 绕组圆线 9",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        18.579,
+        20.839,
+        94.965,
+        19.725,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_LitzStrand_10",
+      "label": "主变压器窗口铜 Litz 绕组圆线 10",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        19.736,
+        20.839,
+        94.965,
+        20.882,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_LitzStrand_11",
+      "label": "主变压器窗口铜 Litz 绕组圆线 11",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        20.893,
+        20.839,
+        94.965,
+        22.039,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_LitzStrand_12",
+      "label": "主变压器窗口铜 Litz 绕组圆线 12",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        22.05,
+        20.839,
+        94.965,
+        23.197,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_LitzStrand_13",
+      "label": "主变压器窗口铜 Litz 绕组圆线 13",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        23.207,
+        20.839,
+        94.965,
+        24.354,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_LitzStrand_14",
+      "label": "主变压器窗口铜 Litz 绕组圆线 14",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 3,
+      "is_valid": true,
+      "volume_mm3": 25.658,
+      "bbox_optimal_mm": [
+        70.07,
+        24.364,
+        20.839,
+        94.965,
+        25.511,
+        21.986
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "位于 STEP 主变压器顶面内矩形区（Z=20.8）暗隙衬底上的铜绕组外观表现层"
+    },
+    {
+      "name": "Transformer_FoilWindowDarkBed",
+      "label": "主变压器小窗铁芯暗隙衬底",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "volume_mm3": 4.345,
+      "bbox_optimal_mm": [
+        95.664,
+        9.316,
+        20.8,
+        102.37,
+        25.516,
+        20.84
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.16,
+          0.12,
+          0.09
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Transformer_CopperFoilTab_1",
+      "label": "主变压器小窗铜箔扁带 1",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "volume_mm3": 4.041,
+      "bbox_optimal_mm": [
+        95.832,
+        12.394,
+        20.84,
+        97.173,
+        22.438,
+        21.14
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "对应实物变压器小窗口内的扁平铜箔外观细节"
+    },
+    {
+      "name": "Transformer_CopperFoilTab_2",
+      "label": "主变压器小窗铜箔扁带 2",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "volume_mm3": 4.041,
+      "bbox_optimal_mm": [
+        97.508,
+        12.394,
+        20.84,
+        98.849,
+        22.438,
+        21.14
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "对应实物变压器小窗口内的扁平铜箔外观细节"
+    },
+    {
+      "name": "Transformer_CopperFoilTab_3",
+      "label": "主变压器小窗铜箔扁带 3",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "volume_mm3": 4.041,
+      "bbox_optimal_mm": [
+        99.185,
+        12.394,
+        20.84,
+        100.526,
+        22.438,
+        21.14
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "对应实物变压器小窗口内的扁平铜箔外观细节"
+    },
+    {
+      "name": "Transformer_CopperFoilTab_4",
+      "label": "主变压器小窗铜箔扁带 4",
+      "group": "Grp_Transformer_Main",
+      "shape_type": "Solid",
+      "solids": 1,
+      "faces": 6,
+      "is_valid": true,
+      "volume_mm3": 4.041,
+      "bbox_optimal_mm": [
+        100.861,
+        12.394,
+        20.84,
+        102.202,
+        22.438,
+        21.14
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.92,
+          0.53,
+          0.25
+        ]
+      ],
+      "notes": "对应实物变压器小窗口内的扁平铜箔外观细节"
+    },
+    {
+      "name": "PCB_SilkRing_6_6",
+      "label": "安装孔丝印白圈 (5.7,5.7)",
+      "group": "Grp_PCB_Board",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 4,
+      "is_valid": true,
+      "volume_mm3": 0.854,
+      "bbox_optimal_mm": [
+        0.566,
+        0.566,
+        0.013,
+        10.834,
+        10.834,
+        0.042
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.94,
+          0.95,
+          0.94
+        ]
+      ],
+      "notes": "对应 STEP 安装孔中心 (5.70,5.70)，孔半径约 2.03 mm"
+    },
+    {
+      "name": "PCB_SilkRing_6_71",
+      "label": "安装孔丝印白圈 (5.7,70.5)",
+      "group": "Grp_PCB_Board",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 4,
+      "is_valid": true,
+      "volume_mm3": 0.854,
+      "bbox_optimal_mm": [
+        0.566,
+        65.366,
+        0.013,
+        10.834,
+        75.634,
+        0.042
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.94,
+          0.95,
+          0.94
+        ]
+      ],
+      "notes": "对应 STEP 安装孔中心 (5.70,70.50)，孔半径约 2.03 mm"
+    },
+    {
+      "name": "PCB_SilkRing_121_71",
+      "label": "安装孔丝印白圈 (121.3,70.5)",
+      "group": "Grp_PCB_Board",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 4,
+      "is_valid": true,
+      "volume_mm3": 0.854,
+      "bbox_optimal_mm": [
+        116.166,
+        65.366,
+        0.013,
+        126.434,
+        75.634,
+        0.042
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.94,
+          0.95,
+          0.94
+        ]
+      ],
+      "notes": "对应 STEP 安装孔中心 (121.30,70.50)，孔半径约 2.03 mm"
+    },
+    {
+      "name": "PCB_SilkRing_121_6",
+      "label": "安装孔丝印白圈 (121.3,5.7)",
+      "group": "Grp_PCB_Board",
+      "shape_type": "Compound",
+      "solids": 1,
+      "faces": 4,
+      "is_valid": true,
+      "volume_mm3": 0.854,
+      "bbox_optimal_mm": [
+        116.166,
+        0.566,
+        0.013,
+        126.434,
+        10.834,
+        0.042
+      ],
+      "visible": true,
+      "source_step_indices": [],
+      "colors_rgb": [
+        [
+          0.94,
+          0.95,
+          0.94
+        ]
+      ],
+      "notes": "对应 STEP 安装孔中心 (121.30,5.70)，孔半径约 2.03 mm"
+    }
+  ]
+}
