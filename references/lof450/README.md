@@ -1,6 +1,6 @@
 # 金升阳 LOF450-20B12 开板电源
 
-[独立 FreeCAD 模型](../../cad/components/rebuilt/MORNSUN_LOF450_20B12.FCStd) · [生成脚本](../../scripts/build_mornsun_lof450.py) · [几何校验](validation.json)
+[独立 FreeCAD 模型](../../cad/components/MORNSUN_LOF450_20B12.FCStd) · [生成脚本](../../scripts/build_mornsun_lof450.py) · [几何校验](validation.json)
 
 [输入侧](../../previews/lof450/isometric.png) · [输出侧](../../previews/lof450/terminals.png) · [俯视图](../../previews/lof450/top.png) · [隐藏两块散热片](../../previews/lof450/magnetics.png)
 
