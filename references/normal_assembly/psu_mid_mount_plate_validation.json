@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "print_friendly_features": {
+    "single_side_bosses": "all 8 bosses on +X face only; flat -X plate face directly on bed",
+    "uniform_boss_height_mm": 4.2,
+    "total_print_height_mm": 6.6,
+    "slab_thickness_mm": 2.4,
+    "supports_needed": false,
+    "bore_orientation_on_bed": "vertical (all 8 bosses point up in print Z)"
+  },
+  "params": {
+    "slab_x0": 66.8,
+    "slab_x1": 69.2,
+    "boss_tip_x": 73.4,
+    "main_slab_yz": [
+      30.0,
+      162.0,
+      120.0,
+      194.5
+    ],
+    "front_inner_yz": [
+      [
+        22.5,
+        172.5
+      ],
+      [
+        22.5,
+        150.0
+      ]
+    ],
+    "rear_inner_yz": [
+      [
+        165.6,
+        162.0
+      ],
+      [
+        165.6,
+        150.0
+      ]
+    ],
+    "psu_holes_yz": [
+      [
+        38.7,
+        124.5
+      ],
+      [
+        154.3,
+        124.5
+      ],
+      [
+        38.7,
+        189.3
+      ],
+      [
+        154.3,
+        189.3
+      ]
+    ],
+    "boss_r": 4.0,
+    "pilot_r": 1.25,
+    "psu_bore_depth": 4.8,
+    "midplate_screw_inner_x": 55.0,
+    "midplate_screw_outer_x": 50.0,
+    "midplate_csk_r": 3.45,
+    "midplate_thru_r": 1.75,
+    "spacer_od_r": 4.0,
+    "spacer_id_r": 1.75
+  },
+  "plate_volume_mm3": 26469.6,
+  "plate_bbox_world": [
+    66.8,
+    73.4,
+    17.7,
+    170.4,
+    120.0,
+    194.5
+  ],
+  "spacer_length_mm": 11.8,
+  "spacer_count_links": 4,
+  "plate_overlap_pairs_checked": 46,
+  "plate_overlaps": [],
+  "spacer_overlaps": [],
+  "plate_vs_spacer_overlap": 0.0,
+  "riser_overlap_plate_mm3": 0.0,
+  "riser_overlap_spacers_mm3": 0.0,
+  "psu_lof350_overlap_mm3": 0.0,
+  "hidden_legacy_dc_cable_overlap_info_mm3": 42.443,
+  "midplate_holes_ok": true,
+  "pocket_depth_probes_ok": true,
+  "spacer_world_bbox_ok": true,
+  "recommended_hardware": {
+    "midplate_screws": "4 x M3x20 countersunk screws (from midplate outer face X=50.0, into Ø2.5 pilot in plate+boss; spacer OD8/ID3.5 length 11.8 printed x4)",
+    "psu_screws": "4 x M3x6 self-tapping or tapped M3 machine screws through PSU PCB into Ø2.5 blind pilots"
+  },
+  "elapsed_s": 51.19
+}

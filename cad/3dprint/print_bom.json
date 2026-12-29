@@ -1,0 +1,326 @@
+{
+  "input_master": "cad/final/AC_DC_Full_Hight_GPU.FCStd",
+  "output_dir": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\3dprint",
+  "visibility_source": "saved FCStd Visibility",
+  "removed_previous_files": 22,
+  "exported_part_types_count": 10,
+  "exported_total_piece_count": 13,
+  "exported_parts": [
+    {
+      "part_name": "Case_Midplate_Front_ACDC",
+      "quantity": 1,
+      "stl_file": "Case_Midplate_Front_ACDC.stl",
+      "step_file": "step/Case_Midplate_Front_ACDC.step",
+      "source_fcstd": "cad/components/Case_Midplate_Front_ACDC.FCStd",
+      "selection_reason": "case panel/midplate",
+      "dims_sorted_mm": [
+        8.5,
+        69.25,
+        193.5
+      ],
+      "solid_count": 1,
+      "volume_mm3": 35166.9,
+      "stl_facets": 9132,
+      "stl_is_closed_solid": true,
+      "mesh_volume_rel_error": 0.00088,
+      "instance_link_names": [
+        "Case_Midplate_Front"
+      ]
+    },
+    {
+      "part_name": "Case_Midplate_Rear_ACDC",
+      "quantity": 1,
+      "stl_file": "Case_Midplate_Rear_ACDC.stl",
+      "step_file": "step/Case_Midplate_Rear_ACDC.step",
+      "source_fcstd": "cad/components/Case_Midplate_Rear_ACDC.FCStd",
+      "selection_reason": "case panel/midplate",
+      "dims_sorted_mm": [
+        8.5,
+        39.05,
+        193.5
+      ],
+      "solid_count": 1,
+      "volume_mm3": 21659.4,
+      "stl_facets": 6812,
+      "stl_is_closed_solid": true,
+      "mesh_volume_rel_error": 0.00093,
+      "instance_link_names": [
+        "Case_Midplate_Rear"
+      ]
+    },
+    {
+      "part_name": "Case_Panel_Bottom_ACDC",
+      "quantity": 1,
+      "stl_file": "Case_Panel_Bottom_ACDC.stl",
+      "step_file": "step/Case_Panel_Bottom_ACDC.step",
+      "source_fcstd": "cad/components/Case_Panel_Bottom_ACDC.FCStd",
+      "selection_reason": "case panel/midplate",
+      "dims_sorted_mm": [
+        19.5,
+        94.2,
+        194.0
+      ],
+      "solid_count": 1,
+      "volume_mm3": 40054.3,
+      "stl_facets": 74392,
+      "stl_is_closed_solid": true,
+      "mesh_volume_rel_error": 0.00109,
+      "instance_link_names": [
+        "Case_Panel_Bottom"
+      ]
+    },
+    {
+      "part_name": "Case_Panel_Front",
+      "quantity": 1,
+      "stl_file": "Case_Panel_Front.stl",
+      "step_file": "step/Case_Panel_Front.step",
+      "source_fcstd": "cad/components/Case_Panel_Front.FCStd",
+      "selection_reason": "case panel/midplate",
+      "dims_sorted_mm": [
+        16.5,
+        94.2,
+        194.0
+      ],
+      "solid_count": 1,
+      "volume_mm3": 48916.3,
+      "stl_facets": 131042,
+      "stl_is_closed_solid": true,
+      "mesh_volume_rel_error": 0.00042,
+      "instance_link_names": [
+        "Case_Panel_Front"
+      ]
+    },
+    {
+      "part_name": "Case_Panel_Left_AllHex",
+      "quantity": 1,
+      "stl_file": "Case_Panel_Left_AllHex.stl",
+      "step_file": "step/Case_Panel_Left_AllHex.step",
+      "source_fcstd": "cad/components/Case_Panel_Left_AllHex.FCStd",
+      "selection_reason": "case panel/midplate",
+      "dims_sorted_mm": [
+        3.0,
+        200.0,
+        200.0
+      ],
+      "solid_count": 1,
+      "volume_mm3": 50995.1,
+      "stl_facets": 144690,
+      "stl_is_closed_solid": true,
+      "mesh_volume_rel_error": 3e-05,
+      "instance_link_names": [
+        "Case_Panel_Left_AllHex"
+      ]
+    },
+    {
+      "part_name": "Case_Panel_Rear_5060",
+      "quantity": 1,
+      "stl_file": "Case_Panel_Rear_5060.stl",
+      "step_file": "step/Case_Panel_Rear_5060.step",
+      "source_fcstd": "cad/components/Case_Panel_Rear_5060.FCStd",
+      "selection_reason": "case panel/midplate",
+      "dims_sorted_mm": [
+        14.3,
+        94.2,
+        194.0
+      ],
+      "solid_count": 1,
+      "volume_mm3": 27881.0,
+      "stl_facets": 47848,
+      "stl_is_closed_solid": true,
+      "mesh_volume_rel_error": 0.00363,
+      "instance_link_names": [
+        "Case_Panel_Rear"
+      ]
+    },
+    {
+      "part_name": "Case_Panel_Top_FullHex",
+      "quantity": 1,
+      "stl_file": "Case_Panel_Top_FullHex.stl",
+      "step_file": "step/Case_Panel_Top_FullHex.step",
+      "source_fcstd": "cad/components/Case_Panel_Top_FullHex.FCStd",
+      "selection_reason": "case panel/midplate",
+      "dims_sorted_mm": [
+        16.5,
+        94.2,
+        194.0
+      ],
+      "solid_count": 1,
+      "volume_mm3": 34218.2,
+      "stl_facets": 128548,
+      "stl_is_closed_solid": true,
+      "mesh_volume_rel_error": 0.00077,
+      "instance_link_names": [
+        "Case_Panel_Top_FullHex"
+      ]
+    },
+    {
+      "part_name": "GPU_PCIe_Retainer_Block",
+      "quantity": 1,
+      "stl_file": "GPU_PCIe_Retainer_Block.stl",
+      "step_file": "step/GPU_PCIe_Retainer_Block.step",
+      "source_fcstd": "cad/components/GPU_PCIe_Retainer_Block.FCStd",
+      "selection_reason": "custom case printed hardware",
+      "dims_sorted_mm": [
+        9.4,
+        12.6,
+        38.8
+      ],
+      "solid_count": 1,
+      "volume_mm3": 4333.6,
+      "stl_facets": 1260,
+      "stl_is_closed_solid": true,
+      "mesh_volume_rel_error": 0.00196,
+      "instance_link_names": [
+        "GPU_PCIe_Retainer_Block"
+      ]
+    },
+    {
+      "part_name": "PSU_Mid_Mount_Plate",
+      "quantity": 1,
+      "stl_file": "PSU_Mid_Mount_Plate.stl",
+      "step_file": "step/PSU_Mid_Mount_Plate.step",
+      "source_fcstd": "cad/components/PSU_Mid_Mount_Plate.FCStd",
+      "selection_reason": "custom case printed hardware",
+      "dims_sorted_mm": [
+        6.6,
+        74.5,
+        152.7
+      ],
+      "solid_count": 1,
+      "volume_mm3": 26469.6,
+      "stl_facets": 11800,
+      "stl_is_closed_solid": true,
+      "mesh_volume_rel_error": 0.00103,
+      "instance_link_names": [
+        "PSU_Mid_Mount_Plate"
+      ]
+    },
+    {
+      "part_name": "PSU_Mid_Spacer_11p8",
+      "quantity": 4,
+      "stl_file": "PSU_Mid_Spacer_11p8.stl",
+      "step_file": "step/PSU_Mid_Spacer_11p8.step",
+      "source_fcstd": "cad/components/PSU_Mid_Spacer_11p8.FCStd",
+      "selection_reason": "custom case printed hardware",
+      "dims_sorted_mm": [
+        7.94,
+        8.0,
+        11.8
+      ],
+      "solid_count": 1,
+      "volume_mm3": 479.6,
+      "stl_facets": 826,
+      "stl_is_closed_solid": true,
+      "mesh_volume_rel_error": 0.01299,
+      "instance_link_names": [
+        "PSU_Mid_Spacer_F1",
+        "PSU_Mid_Spacer_F2",
+        "PSU_Mid_Spacer_R1",
+        "PSU_Mid_Spacer_R2"
+      ]
+    }
+  ],
+  "skipped_visible_non_print_links": [
+    {
+      "link_name": "Board_Backplate_Armor",
+      "source_file": "Board_Backplate_Armor.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "CPU_Cooler_IS53XT_Heatsink",
+      "source_file": "CPU_Cooler_IS53XT_Heatsink.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "CPU_Ryzen5800X",
+      "source_file": "CPU_Ryzen5800X.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "Case_Fasteners_Inserts",
+      "source_file": "Case_Fasteners_Inserts_ACDC.FCStd",
+      "reason": "non-print hardware/fastener or COTS fan prefix Case_Fasteners_"
+    },
+    {
+      "link_name": "Case_Fasteners_Screws",
+      "source_file": "Case_Fasteners_Screws_ACDC.FCStd",
+      "reason": "non-print hardware/fastener or COTS fan prefix Case_Fasteners_"
+    },
+    {
+      "link_name": "Chipset_PCH_Cooling",
+      "source_file": "Chipset_PCH_Cooling.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "Colorful_iGame_RTX5060Ti_Mini_W_OC_16GB",
+      "source_file": "Colorful_iGame_RTX5060Ti_Mini_W_OC_16GB.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "Front_Panel_Leads",
+      "source_file": "Front_Panel_Leads.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "Front_USB_Fasteners",
+      "source_file": "Front_USB_Fasteners.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "Front_USB_Ports",
+      "source_file": "Front_USB_Ports.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "Inlet_IEC_C14_Fused",
+      "source_file": "IEC_C14_Fused_DB14F1.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "Mainboard_X570",
+      "source_file": "Mainboard_X570.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "Memory_DDR4_Kit",
+      "source_file": "Memory_DDR4_Kit.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "PCIe_Riser_Assembly",
+      "source_file": "PCIe_Riser_FullHight_GPU.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "PSU_MORNSUN_LOF350_20Bxx",
+      "source_file": "MORNSUN_LOF350_20Bxx.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "Power_Button_Switch",
+      "source_file": "Power_Button_Switch.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "RearIO_Shield_Ports",
+      "source_file": "RearIO_Shield_Ports.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    },
+    {
+      "link_name": "VRM_Heatsink_Armor",
+      "source_file": "VRM_Heatsink_Armor.FCStd",
+      "reason": "COTS component/cable/switch/connector"
+    }
+  ],
+  "skipped_invisible_case_variant_or_extra_links": [
+    "Case_Fans_Noctua_8015",
+    "Case_Fans_Noctua_8015_Alt",
+    "Case_Panel_Left",
+    "Case_Panel_Right",
+    "Case_Panel_Right_AllHex",
+    "Case_Panel_Top",
+    "Case_Panel_Top_AllHex"
+  ],
+  "errors": [],
+  "elapsed_s": 89.85
+}

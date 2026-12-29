@@ -19,17 +19,21 @@ Outer profile (world Y-Z cross-section, extruded along world X, then expressed i
     1) Motherboard rear I/O window: X 5.10..49.90, Z 23.37..182.12, r=1.0
     2) GPU full bracket/ports/slot window: X 59.00..96.30, Z 22.30..143.70, r=1.5
        (encloses GPU bracket X 59.5..95.8 Z 23.3..143.2, bottom foot Z 22.6 and bracket screws)
-- PSU IEC C14 NOT cut; all legacy openings absent by construction. Outer plane has 1 face with 3 wires
-  (1 outer perimeter + 2 clean inner windows).
+- PSU IEC C14 (DB-14-F1) rear inlet opening at world center (X=75.30, Z=166.50):
+  27.50 x 31.50 R2.00 through cutout + 2 x Ø3.50 through holes at 36.00 mm spacing (X=57.30, 93.30; Z=166.50).
+  Outer plane has 1 face with 6 wires (1 outer perimeter + 2 windows + 1 C14 cutout + 2 C14 holes).
 - 7 hidden inner mounting bosses (corner + midplate-rear) with r2.1 M3x5.7 heat-set insert pilot bores:
   INS02 (X-rail @Z191), INS03 (X-rail @Z15), INS10 (Y190.45/Z175), INS11 (Y190.45/Z162),
   INS17 (X19.5/Z189), INS20 (X19.5/Z11.5), INS23 (X94.4/Z177).
+- 2 inner C14 fixing bosses flush at mouth Y=185.70 (merged with INS10/INS11/INS23), r2.10 pilot bores
+  6.30 mm deep (Y 185.70..192.00) + Ø3.50 screw clearance through panel, avoiding MidplateRear (X<=55.0).
 
 Component local convention: local x = worldZ - 200, local y = -worldX, local z = 200 - worldY (identity local placement).
 Run inside FreeCAD via exec/MCP or freecadcmd; updates the linked component body in place to preserve master links.
 """
 
 import os
+import sys
 import json
 import math
 import time
@@ -61,7 +65,20 @@ PARAMS = {
     # Inner-side rectangular blind pockets (world X bounds, world Z bounds, floor world Y). Only remove inner material.
     "io_inner_pocket": (3.05, 52.20, 23.20, 182.30, 199.00),   # leaves 1.0 mm IO ledge skin (world Y 199.0..200.0)
     "gpu_inner_pocket": (55.30, 96.40, 4.20, 129.00, 197.05),  # outer skin Y 197.05..200.0 (2.95 mm), clears GPU tail Y<=196.9
-    "cut_psu_c14": False,
+    # DB-14-F1 C14 inlet in AC_DC_Full_Hight_GPU: link Placement Pos=(75.3, 200, 150), local X -> -X, Y -> -Y, Z -> +Z
+    "c14_cutout": (61.55, 89.05, 150.75, 182.25, 2.0),   # 27.50 x 31.50 R2.00, world X/Z bounds, cut Y 182..202
+    "c14_holes_xz": [(57.30, 166.50), (93.30, 166.50)],  # 36.00 mm spacing on Z=166.50
+    "c14_hole_r": 1.75,                                # Ø3.50 panel through hole
+    # (box_x0, box_x1, box_y0, box_y1, box_z0, box_z1, bore_x, bore_z) in world coords
+    "c14_bosses": [
+        (55.40, 62.50, 185.70, 195.20, 161.00, 171.00, 57.30, 166.50),  # left: clears MidplateRear X<=55.0, merges INS10/11
+        (88.00, 97.30, 185.70, 195.20, 161.00, 172.00, 93.30, 166.50),  # right: merges INS23, clears right panel X>=97.5
+    ],
+    "c14_insert_bore_r": 2.10,                         # Ø4.20 pilot for M3x5.7 heat-set insert
+    "c14_insert_bore_top_y": 192.00,                   # 192.00 - 185.70 = 6.30 mm blind pocket depth
+    # GPU bracket retainer block on OUTER rear face (block back Y=200.0): M3x8 countersunk screws from INSIDE (+Y)
+    # Inner pocket floor Y=197.05, 90deg countersink Ø6.90 -> Ø3.50 depth 1.70 (Y 197.05..198.75), Ø3.50 through to Y=200.0
+    "gpu_retainer_holes_xz": [(63.30, 16.40), (90.50, 16.40)],
     # Rear-panel hidden corner / midplate mounting bosses: boss boxes in world coords, bore axis/position.
     # (box_x0, box_x1, box_y0, box_y1, box_z0, box_z1, bore_axis, bore_cross, bore_z, bore_r, bore_s0, bore_s1)
     # bore_axis "X": bore_cross = world Y; "Y": bore_cross = world X.
@@ -85,13 +102,12 @@ def _placed(sh, pl):
 
 
 def _save(doc):
-    pref = App.ParamGet("User parameter:BaseApp/Preferences/Document")
-    old = pref.GetBool("CreateBackupFiles", True)
-    pref.SetBool("CreateBackupFiles", False)
-    try:
-        doc.save()
-    finally:
-        pref.SetBool("CreateBackupFiles", old)
+    import sys
+    sdir = os.path.dirname(os.path.abspath(__file__))
+    if sdir not in sys.path:
+        sys.path.insert(0, sdir)
+    import assembly_visibility as av
+    av.save_preserving_view(doc)
 
 
 def build_profile_slab_local(p):
@@ -179,10 +195,9 @@ def build_shape_local(p, inv_pl):
     # then cut the bores so inserts sit inside with 0 overlap.
     bosses = []
     for (bx0, bx1, by0, by1, bz0, bz1, axis, bc0, bz, br, bs0, bs1) in p.get("corner_bosses", []):
-        corners = [inv_pl.multVec(V(x, y, z)) for x in (bx0, bx1) for y in (by0, by1) for z in (bz0, bz1)]
-        xs = [c.x for c in corners]; ys = [c.y for c in corners]; zs = [c.z for c in corners]
-        box = Part.makeBox(max(xs) - min(xs), max(ys) - min(ys), max(zs) - min(zs), V(min(xs), min(ys), min(zs)))
-        bosses.append(box)
+        bosses.append(_local_box_from_world(bx0, bx1, by0, by1, bz0, bz1, 0.0, inv_pl))
+    for (bx0, bx1, by0, by1, bz0, bz1, bcx, bcz) in p.get("c14_bosses", []):
+        bosses.append(_local_box_from_world(bx0, bx1, by0, by1, bz0, bz1, 0.0, inv_pl))
     if bosses:
         work = work.fuse(Part.makeCompound(bosses))
     for (bx0, bx1, by0, by1, bz0, bz1, axis, bc0, bz, br, bs0, bs1) in p.get("corner_bosses", []):
@@ -196,6 +211,28 @@ def build_shape_local(p, inv_pl):
         bore = Part.makeCylinder(br, dvec.Length, p0, dvec)
         work = work.cut(bore)
 
+    if p.get("c14_cutout") is not None:
+        cx0, cx1, cz0, cz1, cr = p["c14_cutout"]
+        work = work.cut(_local_box_from_world(cx0, cx1, 182.0, 202.0, cz0, cz1, cr, inv_pl))
+        hr = p.get("c14_hole_r", 1.75)
+        br = p.get("c14_insert_bore_r", 2.10)
+        btop = p.get("c14_insert_bore_top_y", 192.0)
+        for (hx, hz) in p["c14_holes_xz"]:
+            p0, p1 = inv_pl.multVec(V(hx, 185.40, hz)), inv_pl.multVec(V(hx, btop, hz))
+            dvec = p1 - p0
+            work = work.cut(Part.makeCylinder(br, dvec.Length, p0, dvec))
+            q0, q1 = inv_pl.multVec(V(hx, btop - 0.5, hz)), inv_pl.multVec(V(hx, 201.0, hz))
+            qvec = q1 - q0
+            work = work.cut(Part.makeCylinder(hr, qvec.Length, q0, qvec))
+
+    for (hx, hz) in p.get("gpu_retainer_holes_xz", []):
+        dir_y = inv_pl.Rotation.multVec(V(0, 1, 0))
+        q0, q1 = inv_pl.multVec(V(hx, 196.5, hz)), inv_pl.multVec(V(hx, 201.0, hz))
+        qvec = q1 - q0
+        work = work.cut(Part.makeCylinder(1.75, qvec.Length, q0, qvec))
+        c0 = inv_pl.multVec(V(hx, 197.0, hz))
+        work = work.cut(Part.makeCone(3.50, 1.75, 1.75, c0, dir_y))
+
     work = work.removeSplitter()
     sols = [s for s in work.Solids if s.Volume > 1e-3]
     assert len(sols) == 1 and sols[0].isValid(), ("parametric rear solids", len(sols))
@@ -204,7 +241,11 @@ def build_shape_local(p, inv_pl):
 
 def main():
     t0 = time.time()
-    m = App.getDocument("AC_DC_Full_Hight_GPU") or App.openDocument(MASTER_FCSTD)
+    if os.path.dirname(os.path.abspath(__file__)) not in sys.path:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import assembly_visibility as av
+    m = App.getDocument("AC_DC_Full_Hight_GPU") if "AC_DC_Full_Hight_GPU" in App.listDocuments() else App.openDocument(MASTER_FCSTD)
+    entry_vis = av.capture_visibility(m)
     rlk = m.getObject("Case_Panel_Rear")
     rpl = App.Placement(rlk.LinkPlacement) if rlk is not None else App.Placement(V(0, 200, 200), App.Rotation(0, -90, -270))
     inv_rpl = rpl.inverse()
@@ -221,7 +262,7 @@ def main():
     body_obj.Placement = App.Placement()
     body_obj.Shape = final_l
     body_obj.Placement = App.Placement()
-    body_obj.Label = "Case_Panel_Rear_Body（同轴 R10 外框 · I/O 打薄台阶 · 2 规整窗 · 无品字口）"
+    body_obj.Label = "Case_Panel_Rear_Body（同轴 R10 外框 · I/O 打薄台阶 · 显卡窗 · C14 开口与热熔螺母固定块 · 挡板块沉头孔）"
     col = (0.447, 0.475, 0.502)
     if body_obj.ViewObject is not None:
         mat = body_obj.ViewObject.ShapeAppearance[0] if len(body_obj.ViewObject.ShapeAppearance) else App.Material()
@@ -231,36 +272,32 @@ def main():
     rd.recompute()
     _save(rd)
 
-    if rlk is not None:
-        rlk.Visibility = True
-        if rlk.ViewObject is not None:
-            rlk.ViewObject.Visibility = True
+    av.apply_visibility(m, entry_vis)
     m.recompute()
     _save(m)
 
     # Verification: strict >0.01 mm3 overlap across all non-variant links (including standard hidden panels)
     skip = {"Case_Panel_Rear", "Case_Panel_Left_AllHex", "Case_Panel_Right_AllHex", "Case_Panel_Top_AllHex", "Case_Panel_Top_FullHex", "Case_Fans_Noctua_8015_Alt", "CPU_Cooler_IS53XT_Fan"}
-    wb = final_l.BoundBox
+    rw_check = _placed(final_l, rpl)
     hits = []
     pairs = 0
     for lk in m.Objects:
         if lk.TypeId != "App::Link" or not lk.LinkedObject or lk.LinkedObject.Document is None or lk.Name in skip:
             continue
-        for o in lk.LinkedObject.Document.Objects:
-            if o.TypeId.startswith("Part::") and hasattr(o, "Shape") and not o.Shape.isNull() and o.Shape.Volume > 1e-4 and not hasattr(o, "Group"):
-                s = o.Shape.copy()
-                s.Placement = lk.LinkPlacement.multiply(s.Placement)
-                b = s.BoundBox
-                if b.YMax < 179.0 or b.YMin > 201.5:
-                    continue
-                sl = _placed(s, inv_rpl)
-                lb = sl.BoundBox
-                if lb.XMax < wb.XMin or lb.XMin > wb.XMax or lb.YMax < wb.YMin or lb.YMin > wb.YMax or lb.ZMax < wb.ZMin or lb.ZMin > wb.ZMax:
-                    continue
-                pairs += 1
-                c = sl.common(final_l)
-                if c.Volume > 0.01:
-                    hits.append((lk.Name + "/" + o.Name, round(c.Volume, 4)))
+        lsh = lk.Shape
+        if lsh.isNull():
+            continue
+        for s in lsh.Solids:
+            b = s.BoundBox
+            if b.YMax < 179.0 or b.YMin > 201.5:
+                continue
+            rb = rw_check.BoundBox
+            if b.XMax < rb.XMin or b.XMin > rb.XMax or b.ZMax < rb.ZMin or b.ZMin > rb.ZMax:
+                continue
+            pairs += 1
+            c = s.common(rw_check)
+            if c.Volume > 0.01:
+                hits.append((lk.Name, round(c.Volume, 4)))
 
     # Coaxial check: verify R10 outer cylindrical faces have world centers at Y=190, Z=190 and Y=190, Z=10 (same as Top/Bottom)
     rw = _placed(final_l, rpl)
@@ -290,21 +327,33 @@ def main():
         return mg
 
     probes = {
-        "psu_c14_x78_z20": line_iv(78.0, 20.0),
-        "old_gpu_hole_x80_z145": line_iv(80.0, 145.0),
+        "c14_cutout_center": line_iv(75.3, 166.5),
+        "c14_left_hole_axis": line_iv(57.3, 166.5),
+        "c14_right_hole_axis": line_iv(93.3, 166.5),
+        "c14_left_bore_ring": line_iv(57.3 + 1.93, 166.5),
+        "c14_right_bore_ring": line_iv(93.3 - 1.93, 166.5),
+        "gpu_retainer_left_axis": line_iv(63.3, 16.4),
+        "gpu_retainer_right_axis": line_iv(90.5, 16.4),
+        "gpu_retainer_left_cone_ring": line_iv(63.3 + 3.0, 16.4),
         "mb_io_center_x25_z100": line_iv(25.0, 100.0),
         "gpu_win_center_x78_z80": line_iv(78.0, 80.0),
     }
     probes_ok = (
-        probes["psu_c14_x78_z20"] in ([[195.2, 200.0]], [[197.05, 200.0]])
-        and probes["old_gpu_hole_x80_z145"] == [[195.2, 200.0]]
+        probes["c14_cutout_center"] == []
+        and probes["c14_left_hole_axis"] == []
+        and probes["c14_right_hole_axis"] == []
+        and probes["c14_left_bore_ring"] == [[192.0, 200.0]]
+        and probes["c14_right_bore_ring"] == [[192.0, 200.0]]
+        and probes["gpu_retainer_left_axis"] == []
+        and probes["gpu_retainer_right_axis"] == []
+        and probes["gpu_retainer_left_cone_ring"] == [[197.5, 200.0]]
         and probes["mb_io_center_x25_z100"] == []
         and probes["gpu_win_center_x78_z80"] == []
     )
     coax_ok = (190.0, 190.0) in coax_r10 and (190.0, 10.0) in coax_r10
     touched = sum(1 for o in m.Objects if o.State and "Touched" in o.State)
     passed = (
-        len(zf) == 1 and len(zf[0].Wires) == 3 and probes_ok and coax_ok and not hits
+        len(zf) == 1 and len(zf[0].Wires) == 8 and probes_ok and coax_ok and not hits
         and final_l.isValid() and len(final_l.Solids) == 1 and touched == 0
     )
 
@@ -332,6 +381,8 @@ def main():
         json.dump(rep, f, indent=2, ensure_ascii=False)
     print("COAXIAL_REAR_RESULT", json.dumps({"passed": passed, "coax_r10": coax_r10, "outer_wires": [len(f.Wires) for f in zf], "hits": hits, "probes": probes, "pairs": pairs, "touched": touched, "dt": rep["elapsed_s"]}), flush=True)
 
+    if not App.GuiUp:
+        return
     # Render clean previews in temp doc (no master visibility changes)
     import FreeCADGui as Gui
     outdir = os.path.join(BASE, "previews", "ac_dc_rear_5060")

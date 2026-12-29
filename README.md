@@ -30,3 +30,5 @@ Official dimensions, user supplied image observations and CAD interpretation val
 ## FreeCAD notes
 
 The final assembly is an independent copy. The source and component files are retained so future changes can be compared without overwriting the earlier work.
+
+Rebuild scripts must preserve the component `Visibility` state chosen in the GUI and must not force-hide or force-show other links on save. Current user visibility snapshot: `references/normal_assembly/assembly_visibility_state.json` (helpers in `scripts/assembly_visibility.py`, whose `save_preserving_view` keeps both App `Visibility` and `GuiDocument.xml` ViewObject visibility intact during headless saves).

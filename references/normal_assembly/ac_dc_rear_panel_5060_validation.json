@@ -37,7 +37,58 @@
       129.0,
       197.05
     ],
-    "cut_psu_c14": false,
+    "c14_cutout": [
+      61.55,
+      89.05,
+      150.75,
+      182.25,
+      2.0
+    ],
+    "c14_holes_xz": [
+      [
+        57.3,
+        166.5
+      ],
+      [
+        93.3,
+        166.5
+      ]
+    ],
+    "c14_hole_r": 1.75,
+    "c14_bosses": [
+      [
+        55.4,
+        62.5,
+        185.7,
+        195.2,
+        161.0,
+        171.0,
+        57.3,
+        166.5
+      ],
+      [
+        88.0,
+        97.3,
+        185.7,
+        195.2,
+        161.0,
+        172.0,
+        93.3,
+        166.5
+      ]
+    ],
+    "c14_insert_bore_r": 2.1,
+    "c14_insert_bore_top_y": 192.0,
+    "gpu_retainer_holes_xz": [
+      [
+        63.3,
+        16.4
+      ],
+      [
+        90.5,
+        16.4
+      ]
+    ],
     "corner_bosses": [
       [
         3.2,
@@ -164,21 +215,32 @@
   "inner_flat_world_y_mm": 195.2,
   "outer_face_count": 1,
   "outer_face_wires": [
-    3
+    8
   ],
-  "volume_mm3": 31845.3,
+  "volume_mm3": 27881.0,
   "solid_count": 1,
   "is_valid": true,
   "probes_solid_world_Y": {
-    "psu_c14_x78_z20": [
+    "c14_cutout_center": [],
+    "c14_left_hole_axis": [],
+    "c14_right_hole_axis": [],
+    "c14_left_bore_ring": [
       [
-        197.05,
+        192.0,
         200.0
       ]
     ],
-    "old_gpu_hole_x80_z145": [
+    "c14_right_bore_ring": [
       [
-        195.2,
+        192.0,
+        200.0
+      ]
+    ],
+    "gpu_retainer_left_axis": [],
+    "gpu_retainer_right_axis": [],
+    "gpu_retainer_left_cone_ring": [
+      [
+        197.5,
         200.0
       ]
     ],
@@ -186,8 +248,8 @@
     "gpu_win_center_x78_z80": []
   },
   "strict_overlap_threshold_mm3": 0.01,
-  "overlap_pairs_checked": 77,
+  "overlap_pairs_checked": 806,
   "overlaps": [],
   "touched_master": 0,
-  "elapsed_s": 13.82
+  "elapsed_s": 13.0
 }
