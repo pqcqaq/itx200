@@ -50,7 +50,7 @@
       "visibility": true,
       "app_visibility": true,
       "transparency": 0,
-      "unique_colors": 7
+      "unique_colors": 10
     },
     {
       "name": "Pin_PE_Long_15mm",
@@ -431,7 +431,7 @@
       "unique_colors": 1
     }
   ],
-  "sha256": "7ebdfcb9ea6f3916a6e32404599a5704382eb8270471641ba94f86173a579e74",
+  "sha256": "7b114ca1075ccf93b94aa208f35325d75e632e120b201a9960eaa9cc95695c9d",
   "root_solids": 19,
   "root_size_mm": [
     44.2,

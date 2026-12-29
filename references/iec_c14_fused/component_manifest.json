@@ -43,12 +43,12 @@
   "items": [
     {
       "name": "Base_Housing_PBT",
-      "label": "DF-14-F1 基座（PBT 黑色，含法兰沉孔/腔体/导向套/尾部隔筋）",
+      "label": "DF-14-F1 基座（PBT 黑色，含法兰沉孔/腔体/根部浅方环/尾部隔筋）",
       "group": "Grp_Housing_Base",
       "solids": 1,
       "faces": 227,
       "is_valid": true,
-      "solids_volume_mm3": 9638.059,
+      "solids_volume_mm3": 8827.347,
       "bbox_optimal_mm": [
         -22.1,
         -5.0,
@@ -76,9 +76,9 @@
           0.155
         ],
         [
-          0.075,
-          0.08,
-          0.09
+          0.175,
+          0.18,
+          0.198
         ],
         [
           0.16,
@@ -86,17 +86,22 @@
           0.18
         ],
         [
-          0.215,
-          0.22,
-          0.24
+          0.15,
+          0.155,
+          0.17
         ],
         [
           0.095,
           0.1,
           0.115
+        ],
+        [
+          0.058,
+          0.062,
+          0.072
         ]
       ],
-      "notes": "Single molded PBT body: 44.2x33 flange, 3.0 thick, Ø6 countersinks, stepped bezel, shield cavity, 5x6 pin sleeves, U ceiling ribs, rear pockets & Ø5 hole."
+      "notes": "Single molded PBT body: 44.2x33 flange, 3.0 thick, Ø6 countersinks, stepped bezel, shield cavity, three shallow 5x6 root collars (2.5 mm tall on cavity floor, leaving pin shafts bare), U ceiling ribs, rear pockets & Ø5 hole."
     },
     {
       "name": "Pin_PE_Long_15mm",

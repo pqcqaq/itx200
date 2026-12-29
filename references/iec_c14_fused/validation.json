@@ -15,7 +15,8 @@
     "wire_harness_hidden_by_default": true,
     "front_pin_positions_lengths_exact": true,
     "rear_blades_width_z_y_exact": true,
-    "rear_teardrop_hole_position_exact": true
+    "rear_teardrop_hole_position_exact": true,
+    "pins_shafts_exposed_not_wrapped": true
   },
   "root_shape_valid": true,
   "root_shape_solids": 19,
@@ -129,7 +130,7 @@
       "is_valid": true,
       "solids": 1,
       "faces": 227,
-      "solids_volume_mm3": 9638.059
+      "solids_volume_mm3": 8827.347
     },
     {
       "name": "Pin_PE_Long_15mm",

@@ -485,15 +485,18 @@ def color_base_faces(shape):
     c_bezel_hi = (0.175, 0.18, 0.198)
     c_flange = (0.135, 0.14, 0.155)
     c_bevel = (0.20, 0.205, 0.22)
-    c_cav_wall = (0.075, 0.08, 0.09)
-    c_cav_floor = (0.062, 0.066, 0.076)
-    c_sleeve_face = (0.215, 0.22, 0.24)
-    c_sleeve_wall = (0.095, 0.10, 0.115)
+    c_cav_wall = (0.072, 0.077, 0.088)
+    c_cav_floor = (0.058, 0.062, 0.072)
+    c_collar_face = (0.20, 0.205, 0.225)
+    c_collar_outer = (0.135, 0.14, 0.155)
+    c_collar_inner = (0.095, 0.10, 0.115)
     c_urib = (0.17, 0.175, 0.19)
     c_rear_floor = (0.095, 0.10, 0.115)
     c_rear_rim = (0.16, 0.165, 0.18)
 
+    YC_F = Y_CAV_FLOOR - 2.5  # 9.0 collar front plane
     cav_poly = ensure_ccw([(-12.0, 14.0), (12.0, 14.0), (12.0, 25.0), (7.0, 30.0), (-7.0, 30.0), (-12.0, 25.0)])
+    pin_centers = [(-7.0, 19.85), (7.0, 19.85), (0.0, 23.85)]
 
     def pt_in_poly(x, z, poly):
         inside = False
@@ -510,7 +513,6 @@ def color_base_faces(shape):
         bb = opt_bb(f)
         cx, cy, cz = bb.Center.x, bb.Center.y, bb.Center.z
         col = c_outer
-        # Rear region (Y > 0.05 and outside front cavity): rear pockets / rim
         if cy > 15.45:
             if abs(cy - Y_BODY_REAR_FLOOR) < 0.06 and bb.YLength < 0.05:
                 col = c_rear_floor
@@ -518,48 +520,56 @@ def color_base_faces(shape):
                 col = c_rear_rim
             else:
                 col = c_outer
-        elif cy < -2.95 and cz > 13.2 and pt_in_poly(cx, cz, cav_poly) and cy > -4.99:
-            # Inside cavity void region (cavity floor at Y=11.5 or sleeve inner walls / U rib faces / tab faces)
-            # Floor faces at Y = 11.5
-            if abs(cy - Y_CAV_FLOOR) < 0.05 and bb.YLength < 0.05:
-                col = c_cav_floor
-            else:
-                # Check if inside one of the 3 sleeve bores (inner walls of sleeves)
-                in_bore = False
-                for sx, sz in [(-7.0, 19.85), (7.0, 19.85), (0.0, 23.85)]:
-                    if abs(cx - sx) < 1.25 and abs(cz - sz) < 2.25:
-                        in_bore = True
+        elif abs(cy - Y_CAV_FLOOR) < 0.05 and bb.YLength < 0.05 and cz > 13.9 and pt_in_poly(cx, cz, cav_poly):
+            col = c_cav_floor
+        elif YC_F - 0.05 <= cy <= Y_CAV_FLOOR + 0.02 and cz > 14.0 and (abs(cx) < 10.0 and cz < 28.0 or pt_in_poly(cx, cz, cav_poly)):
+            # Collar region (Y in [9.0, 11.5]) or cavity interior region
+            # Determine collar association
+            in_collar_ring_front = False
+            in_collar_bore = False
+            in_collar_side = False
+            if abs(cy - YC_F) < 0.04 and bb.YLength < 0.05:
+                for sx, sz in pin_centers:
+                    if abs(cx - sx) <= 2.52 and abs(cz - sz) <= 3.02:
+                        in_collar_ring_front = True
                         break
-                # U rib faces: near X=+-6, Z in 26.9..30.0, facing -Z or +-X inside cavity
-                near_urib = (abs(abs(cx) - 6.0) < 1.02 and 26.9 <= cz <= 30.05)
-                if near_urib and abs(cz - 30.0) > 0.03:
-                    col = c_urib
-                elif in_bore:
-                    col = c_sleeve_wall
-                else:
-                    col = c_cav_wall
-        elif abs(cy - Y_BEZEL_FRONT) < 0.02 and bb.YLength < 0.05:
-            # Front faces at Y = -5.0: distinguish sleeve front faces (5x6) from bezel front and center tab front
-            on_sleeve = False
-            for sx, sz in [(-7.0, 19.85), (7.0, 19.85), (0.0, 23.85)]:
-                if abs(cx - sx) <= 2.52 and abs(cz - sz) <= 3.02:
-                    on_sleeve = True
-                    break
-            if on_sleeve:
-                col = c_sleeve_face
-            elif abs(cx) <= 2.05 and 12.8 <= cz <= 15.65:
-                col = (0.19, 0.195, 0.21)
+            if not in_collar_ring_front and YC_F - 0.05 <= cy < Y_CAV_FLOOR - 0.02:
+                for sx, sz in pin_centers:
+                    if abs(cx - sx) < 1.25 and abs(cz - sz) < 2.25:
+                        in_collar_bore = True
+                        break
+                    if abs(cx - sx) <= 2.52 and abs(cz - sz) <= 3.02 and (abs(cx - sx) > 1.15 or abs(cz - sz) > 2.15):
+                        # vertical side faces of collar have small Z or X span; check normal orientation via bbox thinness
+                        if bb.XLength < 0.05 or bb.ZLength < 0.05:
+                            in_collar_side = True
+                        break
+            near_urib = (abs(abs(cx) - 6.0) < 1.02 and 26.9 <= cz <= 30.05 and abs(cz - 30.0) > 0.03)
+            if in_collar_ring_front:
+                col = c_collar_face
+            elif in_collar_bore:
+                col = c_collar_inner
+            elif in_collar_side:
+                col = c_collar_outer
+            elif near_urib:
+                col = c_urib
+            elif cz > 14.0 and pt_in_poly(cx, cz, cav_poly):
+                col = c_cav_wall
             else:
-                # bezel front vs cavity interior: if inside shield poly -> sleeve side/front? cavity cut leaves only sleeves & U ribs at Y=-5
-                col = (0.15, 0.155, 0.17) if not pt_in_poly(cx, cz, cav_poly) else c_sleeve_face
+                col = c_outer
+        elif abs(cy - Y_BEZEL_FRONT) < 0.02 and bb.YLength < 0.05:
+            if abs(cx) <= 2.05 and 12.8 <= cz <= 15.65:
+                col = (0.19, 0.195, 0.21)  # center tab front face
+            elif abs(abs(cx) - 6.0) <= 1.02 and 26.9 <= cz <= 30.0:
+                col = c_urib  # U rib front tip face at mouth
+            else:
+                col = (0.15, 0.155, 0.17)
         elif abs(cy - (-4.5)) < 0.02 and bb.YLength < 0.05:
             col = c_bezel_hi
         elif abs(cy - Y_FLANGE_FRONT) < 0.02 and bb.YLength < 0.05:
             col = c_flange
         elif -3.02 < cy < -2.35 and bb.YLength > 0.2 and bb.YLength < 0.8:
-            # bevel loft faces have normal tilted; detect via Y span and position on flange perimeter
             n = face_normal_safe(f)
-            if abs(n.y) > 0.3 and abs(n.y) < 0.98:
+            if 0.3 < abs(n.y) < 0.98:
                 col = c_bevel
         cols.append(tuple(col))
     return cols
@@ -754,15 +764,18 @@ def build_base_shape():
     cav_cut = extrude_xz_y(cav_w, -6.0, Y_CAV_FLOOR)
     base = base.cut(cav_cut)
 
-    # 5. Add three 5x6 R0.5 pin guide sleeves (front face flush at Y=-5.0, extending back to cavity floor) and 2 U ceiling ribs and center tab
+    # 5. Add three shallow 5x6 R0.5 root collars on cavity floor (height 2.5 mm, Y 9.0..11.5, leaving pin shafts bare and exposed),
+    # plus 2 U ceiling ribs and center tab. Pins are NOT enclosed by full-depth sleeves.
+    Y_COLLAR_FRONT = Y_CAV_FLOOR - 2.5  # Y = 9.0
     sleeve_adds = []
     bore_cuts = []
     for xc, zc in [(PIN_SHORT_XZ[0][0], PIN_SHORT_XZ[0][1]), (PIN_SHORT_XZ[1][0], PIN_SHORT_XZ[1][1]), PIN_PE_XZ]:
-        sw = wire_rounded_xz(rect_pts_xz(xc - 2.5, xc + 2.5, zc - 3.0, zc + 3.0), 0.5, Y_BEZEL_FRONT)
-        sl = extrude_xz_y(sw, Y_BEZEL_FRONT, Y_CAV_FLOOR + 0.35)
+        sw = wire_rounded_xz(rect_pts_xz(xc - 2.5, xc + 2.5, zc - 3.0, zc + 3.0), 0.5, Y_COLLAR_FRONT)
+        sl = extrude_xz_y(sw, Y_COLLAR_FRONT, Y_CAV_FLOOR + 0.35)
         sleeve_adds.append(sl)
-        bw = wire_rounded_xz(rect_pts_xz(xc - 1.2, xc + 1.2, zc - 2.2, zc + 2.2), 0.3, -5.5)
-        bc = extrude_xz_y(bw, -5.5, Y_CAV_FLOOR)
+        # Bore cut only through the collar thickness (from Y=8.5 in open air to Y_floor=11.5); never touches pins or cuts deep tunnels
+        bw = wire_rounded_xz(rect_pts_xz(xc - 1.2, xc + 1.2, zc - 2.2, zc + 2.2), 0.3, Y_COLLAR_FRONT - 0.5)
+        bc = extrude_xz_y(bw, Y_COLLAR_FRONT - 0.5, Y_CAV_FLOOR)
         bore_cuts.append(bc)
 
     # Two U ceiling ribs: width 2.0 centered X=+-6.0, bottom semicircle R1.0 center Z=28.0 -> bottom at 27.0, top overlaps ceiling Z=30 to 30.35
@@ -1135,6 +1148,25 @@ def run_validation(doc, builder, base_shape):
                 break
     checks["rear_teardrop_hole_position_exact"] = hole_probe_ok
 
+    # Verify pins are NOT wrapped by deep sleeves: side point at 1.8 mm from pin axis must be air along exposed shaft,
+    # while root collar side wall at Y=10.2 exists, and pin shaft itself is solid there.
+    unwrap_ok = True
+    pin_objs = {o.Name: o.Shape for o in leaves if o.Name in ("Pin_L_Short_12mm", "Pin_N_Short_12mm", "Pin_PE_Long_15mm")}
+    for pname, px, pz, shaft_ys in [
+        ("Pin_L_Short_12mm", -7.0, 19.85, [-0.2, 2.0, 5.0, 8.5]),
+        ("Pin_N_Short_12mm", 7.0, 19.85, [-0.2, 2.0, 5.0, 8.5]),
+        ("Pin_PE_Long_15mm", 0.0, 23.85, [-3.0, -1.0, 3.0, 6.0, 8.5]),
+    ]:
+        psh = pin_objs[pname]
+        for yy in shaft_ys:
+            if base_shape.isInside(V(px + 1.8, yy, pz), 1e-4, True) or base_shape.isInside(V(px - 1.8, yy, pz), 1e-4, True):
+                unwrap_ok = False
+            if not psh.isInside(V(px, yy, pz), 1e-4, True):
+                unwrap_ok = False
+        if not base_shape.isInside(V(px + 1.8, 10.2, pz), 1e-4, True):
+            unwrap_ok = False  # root collar side wall present at Y=10.2
+    checks["pins_shafts_exposed_not_wrapped"] = unwrap_ok
+
     all_ok = all(bool(v) for k, v in checks.items() if k != "invalid_leaves")
 
     validation = {
@@ -1243,9 +1275,9 @@ def build_model():
         print("Base had multiple solids, volumes:", [round(s.Volume, 3) for s in solids_sorted])
         base_shape = ensure_pos(solids_sorted[0])
 
-    builder.add_feature("Base_Housing_PBT", "DF-14-F1 基座（PBT 黑色，含法兰沉孔/腔体/导向套/尾部隔筋）",
+    builder.add_feature("Base_Housing_PBT", "DF-14-F1 基座（PBT 黑色，含法兰沉孔/腔体/根部浅方环/尾部隔筋）",
                         base_shape, "Housing", face_colors=color_base_faces(base_shape),
-                        notes="Single molded PBT body: 44.2x33 flange, 3.0 thick, Ø6 countersinks, stepped bezel, shield cavity, 5x6 pin sleeves, U ceiling ribs, rear pockets & Ø5 hole.")
+                        notes="Single molded PBT body: 44.2x33 flange, 3.0 thick, Ø6 countersinks, stepped bezel, shield cavity, three shallow 5x6 root collars (2.5 mm tall on cavity floor, leaving pin shafts bare), U ceiling ribs, rear pockets & Ø5 hole.")
 
     # Front pins
     pe_xc, pe_zc = PIN_PE_XZ
