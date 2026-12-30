@@ -1,11 +1,11 @@
-﻿零件名称,打印数量,STL文件,STEP文件,尺寸mm(排序),体积cm3,来源FCStd,来源链接
-Case_Midplate_Front_ACDC,1,Case_Midplate_Front_ACDC.stl,step/Case_Midplate_Front_ACDC.step,8.5 x 69.25 x 193.5,35.17,cad/components/Case_Midplate_Front_ACDC.FCStd,Case_Midplate_Front
-Case_Midplate_Rear_ACDC,1,Case_Midplate_Rear_ACDC.stl,step/Case_Midplate_Rear_ACDC.step,8.5 x 39.05 x 193.5,21.66,cad/components/Case_Midplate_Rear_ACDC.FCStd,Case_Midplate_Rear
-Case_Panel_Bottom_ACDC,1,Case_Panel_Bottom_ACDC.stl,step/Case_Panel_Bottom_ACDC.step,19.5 x 94.2 x 194.0,40.05,cad/components/Case_Panel_Bottom_ACDC.FCStd,Case_Panel_Bottom
-Case_Panel_Front,1,Case_Panel_Front.stl,step/Case_Panel_Front.step,16.5 x 94.2 x 194.0,48.92,cad/components/Case_Panel_Front.FCStd,Case_Panel_Front
-Case_Panel_Left_AllHex,1,Case_Panel_Left_AllHex.stl,step/Case_Panel_Left_AllHex.step,3.0 x 200.0 x 200.0,51.0,cad/components/Case_Panel_Left_AllHex.FCStd,Case_Panel_Left_AllHex
-Case_Panel_Rear_5060,1,Case_Panel_Rear_5060.stl,step/Case_Panel_Rear_5060.step,14.3 x 94.2 x 194.0,27.88,cad/components/Case_Panel_Rear_5060.FCStd,Case_Panel_Rear
-Case_Panel_Top_FullHex,1,Case_Panel_Top_FullHex.stl,step/Case_Panel_Top_FullHex.step,16.5 x 94.2 x 194.0,34.22,cad/components/Case_Panel_Top_FullHex.FCStd,Case_Panel_Top_FullHex
-GPU_PCIe_Retainer_Block,1,GPU_PCIe_Retainer_Block.stl,step/GPU_PCIe_Retainer_Block.step,9.4 x 12.6 x 38.8,4.33,cad/components/GPU_PCIe_Retainer_Block.FCStd,GPU_PCIe_Retainer_Block
-PSU_Mid_Mount_Plate,1,PSU_Mid_Mount_Plate.stl,step/PSU_Mid_Mount_Plate.step,6.6 x 74.5 x 152.7,26.47,cad/components/PSU_Mid_Mount_Plate.FCStd,PSU_Mid_Mount_Plate
-PSU_Mid_Spacer_11p8,4,PSU_Mid_Spacer_11p8.stl,step/PSU_Mid_Spacer_11p8.step,7.94 x 8.0 x 11.8,0.48,cad/components/PSU_Mid_Spacer_11p8.FCStd,PSU_Mid_Spacer_F1 / PSU_Mid_Spacer_F2 / PSU_Mid_Spacer_R1 / PSU_Mid_Spacer_R2
+﻿零件名称,打印数量,STL文件,STEP文件,平躺尺寸mm(排序),原始尺寸mm(排序),体积cm3,所在打印盘,来源FCStd,来源链接
+Case_Midplate_Front_ACDC,1,Case_Midplate_Front_ACDC.stl,step/Case_Midplate_Front_ACDC.step,8.5 x 69.25 x 193.5,8.5 x 69.25 x 193.5,35.17,plate_04,cad/components/Case_Midplate_Front_ACDC.FCStd,Case_Midplate_Front
+Case_Midplate_Rear_ACDC,1,Case_Midplate_Rear_ACDC.stl,step/Case_Midplate_Rear_ACDC.step,8.5 x 39.05 x 193.5,8.5 x 39.05 x 193.5,21.66,plate_04,cad/components/Case_Midplate_Rear_ACDC.FCStd,Case_Midplate_Rear
+Case_Panel_Bottom_ACDC,1,Case_Panel_Bottom_ACDC.stl,step/Case_Panel_Bottom_ACDC.step,19.5 x 94.2 x 194.0,19.5 x 94.2 x 194.0,40.05,plate_02,cad/components/Case_Panel_Bottom_ACDC.FCStd,Case_Panel_Bottom
+Case_Panel_Front,1,Case_Panel_Front.stl,step/Case_Panel_Front.step,16.5 x 94.2 x 194.0,16.5 x 94.2 x 194.0,48.92,plate_02,cad/components/Case_Panel_Front.FCStd,Case_Panel_Front
+Case_Panel_Left_AllHex,1,Case_Panel_Left_AllHex.stl,step/Case_Panel_Left_AllHex.step,3.0 x 200.0 x 200.0,3.0 x 200.0 x 200.0,51.0,plate_01,cad/components/Case_Panel_Left_AllHex.FCStd,Case_Panel_Left_AllHex
+Case_Panel_Rear_5060,1,Case_Panel_Rear_5060.stl,step/Case_Panel_Rear_5060.step,14.3 x 94.2 x 194.0,14.3 x 94.2 x 194.0,27.88,plate_03,cad/components/Case_Panel_Rear_5060.FCStd,Case_Panel_Rear
+Case_Panel_Top_FullHex,1,Case_Panel_Top_FullHex.stl,step/Case_Panel_Top_FullHex.step,16.5 x 94.2 x 194.0,16.5 x 94.2 x 194.0,34.22,plate_03,cad/components/Case_Panel_Top_FullHex.FCStd,Case_Panel_Top_FullHex
+GPU_PCIe_Retainer_Block,1,GPU_PCIe_Retainer_Block.stl,step/GPU_PCIe_Retainer_Block.step,9.4 x 12.6 x 38.8,9.4 x 12.6 x 38.8,4.33,plate_04,cad/components/GPU_PCIe_Retainer_Block.FCStd,GPU_PCIe_Retainer_Block
+PSU_Mid_Mount_Plate,1,PSU_Mid_Mount_Plate.stl,step/PSU_Mid_Mount_Plate.step,6.6 x 74.5 x 152.7,6.6 x 74.5 x 152.7,26.47,plate_04,cad/components/PSU_Mid_Mount_Plate.FCStd,PSU_Mid_Mount_Plate
+PSU_Mid_Spacer_11p8,4,PSU_Mid_Spacer_11p8.stl,step/PSU_Mid_Spacer_11p8.step,7.94 x 8.0 x 11.8,8.0 x 8.0 x 11.8,0.48,plate_04,cad/components/PSU_Mid_Spacer_11p8.FCStd,PSU_Mid_Spacer_F1 / PSU_Mid_Spacer_F2 / PSU_Mid_Spacer_R1 / PSU_Mid_Spacer_R2

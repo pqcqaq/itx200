@@ -1,8 +1,218 @@
 {
   "input_master": "cad/final/AC_DC_Full_Hight_GPU.FCStd",
-  "output_dir": "D:\\Develop\\Projects\\computer cases\\ITX200_AORUS_PROJECT\\cad\\3dprint",
+  "output_dir": "E:\\Projects\\itx200\\cad\\3dprint",
+  "print_ready_dir": "print_ready",
+  "jlc_order_dir": "jlc_order",
   "visibility_source": "saved FCStd Visibility",
-  "removed_previous_files": 22,
+  "removed_previous_files": 34,
+  "bed_mm": [
+    210.0,
+    210.0
+  ],
+  "bed_margin_mm": 6.0,
+  "part_gap_mm": 4.0,
+  "plate_count": 4,
+  "plates": [
+    {
+      "plate": "plate_01",
+      "stl_file": "print_ready/plate_01.stl",
+      "step_file": "print_ready/plate_01.step",
+      "json_file": "print_ready/plate_01.json",
+      "pieces": 1,
+      "bbox_mm": [
+        200.0,
+        200.0,
+        3.0
+      ],
+      "parts": [
+        {
+          "part_name": "Case_Panel_Left_AllHex",
+          "x_mm": 6.0,
+          "y_mm": 6.0,
+          "footprint_mm": [
+            200.0,
+            200.0
+          ],
+          "height_mm": 3.0,
+          "rotated_90": false
+        }
+      ]
+    },
+    {
+      "plate": "plate_02",
+      "stl_file": "print_ready/plate_02.stl",
+      "step_file": "print_ready/plate_02.step",
+      "json_file": "print_ready/plate_02.json",
+      "pieces": 2,
+      "bbox_mm": [
+        194.0,
+        192.4,
+        19.5
+      ],
+      "parts": [
+        {
+          "part_name": "Case_Panel_Bottom_ACDC",
+          "x_mm": 6.0,
+          "y_mm": 6.0,
+          "footprint_mm": [
+            194.0,
+            94.2
+          ],
+          "height_mm": 19.5,
+          "rotated_90": false
+        },
+        {
+          "part_name": "Case_Panel_Front",
+          "x_mm": 6.0,
+          "y_mm": 104.2,
+          "footprint_mm": [
+            194.0,
+            94.2
+          ],
+          "height_mm": 16.5,
+          "rotated_90": false
+        }
+      ]
+    },
+    {
+      "plate": "plate_03",
+      "stl_file": "print_ready/plate_03.stl",
+      "step_file": "print_ready/plate_03.step",
+      "json_file": "print_ready/plate_03.json",
+      "pieces": 2,
+      "bbox_mm": [
+        194.0,
+        192.4,
+        16.5
+      ],
+      "parts": [
+        {
+          "part_name": "Case_Panel_Rear_5060",
+          "x_mm": 6.0,
+          "y_mm": 6.0,
+          "footprint_mm": [
+            194.0,
+            94.2
+          ],
+          "height_mm": 14.3,
+          "rotated_90": false
+        },
+        {
+          "part_name": "Case_Panel_Top_FullHex",
+          "x_mm": 6.0,
+          "y_mm": 104.2,
+          "footprint_mm": [
+            194.0,
+            94.2
+          ],
+          "height_mm": 16.5,
+          "rotated_90": false
+        }
+      ]
+    },
+    {
+      "plate": "plate_04",
+      "stl_file": "print_ready/plate_04.stl",
+      "step_file": "print_ready/plate_04.step",
+      "json_file": "print_ready/plate_04.json",
+      "pieces": 8,
+      "bbox_mm": [
+        193.5,
+        190.8,
+        11.8
+      ],
+      "parts": [
+        {
+          "part_name": "Case_Midplate_Front_ACDC",
+          "x_mm": 6.0,
+          "y_mm": 6.0,
+          "footprint_mm": [
+            193.5,
+            69.25
+          ],
+          "height_mm": 8.5,
+          "rotated_90": false
+        },
+        {
+          "part_name": "Case_Midplate_Rear_ACDC",
+          "x_mm": 6.0,
+          "y_mm": 79.25,
+          "footprint_mm": [
+            193.5,
+            39.05
+          ],
+          "height_mm": 8.5,
+          "rotated_90": false
+        },
+        {
+          "part_name": "PSU_Mid_Mount_Plate",
+          "x_mm": 6.0,
+          "y_mm": 122.3,
+          "footprint_mm": [
+            152.7,
+            74.5
+          ],
+          "height_mm": 6.6,
+          "rotated_90": true
+        },
+        {
+          "part_name": "GPU_PCIe_Retainer_Block",
+          "x_mm": 162.7,
+          "y_mm": 122.3,
+          "footprint_mm": [
+            12.6,
+            38.8
+          ],
+          "height_mm": 9.4,
+          "rotated_90": true
+        },
+        {
+          "part_name": "PSU_Mid_Spacer_11p8",
+          "x_mm": 179.3,
+          "y_mm": 122.3,
+          "footprint_mm": [
+            8.0,
+            8.0
+          ],
+          "height_mm": 11.8,
+          "rotated_90": false
+        },
+        {
+          "part_name": "PSU_Mid_Spacer_11p8",
+          "x_mm": 191.3,
+          "y_mm": 122.3,
+          "footprint_mm": [
+            8.0,
+            8.0
+          ],
+          "height_mm": 11.8,
+          "rotated_90": false
+        },
+        {
+          "part_name": "PSU_Mid_Spacer_11p8",
+          "x_mm": 179.3,
+          "y_mm": 134.3,
+          "footprint_mm": [
+            8.0,
+            8.0
+          ],
+          "height_mm": 11.8,
+          "rotated_90": false
+        },
+        {
+          "part_name": "PSU_Mid_Spacer_11p8",
+          "x_mm": 191.3,
+          "y_mm": 134.3,
+          "footprint_mm": [
+            8.0,
+            8.0
+          ],
+          "height_mm": 11.8,
+          "rotated_90": false
+        }
+      ]
+    }
+  ],
   "exported_part_types_count": 10,
   "exported_total_piece_count": 13,
   "exported_parts": [
@@ -18,13 +228,35 @@
         69.25,
         193.5
       ],
+      "dims_original_mm": [
+        8.5,
+        69.25,
+        193.5
+      ],
+      "print_orientation": {
+        "contact_area_mm2": 6977.0,
+        "face_area_mm2": 6977.0,
+        "height_mm": 8.5,
+        "footprint_mm": [
+          193.5,
+          69.25
+        ],
+        "bed_normal": [
+          -0.0,
+          -0.0,
+          1.0
+        ]
+      },
       "solid_count": 1,
       "volume_mm3": 35166.9,
-      "stl_facets": 9132,
+      "stl_facets": 9184,
       "stl_is_closed_solid": true,
-      "mesh_volume_rel_error": 0.00088,
+      "mesh_volume_rel_error": 0.00087,
       "instance_link_names": [
         "Case_Midplate_Front"
+      ],
+      "plates": [
+        "plate_04"
       ]
     },
     {
@@ -39,13 +271,35 @@
         39.05,
         193.5
       ],
+      "dims_original_mm": [
+        8.5,
+        39.05,
+        193.5
+      ],
+      "print_orientation": {
+        "contact_area_mm2": 4188.6,
+        "face_area_mm2": 4188.6,
+        "height_mm": 8.5,
+        "footprint_mm": [
+          193.5,
+          39.05
+        ],
+        "bed_normal": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
       "solid_count": 1,
       "volume_mm3": 21659.4,
-      "stl_facets": 6812,
+      "stl_facets": 6824,
       "stl_is_closed_solid": true,
       "mesh_volume_rel_error": 0.00093,
       "instance_link_names": [
         "Case_Midplate_Rear"
+      ],
+      "plates": [
+        "plate_04"
       ]
     },
     {
@@ -60,13 +314,35 @@
         94.2,
         194.0
       ],
+      "dims_original_mm": [
+        19.5,
+        94.2,
+        194.0
+      ],
+      "print_orientation": {
+        "contact_area_mm2": 11019.5,
+        "face_area_mm2": 11019.5,
+        "height_mm": 19.5,
+        "footprint_mm": [
+          194.0,
+          94.2
+        ],
+        "bed_normal": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
       "solid_count": 1,
       "volume_mm3": 40054.3,
-      "stl_facets": 74392,
+      "stl_facets": 74360,
       "stl_is_closed_solid": true,
-      "mesh_volume_rel_error": 0.00109,
+      "mesh_volume_rel_error": 0.00108,
       "instance_link_names": [
         "Case_Panel_Bottom"
+      ],
+      "plates": [
+        "plate_02"
       ]
     },
     {
@@ -81,13 +357,35 @@
         94.2,
         194.0
       ],
+      "dims_original_mm": [
+        16.5,
+        94.2,
+        194.0
+      ],
+      "print_orientation": {
+        "contact_area_mm2": 10547.0,
+        "face_area_mm2": 10547.0,
+        "height_mm": 16.5,
+        "footprint_mm": [
+          194.0,
+          94.2
+        ],
+        "bed_normal": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
       "solid_count": 1,
       "volume_mm3": 48916.3,
-      "stl_facets": 131042,
+      "stl_facets": 131006,
       "stl_is_closed_solid": true,
-      "mesh_volume_rel_error": 0.00042,
+      "mesh_volume_rel_error": 0.00045,
       "instance_link_names": [
         "Case_Panel_Front"
+      ],
+      "plates": [
+        "plate_02"
       ]
     },
     {
@@ -102,6 +400,25 @@
         200.0,
         200.0
       ],
+      "dims_original_mm": [
+        3.0,
+        200.0,
+        200.0
+      ],
+      "print_orientation": {
+        "contact_area_mm2": 21816.0,
+        "face_area_mm2": 10995.3,
+        "height_mm": 3.0,
+        "footprint_mm": [
+          200.0,
+          200.0
+        ],
+        "bed_normal": [
+          -0.0,
+          -0.0,
+          -1.0
+        ]
+      },
       "solid_count": 1,
       "volume_mm3": 50995.1,
       "stl_facets": 144690,
@@ -109,6 +426,9 @@
       "mesh_volume_rel_error": 3e-05,
       "instance_link_names": [
         "Case_Panel_Left_AllHex"
+      ],
+      "plates": [
+        "plate_01"
       ]
     },
     {
@@ -123,13 +443,35 @@
         94.2,
         194.0
       ],
+      "dims_original_mm": [
+        14.3,
+        94.2,
+        194.0
+      ],
+      "print_orientation": {
+        "contact_area_mm2": 4416.4,
+        "face_area_mm2": 4416.4,
+        "height_mm": 14.3,
+        "footprint_mm": [
+          194.0,
+          94.2
+        ],
+        "bed_normal": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
       "solid_count": 1,
       "volume_mm3": 27881.0,
-      "stl_facets": 47848,
+      "stl_facets": 47858,
       "stl_is_closed_solid": true,
-      "mesh_volume_rel_error": 0.00363,
+      "mesh_volume_rel_error": 0.00361,
       "instance_link_names": [
         "Case_Panel_Rear"
+      ],
+      "plates": [
+        "plate_03"
       ]
     },
     {
@@ -144,13 +486,35 @@
         94.2,
         194.0
       ],
+      "dims_original_mm": [
+        16.5,
+        94.2,
+        194.0
+      ],
+      "print_orientation": {
+        "contact_area_mm2": 9121.2,
+        "face_area_mm2": 9121.2,
+        "height_mm": 16.5,
+        "footprint_mm": [
+          194.0,
+          94.2
+        ],
+        "bed_normal": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
       "solid_count": 1,
       "volume_mm3": 34218.2,
       "stl_facets": 128548,
       "stl_is_closed_solid": true,
-      "mesh_volume_rel_error": 0.00077,
+      "mesh_volume_rel_error": 0.0008,
       "instance_link_names": [
         "Case_Panel_Top_FullHex"
+      ],
+      "plates": [
+        "plate_03"
       ]
     },
     {
@@ -165,13 +529,35 @@
         12.6,
         38.8
       ],
+      "dims_original_mm": [
+        9.4,
+        12.6,
+        38.8
+      ],
+      "print_orientation": {
+        "contact_area_mm2": 488.9,
+        "face_area_mm2": 488.9,
+        "height_mm": 9.4,
+        "footprint_mm": [
+          38.8,
+          12.6
+        ],
+        "bed_normal": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
       "solid_count": 1,
       "volume_mm3": 4333.6,
-      "stl_facets": 1260,
+      "stl_facets": 1254,
       "stl_is_closed_solid": true,
-      "mesh_volume_rel_error": 0.00196,
+      "mesh_volume_rel_error": 0.00195,
       "instance_link_names": [
         "GPU_PCIe_Retainer_Block"
+      ],
+      "plates": [
+        "plate_04"
       ]
     },
     {
@@ -186,13 +572,35 @@
         74.5,
         152.7
       ],
+      "dims_original_mm": [
+        6.6,
+        74.5,
+        152.7
+      ],
+      "print_orientation": {
+        "contact_area_mm2": 10398.9,
+        "face_area_mm2": 10398.9,
+        "height_mm": 6.6,
+        "footprint_mm": [
+          74.5,
+          152.7
+        ],
+        "bed_normal": [
+          -1.0,
+          -0.0,
+          -0.0
+        ]
+      },
       "solid_count": 1,
       "volume_mm3": 26469.6,
-      "stl_facets": 11800,
+      "stl_facets": 12080,
       "stl_is_closed_solid": true,
-      "mesh_volume_rel_error": 0.00103,
+      "mesh_volume_rel_error": 0.001,
       "instance_link_names": [
         "PSU_Mid_Mount_Plate"
+      ],
+      "plates": [
+        "plate_04"
       ]
     },
     {
@@ -207,16 +615,38 @@
         8.0,
         11.8
       ],
+      "dims_original_mm": [
+        8.0,
+        8.0,
+        11.8
+      ],
+      "print_orientation": {
+        "contact_area_mm2": 40.6,
+        "face_area_mm2": 40.6,
+        "height_mm": 11.8,
+        "footprint_mm": [
+          8.0,
+          8.0
+        ],
+        "bed_normal": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
       "solid_count": 1,
       "volume_mm3": 479.6,
-      "stl_facets": 826,
+      "stl_facets": 840,
       "stl_is_closed_solid": true,
-      "mesh_volume_rel_error": 0.01299,
+      "mesh_volume_rel_error": 0.01276,
       "instance_link_names": [
         "PSU_Mid_Spacer_F1",
         "PSU_Mid_Spacer_F2",
         "PSU_Mid_Spacer_R1",
         "PSU_Mid_Spacer_R2"
+      ],
+      "plates": [
+        "plate_04"
       ]
     }
   ],
@@ -322,5 +752,5 @@
     "Case_Panel_Top_AllHex"
   ],
   "errors": [],
-  "elapsed_s": 89.85
+  "elapsed_s": 167.36
 }
