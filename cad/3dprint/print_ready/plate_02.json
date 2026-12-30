@@ -1,0 +1,43 @@
+{
+  "plate": "plate_02",
+  "bed_mm": [
+    210.0,
+    210.0
+  ],
+  "bed_margin_mm": 6.0,
+  "part_gap_mm": 4.0,
+  "stl_file": "print_ready/plate_02.stl",
+  "step_file": "print_ready/plate_02.step",
+  "bbox_mm": [
+    194.0,
+    192.4,
+    19.5
+  ],
+  "pieces": 2,
+  "stl_facets": 187678,
+  "mesh_volume_rel_error": 0.00034,
+  "parts": [
+    {
+      "part_name": "Case_Panel_Bottom_ACDC",
+      "x_mm": 6.0,
+      "y_mm": 6.0,
+      "footprint_mm": [
+        194.0,
+        94.2
+      ],
+      "height_mm": 19.5,
+      "rotated_90": false
+    },
+    {
+      "part_name": "Case_Panel_Front",
+      "x_mm": 6.0,
+      "y_mm": 104.2,
+      "footprint_mm": [
+        194.0,
+        94.2
+      ],
+      "height_mm": 16.5,
+      "rotated_90": false
+    }
+  ]
+}

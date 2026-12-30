@@ -1,0 +1,109 @@
+{
+  "plate": "plate_04",
+  "bed_mm": [
+    210.0,
+    210.0
+  ],
+  "bed_margin_mm": 6.0,
+  "part_gap_mm": 4.0,
+  "stl_file": "print_ready/plate_04.stl",
+  "step_file": "print_ready/plate_04.step",
+  "bbox_mm": [
+    193.5,
+    190.8,
+    11.8
+  ],
+  "pieces": 8,
+  "stl_facets": 33422,
+  "mesh_volume_rel_error": 0.00013,
+  "parts": [
+    {
+      "part_name": "Case_Midplate_Front_ACDC",
+      "x_mm": 6.0,
+      "y_mm": 6.0,
+      "footprint_mm": [
+        193.5,
+        69.25
+      ],
+      "height_mm": 8.5,
+      "rotated_90": false
+    },
+    {
+      "part_name": "Case_Midplate_Rear_ACDC",
+      "x_mm": 6.0,
+      "y_mm": 79.25,
+      "footprint_mm": [
+        193.5,
+        39.05
+      ],
+      "height_mm": 8.5,
+      "rotated_90": false
+    },
+    {
+      "part_name": "PSU_Mid_Mount_Plate",
+      "x_mm": 6.0,
+      "y_mm": 122.3,
+      "footprint_mm": [
+        152.7,
+        74.5
+      ],
+      "height_mm": 6.6,
+      "rotated_90": true
+    },
+    {
+      "part_name": "GPU_PCIe_Retainer_Block",
+      "x_mm": 162.7,
+      "y_mm": 122.3,
+      "footprint_mm": [
+        12.6,
+        38.8
+      ],
+      "height_mm": 9.4,
+      "rotated_90": true
+    },
+    {
+      "part_name": "PSU_Mid_Spacer_11p8",
+      "x_mm": 179.3,
+      "y_mm": 122.3,
+      "footprint_mm": [
+        8.0,
+        8.0
+      ],
+      "height_mm": 11.8,
+      "rotated_90": false
+    },
+    {
+      "part_name": "PSU_Mid_Spacer_11p8",
+      "x_mm": 191.3,
+      "y_mm": 122.3,
+      "footprint_mm": [
+        8.0,
+        8.0
+      ],
+      "height_mm": 11.8,
+      "rotated_90": false
+    },
+    {
+      "part_name": "PSU_Mid_Spacer_11p8",
+      "x_mm": 179.3,
+      "y_mm": 134.3,
+      "footprint_mm": [
+        8.0,
+        8.0
+      ],
+      "height_mm": 11.8,
+      "rotated_90": false
+    },
+    {
+      "part_name": "PSU_Mid_Spacer_11p8",
+      "x_mm": 191.3,
+      "y_mm": 134.3,
+      "footprint_mm": [
+        8.0,
+        8.0
+      ],
+      "height_mm": 11.8,
+      "rotated_90": false
+    }
+  ]
+}

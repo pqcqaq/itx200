@@ -1,0 +1,32 @@
+{
+  "plate": "plate_01",
+  "bed_mm": [
+    210.0,
+    210.0
+  ],
+  "bed_margin_mm": 6.0,
+  "part_gap_mm": 4.0,
+  "stl_file": "print_ready/plate_01.stl",
+  "step_file": "print_ready/plate_01.step",
+  "bbox_mm": [
+    200.0,
+    200.0,
+    3.0
+  ],
+  "pieces": 1,
+  "stl_facets": 144690,
+  "mesh_volume_rel_error": 2e-05,
+  "parts": [
+    {
+      "part_name": "Case_Panel_Left_AllHex",
+      "x_mm": 6.0,
+      "y_mm": 6.0,
+      "footprint_mm": [
+        200.0,
+        200.0
+      ],
+      "height_mm": 3.0,
+      "rotated_90": false
+    }
+  ]
+}
